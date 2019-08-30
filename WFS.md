@@ -35,8 +35,6 @@ Donde:
 * **cql**: _Opcional_ - Sentencia CQL para filtrar los features. El método _setCQL(cadena_cql)_ refresca la capa aplicando el nuevo predicado CQL que reciba.  
 * **version**: _Opcional_ - Versión del estandar a usar. Por defecto es 1.0.0.  
 
-> :bulb: <a> Una capa WFS puede ser editada si el servidor tiene habilitadas las operaciones transaccionales sobre la misma. Consulta el plugin de **edición WFST** de Mapea para saber más. </a>  
-  
 **Formato de salida**  
 API pide las capas WFS al servidor OGC en formato geojson usando por defecto como outputFormat '_application/json_'. Sin embargo, en función del tipo de servidor OGC que esté atendiendo las peticiones (Geoserver, Mapserver, etc.), puede que tenga asignando un nombre diferente. En ese caso, se puede establecer el nombre del outputFormat para las peticiones getFeature y describeFeature, se usan las opciones de usuario '**getFeatureOutputFormat**' y '**describeFeatureTypeOutputFormat**':  
 
@@ -51,7 +49,6 @@ lAguasSupRediam = new M.layer.WFS({
   describeFeatureTypeOutputFormat: 'geojson'
 });
 ```
-[Ejemplo outputFormat en JSFiddle](http://jsfiddle.net/sigcJunta/yomm68uk/)   
 
 **Parámetros vendor**  
 Algunos servidores de mapas son capaces de procesar en las peticiones OGC parámetros adicionales propios, conocidos como *vendor parameters*. En las capas WFS podemos especificar cualquier parámetro de este tipo si lo incluimos dentro de la estructura correspondiente en el segundo parámetro del constructor: 'vendor -> request OGC asociado -> parametro:valor', por ejemplo:  
@@ -75,5 +72,3 @@ El ejemplo anterior crearía peticiones getFeatures que incluirían los parámet
 ``` javascript
 http://...?request=getFeature&....&parametro1=valor1&parametro2=valor2
 ```  
-
-Doc API: [M.Layer.WFS](http://mapea4-sigc.juntadeandalucia.es/doc/M.layer.WFS.html)
