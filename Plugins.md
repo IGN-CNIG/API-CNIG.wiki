@@ -10,7 +10,7 @@ Plugin | Descripción
 [ignsearch](https://github.com/administradorcnig/APICore/blob/develop/api-ign-js/src/plugins/ignsearch/README.md) | Habilita las búsquedas de direcciones y topónimos sobre los servicios del IGN. Incluye utilidad de geocodificación inversa
 [mousesrs](https://github.com/administradorcnig/APICore/blob/develop/api-ign-js/src/plugins/mousesrs/README.md) | Muestra las coordenadas del ratón sobre el mapa y sistema de referencia
 [sharemap](https://github.com/administradorcnig/APICore/blob/develop/api-ign-js/src/plugins/sharemap/README.md) | Habilita la compartición de la visión actual del mapa
-[toc](https://github.com/administradorcnig/APICore/blob/develop/api-ign-js/src/plugins/toc/README.md) | abla de contenidos simple para la activación/desactivación de la visualización de capas  
+[toc](https://github.com/administradorcnig/APICore/blob/develop/api-ign-js/src/plugins/toc/README.md) | Tabla de contenidos simple para la activación/desactivación de la visualización de capas  
 [xylocator](https://github.com/administradorcnig/APICore/blob/develop/api-ign-js/src/plugins/xylocator/README.md) | Herramienta para localizar unas coordenadas sobre el mapa, dadas en un sisema de referencia determinado
 [zoomextent](https://github.com/administradorcnig/APICore/blob/develop/api-ign-js/src/plugins/zoomextent/README.md) | Habilita la realización de zoom a la extensión del mapa
 
