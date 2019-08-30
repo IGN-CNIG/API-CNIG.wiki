@@ -1,4 +1,4 @@
-Mapea proporciona una serie de paneles que facilitan la organización de plugins y controles sobre el mapa. Para crear uno de estos paneles se proporciona el objeto del tipo _M.ui.Panel_:
+El API proporciona una serie de paneles que facilitan la organización de plugins y controles sobre el mapa. Para crear uno de estos paneles se proporciona el objeto del tipo _M.ui.Panel_:
 
 ```javascript
 var panelExtra = new M.ui.Panel('toolsExtra', {
@@ -49,8 +49,3 @@ Los paneles son contendores directos de [controles](https://github.com/sigcorpor
  ```javascript
     var controles = panel.getControls();
  ```
-
-
-[Ejemplo en jsFiddle](http://jsfiddle.net/sigcJunta/d26r3v74/)
-
-Doc API: [M.ui.Panel](http://mapea4-sigc.juntadeandalucia.es/doc/M.ui.Panel.html)
