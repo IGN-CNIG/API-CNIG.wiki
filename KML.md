@@ -4,7 +4,7 @@ Las capas KML pueden ser estáticas o dinámicas
 * **estática**: fichero servido a través de un servidor de aplicaciones (p.ej. http://mapea4-sigc.juntadeandalucia.es/files/kml/museos_utf.kml)
 * **dinámica**: servicio que genera el KML al vuelo (p.ej. http://mapea-sigc.juntadeandalucia.es/sepim_server/api/datos/kml/1193/item/341) 
 
-Hay varias formas de añadir capas KML en Mapea:
+Hay varias formas de añadir capas KML en el API:
 
 1.- En el constructor del mapa:
 ``` javascript 
@@ -29,8 +29,6 @@ Los parametros indicados corresponden a:
 * **name**: nombre de la capa que aparecerá en la leyenda
 * **extract**: indica si debe mostrar el popup de información al pinchar sobre un elemento
 
-Se puede ver un ejemplo funcional en [jsFiddle - Mapea4 KML](http://jsfiddle.net/sigcJunta/nj4kspjd/)
-
 Los métodos de mapa _getKML(layer)_ y _removeKML(layer)_ permiten gestionar las capas KML existentes.  
 
 **Simbologia**  
@@ -39,6 +37,8 @@ Algunas indicaciones respecto a la simbología de los KML:
 * Si la capa es puntual y dispone de simbología que usa imágenes externas, en el mapa se mostrarán las imágenes con su tamaño real. Puede reducirse o ampliarse definiendo un 'scale' en su estilo asociado.  
 * Cada elemento de la capa KML se etiqueta por defecto con el valor de su atributo 'name'. Se puede modificar el estilo del etiquetado mediante un 'LabelStyle'. Para eliminarlo por completo, basta con especificar un scale 0.  
 
+
+Ejemplo de estilo que reduce a la mitad el tamaño del icono, y elimina el etiquetado.  
 ```XML
 <Style id="estilo1">
  <IconStyle>
@@ -52,6 +52,3 @@ Algunas indicaciones respecto a la simbología de los KML:
  </LabelStyle>
 </Style>
 ```
-Ejemplo de estilo que reduce a la mitad el tamaño del icono, y elimina el etiquetado.  
-
-doc API: [M.layer.KML](http://mapea4-sigc.juntadeandalucia.es/doc/M.layer.KML.html)
