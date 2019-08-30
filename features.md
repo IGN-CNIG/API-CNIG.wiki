@@ -1,4 +1,4 @@
-Un **feature** representa un fenómeno o elemento geográfico de una [capa vectorial](https://github.com/sigcorporativo-ja/Mapea4/wiki/Capas-vectoriales). Está formado por un _identificador_, una _geometría_ y una serie de atributos alfanuméricos o _propiedades_. Cuando un servidor de mapas nos devuelve una capa vectorial, nos está mandando el conjunto de todos los features o elementos que la forman:  
+Un **feature** representa un fenómeno o elemento geográfico de una [capa vectorial](https://github.com/administradorcnig/APICore/wiki/Capas-vectoriales). Está formado por un _identificador_, una _geometría_ y una serie de atributos alfanuméricos o _propiedades_. Cuando un servidor de mapas nos devuelve una capa vectorial, nos está mandando el conjunto de todos los features o elementos que la forman:  
 
 ``` javascript
 var mapajs = M.map({
@@ -22,7 +22,7 @@ layer.on(M.evt.LOAD, function() {
 });
 ```  
 Dispone de métodos para obtener/establecer su id, sus atributos y su geometría.
-[Ejemplo funcional](http://jsfiddle.net/sigcJunta/o5jd90o8/)  
+
 
 > :bulb: Dos features serán iguales si tienen el mismo id. 
 
@@ -72,5 +72,4 @@ var capaGeoJSON = new M.layer.GeoJSON({
        //capaGeoJSON.addFeatures(miFeature);
 
 ```  
-doc API: [M.Feature](http://mapea4-sigc.juntadeandalucia.es/doc/M.Feature.html)
 
