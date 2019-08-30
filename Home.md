@@ -1,4 +1,4 @@
-h1. Primeros pasos
+# Primeros pasos
 
 Para añadir un mapa básico a tu página web, realiza los siguientes pasos:
 
