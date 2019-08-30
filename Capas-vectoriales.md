@@ -1,6 +1,6 @@
 A diferencia de las capas raster, donde el cliente recibe una imagen de la misma generada por el servidor de mapas, las capas vectoriales se descargan al cliente, y éste es el que las representa. Mapea soporta los siguientes tipos de capas vectoriales:  
 
-[WFS](https://github.com/sigcorporativo-ja/Mapea4/wiki/WFS), [GeoJSON](https://github.com/sigcorporativo-ja/Mapea4/wiki/GeoJSON), [KML](https://github.com/sigcorporativo-ja/Mapea4/wiki/KML)  
+[WFS](https://github.com/administradorcnig/APICore/wiki/WFS), [GeoJSON](https://github.com/administradorcnig/APICore/wiki/GeoJSON), [KML](https://github.com/administradorcnig/APICore/wiki/KML)  
 
 El cliente dispone de los elementos geográficos o **features** que forman la capa, y de cada uno de ellos posee a su vez todos sus atributos, tanto su geometría como los campos alfanuméricos.  
 
@@ -17,6 +17,6 @@ var bbox = capaVectorial.getFeaturesExtent();
 capaVectorial.clear();
 
 ``` 
-En las secciones de [features](https://github.com/sigcorporativo-ja/Mapea4/wiki/features) y [filtros](https://github.com/sigcorporativo-ja/Mapea4/wiki/filtros) puede obtener más información relativa a este tipo de capas.  
+En la sección [features](https://github.com/administradorcnig/APICore/wiki/features) puede obtener más información relativa a este tipo de capas.  
     
 doc API: [M.layer.Vector](http://mapea4-sigc.juntadeandalucia.es/doc/M.layer.Vector.html)
