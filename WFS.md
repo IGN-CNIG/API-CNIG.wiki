@@ -1,6 +1,6 @@
 **WFS** (**W**eb **F**eature **S**ervice) es un [estándar OGC](http://www.opengeospatial.org/standards/wfs) para la transferencia de información geográfica, donde los elementos geográficos o _features_ se transmiten en su totalidad al cliente.
 
-Para visualizar capas WFS en Mapea, se pueden:
+Para visualizar capas WFS en el API, se pueden:
 
 1.- Añadir en el constructor del mapa, tanto en modo cadena como objeto:  
 ``` javascript
@@ -35,12 +35,10 @@ Donde:
 * **cql**: _Opcional_ - Sentencia CQL para filtrar los features. El método _setCQL(cadena_cql)_ refresca la capa aplicando el nuevo predicado CQL que reciba.  
 * **version**: _Opcional_ - Versión del estandar a usar. Por defecto es 1.0.0.  
 
-[Ejemplo funcional en JSFiddle](http://jsfiddle.net/sigcJunta/7uabpz1z/)  
-
 > :bulb: <a> Una capa WFS puede ser editada si el servidor tiene habilitadas las operaciones transaccionales sobre la misma. Consulta el plugin de **edición WFST** de Mapea para saber más. </a>  
   
 **Formato de salida**  
-Mapea pide las capas WFS al servidor OGC en formato geojson usando por defecto como outputFormat '_application/json_'. Sin embargo, en función del tipo de servidor OGC que esté atendiendo las peticiones (Geoserver, Mapserver, etc.), puede que tenga asignando un nombre diferente. En ese caso, se puede establecer el nombre del outputFormat para las peticiones getFeature y describeFeature, se usan las opciones de usuario '**getFeatureOutputFormat**' y '**describeFeatureTypeOutputFormat**':  
+API pide las capas WFS al servidor OGC en formato geojson usando por defecto como outputFormat '_application/json_'. Sin embargo, en función del tipo de servidor OGC que esté atendiendo las peticiones (Geoserver, Mapserver, etc.), puede que tenga asignando un nombre diferente. En ese caso, se puede establecer el nombre del outputFormat para las peticiones getFeature y describeFeature, se usan las opciones de usuario '**getFeatureOutputFormat**' y '**describeFeatureTypeOutputFormat**':  
 
 ``` javascript
 lAguasSupRediam = new M.layer.WFS({
