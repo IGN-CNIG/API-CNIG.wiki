@@ -1,4 +1,4 @@
-Los **eventos** son disparadores que permiten al programador conocer cuándo ha ocurrido un suceso determinado, de manera que pueda actuar en consecuencia. Estos son los eventos que maneja Mapea:  
+Los **eventos** son disparadores que permiten al programador conocer cuándo ha ocurrido un suceso determinado, de manera que pueda actuar en consecuencia. Estos son los eventos que maneja el API:  
 
 **Asociados al mapa y a las capas**
   
