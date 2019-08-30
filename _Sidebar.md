@@ -6,7 +6,6 @@
 &nbsp; [**> Capas vectoriales**](https://github.com/administradorcnig/APICore/wiki/Capas-vectoriales)    
 [WFS](https://github.com/administradorcnig/APICore/wiki/WFS),  [GeoJSON](https://github.com/administradorcnig/APICore/wiki/GeoJSON), [KML](https://github.com/administradorcnig/APICore/wiki/KML)  
 [Features](https://github.com/administradorcnig/APICore/wiki/features)  
-[Filtros](https://github.com/administradorcnig/APICore/wiki/filtros)   
 [Simbología](https://github.com/administradorcnig/APICore/wiki/simbologia)  
 &nbsp;&nbsp;&nbsp;[&#8226; Puntos](https://github.com/administradorcnig/APICore/wiki/M.style.Point), [Líneas](https://github.com/administradorcnig/APICore/wiki/M.style.Line), [Polígonos](https://github.com/administradorcnig/APICore/wiki/M.style.Polygon)  
 &nbsp;&nbsp;&nbsp;[&#8226; Coropletas](https://github.com/administradorcnig/APICore/wiki/Coropletas), [Proporcional](https://github.com/administradorcnig/APICore/wiki/Proporcional), [Categorías](https://github.com/administradorcnig/APICore/wiki/Categorías), [Estadísticos](https://github.com/administradorcnig/APICore/wiki/Estadísticos), [Mapas de Calor](https://github.com/administradorcnig/APICore/wiki/Heatmap)  
