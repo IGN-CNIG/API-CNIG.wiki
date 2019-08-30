@@ -7,7 +7,7 @@ El conjunto de plugins incluidos en el core del API es el siguiente:
 Plugin | Descripción
 ---|---
 [attributions](https://github.com/administradorcnig/APICore/blob/develop/api-ign-js/src/plugins/attributions/README.md) | Habilita la visualización de atribuciones de las capas del mapa
-[ignsearch](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/autocomplete) | Habilita las búsquedas de direcciones y topónimos sobre los servicios del IGN. Incluye utilidad de geocodificación inversa
+[ignsearch](https://github.com/administradorcnig/APICore/blob/develop/api-ign-js/src/plugins/ignsearch/README.md) | Habilita las búsquedas de direcciones y topónimos sobre los servicios del IGN. Incluye utilidad de geocodificación inversa
 [mousesrs](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/geosearch) | Muestra las coordenadas del ratón sobre el mapa y sistema de referencia
 [sharemap](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/geosearchbylocation) | Habilita la compartición de la visión actual del mapa
 [toc](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/measurebar) | abla de contenidos simple para la activación/desactivación de la visualización de capas  
