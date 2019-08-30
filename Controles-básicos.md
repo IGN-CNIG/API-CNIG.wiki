@@ -22,6 +22,7 @@ var controlTOC = mapajs.getControls({name:'layerswitcher'})[0];
 Estos son los controles básicos que incluye el API:
 
 - **Panzoombar**: Añade una barra de desplazamiento para acercarse/alejarse del mapa.
+- **Panzoom**: Añade xxxxxxxxxxxxxxxxxxx
 - **[Scale](https://github.com/administradorcnig/APICore/wiki/M.control.scale)**: añade escala numérica
 - **ScaleLine**: añade escala gráfica     
 - **Location**: Añade un botón de centrado en la posición del usuario. Se le puede indicar si se desea posicionamiento continuo (_tracking_, por defecto a _true_) y alta precisión (_highAccuracy_, por defecto a false)
