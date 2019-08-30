@@ -1,6 +1,6 @@
 Los **eventos** son disparadores que permiten al programador conocer cuándo ha ocurrido un suceso determinado, de manera que pueda actuar en consecuencia. Estos son los eventos que maneja el API:  
 
-**Asociados al mapa y a las capas**
+**1. Asociados al mapa y a las capas**
   
 Evento | Descripción | Evento | Descripción
 --- | --- | --- | --- |
@@ -31,9 +31,8 @@ wfslayer.on(M.evt.LOAD, function(features) {
   console.log("Evento M.evt.LOAD: se ha cargado la capa WFS en el mapa con los elementos:", features);
 });
 ```
-[Ver ejemplo en JSFiddle](http://jsfiddle.net/sigcJunta/epmnnyoo/)
   
-**Asociados a los paneles**
+**2. Asociados a los paneles**
 
 Evento | Descripción  
 --- | --- |
@@ -41,7 +40,7 @@ M.evt.ADDED_TO_MAP | El panel se ha añadido al mapa
 M.evt.SHOW | El panel se ha abierto  
 M.evt.HIDE | El panel se ha ocultado  
 
-**Asociados a los controles**  
+**3. Asociados a los controles**  
 
 Evento | Descripción
 --- | --- |
@@ -53,9 +52,8 @@ Ejemplo
 ``` javascript
 newControl.on(M.evt.ACTIVATED,function(){console.log('Control Activado');});
 ```
-[Ver ejemplo en JSFiddle](http://jsfiddle.net/sigcJunta/hxj87wdd/)
 
-**Asociados a la interacción con features**  
+**4. Asociados a la interacción con features**  
 Estos eventos devuelven siempre un Array con los features objeto del mismo, ya que es posible, según
  la ubicación de los features y el nivel de zoom, que la selección o el desplazamiento se realice en múltiples
  features simultáneamente.   
@@ -76,7 +74,7 @@ capaKML.on(M.evt.SELECT_FEATURES, function(features) {
 alert("Se han seleccionado los features: ", features); });
 ```
 
-**Otros**  
+**4. Otros**  
 
 Evento | Descripción
 --- | --- |
