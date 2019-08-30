@@ -1,4 +1,4 @@
-**GeoJSON**, pese a no ser un estándar OGC (está [camino de convertirse en ello](http://www.opengeospatial.org/pressroom/pressreleases/2299)), es un formato de intercambio de información geográfica muy extendido que, al igual que [WFS](https://github.com/sigcorporativo-ja/Mapea4/wiki/WFS), permite tener todos los elementos en el cliente.
+**GeoJSON**, pese a no ser un estándar OGC (está [camino de convertirse en ello](http://www.opengeospatial.org/pressroom/pressreleases/2299)), es un formato de intercambio de información geográfica muy extendido que, al igual que [WFS]https://github.com/administradorcnig/APICore/wiki/WFS), permite tener todos los elementos en el cliente.
 
 Un ejemplo de GeoJSON:
 ```json
@@ -76,7 +76,3 @@ Donde:
 * **extract**: _opcional_ Activa la consulta por click en el feature.
 
 Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo **extract** a _false_, para que no sólo se active nuestro manejador.
-
-[Ejemplo funcional en JSFiddle](http://jsfiddle.net/sigcJunta/5f84ubdy/)  
-
-Doc API: [M.layer.GeoJSON](http://mapea4-sigc.juntadeandalucia.es/doc/M.layer.GeoJSON.html)
