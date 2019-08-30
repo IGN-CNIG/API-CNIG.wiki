@@ -80,6 +80,4 @@ let stylePol = new M.style.Polygon({
    }
 });
 ```
-> :bulb: Para las capas poligonales, Mapea aplica el estilo por defecto _M.style.Polygon.DEFAULT_. Para cambiarlo, basta con redefinir dicha constante.  
- 
-[Ejemplo funcional](http://jsfiddle.net/sigcJunta/a42L6rv8/)
+> :bulb: Para las capas poligonales, el API aplica el estilo por defecto _M.style.Polygon.DEFAULT_. Para cambiarlo, basta con redefinir dicha constante.  
