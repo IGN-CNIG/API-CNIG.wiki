@@ -18,5 +18,3 @@ capaVectorial.clear();
 
 ``` 
 En la sección [features](https://github.com/administradorcnig/APICore/wiki/features) puede obtener más información relativa a este tipo de capas.  
-    
-doc API: [M.layer.Vector](http://mapea4-sigc.juntadeandalucia.es/doc/M.layer.Vector.html)
