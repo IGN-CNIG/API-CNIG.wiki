@@ -26,9 +26,9 @@ Estos son los controles básicos que incluye el API:
 - **[scale](https://github.com/administradorcnig/APICore/wiki/M.control.scale)**: añade escala numérica
 - **[scaleline](https://github.com/administradorcnig/APICore/wiki/M.control.scaleline)**: añade escala gráfica     
 - **[location](https://github.com/administradorcnig/APICore/wiki/M.control.location)**: Añade un botón de centrado en la posición del usuario. Se le puede indicar si se desea posicionamiento continuo (_tracking_, por defecto a _true_) y alta precisión (_highAccuracy_, por defecto a false)
-- **[rotate](https://github.com/administradorcnig/APICore/wiki/M.control.rotate)**: Añade xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-- **[backgroundlayers](https://github.com/administradorcnig/APICore/wiki/M.control.backgroundlayers)**: Añade 
-- **[GetFeatureInfo](https://github.com/administradorcnig/APICore/wiki/M.control.getfeatureinfo)**: Añade la herramienta de consulta de información sobre capas WMS y WMST a través de su servicio getFeatureInfo. Por defecto, espera Html como formato de respuesta. Otros formatos soportados son '_gml_' y '_plain_'. Admite también un buffer en pixeles opcional:
+- **[rotate](https://github.com/administradorcnig/APICore/wiki/M.control.rotate)**: Añade xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+- **[backgroundlayers](https://github.com/administradorcnig/APICore/wiki/M.control.backgroundlayers)**: Añade xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+- **[getfeatureinfo](https://github.com/administradorcnig/APICore/wiki/M.control.getfeatureinfo)**: Añade la herramienta de consulta de información sobre capas WMS y WMST a través de su servicio getFeatureInfo. Por defecto, espera Html como formato de respuesta. Otros formatos soportados son '_gml_' y '_plain_'. Admite también un buffer en pixeles opcional:
 
 ```javascript
 mapajs.addControls(new M.control.GetFeatureInfo(
