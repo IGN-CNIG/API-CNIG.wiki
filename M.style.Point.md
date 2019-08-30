@@ -111,4 +111,4 @@ M.style.Point({
    }
  });
 ``` 
-> :bulb: Para las capas puntuales, Mapea aplica el estilo por defecto _M.style.Point.DEFAULT_. Para cambiarlo, basta con redefinir dicha constante.
+> :bulb: Para las capas puntuales, el API aplica el estilo por defecto _M.style.Point.DEFAULT_. Para cambiarlo, basta con redefinir dicha constante.
