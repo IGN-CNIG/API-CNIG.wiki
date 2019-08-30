@@ -1,27 +1,22 @@
-Los **plugins** son organizaciones funcionales de uno o más controles que ofrecen utilidades específicas que, a diferencia de los [controles básicos](https://github.com/sigcorporativo-ja/Mapea4/wiki/Controles), suelen usarse sólo en escenarios concretos, por lo que se separan del _core_ o núcleo principal de Mapea para no penalizar con su descarga a quien no los necesite. Algunos ejemplos son el plugin de impresión, búsquedas en lenguaje natural, o edición wfst.
+Los **plugins** son organizaciones funcionales de uno o más controles que ofrecen utilidades específicas que, a diferencia de los [controles básicos](https://github.com/administradorcnig/APICore/wiki/Controles), suelen usarse sólo en escenarios concretos, por lo que se separan del _core_ o núcleo principal del API para no penalizar con su descarga a quien no los necesite. Algunos ejemplos son el plugin de búsquedas del IGN o el plugin de atribuciones.
 
-Por esa razón, cada plugin tiene sus propios ficheros de recursos, que deben importarse junto a los del core de Mapea, tal como se indica en la sección de [primeros pasos de esta wiki](https://github.com/sigcorporativo-ja/Mapea4/wiki/Primeros-pasos).
+Por esa razón, cada plugin tiene sus propios ficheros de recursos, que deben importarse junto a los del core de Mapea, tal como se indica en la sección de [primeros pasos de esta wiki](https://github.com/administradorcnig/APICore/wiki/Primeros-pasos).
 
-El [conjunto de plugins incluidos en el core de Mapea](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins) es el siguiente:
+El conjunto de plugins incluidos en el core del API es el siguiente:
 
 Plugin | Descripción
 ---|---
-[attributetable](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/attributetable) | Muestra los elementos de las capas vectoriales en una tabla
-[autocomplete](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/autocomplete) | Autocompletado en base a un servicio REST
-[geosearch](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/geosearch) | Buscador de elementos espaciales a través de un servicio de Geobúsquedas
-[geosearchbylocation](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/geosearchbylocation) | Buscador de elementos espaciales a través de un servicio de Geobúsquedas basado en la ubicación del usuario
-[measurebar](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/measurebar) | Herramienta de medición de áreas y distancias  
-[printer](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/printer) | Impresión en alta resolución del mapa
-[searchstreet](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/searchstreet) | Buscador de vías y portales  
-[searchstreetgeosearch](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/searchstreetgeosearch) | Integra el plugin de geosearch y el de searchstreet, permitiendo realizar búsquedas naturales  
-[streetview](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/streetview) | Permite visualizar la posición mediante el servicio StreetView de Google
-[wfstcontrols](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/wfstcontrols) | Herramientas de edición WFST
+[attributions](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/attributetable) | Habilita la visualización de atribuciones de las capas del mapa
+[ignsearch](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/autocomplete) | Habilita las búsquedas de direcciones y topónimos sobre los servicios del IGN. Incluye utilidad de geocodificación inversa
+[mousesrs](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/geosearch) | Muestra las coordenadas del ratón sobre el mapa y sistema de referencia
+[sharemap](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/geosearchbylocation) | Habilita la compartición de la visión actual del mapa
+[toc](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/measurebar) | abla de contenidos simple para la activación/desactivación de la visualización de capas  
+[xylocator](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/printer) | Herramienta para localizar unas coordenadas sobre el mapa, dadas en un sisema de referencia determinado
+[zoomextent](https://github.com/sigcorporativo-ja/Mapea4/tree/master/mapea-js/src/plugins/searchstreet) | Habilita la realización de zoom a la extensión del mapa
 
 En la carpeta principal de cada uno existe un fichero README.md que lo documenta: _descripción_, _ficheros de recursos_ y _ejemplos_.  
 
-Existen plugins adicionales externos al core de Mapea, desarrollados tanto por el propio proyecto SIGCorporativo como por terceros. La distribución y características de estos variará según el desarrollador. El siguiente repositorio pretende recoger dichos plugins:
-
-https://github.com/sigcorporativo-ja/mapea-plugins
+Existen plugins adicionales externos al core de Mapea, desarrollados tanto por el propio proyecto SIGCorporativo como por terceros. La distribución y características de estos variará según el desarrollador.
 
 **Estructura interna**
 
