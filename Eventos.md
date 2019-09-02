@@ -94,4 +94,4 @@ mapajs.getFeatureHandler().unselectFeatures([feature],layer,{});
 // anteriores sobre sus features
 mapajs.getFeatureHandler().removeLayer(layer);
 ```
-Esto simplemente marca los features como seleccionados/deseleccionados, por lo que cualquier comportamiento adicional asociado a la selección que se desee, tales como cambio de estilo, apertura de bocadillo, etc. deben ser gestionados adicionalmente. [Ver ejemplo en JSFiddle](http://jsfiddle.net/sigcJunta/7z1xpnga/)   
+Esto simplemente marca los features como seleccionados/deseleccionados, por lo que cualquier comportamiento adicional asociado a la selección que se desee, tales como cambio de estilo, apertura de bocadillo, etc. deben ser gestionados adicionalmente.
