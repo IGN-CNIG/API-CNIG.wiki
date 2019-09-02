@@ -4,13 +4,13 @@ La lógica del visualizador está implementada en javascript, por lo que está s
 
 Existen en la actualidad diversos enfoques que permiten a una aplicación realizar esas peticiones, y en el API se llevan a cabo haciendo uso de **proxys**.
 
-Un **proxy** es una lógica o servicio que se encarga de realizar las peticiones de recursos que le solicita un tercero, en este caso el visualizador, ya que no está supeditado a la política del mismo origen generalmente al no estar implementado con scripts. Por lo tanto, el visualizador solicita el recurso a un proxy que esté en su mismo dominio, éste lo obtiene, y se lo devuelve al visualizador. En Mapea existen dos proxys diferentes: JSONP y POST.
+Un **proxy** es una lógica o servicio que se encarga de realizar las peticiones de recursos que le solicita un tercero, en este caso el visualizador, ya que no está supeditado a la política del mismo origen generalmente al no estar implementado con scripts. Por lo tanto, el visualizador solicita el recurso a un proxy que esté en su mismo dominio, éste lo obtiene, y se lo devuelve al visualizador. Existen dos proxys diferentes: JSONP y POST.
 
 **Proxy JSONP**
 
 Este proxy devuelve el recurso solicitado en formato [JSONP](https://en.wikipedia.org/wiki/JSONP). Esto permite ejecutarlo directamente desde un script, en su atributo "_src_", mediante la función de callback definida en el cliente, sin que afecte así la política del mismo origen. Es por eso que _este proxy no necesita estar desplegado en el mismo dominio que la aplicación web que lo llama_. 
 
-El programador _no necesita hacer uso explícito de este proxy_, el api de Mapea4 se hace cargo de llamarlo cuando sea necesario.
+El programador _no necesita hacer uso explícito de este proxy_, el api se hace cargo de llamarlo cuando sea necesario.
 
 **Proxy POST**  
 
