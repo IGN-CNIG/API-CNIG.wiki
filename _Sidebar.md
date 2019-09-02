@@ -17,5 +17,5 @@
 [**Utilidades**](https://github.com/administradorcnig/APICore/wiki/Utilidades)  
 [**Acceso librerías base**](https://github.com/administradorcnig/APICore/wiki/Acceso-libreria-base)  
 [> versionado](https://github.com/administradorcnig/APICore/wiki/Acceso-libreria-base#versionado)  
-[**Mapea iframe**](https://github.com/administradorcnig/APICore/wiki/Mapea-iframe)  
+[**API REST**](https://github.com/administradorcnig/APICore/wiki/API-REST)  
 [**Solución de problemas**](https://github.com/administradorcnig/APICore/wiki/Solucion-de-problemas)  
