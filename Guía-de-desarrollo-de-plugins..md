@@ -1,1 +1,0 @@
-Guía de desarrollo de plugins.
