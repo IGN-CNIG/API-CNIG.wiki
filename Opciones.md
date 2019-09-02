@@ -104,4 +104,3 @@ mapajs = M.map({
      projection : 'EPSG:25830*m'
 });
 ```  
-Se puede ver un ejemplo funcional con algunos de estos parámetros en [jsFiddle](http://jsfiddle.net/sigcJunta/s5Ls1dj5/)
