@@ -20,7 +20,7 @@ Existen plugins adicionales externos al core de Mapea, desarrollados tanto por e
 
 **Estructura interna**
 
-Existen unas normas y pautas establecidas para el desarrollo de plugins, que garantizan homogeneidad en su estructura interna, y facilitan el desarrollo de nuevos componentes. Estas normas y pautas están recogidas con detalle en la  **[guía de desarrollo de plugins](https://github.com/sigcorporativo-ja/Mapea4-dev-webpack/wiki)**.  
+Existen unas normas y pautas establecidas para el desarrollo de plugins, que garantizan homogeneidad en su estructura interna, y facilitan el desarrollo de nuevos componentes. Estas normas y pautas están recogidas con detalle en la  **[guía de desarrollo de plugins](https://github.com/administradorcnig/APICore/wiki/Gu%C3%ADa-de-desarrollo-de-plugins)**.  
 
 El mapa gestiona los plugins a través de los siguientes métodos:  
 ```javascript
@@ -34,5 +34,3 @@ var arrayPlugins = mapajs.getPlugins();
 // Eliminar plugin del mapa
 mapajs.removePlugins(p);
 ```
-
-doc API: [M.Plugin](http://mapea4-sigc.juntadeandalucia.es/doc/M.Plugin_.html)
