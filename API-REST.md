@@ -1,16 +1,6 @@
-El API puede ser integrado en paǵinas web mediante el uso de iframes.
-A través del API REST se puede incluir un visualizador interactivo en cualquier página web sin necesidad de disponer de conocimientos específicos en programación ni en el ámbito de los SIG. Para ello únicamente es necesario que el usuario configure el mapa a visualizar a través de una URL:
+El API prové de un servicio rest que, mediante una url, permite construir un visualizador sin conocimientos previos. El visualizador puede ser incrustada en cualquier web mediante un iframe.
 
-**INCORPORAR EJEMPLO**
-
-Esto puede integrarse directamente en un iframe:
-
-```html
-<iframe height="350px" width="500px" src="**INCORPORAR EJEMPLO**"></iframe>
-```
-> :bulb: <a> En la mayoría de los mapas, puede utilizarse cualquier tamaño de iframe, pero para la correcta visualización y funcionamiento del mismo cuando hay bastantes controles, el tamaño mínimo de este iframe debe de ser width="600" height="400" </a>
-
-Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustable mediante un iframe. Los parámetros posibles a configurar son: 
+Por tanto, mediante parámetros en la url, podremos configurar un mapa, los parámetros posibles a configurar son: 
 
 <table>
         <tbody>
@@ -187,5 +177,20 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa incrustab
           </tr>
         </tbody>
       </table>
+
+
+El API puede ser integrado en paǵinas web mediante el uso de iframes.
+A través del API REST se puede incluir un visualizador interactivo en cualquier página web sin necesidad de disponer de conocimientos específicos en programación ni en el ámbito de los SIG. Para ello únicamente es necesario que el usuario configure el mapa a visualizar a través de una URL:
+
+**INCORPORAR EJEMPLO**
+
+Esto puede integrarse directamente en un iframe:
+
+```html
+<iframe height="350px" width="500px" src="**INCORPORAR EJEMPLO**"></iframe>
+```
+> :bulb: <a> En la mayoría de los mapas, puede utilizarse cualquier tamaño de iframe, pero para la correcta visualización y funcionamiento del mismo cuando hay bastantes controles, el tamaño mínimo de este iframe debe de ser width="600" height="400" </a>
+
+
 
 Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM del mismo, así como de políticas de origen. 
