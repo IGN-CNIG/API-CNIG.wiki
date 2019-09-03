@@ -4,18 +4,18 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
 
 
 <table>
- <tbody>
+             <tbody>
           <tr>
             <th scope="col"><b>Parámetro</b></th>
             <th colspan="2" scope="col"><b>Descripción</b></th>
           </tr>
 <tr>
-            <td rowspan="7"><b>layers</b></td>
+            <td rowspan="5"><b>layers</b></td>
             <td colspan="2">indica el/las capas a cargar</td>
           </tr>
           <tr>
-            <td>Parámetros</td>
-            <td>- <u>tipoCapa</u>: tipo capa OGC<br>- <u>nombreLeyenda</u>: nombre que aparecerá en la leyenda<br>- 
+            <td>Parámetros WMS</td>
+            <td>- <u>tipoCapa</u>: WMS<br>- <u>nombreLeyenda</u>: nombre que aparecerá en la leyenda<br>- 
  <u>urlServicio</u>: url al servicio OGC<br>- 
  <u>nombreCapa</u>: nombre de la capa OGC<br>- 
  <u>transparent</u>: 'false' si es una capa base, 'true' en caso contrario<br>- 
@@ -25,26 +25,19 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
             <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Municipios*http://www.ideandalucia.es/wms/dea100_divisiones_administrativas?*terminos_municipales*false*true'>http://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Municipios*http://www.ideandalucia.es/wms/dea100_divisiones_administrativas?*terminos_municipales*false*true</a></td>
           </tr>
 	  <tr>
-            <td>Parámetros</td>
-            <td>- <u>tipoCapa</u>: tipo capa OGC<br>- <u>nombreLeyenda</u>: nombre que aparecerá en la leyenda<br>- 
- <u>urlServicio</u>: url al servicio OGC<br>- 
- <u>nombreCapa</u>: nombre de la capa OGC<br>- 
- <u>transparent</u>: 'false' si es una capa base, 'true' en caso contrario<br>- 
- <u>tiled</u>: 'true' si queremos dividir la capa en tiles, 'false' en caso contrario </td>
+            <td>Parámetros WMTS</td>
+            <td>- <u>tipoCapa</u>: WMTS<br>- <u>urlServicio</u>: url al servicio OGC<br>-
+ <u>Identificador de la capa</u>: nombre de la capa OGC<br>- 
+ <u>Identificador del MatrixSet:</u>: Sistema de referencia<br>-
+ <u>Descripción de la capa:</u>: nombre en TOC<br>-
+ <u>transparencia</u>: 'false' si es una capa base, 'true' en caso contrario<br>-
+ <u>Formato de imagen a consumir:</u>: image/jpeg<br>-
+ <u>Mostrarse en el TOC:</u>: true/false<br>- 
+ <u>Consultable:</u>: true/false<br>- 
+ <u>Visible:</u>: true/false</td>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Municipios*http://www.ideandalucia.es/wms/dea100_divisiones_administrativas?*terminos_municipales*false*true'>http://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Municipios*http://www.ideandalucia.es/wms/dea100_divisiones_administrativas?*terminos_municipales*false*true</a></td>
-          </tr>
-	  <tr>
-            <td>Parámetros</td>
-            <td>- <u>tipoCapa</u>: tipo capa OGC<br>- <u>nombreLeyenda</u>: nombre que aparecerá en la leyenda<br>- 
- <u>urlServicio</u>: url al servicio OGC<br>- 
- <u>nombreCapa</u>: nombre de la capa OGC<br>- 
- <u>transparent</u>: 'false' si es una capa base, 'true' en caso contrario<br>- 
- <u>tiled</u>: 'true' si queremos dividir la capa en tiles, 'false' en caso contrario </td>
-          </tr>
-          <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Municipios*http://www.ideandalucia.es/wms/dea100_divisiones_administrativas?*terminos_municipales*false*true'>http://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Municipios*http://www.ideandalucia.es/wms/dea100_divisiones_administrativas?*terminos_municipales*false*true</a></td>
+            <td colspan="2"><u>Ejemplo: </u><a href='https://mapea-lite.desarrollo.guadaltel.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true</a></td>
           </tr>
 
 <tr>
