@@ -104,15 +104,15 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
           <tr>
             <td>Parámetros</td>
             <td>Pueden incluiser los siguientes controles, separados por coma:<br>
-- <u><a href='INCORPORAR URL'>INCORPORAR URL</a></u>: escala del mapa<br>
-- <u>scaleLine</u>: línea de escala<br>
+- <u>scale</u>: escala numérica<br>
+- <u>scaleLine</u>: escala gráfica<br>
 - <u>panzoom</u>: control de zoom<br>
 - <u>panzoombar</u>: control de zoom con barra de nivel<br>
-- <u>layerswitcher</u>: control de gestión de capas<br>
-- <u>mouse</u>: coordenadas del ratón<br>
-- <u>overviewmap</u>: mapa miniatura<br>
-- <u>location</u>: representa la posición del usuario<br>
-  :bulb: Más información en <a href='https://github.com/sigcorporativo-ja/Mapea4/wiki/Controles-b%C3%A1sicos'>Controles básicos</a>
+- <u>location</u>: control de gestión de capas<br>
+- <u>getfeatureinfo</u>: consulta de información sobre capas<br>
+- <u>rotate</u>: Rota el mapa<br>
+- <u>backgroundlayers</u>: Incorpora capas base<br>
+  :bulb: Más información en <a href='https://github.com/administradorcnig/APICore/wiki/Controles-b%C3%A1sicos'>Controles básicos</a>
           </tr>
           <tr>
             <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?controls=layerswitcher,overviewmap,mouse,panzoombar'>ttp://mapea4-sigc.juntadeandalucia.es/?controls=layerswitcher,overviewmap,mouse,panzoombar</a></td>
