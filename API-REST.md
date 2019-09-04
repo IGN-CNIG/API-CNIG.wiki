@@ -10,7 +10,7 @@ Por tanto, mediante par√°metros en la url, podremos configurar un mapa, los par√
             <th colspan="2" scope="col"><b>Descripci√≥n</b></th>
           </tr>
 <tr>
-            <td rowspan="4"><b>layers</b></td>
+            <td rowspan="5"><b>layers</b></td>
             <td colspan="2">indica el/las capas a cargar</td>
           </tr>
           <tr>
@@ -51,6 +51,7 @@ Por tanto, mediante par√°metros en la url, podremos configurar un mapa, los par√
           <tr>
             <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?zoom=6'>http://mapea4-sigc.juntadeandalucia.es/?zoom=6</a></td>
           </tr>
+
 <tr>
             <td rowspan="3"><b>center</b></td>
             <td colspan="2">coordenadas de centrado del mapa. </td>
