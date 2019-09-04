@@ -123,7 +123,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
           </tr>
           <tr>
             <td>Parámetros</td>
-            <td>Soporta tres formatos, teniendo en cuenta que el servidor debe soportar el indicado:<br>
+            <td>Pueden añadirse las siguientes utilidades:<br>
 - <u>attributions</u>: Habilita la visualización de atribuciones de las capas del mapa <br>
 - <u>ignsearch</u>: Habilita las búsquedas de direcciones y topónimos sobre los servicios del IGN. Incluye utilidad de geocodificación inversa<br>
 - <u>mousesrs</u>: Muestra las coordenadas del ratón sobre el mapa y sistema de referencia<br>
