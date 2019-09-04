@@ -112,7 +112,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
 - <u>rotate</u>: rotación del mapa<br>
 - <u>backgroundlayers</u>: selector de capa basea<br>
 - <u>location</u>: centrado en la posición del usuario<br>
-  :bulb: Más información en <a href='https://github.com/sigcorporativo-ja/Mapea4/wiki/Controles-b%C3%A1sicos'>Controles básicos</a>
+  :bulb: Más información en <a href='https://github.com/administradorcnig/APICore/wiki/Controles-b%C3%A1sicos'>Controles básicos</a>
           </tr>
           <tr>
             <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?controls=layerswitcher,overviewmap,mouse,panzoombar'>ttp://mapea4-sigc.juntadeandalucia.es/?controls=layerswitcher,overviewmap,mouse,panzoombar</a></td>
