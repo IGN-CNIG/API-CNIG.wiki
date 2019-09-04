@@ -200,4 +200,3 @@ Esto puede integrarse directamente en un iframe:
 
 
 Cabe destacar que el uso de iframes conlleva limitaciones en el acceso al DOM del mismo, así como de políticas de origen. 
-
