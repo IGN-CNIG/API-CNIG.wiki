@@ -30,7 +30,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
  <u>Identificador de la capa</u>: nombre de la capa OGC<br>- <u>Identificador del MatrixSet:</u>: Sistema de referencia<br>- <u>Descripción de la capa:</u>: nombre en TOC<br>- <u>transparencia</u>: 'false' si es una capa base, 'true' en caso contrario<br>- <u>Formato de imagen a consumir:</u>: image/jpeg<br>- <u>Mostrarse en el TOC:</u>: true/false<br>-  <u>Consultable:</u>: true/false<br>-  <u>Visible:</u>: true/false</td>
           </tr>
           
-<tr>
+          <tr>
             <td colspan="2"><u>Ejemplo: </u><a href='https://mapea-lite.desarrollo.guadaltel.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true</a></td>
           </tr>
 
