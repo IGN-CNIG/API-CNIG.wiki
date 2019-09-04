@@ -109,8 +109,8 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
 - <u>panzoom</u>: control de zoom<br>
 - <u>panzoombar</u>: control de zoom con barra de nivel<br>
 - <u>getfeatureinfo</u>: consulta de información sobre capas<br>
-- <u>mouse</u>: coordenadas del ratón<br>
-- <u>overviewmap</u>: mapa miniatura<br>
+- <u>rotate</u>: rotación del mapa<br>
+- <u>backgroundlayers</u>: selector de capa basea<br>
 - <u>location</u>: centrado en la posición del usuario<br>
   :bulb: Más información en <a href='https://github.com/sigcorporativo-ja/Mapea4/wiki/Controles-b%C3%A1sicos'>Controles básicos</a>
           </tr>
