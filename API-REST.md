@@ -136,56 +136,6 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
           <tr>
             <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea-lite.desarrollo.guadaltel.es/api-core/?&ignsearch=gn*10*municipio,poblacion*true*false*TL*true***&attributions=1*10000*Instituto%20Geogr&aacute;fico%20Nacional*https://www.ign.es/&sharemap=https://mapea-lite.desarrollo.guadaltel.es/api-core/*BR*Compartir%20URL*%C2%A1Copiado!*OK*Copiar&xylocator=TL&zoomextent=TL&mousesrs=BL*Muestra%20coordenadas*EPSG:4326*WGS84*6&toc=TR*false'>https://mapea-lite.desarrollo.guadaltel.es/api-core/?&ignsearch=gn*10*municipio,poblacion*true*false*TL*true***&attributions=1*10000*Instituto%20Geogr&aacute;fico%20Nacional*https://www.ign.es/&sharemap=https://mapea-lite.desarrollo.guadaltel.es/api-core/*BR*Compartir%20URL*%C2%A1Copiado!*OK*Copiar&xylocator=TL&zoomextent=TL&mousesrs=BL*Muestra%20coordenadas*EPSG:4326*WGS84*6&toc=TR*false</a></td>
           </tr>
-<tr>
-            <td rowspan="3"><b>projection</b></td>
-            <td colspan="2">permite configurar el sistema de referencia en el cual se visualiza el mapa. </td>
-          </tr>
-          <tr>
-            <td>Parámetros</td>
-            <td>- <u>EPSG</u>: código EPSG a utilizar<br>
-- <u>unidades</u>: 'm' para metros y 'd' para grados
-          </tr>
-          <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Capa%20wms*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false&projection=EPSG:4326*d'>http://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Capa%20wms*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false&projection=EPSG:4326*d</a></td>
-          </tr>
-<tr>
-            <td rowspan="3"><b>geosearch</b></td>
-            <td colspan="2">buscador de elementos espaciales a través de un servicio de Geobúsquedas. </td>
-          </tr>
-          <tr>
-            <td>Parámetros</td>
-            <td>- <u>urlGB</u>: url del servicio de geobúsquedas<br>
-- <u>core</u>: core del servicio sobre el que realizar las consultas<br>
-- <u>manejador</u>: manejador del core indicado<br>
-  :bulb: Si no se indica un servicio/core distinto, se usará el de por defecto del SIGC
-          </tr>
-          <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?geosearch=http://geobusquedas-sigc.juntadeandalucia.es/*sigc*/search'>http://mapea4-sigc.juntadeandalucia.es/?geosearch=http://geobusquedas-sigc.juntadeandalucia.es/*sigc*/search</a></td>
-          </tr>
-<tr>
-            <td rowspan="3"><b>geosearchbylocation</b></td>
-            <td colspan="2">buscador de elementos espaciales cercano a la posición del usuario</td>
-          </tr>
-          <tr>
-            <td>Parámetros</td>
-            <td>- <u>urlCompleta</u>: url del servicio de geobúsquedas, incluido core y manejador<br>
-- <u>distancia</u>: radio de búsqueda en metros<br>
-:bulb: Si no se indica alguno de los parámetros, se tomarán los de por defecto
-          </tr>
-          <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?geosearchbylocation=500'>http://mapea4-sigc.juntadeandalucia.es/?geosearchbylocation=500</a></td>
-          </tr>
-<tr>
-            <td rowspan="3"><b>searchstreet</b></td>
-            <td colspan="2">control para búsqueda de direcciones</td>
-          </tr>
-<tr>
-            <td>Parámetros</td>
-            <td>- <u>codigoINE</u>: indicar el código INE de un municipio para filtrar las búsqueda por el mismo<br>
-          </tr>
-          <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?searchstreet?searchstreet=41091'>http://mapea4-sigc.juntadeandalucia.es/?searchstreet=41091</a></td>
-          </tr>
         </tbody>
       </table>
 
