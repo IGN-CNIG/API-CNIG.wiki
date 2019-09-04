@@ -104,7 +104,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
           <tr>
             <td>Parámetros</td>
             <td>Pueden incluiser los siguientes controles, separados por coma:<br>
-- <u>scale</u>: escala del mapa<br>
+- <u>[scale](https://github.com/administradorcnig/APICore/blob/develop/api-ign-js/src/plugins/attributions/README.md)</u>: escala del mapa<br>
 - <u>scaleLine</u>: línea de escala<br>
 - <u>panzoom</u>: control de zoom<br>
 - <u>panzoombar</u>: control de zoom con barra de nivel<br>
