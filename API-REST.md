@@ -115,7 +115,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
   :bulb: Más información en <a href='https://github.com/administradorcnig/APICore/wiki/Controles-b%C3%A1sicos'>Controles básicos</a>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?controls=layerswitcher,overviewmap,mouse,panzoombar'>ttp://mapea4-sigc.juntadeandalucia.es/?controls=layerswitcher,overviewmap,mouse,panzoombar</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='https://api-ign-lite.desarrollo.guadaltel.es/api-core/?controls=scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers'>https://api-ign-lite.desarrollo.guadaltel.es/api-core/?controls=scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>getfeatureinfo</b></td>
