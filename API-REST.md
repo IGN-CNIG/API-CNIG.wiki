@@ -118,8 +118,8 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
             <td colspan="2"><u>Ejemplo:</u> <a href='https://api-ign-lite.desarrollo.guadaltel.es/api-core/?controls=scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers'>https://api-ign-lite.desarrollo.guadaltel.es/api-core/?controls=scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers</a></td>
           </tr>
 <tr>
-            <td rowspan="3"><b>getfeatureinfo</b></td>
-            <td colspan="2">añade la herramienta de consulta</td>
+            <td rowspan="3"><b>Plugins</b></td>
+            <td colspan="2">añade otras herramientas al mapa</td>
           </tr>
           <tr>
             <td>Parámetros</td>
