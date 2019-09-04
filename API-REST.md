@@ -103,7 +103,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
           </tr>
           <tr>
             <td>Parámetros</td>
-            <td>Pueden incluiser los siguientes controles, separados por coma:<br>
+            <td>Pueden incluirse los siguientes controles, separados por coma:<br>
 - <u>scale</u>: escala numérica <br>
 - <u>scaleLine</u>: escala gráfica<br>
 - <u>panzoom</u>: control de zoom<br>
@@ -119,14 +119,18 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
           </tr>
 <tr>
             <td rowspan="3"><b>Plugins</b></td>
-            <td colspan="2">añade otras herramientas al mapa</td>
+            <td colspan="2">añade otras herramientas al mapa, la petición <a href='https://api-ign-lite.desarrollo.guadaltel.es/api-core/api/actions/plugins'>https://api-ign-lite.desarrollo.guadaltel.es/api-core/api/actions/controls</a>, devuelve los disponibles</td>
           </tr>
           <tr>
             <td>Parámetros</td>
             <td>Soporta tres formatos, teniendo en cuenta que el servidor debe soportar el indicado:<br>
-- <u>plain</u>: texto plano (por defecto si no se indica ninguno)<br>
-- <u>gml</u>: respuesta en formato GML<br>
-- <u>html</u>: respuesta en HTML<br>
+- <u>attributions</u>: Habilita la visualización de atribuciones de las capas del mapa <br>
+- <u>ignsearch</u>: Habilita las búsquedas de direcciones y topónimos sobre los servicios del IGN. Incluye utilidad de geocodificación inversa<br>
+- <u>mousesrs</u>: Muestra las coordenadas del ratón sobre el mapa y sistema de referencia<br>
+- <u>sharemap</u>: Habilita la compartición de la visión actual del mapa<br>
+- <u>toc</u>: Tabla de contenidos simple para la activación/desactivación de la visualización de capas<br>
+- <u>xylocator</u>: Herramienta para localizar unas coordenadas sobre el mapa, dadas en un sisema de referencia determinado<br>
+- <u>zoomextent</u>: Habilita la realización de zoom a la extensión del mapa<br>
           </tr>
           <tr>
             <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?controls=navtoolbar&layers=WMS*Capa2*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false,WMS*Capa1*http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_GeoParques?*GeoParques*true&getfeatureinfo=html'>http://mapea4-sigc.juntadeandalucia.es/?controls=navtoolbar&layers=WMS*Capa2*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false,WMS*Capa1*http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_GeoParques?*GeoParques*true&getfeatureinfo=html</a></td>
