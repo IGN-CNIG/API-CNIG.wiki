@@ -22,7 +22,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
  <u>tiled</u>: 'true' si queremos dividir la capa en tiles, 'false' en caso contrario </td>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Municipios*http://www.ideandalucia.es/wms/dea100_divisiones_administrativas?*terminos_municipales*false*true'>http://mapea4-sigc.juntadeandalucia.es/?layers=WMS*Municipios*http://www.ideandalucia.es/wms/dea100_divisiones_administrativas?*terminos_municipales*false*true</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='INCORPORAR URL'>INCOPORAR URL</a></td>
           </tr>
 	  <tr>
             <td>Parámetros WMTS</td>
@@ -33,12 +33,12 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
             <td colspan="2"><u>Ejemplo: </u><a href='https://mapea-lite.desarrollo.guadaltel.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true'>https://mapea-lite.desarrollo.guadaltel.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true</a></td>
           </tr>
 	  <tr>
-            <td>Parámetros WMTS</td>
-            <td>- <u>tipoCapa</u>: WMTS<br>- <u>urlServicio</u>: url al servicio OGC<br>-
- <u>Identificador de la capa</u>: nombre de la capa OGC<br>- <u>Identificador del MatrixSet:</u>: Sistema de referencia<br>- <u>Descripción de la capa:</u>: nombre en TOC<br>- <u>transparencia</u>: 'false' si es una capa base, 'true' en caso contrario<br>- <u>Formato de imagen a consumir:</u>: image/jpeg<br>- <u>Mostrarse en el TOC:</u>: true/false<br>-  <u>Consultable:</u>: true/false<br>-  <u>Visible:</u>: true/false</td>
+            <td>Parámetros kml</td>
+            <td>- <u>tipoCapa</u>: kml<br>- <u>url</u>: url de la capa<br>-
+ <u>Identificador de la capa</u>: nombre del kml<br>- <u>Descripción de la capa:</u>: nombre en TOC<br>- <u>transparencia</u>: indica soporta transparencia. True (no es capa base)/false (es capa base)<br>- <u>Mostrarse en el TOC:</u>: true/false<br>- <u>extract:</u>:control de solicitud de info al kml. true (info desactivada), false (info habilitada)<br></td>
           </tr>
            <tr>
-            <td colspan="2"><u>Ejemplo: </u><a href='https://mapea-lite.desarrollo.guadaltel.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true'>https://mapea-lite.desarrollo.guadaltel.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true</a></td>
+            <td colspan="2"><u>Ejemplo: </u><a href='INCORPORAR URL'>INCOPORAR URL</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>zoom</b></td>
