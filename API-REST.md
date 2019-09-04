@@ -133,7 +133,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
 - <u>zoomextent</u>: Habilita la realización de zoom a la extensión del mapa<br>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?controls=navtoolbar&layers=WMS*Capa2*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false,WMS*Capa1*http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_GeoParques?*GeoParques*true&getfeatureinfo=html'>http://mapea4-sigc.juntadeandalucia.es/?controls=navtoolbar&layers=WMS*Capa2*http://www.ideandalucia.es/wms/mta400r_2008?*MTA400*false,WMS*Capa1*http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_GeoParques?*GeoParques*true&getfeatureinfo=html</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea-lite.desarrollo.guadaltel.es/api-core/?&ignsearch=gn*10*municipio,poblacion*true*false*TL*true***&attributions=1*10000*Instituto%20Geogr&aacute;fico%20Nacional*https://www.ign.es/&sharemap=https://mapea-lite.desarrollo.guadaltel.es/api-core/*BR*Compartir%20URL*%C2%A1Copiado!*OK*Copiar&xylocator=TL&zoomextent=TL&mousesrs=BL*Muestra%20coordenadas*EPSG:4326*WGS84*6&toc=TR*false'>https://mapea-lite.desarrollo.guadaltel.es/api-core/?&ignsearch=gn*10*municipio,poblacion*true*false*TL*true***&attributions=1*10000*Instituto%20Geogr&aacute;fico%20Nacional*https://www.ign.es/&sharemap=https://mapea-lite.desarrollo.guadaltel.es/api-core/*BR*Compartir%20URL*%C2%A1Copiado!*OK*Copiar&xylocator=TL&zoomextent=TL&mousesrs=BL*Muestra%20coordenadas*EPSG:4326*WGS84*6&toc=TR*false</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>projection</b></td>
