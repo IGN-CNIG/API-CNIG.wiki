@@ -140,6 +140,8 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
       </table>
 
 
+## API iframe
+
 El API puede ser integrado en paǵinas web mediante el uso de iframes.
 A través del API REST se puede incluir un visualizador interactivo en cualquier página web sin necesidad de disponer de conocimientos específicos en programación ni en el ámbito de los SIG. Para ello únicamente es necesario que el usuario configure el mapa a visualizar a través de una URL:
 
