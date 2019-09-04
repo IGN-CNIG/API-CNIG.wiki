@@ -99,7 +99,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
           </tr>
 <tr>
             <td rowspan="3"><b>controls</b></td>
-            <td colspan="2">controles a incluir en el mapa</td>
+            <td colspan="2">controles a incluir en el mapa, la petición https://api-ign-lite.desarrollo.guadaltel.es/api-core/api/actions/controls, devuelve los disponibles</td>
           </tr>
           <tr>
             <td>Parámetros</td>
