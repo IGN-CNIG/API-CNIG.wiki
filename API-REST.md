@@ -10,7 +10,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
             <th colspan="2" scope="col"><b>Descripción</b></th>
           </tr>
 <tr>
-            <td rowspan="5"><b>layers</b></td>
+            <td rowspan="4"><b>layers</b></td>
             <td colspan="2">indica el/las capas a cargar</td>
           </tr>
           <tr>
