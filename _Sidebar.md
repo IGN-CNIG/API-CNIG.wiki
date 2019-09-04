@@ -2,7 +2,7 @@
 [**Primeros pasos**](https://github.com/administradorcnig/APICore/wiki/Primeros-pasos)  
 [**Personalizar del mapa**](https://github.com/administradorcnig/APICore/wiki/Personalizar-el-mapa)  
 &nbsp; [**> Capas raster**](https://github.com/administradorcnig/APICore/wiki/Capas-raster)  
-[WMS](https://github.com/administradorcnig/APICore/wiki/WMS), [WMC](https://github.com/administradorcnig/APICore/wiki/WMC), [WMTS](https://github.com/administradorcnig/APICore/wiki/WMTS)  
+[WMS](https://github.com/administradorcnig/APICore/wiki/WMS), [WMTS](https://github.com/administradorcnig/APICore/wiki/WMTS)  
 &nbsp; [**> Capas vectoriales**](https://github.com/administradorcnig/APICore/wiki/Capas-vectoriales)    
 [WFS](https://github.com/administradorcnig/APICore/wiki/WFS),  [GeoJSON](https://github.com/administradorcnig/APICore/wiki/GeoJSON), [KML](https://github.com/administradorcnig/APICore/wiki/KML)  
 [Features](https://github.com/administradorcnig/APICore/wiki/features)  
