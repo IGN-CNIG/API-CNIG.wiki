@@ -22,7 +22,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
  <u>tiled</u>: 'true' si queremos dividir la capa en tiles, 'false' en caso contrario </td>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='INCORPORAR URL'>INCORPORAR URL</a></td>
+            <td colspan="2"><u>Ejemplo:</u>
           </tr>
 	  <tr>
             <td>Parámetros WMTS</td>
@@ -38,7 +38,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
  <u>Identificador de la capa</u>: nombre del kml<br>- <u>Descripción de la capa:</u>: nombre en TOC<br>- <u>transparencia</u>: indica soporta transparencia. True (no es capa base)/false (es capa base)<br>- <u>Mostrarse en el TOC:</u>: true/false<br>- <u>extract:</u>:control de solicitud de info al kml. true (info desactivada), false (info habilitada)<br></td>
           </tr>
            <tr>
-            <td colspan="2"><u>Ejemplo: </u><a href='INCORPORAR URL'>INCORPORAR URL</a></td>
+            <td colspan="2"><u>Ejemplo:
           </tr>
 <tr>
             <td rowspan="3"><b>zoom</b></td>
@@ -49,7 +49,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
             <td>- <u>nivelZoom</u>: número entero que indica el nivel de zoom a aplicar
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?zoom=6'>http://mapea4-sigc.juntadeandalucia.es/?zoom=6</a></td>
+            <td colspan="2"><u>Ejemplo:</u>
           </tr>
 
 <tr>
