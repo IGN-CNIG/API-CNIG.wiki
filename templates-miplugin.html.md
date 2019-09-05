@@ -9,4 +9,4 @@ La interfaz es por tanto código html tan simple o complejo como requiera, y pue
 
 * Los estilos pueden definirse en el fichero [miplugin.css](https://github.com/administradorcnig/APICore/wiki/facade-assets-css-miplugin.css).  
 * En la sección [Gestión de parámetros](https://github.com/administradorcnig/APICore/wiki/Gestión-de-parámetros) de esta wiki se explica cómo pueden utilizarse en el template parámetros establecidos por el plugin.
-* El plugin se encarga de la lógica asociada a esta vista, incluida la [gestión de eventos]().  
+* El plugin se encarga de la lógica asociada a esta vista, incluida la [gestión de eventos](https://github.com/administradorcnig/APICore/wiki/Gesti%C3%B3n-eventos).  
