@@ -1,4 +1,4 @@
-Las capa vectoriales están formadas por elementos o features que poseen información geométrica con la que representarlos en el mapa. Mapea asigna un estilo de representación por defecto a estas capas, pero el usuario puede definir y asignar sus propios estilos.
+Las capa vectoriales están formadas por elementos o features que poseen información geométrica con la que representarlos en el mapa. El API asigna un estilo de representación por defecto a estas capas, pero el usuario puede definir y asignar sus propios estilos.
 
 Dichos estilos pueden ser:
 
