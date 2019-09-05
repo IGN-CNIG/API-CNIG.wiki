@@ -23,5 +23,6 @@
 [**GUÍA DE DESARROLLO**](https://github.com/administradorcnig/APICore/wiki/Guia-de-desarrollo)  
 &nbsp;[**> Paneles, plugins y controles**](https://github.com/administradorcnig/APICore/wiki/Paneles,-plugins-y-controles)  
 &nbsp;[**> Ciclo de vida**](https://github.com/administradorcnig/APICore/wiki/Ciclo-de-vida)  
-facade
+facade  
 &nbsp;[**> facade/js/miPlugin.js**](https://github.com/administradorcnig/APICore/wiki/facade-js-miplugin.js)  
+&nbsp;[**> facade/js/miPluginControl.js**](https://github.com/administradorcnig/APICore/wiki/facade-js-mipluginControl.js)  
