@@ -10,4 +10,4 @@ Por tanto, a la hora de desarrollar un plugin es muy importante llevar a cabo to
 
 **Referencias**  
 
-Por último destacar que, como complemento a esta guía, el desarrollador siempre tendrá de referencia el código fuente de los plugins ya desarrollados para Mapea: https://github.com/administradorcnig/APICore/wiki/Plugins
+Por último destacar que, como complemento a esta guía, el desarrollador siempre tendrá de referencia el código fuente de los plugins ya desarrollados: https://github.com/administradorcnig/APICore/wiki/Plugins
