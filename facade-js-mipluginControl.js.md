@@ -60,7 +60,7 @@ También podría construirse directamente el HTML creándolo con javascript medi
   ```
 Hay que tener en cuenta dos cosas:
 * Puede que haya que pasar parámetros a la interfaz. Esto se hace tal como se explica en la sección: [gestión de parámetros](https://github.com/administradorcnig/APICore/wiki/parametros). 
-* La vista del control deba tener eventos asociados cuando se interactúa con ella. Para saber más sobre cómo gestionarlos: [gestión de eventos](https://github.com/administradorcnig/APICore/wiki/wiki/eventos).  
+* La vista del control deba tener eventos asociados cuando se interactúa con ella. Para saber más sobre cómo gestionarlos: [gestión de eventos](https://github.com/administradorcnig/APICore/wiki/eventos).  
 
 Otro aspecto importante de este método es que recibe como parámetro de entrada el mapa al que pertenecerá. En caso de que nuestro control necesite acceder al mismo y sus características, podemos inicializar una variable interna para que haga referencia a dicho mapa, y así esté disponible desde cualquier punto del control en su fachada:  
 ```javascript  
