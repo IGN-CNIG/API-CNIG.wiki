@@ -1,4 +1,4 @@
-De manera inicial, partimos de un [ejemplo de estructura de los plugin] (https://github.com/gdtel-cnig-develop/ejemplo-plugin) que dispone ya de los ficheros que se describen en esta guía y que simplifica en gran medida el trabajo del programador
+De manera inicial, partimos de un [ejemplo de estructura de los plugin](https://github.com/gdtel-cnig-develop/ejemplo-plugin) que dispone ya de los ficheros que se describen en esta guía y que simplifica en gran medida el trabajo del programador
 
 **Fachada e implementación**  
 
