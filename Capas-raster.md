@@ -11,7 +11,7 @@ Existen varios métodos que permiten gestionar las capas de un mapa.
 var capas = mapajs.getLayers();
 mapajs.removeLayers(layer1); // eliminar una o varias capas
 
-// Capas específicas por atributo: WMS, WFS, WMC, KML, WMTS
+// Capas específicas por atributo: WMS, WFS, KML, WMTS
 var layersWMS = mapajs.getWMS({name:'batimetría'}); // capas WMS que cumplen la condicion
 
 // Buscar las capas base, si hay alguna
