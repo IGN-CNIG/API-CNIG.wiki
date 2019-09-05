@@ -6,7 +6,7 @@
 &nbsp; [**> Capas vectoriales**](https://github.com/administradorcnig/APICore/wiki/Capas-vectoriales)    
 [WFS](https://github.com/administradorcnig/APICore/wiki/WFS),  [GeoJSON](https://github.com/administradorcnig/APICore/wiki/GeoJSON), [KML](https://github.com/administradorcnig/APICore/wiki/KML)  
 [Features](https://github.com/administradorcnig/APICore/wiki/features)  
-[Simbología](https://github.com/administradorcnig/APICore/wiki/simbologia)  
+[Simbología](https://github.com/administradorcnig/APICore/wiki/Simbolog%C3%ADa)  
 &nbsp;&nbsp;&nbsp;[&#8226; Puntos](https://github.com/administradorcnig/APICore/wiki/M.style.Point), [Líneas](https://github.com/administradorcnig/APICore/wiki/M.style.Line), [Polígonos](https://github.com/administradorcnig/APICore/wiki/M.style.Polygon)
 &nbsp;[**> Controles básicos**](https://github.com/administradorcnig/APICore/wiki/Controles-b%C3%A1sicos)  
 &nbsp;[**> Opciones**](https://github.com/administradorcnig/APICore/wiki/Opciones)  
