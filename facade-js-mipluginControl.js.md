@@ -29,7 +29,7 @@ export class mipluginControl extends M.Control {
 **> createView**  
 Con este método generamos la vista del control, que además es parámetro de salida. Puede implementarse de dos formas:
   
-1. La forma recomendada es haciendo uso de **templates de [handlebars](http://handlebarsjs.com/)**. Creamos un template en la [carpeta templates](https://github.com/sigcorporativo-ja/Mapea4-dev/wiki/templates-miplugin.html) del plugin y devolvemos la compilación de dicha plantilla, la cual hemos importado al inicio del fichero. Usamos el método _M.template.compileSync_ puesto que no tenemos que realizar una petición para obtenerla y el proceso será síncrono:
+1. La forma recomendada es haciendo uso de **templates de [handlebars](http://handlebarsjs.com/)**. Creamos un template en la [carpeta templates](https://github.com/administradorcnig/APICore/wiki/templates-miplugin.html) del plugin y devolvemos la compilación de dicha plantilla, la cual hemos importado al inicio del fichero. Usamos el método _M.template.compileSync_ puesto que no tenemos que realizar una petición para obtenerla y el proceso será síncrono:
   ```javascript
   createView(map) {
      return new Promise((success, fail) => {
@@ -59,8 +59,8 @@ También podría construirse directamente el HTML creándolo con javascript medi
   };
   ```
 Hay que tener en cuenta dos cosas:
-* Puede que haya que pasar parámetros a la interfaz. Esto se hace tal como se explica en la sección: [gestión de parámetros](https://github.com/sigcorporativo-ja/Mapea4-dev-webpack/wiki/parametros). 
-* La vista del control deba tener eventos asociados cuando se interactúa con ella. Para saber más sobre cómo gestionarlos: [gestión de eventos](https://github.com/sigcorporativo-ja/Mapea4-dev-webpack/wiki/eventos).  
+* Puede que haya que pasar parámetros a la interfaz. Esto se hace tal como se explica en la sección: [gestión de parámetros](https://github.com/administradorcnig/APICore/wiki/parametros). 
+* La vista del control deba tener eventos asociados cuando se interactúa con ella. Para saber más sobre cómo gestionarlos: [gestión de eventos](https://github.com/administradorcnig/APICore/wiki/wiki/eventos).  
 
 Otro aspecto importante de este método es que recibe como parámetro de entrada el mapa al que pertenecerá. En caso de que nuestro control necesite acceder al mismo y sus características, podemos inicializar una variable interna para que haga referencia a dicho mapa, y así esté disponible desde cualquier punto del control en su fachada:  
 ```javascript  
