@@ -17,5 +17,5 @@
 [**Utilidades**](https://github.com/administradorcnig/APICore/wiki/Utilidades)  
 [**Acceso librerías base**](https://github.com/administradorcnig/APICore/wiki/Acceso-libreria-base)  
 [**API REST**](https://github.com/administradorcnig/APICore/wiki/API-REST)  
-[**Solución de problemas**](https://github.com/administradorcnig/APICore/wiki/Solucion-de-problemas)
-[**Guía desarrollo**](https://github.com/administradorcnig/APICore/wiki/Guia-de-desarrollo)
+[**Solución de problemas**](https://github.com/administradorcnig/APICore/wiki/Solucion-de-problemas) 
+[**GUÍA DE DESARROLLO**](https://github.com/administradorcnig/APICore/wiki/Guia-de-desarrollo)
