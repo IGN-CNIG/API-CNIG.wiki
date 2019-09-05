@@ -1,4 +1,4 @@
-[**HOME**](https://github.com/administradorcnig/APICore/wiki/INICIO)   
+[**Inicio**](https://github.com/administradorcnig/APICore/wiki/inicio)   
 [**Primeros pasos**](https://github.com/administradorcnig/APICore/wiki/Primeros-pasos)  
 [**Personalizar del mapa**](https://github.com/administradorcnig/APICore/wiki/Personalizar-el-mapa)  
 &nbsp; [**> Capas raster**](https://github.com/administradorcnig/APICore/wiki/Capas-raster)  
