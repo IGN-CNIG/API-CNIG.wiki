@@ -18,6 +18,8 @@
 [**Acceso librerías base**](https://github.com/administradorcnig/APICore/wiki/Acceso-libreria-base)  
 [**API REST**](https://github.com/administradorcnig/APICore/wiki/API-REST)  
 [**Solución de problemas**](https://github.com/administradorcnig/APICore/wiki/Solucion-de-problemas)  
-[**GUÍA DE DESARROLLO**](https://github.com/administradorcnig/APICore/wiki/Guia-de-desarrollo)
+
+
+[**GUÍA DE DESARROLLO**](https://github.com/administradorcnig/APICore/wiki/Guia-de-desarrollo)  
 &nbsp;[**> Paneles, plugins y controles**](https://github.com/administradorcnig/APICore/wiki/Paneles,-plugins-y-controles)  
 &nbsp;[**> Ciclo de vida**](https://github.com/administradorcnig/APICore/wiki/Ciclo-de-vida)  
