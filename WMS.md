@@ -1,5 +1,5 @@
 **WMS** (Web Map Service)  
-Definido por una url, el servicio puede ofrecer una o muchas capas, individuales o agrupadas, cada una con un nombre propio. Hay varias formas de añadir capas WMS en Mapea:  
+Definido por una url, el servicio puede ofrecer una o muchas capas, individuales o agrupadas, cada una con un nombre propio. Hay varias formas de añadir capas WMS:  
 
 1.- En el constructor del mapa:
 ``` javascript 
@@ -27,7 +27,6 @@ Definido por una url, el servicio puede ofrecer una o muchas capas, individuales
     tiled: false
   }));
 ```    
-O combinación de ambos métodos, como [en este ejemplo funcional](http://jsfiddle.net/sigcJunta/8pxdf1ea/).  
 
 Los parámetros **url** y **name** especifican la url del servicio y el nombre de la capa en el mismo. Los otros parámetros indican:  
 * **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.  
