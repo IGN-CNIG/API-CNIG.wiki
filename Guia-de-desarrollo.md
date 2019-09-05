@@ -1,4 +1,4 @@
-Este [paquete de desarrollo de plugins](https://-------/Mapea4-dev-webpack) simplifica en gran medida el trabajo del programador, al automatizar la creación de su estructura. Partimos de la base de que se ha usado  y se dispone ya de la estructura del plugin, siguiendo las instrucciones del fichero [README.MD](https:/-------/blob/master/README.md), y de que se dispone ya por tanto de los ficheros que se describen en esta guía.
+De manera inicial, partimos de un [ejemplo de estructura de los plugin] (https://github.com/gdtel-cnig-develop/ejemplo-plugin) que dispone ya de los ficheros que se describen en esta guía y que simplifica en gran medida el trabajo del programador
 
 **Fachada e implementación**  
 
