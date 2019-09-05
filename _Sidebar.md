@@ -16,6 +16,5 @@
 [**Eventos**](https://github.com/administradorcnig/APICore/wiki/Eventos)  
 [**Utilidades**](https://github.com/administradorcnig/APICore/wiki/Utilidades)  
 [**Acceso librerías base**](https://github.com/administradorcnig/APICore/wiki/Acceso-libreria-base)  
-[> versionado](https://github.com/administradorcnig/APICore/wiki/Acceso-libreria-base#versionado)  
 [**API REST**](https://github.com/administradorcnig/APICore/wiki/API-REST)  
 [**Solución de problemas**](https://github.com/administradorcnig/APICore/wiki/Solucion-de-problemas)  
