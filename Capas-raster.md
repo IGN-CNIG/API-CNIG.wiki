@@ -17,5 +17,5 @@ var layersWMS = mapajs.getWMS({name:'batimetría'}); // capas WMS que cumplen la
 // Buscar las capas base, si hay alguna
 var capasBase = mapajs.getBaseLayers(); // capas WMS o WMTS que sean base
 ```  
-> :bulb: <a> Las capas [WMC](https://github.com/administradorcnig/APICore/wiki/WMC) son especiales, ya que definen y generan a su vez otras capas que se añaden al mapa. </a>  
+
  
