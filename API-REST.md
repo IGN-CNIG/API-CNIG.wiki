@@ -134,7 +134,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
   :bulb: Más información en <a href='https://github.com/administradorcnig/APICore/wiki/Plugins'>Plugins</a>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='https://mapea-lite.desarrollo.guadaltel.es/api-core/?&ignsearch=gn*10*municipio,poblacion*true*false*TL*true***&attributions=1*10000*Instituto%20Geogr&aacute;fico%20Nacional*https://www.ign.es/&sharemap=https://mapea-lite.desarrollo.guadaltel.es/api-core/*BR*Compartir%20URL*%C2%A1Copiado!*OK*Copiar&xylocator=TL&zoomextent=TL&mousesrs=BL*Muestra%20coordenadas*EPSG:4326*WGS84*6&toc=TR*false'>https://mapea-lite.desarrollo.guadaltel.es/api-core/?&ignsearch=gn*10*municipio,poblacion*true*false*TL*true***&attributions=1*10000*Instituto%20Geogr&aacute;fico%20Nacional*https://www.ign.es/&sharemap=https://mapea-lite.desarrollo.guadaltel.es/api-core/*BR*Compartir%20URL*%C2%A1Copiado!*OK*Copiar&xylocator=TL&zoomextent=TL&mousesrs=BL*Muestra%20coordenadas*EPSG:4326*WGS84*6&toc=TR*false</a></td>
+            <td colspan="2"><u>Ejemplo:</u>
           </tr>
         </tbody>
       </table>
