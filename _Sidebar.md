@@ -20,7 +20,7 @@
 [**Solución de problemas**](https://github.com/administradorcnig/APICore/wiki/Solucion-de-problemas)  
 
 
-[**GUÍA DE DESARROLLO**](https://github.com/administradorcnig/APICore/wiki/Guia-de-desarrollo)  
+[**GUÍA DE DESARROLLO**](https://github.com/administradorcnig/APICore/wiki/Guía-de-desarrollo-de-plugins)  
 &nbsp;[**> Paneles, plugins y controles**](https://github.com/administradorcnig/APICore/wiki/Paneles,-plugins-y-controles)  
 &nbsp;[**> Ciclo de vida**](https://github.com/administradorcnig/APICore/wiki/Ciclo-de-vida)  
 facade  
