@@ -19,7 +19,7 @@ Conocida la estructura que organiza los paneles, plugins y controles, veamos aho
       * Se registra automáticamente un evento para eliminar un control de Panel en caso de DESTROY del control.  
       * Se añade el control al mapa automáticamente, que llama al método _addTo_ del control (4). 
     * Añadir el panel al mapa.
-  * Si no tiene o no gestiona su propio panel (_controles básicos_ de Mapea):  
+  * Si no tiene o no gestiona su propio panel (_controles básicos):  
     * Añadir control al mapa, que llama al método _addTo_ del control (4).  
   * Cando los controles se han creado, lanza M.evt.ADDED_TO_MAP  
 
