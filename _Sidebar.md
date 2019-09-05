@@ -27,3 +27,10 @@ facade
 &nbsp;[**> facade/js/miPlugin.js**](https://github.com/administradorcnig/APICore/wiki/facade-js-miplugin.js)  
 &nbsp;[**> facade/js/miPluginControl.js**](https://github.com/administradorcnig/APICore/wiki/facade-js-mipluginControl.js)  
 &nbsp;[**> facade/assets/css/miplugin.css**](https://github.com/administradorcnig/APICore/wiki/facade-assets-css-miplugin.css)  
+impl  
+&nbsp;[**> impl/ol/js/miPluginControl.js**](https://github.com/administradorcnig/APICore/wiki/impl-js-mipluginControl.js)  
+template  
+&nbsp;[**> templates/miplugin.html**](https://github.com/administradorcnig/APICore/wiki/templates-miplugin.html)  
+desarrollo  
+&nbsp;[**> Gestión de parámetros**](https://github.com/administradorcnig/APICore/wiki/Gestión-de-parámetros)  
+&nbsp;[**> Gestión de eventos**](https://github.com/administradorcnig/APICore/wiki/Gestión-eventos)  
