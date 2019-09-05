@@ -10,6 +10,6 @@ Antes de comenzar con el desarrollo de un plugin, hay que entender la estructura
   
 * Un **panel** es una **agrupación visual** de controles. Así por ejemplo, es lógico que los controles de edición WFS antes mencionados, vayan agrupados en un mismo panel. Y otro panel podría tener los controles de desplazamiento por el mapa: pan, vista anterior, vista siguiente, etc. En qué panel ubicar sus controles es algo (opcional) que puede gestionar el plugin, especialmente si va a tener un panel propio.  
 
-En la imagen siguiente se resaltan algunas de las posibles relaciones entre paneles-plugins-controles que existen en Mapea:  
+En la imagen siguiente se resaltan algunas de las posibles relaciones entre paneles-plugins-controles:  
 
 [[images/ejemplo.png|alt=diagrama]]
