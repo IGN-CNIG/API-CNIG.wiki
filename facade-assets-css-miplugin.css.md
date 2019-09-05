@@ -1,4 +1,4 @@
-Este fichero contendrá los estilos necesarios para la interfaz del plugin, usados en su [template](https://github.com/sigcorporativo-ja/Mapea4-dev-webpack/wiki/templates-miplugin.html), mediante la especificación [CSS3](https://www.w3schools.com/css/css3_intro.asp). A partir de la definición de la clase '_m-plugin_', que la herramienta genera automáticamente, se pueden añadir los estilos específicos de los elementos html. Esto podrá incluir también estilos para contenedores, paneles, y otros elementos que puedan existir, por ejemplo:  
+Este fichero contendrá los estilos necesarios para la interfaz del plugin, usados en su [template]https://github.com/administradorcnig/APICore/wiki/templates-miplugin.html), mediante la especificación [CSS3](https://www.w3schools.com/css/css3_intro.asp). A partir de la definición de la clase '_m-plugin_', que la herramienta genera automáticamente, se pueden añadir los estilos específicos de los elementos html. Esto podrá incluir también estilos para contenedores, paneles, y otros elementos que puedan existir, por ejemplo:  
 
 ```css
  .m-layerswitcher-container {
@@ -26,4 +26,4 @@ Mediante la regla [@media](https://www.w3schools.com/cssref/css3_pr_mediaquery.a
       // otros atributos css3
    }
 ```
-En los plugins de Mapea se establece como norma general un ancho máximo de 768px para diferenciar entre interfaz móvil y de escritorio.
+En los plugins se establece como norma general un ancho máximo de 768px para diferenciar entre interfaz móvil y de escritorio.
