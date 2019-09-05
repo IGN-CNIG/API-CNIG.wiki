@@ -16,8 +16,6 @@ Plugin | Descripción
 
 En la carpeta principal de cada uno existe un fichero README.md que lo documenta: _descripción_, _ficheros de recursos_ y _ejemplos_.  
 
-Existen plugins adicionales externos al core de Mapea, desarrollados tanto por el propio proyecto SIGCorporativo como por terceros. La distribución y características de estos variará según el desarrollador.
-
 **Estructura interna**
 
 Existen unas normas y pautas establecidas para el desarrollo de plugins, que garantizan homogeneidad en su estructura interna, y facilitan el desarrollo de nuevos componentes.
