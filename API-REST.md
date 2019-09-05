@@ -62,7 +62,7 @@ Por tanto, mediante par√°metros en la url, podremos configurar un mapa, los par√
  <u>dibujar chincheta</u>: 'false' para solo centrar y 'true' para dibujar una chincheta</td>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?center=235061.9,4141933.04*true&zoom=6'>http://mapea4-sigc.juntadeandalucia.es/?center=235061.9,4141933.04*true&zoom=6</a></td>
+            <td colspan="2"><u>Ejemplo:</u>
           </tr>
 <tr>
             <td rowspan="3"><b>label</b></td>
@@ -73,7 +73,7 @@ Por tanto, mediante par√°metros en la url, podremos configurar un mapa, los par√
             <td>- <u>texto</u>: texto a mostrar. soporta c√≥digo html
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?label=texto con <b>html</b>'>http://mapea4-sigc.juntadeandalucia.es/?label=texto con \<b>html\</b></a></td>
+            <td colspan="2"><u>Ejemplo:</u>
           </tr>
 <tr>
             <td rowspan="3"><b>bbox</b></td>
@@ -84,7 +84,7 @@ Por tanto, mediante par√°metros en la url, podremos configurar un mapa, los par√
             <td>- <u>minX</u>: coordenada menor eje X<br>- <u>minY</u>: coordenada menor eje Y<br>- <u>maxX</u>: coordenada mayor eje X<br>- <u>maxY</u>: coordenada mayor eje Y
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?bbox=323020.1,4126873.2,374759.9,4152013.3'>http://mapea4-sigc.juntadeandalucia.es/?bbox=323020.1,4126873.2,374759.9,4152013.3</a></td>
+            <td colspan="2"><u>Ejemplo:</u> 
           </tr>
 <tr>
             <td rowspan="3"><b>maxextent</b></td>
@@ -95,7 +95,7 @@ Por tanto, mediante par√°metros en la url, podremos configurar un mapa, los par√
             <td>- <u>minX</u>: coordenada menor eje X<br>- <u>minY</u>: coordenada menor eje Y<br>- <u>maxX</u>: coordenada mayor eje X<br>- <u>maxY</u>: coordenada mayor eje Y
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='http://mapea4-sigc.juntadeandalucia.es/?maxextent=323020.1,4126873.2,374759.9,4152013.3'>http://mapea4-sigc.juntadeandalucia.es/?maxextent=323020.1,4126873.2,374759.9,4152013.3</a></td>
+            <td colspan="2"><u>Ejemplo:</u>
           </tr>
 <tr>
             <td rowspan="3"><b>controls</b></td>
@@ -115,7 +115,7 @@ Por tanto, mediante par√°metros en la url, podremos configurar un mapa, los par√
   :bulb: M√°s informaci√≥n en <a href='https://github.com/administradorcnig/APICore/wiki/Controles-b%C3%A1sicos'>Controles b√°sicos</a>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href='https://api-ign-lite.desarrollo.guadaltel.es/api-core/?controls=scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers'>https://api-ign-lite.desarrollo.guadaltel.es/api-core/?controls=scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers</a></td>
+            <td colspan="2"><u>Ejemplo:</u>
           </tr>
 <tr>
             <td rowspan="3"><b>Plugins</b></td>
