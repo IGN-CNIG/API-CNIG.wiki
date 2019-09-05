@@ -5,17 +5,17 @@ Para ello, se ofrece en el API las operaciones de construcción y manipulación 
 Esta práctica **no es recomendable** porque estará generando una dependencia directa de nuestro código con la librería base, pero en caso de ser necesario, puede hacerse tal como muestra el siguiente ejemplo:  
 
 ```javascript  
-// Construimos un mapa de Mapea
+// Construimos un mapa
 mapajs = M.map({
      container:"map",
-     controls:['scale','location','layerswitcher','mouse']
+     controls:['scale','location','backgroundlayers']
 });
 
 // Accedemos al OL
 var mapaOL = mapajs.getMapImpl();
 
 // Puede hacerse lo mismo con los objetos de tipo Layer
-// En este caso, estamos usando la implementación de OL de Mapea
+// En este caso, estamos usando la implementación de OL
 var layerOL = layerMapea.getImpl().getOL3Layer();
 ```
 En el desarrollo de una página web que accede y manipula directamente los objetos de la librería de mapas base, se recomienda que el código que lo hace se encuentre claramente independizado del resto, aplicando un enfoque **fachada/implementación**, de manera que sea fácil identificarlo en el caso de que se tenga que tratar. Es por ejemplo lo que se hace en los plugins.  
