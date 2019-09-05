@@ -26,3 +26,4 @@
 facade  
 &nbsp;[**> facade/js/miPlugin.js**](https://github.com/administradorcnig/APICore/wiki/facade-js-miplugin.js)  
 &nbsp;[**> facade/js/miPluginControl.js**](https://github.com/administradorcnig/APICore/wiki/facade-js-mipluginControl.js)  
+&nbsp;[**> facade/assets/css/miplugin.css**](https://github.com/administradorcnig/APICore/wiki/facade-assets-css-miplugin.css)  
