@@ -119,7 +119,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
           </tr>
 <tr>
             <td rowspan="3"><b>Plugins</b></td>
-            <td colspan="2">añade otras herramientas al mapa, la petición <a href='https://api-ign-lite.desarrollo.guadaltel.es/api-core/api/actions/plugins'>https://api-ign-lite.desarrollo.guadaltel.es/api-core/api/actions/controls</a>, devuelve los disponibles</td>
+            <td colspan="2">añade otras herramientas al mapa, la petición <a href='https://api-ign-lite.desarrollo.guadaltel.es/api-core/api/actions/plugins'>https://api-ign-lite.desarrollo.guadaltel.es/api-core/api/actions/plugins</a>, devuelve los disponibles</td>
           </tr>
           <tr>
             <td>Parámetros</td>
