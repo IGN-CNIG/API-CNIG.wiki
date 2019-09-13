@@ -77,7 +77,7 @@ const formatter = new M.format.WKT();
  * Features para servir de ejemplo de uso
  *
  */
-const f1 = new Feature('id1', {
+const f1 = new M.Feature('id1', {
   "type": "Feature",
   "properties": {},
   "geometry": {
@@ -89,7 +89,7 @@ const f1 = new Feature('id1', {
   }
 });
 
-const f2 = new Feature('id2', {
+const f2 = new M.Feature('id2', {
   "type": "Feature",
   "properties": {},
   "geometry": {
