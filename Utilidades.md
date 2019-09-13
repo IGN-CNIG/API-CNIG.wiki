@@ -63,3 +63,122 @@ mapajs.getMapImpl().on('click',function(e){
   });
 });
 ```
+***
+**Formateador WKT**
+
+El API incluye un formateador WKT para pasar de features a WKT y viceversa. Se pasa a explicar la api
+
+```javascript
+// constructor
+
+const formatter = new M.format.WKT();
+
+/**
+ * Features para servir de ejemplo de uso
+ *
+ */
+const f1 = new Feature('id1', {
+  "type": "Feature",
+  "properties": {},
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -4.5703125,
+      37.16031654673677
+    ]
+  }
+});
+
+const f2 = new Feature('id2', {
+  "type": "Feature",
+  "properties": {},
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -7.3828125,
+          39.095962936305476
+        ],
+        [
+          1.0546875,
+          39.90973623453719
+        ],
+        [
+          -4.21875,
+          46.31658418182218
+        ],
+        [
+          -7.3828125,
+          39.095962936305476
+        ]
+      ]
+    ]
+  }
+});
+
+/**
+ * WKT's de ejemplo 
+ */
+const wktEj = "POLYGON ((35 10, 45 45, 15 40, 10 20, 35 10),(20 30, 35 35, 30 20, 20 30))";
+const wktEj2 = "GEOMETRYCOLLECTION (POINT (40 10),LINESTRING(10 10, 20 20, 10 40),
+POLYGON((40 40, 20 45, 45 30, 40 40)))";
+
+/**
+ * Metodo write: Pasar de M.Feature a WKT
+ * Parametros: (M.feature, options)
+ * options:
+ *  - dataProjection: Es la proyección destino
+ *  - featureProjection: Es la proyeccion de origen
+ * Realizar la reproyección no es algo obligatorio, si no se le pasa el
+ * objeto de opciones el WKT sera devuelto en la proyeccion original.
+ * Pero en caso de querer reproyectar tanto dataProjection como featureProjection 
+ * son obligatorios.
+ * 
+ */ 
+const wkt1 = format.write(f1, { dataProjection: 'EPSG:3857', featureProjection: 'EPSG:4326' });
+
+/**
+ * Metodo writeCollection: Version de método write para una lista de M.Feature
+ * Parametros: (array<M.feature>, options)
+ * options:
+ *  - dataProjection: Es la proyección destino
+ *  - featureProjection: Es la proyeccion de origen
+ * Realizar la reproyección no es algo obligatorio, si no se le pasa el
+ * objeto de opciones el WKT sera devuelto en la proyeccion original.
+ * Pero en caso de querer reproyectar tanto dataProjection como featureProjection 
+ * son obligatorios.
+ */
+const wktCollection = format.writeCollection([f1, f2], { 
+  dataProjection: 'EPSG:3857', 
+  featureProjection: 'EPSG:4326' 
+});
+
+/**
+ * Metodo read: Pasar de WKT a M.Feature
+ *  Parametros: (wkt, options)
+ * options:
+ *  - dataProjection: Es la proyección destino
+ *  - featureProjection: Es la proyeccion de origen
+ * Realizar la reproyección no es algo obligatorio, si no se le pasa el
+ * objeto de opciones el WKT sera devuelto en la proyeccion original.
+ * Pero en caso de querer reproyectar tanto dataProjection como featureProjection 
+ * son obligatorios.
+ */
+const feature = format.read(wktEj, { dataProjection: 'EPSG:3857', featureProjection: 'EPSG:4326' });
+
+/**
+ * Metodo readColec: Pasar de WKTCollection a M.Feature
+ *  Parametros: (wktCollection, options)
+ * options:
+ *  - dataProjection: Es la proyección destino
+ *  - featureProjection: Es la proyeccion de origen
+ * Realizar la reproyección no es algo obligatorio, si no se le pasa el
+ * objeto de opciones el WKT sera devuelto en la proyeccion original.
+ * Pero en caso de querer reproyectar tanto dataProjection como featureProjection 
+ * son obligatorios.
+ */
+const feature = format.readCollection(wktEj2, { 
+  dataProjection: 'EPSG:3857', 
+  featureProjection: 'EPSG:4326' 
+});
