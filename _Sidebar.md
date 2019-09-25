@@ -13,7 +13,7 @@
 &nbsp;[**> Paneles**](https://github.com/administradorcnig/APICore/wiki/Paneles)    
 [**Plugins**](https://github.com/administradorcnig/APICore/wiki/Plugins)  
 [**Proxys**](https://github.com/administradorcnig/APICore/wiki/Proxys)  
-[**Gestión de Eventos**](https://github.com/administradorcnig/APICore/wiki/Gesti%C3%B3n-de-eventos)  
+[**Eventos**](https://github.com/administradorcnig/APICore/wiki/Eventos)  
 [**Utilidades**](https://github.com/administradorcnig/APICore/wiki/Utilidades)  
 [**Acceso librerías base**](https://github.com/administradorcnig/APICore/wiki/Acceso-libreria-base)  
 [**API REST**](https://github.com/administradorcnig/APICore/wiki/API-REST)  
@@ -33,4 +33,4 @@ template
 &nbsp;[**> templates/miplugin.html**](https://github.com/administradorcnig/APICore/wiki/templates-miplugin.html)  
 desarrollo  
 &nbsp;[**> Gestión de parámetros**](https://github.com/administradorcnig/APICore/wiki/Gestión-de-parámetros)  
-&nbsp;[**> Gestión de eventos**](https://github.com/administradorcnig/APICore/wiki/Gestión-eventos)  
+&nbsp;[**> Gestión de eventos**](https://github.com/administradorcnig/APICore/wiki/Gesti%C3%B3n-de-eventos)  
