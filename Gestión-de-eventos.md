@@ -14,7 +14,8 @@ createView(map)
 ```  
 En este caso la gestión se realizará en el método **_addEvents_**. Dentro del mismo, y teniendo ya acceso a los elementos html de la interfaz del plugin, podemos llamar a tantos métodos de fachada o implementación como sea necesario.  
 
-_Ejemplo 1_ - Nuestro plugin consiste en un selector de escalas, pero en vez de recibirlas como parámetros en el constructor, queremos que se rellene el selector con las escalas del mapa (cuando este está [completo](https://github.com/sigcorporativo-ja/Mapea4/wiki/Eventos)):   
+_Ejemplo 1_ - Nuestro plugin consiste en un selector de escalas, pero en vez de recibirlas como parámetros en el constructor, queremos que se rellene el selector con las escalas del mapa (cuando este está completo):  
+ 
 ```javascript
 addEvents(html)
 {
@@ -63,7 +64,7 @@ destroy(map) {
    this.control_.unregisterEvents();
 ...
 ```
-En la fachada podemos desvincular los eventos de Mapea, y llamar si es necesario a la desvinculación de eventos de la implementación, en caso de que los hubiera:
+En la fachada podemos desvincular los eventos del api y llamar, si es necesario, a la desvinculación de eventos de la implementación, en caso de que los hubiera:
 ```javascript  
 unregisterEvents() {
      // desvinculamos eventos de Mapea
