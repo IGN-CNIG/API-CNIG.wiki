@@ -44,3 +44,19 @@ Evento | Descripción
 M.evt.ADDED_TO_MAP | El panel se ha añadido al mapa
 M.evt.SHOW | El panel se ha abierto
 M.evt.HIDE | El panel se ha ocultado
+
+Ejemplo
+``` javascript
+newControl.on(M.evt.ACTIVATED,function(){console.log('Control Activado');});
+```
+
+### Asociados a la interacción con features
+
+Estos eventos devuelven siempre un Array con los features objeto del mismo, ya que es posible, según la ubicación de los features y el nivel de zoom, que la selección o el desplazamiento se realice en múltiples features simultáneamente.
+
+Evento | Descripción
+---|---
+M.evt.SELECT_FEATURES | Se ha seleccionado un feature
+M.evt.UNSELECT_FEATURES | Un feature ha perdido la selección
+M.evt.HOVER_FEATURES | El cursor pasa por encima de un feature
+M.evt.LEAVE_FEATURES | El cursor abandona un feature
