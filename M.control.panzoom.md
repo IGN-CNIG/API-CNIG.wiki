@@ -1,9 +1,21 @@
 # M.control.panzoom
 
-Control que añade xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+Control que añade botones de '+' y '-' para acercarse y alejarse del mapa.
 
-# Dependencias
+## Dependencias
 
-# Parámetros
+- apiign-1.0.0.ol.min.js
+- apiign-1.0.0.ol.min.css
 
-# Ejemplo de uso
+## Parámetros
+
+Este control no tiene parámetros.
+
+## Ejemplo de uso
+
+```
+        const map = M.map({
+            container: 'mapjs',
+            controls: ['panzoom'],
+        });
+```
