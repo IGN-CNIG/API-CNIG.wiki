@@ -141,5 +141,5 @@ capa.setStyle(estiloSerializado);
 // O ser deserializado
 let estiloDeserializado = M.Style.deserialize(estiloSerializado);
 ```  
-El API REST acepta un estilo serializado como parámetro de las capas vectoriales
+El API acepta un estilo serializado como parámetro de las capas vectoriales
 
