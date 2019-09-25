@@ -46,6 +46,7 @@ M.evt.SHOW | El panel se ha abierto
 M.evt.HIDE | El panel se ha ocultado
 
 Ejemplo
+
 ``` javascript
 newControl.on(M.evt.ACTIVATED,function(){console.log('Control Activado');});
 ```
@@ -60,3 +61,34 @@ M.evt.SELECT_FEATURES | Se ha seleccionado un feature
 M.evt.UNSELECT_FEATURES | Un feature ha perdido la selección
 M.evt.HOVER_FEATURES | El cursor pasa por encima de un feature
 M.evt.LEAVE_FEATURES | El cursor abandona un feature
+
+Ejemplo
+
+``` javascript
+var capaKML = new M.layer.KML(
+"KML*Arboleda*http://mapea4-sigc.juntadeandalucia.es/files/kml/*arbda_sing_se.kml*true");
+// Los features sobre los que se pinche se devuelven en un Array
+capaKML.on(M.evt.SELECT_FEATURES, function(features) { 
+alert("Se han seleccionado los features: ", features); });
+```
+### Otros
+
+Evento | Descripción
+---|---
+M.evt.DESTROY | Se ha lanzado el método Destroy del elemento
+
+### FeatureHandler
+
+El objeto mapa posee un gestor de eventos llamado FeatureHandler desde el que se puede activar y desactivar la selección de features específicos, así como añadir o eliminar una capa vectorial de la gestión de eventos vectoriales:
+
+``` javascript
+// Array de features a seleccionar, capa que los contiene y evt opcional
+mapajs.getFeatureHandler().selectFeatures([feature],layer,{});
+// Array de features a deseleccionar, capa que los contiene y evt opcional
+mapajs.getFeatureHandler().unselectFeatures([feature],layer,{});
+// Eliminar una capa del gestor implica no poder usar los metodos
+// anteriores sobre sus features
+mapajs.getFeatureHandler().removeLayer(layer);
+``` 
+
+Esto simplemente marca los features como seleccionados/deseleccionados, por lo que cualquier comportamiento adicional asociado a la selección que se desee, tales como cambio de estilo, apertura de bocadillo, etc. deben ser gestionados adicionalmente.
