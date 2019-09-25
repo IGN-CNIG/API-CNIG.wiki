@@ -1,9 +1,24 @@
 # M.control.location
 
-Control que añade un botón de centrado en la posición del usuario. Se le puede indicar si se desea posicionamiento continuo (tracking, por defecto a true) y alta precisión (highAccuracy, por defecto a false)
+Control que añade un botón de centrado en la posición del usuario.
 
-# Dependencias
+## Dependencias
 
-# Parámetros
+- apiign-1.0.0.ol.min.js
+- apiign-1.0.0.ol.min.css
 
-# Ejemplo de uso
+## Parámetros
+
+**tracking**: Indica si que desea posicionamiento continuo. Por defecto, *true*.
+
+**highAccuracy**: Indica si que desea alta precisión. Por defecto, *false*.
+
+## Ejemplo de uso
+
+```
+        const map = M.map({
+            container: 'mapjs',
+            controls: ['location*true*false'],
+        });
+```
+
