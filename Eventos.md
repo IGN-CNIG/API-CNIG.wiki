@@ -1,1 +1,1 @@
-Los eventos son disparadores que permiten al programador conocer cuándo ha ocurrido un suceso determinado, de manera que pueda actuar en consecuencia. Existen un conjunto de eventos disponibles para su uso, así como mecanismos para gestionarlos.
+Los eventos son disparadores que permiten al programador conocer cuándo ha ocurrido un suceso determinado, de manera que pueda actuar en consecuencia. Existen un conjunto de eventos disponibles para su uso, así como [mecanismos para gestionarlos.](https://github.com/administradorcnig/APICore/wiki/Gesti%C3%B3n-de-eventos)
