@@ -3,16 +3,16 @@ El API dispone de una serie de **controles básicos**, que se especifican median
 ```javascript
 mapajs = M.map({
      container:"map",
-     controls:['scale','location','layerswitcher','mouse']
+     controls:['scale','location','backgroundlayers','mouse']
 });
 ``` 
 ```javascript
 // Añadir controles
-mapajs.addControls(['scale','location','layerswitcher']);
+mapajs.addControls(['scale','location','backgroundlayers']);
 
 mapajs.addControls([
-    new M.control.Mouse(),
-    new M.control.OverviewMap()]);
+    new M.control.rotate(),
+    new M.control.panzoombar()]);
 
 // Obtener array de controles del mapa
 var controles = mapajs.getControls();
