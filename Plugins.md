@@ -1,6 +1,6 @@
 Los **plugins** son organizaciones funcionales de uno o más controles que ofrecen utilidades específicas que, a diferencia de los [controles básicos](https://github.com/administradorcnig/APICore/wiki/Controles-b%C3%A1sicos), suelen usarse sólo en escenarios concretos, por lo que se separan del _core_ o núcleo principal del API para no penalizar con su descarga a quien no los necesite. Algunos ejemplos son el plugin de búsquedas del IGN o el plugin de atribuciones.
 
-Por esa razón, cada plugin tiene sus propios ficheros de recursos, que deben importarse junto a los del core de Mapea, tal como se indica en la sección de [primeros pasos de esta wiki](https://github.com/administradorcnig/APICore/wiki/Primeros-pasos).
+Por esa razón, cada plugin tiene sus propios ficheros de recursos, que deben importarse junto a los del core, tal como se indica en la sección de [primeros pasos de esta wiki](https://github.com/administradorcnig/APICore/wiki/Primeros-pasos).
 
 El conjunto de plugins incluidos en el core del API es el siguiente:
 
