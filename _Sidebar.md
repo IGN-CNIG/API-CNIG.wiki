@@ -13,7 +13,7 @@
 &nbsp;[**> Paneles**](https://github.com/administradorcnig/APICore/wiki/Paneles)    
 [**Plugins**](https://github.com/administradorcnig/APICore/wiki/Plugins)  
 [**Proxys**](https://github.com/administradorcnig/APICore/wiki/Proxys)  
-[**Eventos**](https://github.com/administradorcnig/APICore/wiki/Gesti%C3%B3n-de-eventos)  
+[**Gestión de Eventos**](https://github.com/administradorcnig/APICore/wiki/Gesti%C3%B3n-de-eventos)  
 [**Utilidades**](https://github.com/administradorcnig/APICore/wiki/Utilidades)  
 [**Acceso librerías base**](https://github.com/administradorcnig/APICore/wiki/Acceso-libreria-base)  
 [**API REST**](https://github.com/administradorcnig/APICore/wiki/API-REST)  
