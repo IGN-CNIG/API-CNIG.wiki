@@ -37,4 +37,10 @@ wfslayer.on(M.evt.LOAD, function(features) {
 });
 ``` 
 
+**Asociados a los paneles**
 
+Evento | Descripción
+---|---
+M.evt.ADDED_TO_MAP | El panel se ha añadido al mapa
+M.evt.SHOW | El panel se ha abierto
+M.evt.HIDE | El panel se ha ocultado
