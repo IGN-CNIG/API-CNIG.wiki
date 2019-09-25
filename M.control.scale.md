@@ -1,12 +1,21 @@
 # M.control.scale
 
-Control que muestra escala numérica 
+Control que muestra escala numérica.
 
-# Dependencias
+## Dependencias
 
-# Parámetros
+- apiign-1.0.0.ol.min.js
+- apiign-1.0.0.ol.min.css
 
-# Ejemplo de uso
+## Parámetros
 
+**exactScale**: Indica si se quiere obtener la escala exacta (*true*) o redondeada (*false*).
 
+## Ejemplo de uso
+
+```
+        const map = M.map({
+            container: 'mapjs',
+            controls: ['scale*true'],
+        });
 ```
