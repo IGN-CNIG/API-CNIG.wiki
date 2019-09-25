@@ -18,7 +18,7 @@ Cada uno de estos parámetros **puede especificarse directamente en el construct
 ```javascript
 var mapajs = M.map({
   container: "map",
-  controls: ["mouse", "layerswitcher"],
+  controls: ["scale", "location"],
   center: {
     x: 311000,
     y: 4040000,
