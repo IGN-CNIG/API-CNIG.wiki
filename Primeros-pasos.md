@@ -36,6 +36,6 @@ Y en caso de que queramos manipular el objeto mapa después de que nos sea devue
 </script>
 function mifuncion(json) {
   var mapajs = json;
-  mapajs.addControls(['scale', 'location', 'layerswitcher']);
+  mapajs.addControls(['scale', 'location']);
 }
 ```
