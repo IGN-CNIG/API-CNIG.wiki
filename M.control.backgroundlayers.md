@@ -9,11 +9,7 @@ Control que añade tantos botones al mapa como capas base haya, y permite cambia
 
 ## Parámetros
 
-**map**: Mapa actual.
-
-**idLayer**: Identificador de la capa base que se muestra al inicio. Por defecto, 0.
-
-**visible**: Indica si la capa base es visible. Por defecto, *true*.
+Este control no recibe parámetros.
 
 ## Ejemplo de uso
 
