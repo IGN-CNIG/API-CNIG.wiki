@@ -12,7 +12,7 @@ mapajs.addPanels([panelExtra]);
 ```
 * **collapsible:** indica si se podrá contraer (true) o no (false).
 * **className:** clase CSS que se usará para los estilos del panel.  
-Es posible especificar varias clases de manera que se puedan extender las existentes con las personalizaciones que se deseen, bastaría con definir los estilos deseados en nuestro _css_ e importarlo después del de Mapea:  
+Es posible especificar varias clases de manera que se puedan extender las existentes con las personalizaciones que se deseen, bastaría con definir los estilos deseados en nuestro _css_ e importarlo después:  
 
     ```javascript
     "className": 'm-tools m-tools-extra'
