@@ -1,6 +1,6 @@
 **Eventos de interacción con la interfaz**  
 
-La gestión de los eventos en el pugin se suele iniciar en la [fachada del control](https://github.com/administradorcnig/APICore/wiki/facade-js-mipluginControl.js), después de haber compilado el _template_ en el método _createView_, ya que necesitamos tener acceso a los **elementos** html de la interfaz del plugin:  
+La gestión de los eventos en el plugin se suele iniciar en la [fachada del control](https://github.com/administradorcnig/APICore/wiki/facade-js-mipluginControl.js), después de haber compilado el _template_ en el método _createView_, ya que necesitamos tener acceso a los **elementos** html de la interfaz del plugin:  
 ```javascript
 createView(map) 
 {
