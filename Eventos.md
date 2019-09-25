@@ -13,4 +13,28 @@ M.evt.ADDED_WMS | Se ha añadido una capa WMS
 M.evt.COMPLETED  | Se ha completado la definición interna del mapa. Requiere capa base
 M.evt.CHANGE | Ha cambiado la proyección del mapa
 M.evt.CLICK | Se ha hecho click en el mapa (captura coordenadas)
-M.evt.CHANGE_STYLE | *Sobre capa vectorial: Ha cambiado el estilo de la capa/ *Sobre feature: Ha cambiado el estilo del feature.
+M.evt.CHANGE_STYLE | *Sobre capa vectorial: Ha cambiado el estilo de la capa/ *Sobre feature: Ha cambiado el estilo del feature
+
+> :bulb: Para asociar un evento, se usa el método .on(evento,accion), y para desasociarlo, se usa .un(evento,accion)
+
+Ejemplo
+ 
+``` javascript
+// Declaramos directamente las acciones que realizar en el evento
+mapajs.on(M.evt.ADDED_LAYER, function() {
+  console.log('Evento M.evt.ADDED_LAYER: se ha añadido una capa al mapa');
+});
+
+// O mediante una funcion definida
+function mostrarMensajeEvento() {
+    M.dialog.info('el evento ha ocurrido');
+}
+mapajs.on(M.evt.ADDED_WFS, mostrarMensajeEvento);
+
+// El evento de carga de WFS es util cuando queremos procesar los features
+wfslayer.on(M.evt.LOAD, function(features) {
+  console.log("Evento M.evt.LOAD: se ha cargado la capa WFS en el mapa con los elementos:", features);
+});
+``` 
+
+
