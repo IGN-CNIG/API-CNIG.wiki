@@ -56,7 +56,7 @@ createView(map)
     return promise;
 }
 ```  
-> :bulb: <a> Estamos lanzando la compilación de la plantilla como **_Promise_** ya que queremos [asociar eventos](https://github.com/administradorcnig/APICore/wiki/Eeventos) a la misma, y para ello debemos esperar a que esté compilada. </a>  
+> :bulb: <a> Estamos lanzando la compilación de la plantilla como **_Promise_** ya que queremos [asociar eventos](https://github.com/administradorcnig/APICore/wiki/Gesti%C3%B3n-de-eventos) a la misma, y para ello debemos esperar a que esté compilada. </a>  
 
 De esta manera, en la propia plantilla podremos acceder al parámetro tratándolo como el objeto json que es. En este caso, queremos que un selector html contenga una opción de selección 'option' por cada posible escala que ha recibido el constructor:
 ```html
