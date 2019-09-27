@@ -3,29 +3,60 @@ Definido por una url, el servicio puede ofrecer una o muchas capas, individuales
 
 1.- En el constructor del mapa:
 ``` javascript 
-// En modo cadena u objeto    
-  mapajs = M.map({
-    container: "map",
-    layers: ["WMS*Municipios*http://www.ideandalucia.es/wms/dea100_divisiones_administrativas?*terminos_municipales*false*true",
-      new M.layer.WMS({
-        url: 'http://www.callejerodeandalucia.es/servicios/base/wms?',
-        name: 'batimetria',
-        legend: 'Batimetria',
-        transparent: true,
-        tiled: false
-      })
-    ]
-  });
+// En modo cadena 
+  const map = M.map({
+            container: 'map',
+            layers: ["WMS*Limite Administrativo*https://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeBoundary*false*true"],
+            zoom: 5,
+            maxZoom: 20,
+            minZoom: 4,
+            center: [-467062.8225, 4683459.6216],
+            projection: 'EPSG:3857*m',
+        });
+
+// Instanciando la capa
+const map2 = M.map({
+            container: 'map',
+            layers: [
+                new M.layer.WMS({
+                    url: 'https://www.ign.es/wms-inspire/unidades-administrativas?',
+                    name: 'AU.AdministrativeBoundary',
+                    legend: 'Limite administrativo',
+                    tiled: false,
+                }, {})
+            ],
+            zoom: 5,
+            maxZoom: 20,
+            minZoom: 4,
+            center: [-467062.8225, 4683459.6216],
+            projection: 'EPSG:3857*m',
+        });
 ```  
 2.- Mediante los métodos addWMS/addLayers:
 ```javascript
-  mapajs.addWMS(new M.layer.WMS({
-    url: 'http://www.callejerodeandalucia.es/servicios/base/wms?',
-    name: 'CDAU_toponimia',
-    legend: 'Toponimia',
-    transparent: true,
-    tiled: false
-  }));
+// Instanciamos el mapa
+const map = M.map({
+    container: 'map',
+    zoom: 5,
+    maxZoom: 20,
+    minZoom: 4,
+    center: [-467062.8225, 4683459.6216],
+    projection: 'EPSG:3857*m',
+});
+
+// Instanciamos la capa WMS
+const layer = new M.layer.WMS({
+     url: 'http://www.ign.es/wms-inspire/mapa-raster?',
+     name: 'mtn_rasterizado',
+     legend: 'Mapa raster del IGN',
+     tiled: false,
+}, {})
+
+// La añadimos al mapa
+map.addLayers(layer);
+// También puede usarse map.addWMS(layer)
+// En caso de que tuvieramos layer1, layer2 podríamos hacer
+// map.addLayers([layer1, layer2]) o map.addWMS([layer1, layer2])
 ```    
 
 Los parámetros **url** y **name** especifican la url del servicio y el nombre de la capa en el mismo. Los otros parámetros indican:  
@@ -48,4 +79,8 @@ Opcionalmente, pueden especificarse las **resoluciones mínima y máxima** de di
         minResolution: 1635.4387622542556
       });
 ```   
-Los métodos de mapa _getWMS(layer)_ y _removeWMS(layer)_ permiten gestionar las capas WMS existentes.
+Los métodos de mapa _getWMS()_ y _removeWMS(layer)_ permiten gestionar las capas WMS existentes.
+De manera más general, análogamente puede hacerse _getLayers()_ y _removeLayers(layer)_.
+También puede usarse para listas de capas: 
+- _removeWMS([layer1, layer2])_
+- _removeLayers([layer1, layer2])_ 
