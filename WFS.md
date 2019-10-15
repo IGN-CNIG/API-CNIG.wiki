@@ -7,6 +7,7 @@ Para visualizar capas WFS en el API, se pueden:
 // Ejemplo de caps WFS en modo cadena 
 const mapajs = M.map({
   container: "map",
+  controls: ['backgroundlayers'],
   layers: ["WFST*Campamentos*http://geostematicos-sigc.juntadeandalucia.es/geoserver/sepim/ows?*sepim:campamentos*MPOINT"]
 });
 ```
