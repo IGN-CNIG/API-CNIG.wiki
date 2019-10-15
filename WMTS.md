@@ -7,7 +7,8 @@
     layers: ["WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*EPSG:25830*PNOA"],
     center: [363063, 4150610],
     zoom: '4',
-    controls: ['backgroundlayers']
+    controls: ['backgroundlayers'],
+    projection: 'EPSG:3857*m',
   });
 ```
 
