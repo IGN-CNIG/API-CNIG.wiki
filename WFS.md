@@ -55,7 +55,7 @@ lAguasSupRediam = new M.layer.WFS({
 Algunos servidores de mapas son capaces de procesar en las peticiones OGC parámetros adicionales propios, conocidos como *vendor parameters*. En las capas WFS podemos especificar cualquier parámetro de este tipo si lo incluimos dentro de la estructura correspondiente en el segundo parámetro del constructor: 'vendor -> request OGC asociado -> parametro:valor', por ejemplo:  
 
 ``` javascript
-lAguasSupRediam = new M.layer.WFS({
+const lAguasSupRediam = new M.layer.WFS({
   url: 'http://www.juntadeandalucia.es/medioambiente/mapwms/REDIAM_WFS_RN_Aguas?bbox=508887.12101065,4131323.42844933,509462.159552335,4131744.12235486',
   legend: 'Cursos de Agua Rediam',
   name: 'a_red_hidrografica',
