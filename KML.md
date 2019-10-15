@@ -8,7 +8,7 @@ Hay varias formas de añadir capas KML en el API:
 
 1.- En el constructor del mapa:
 ``` javascript 
-mapajs = M.map({
+const mapajs = M.map({
 	      container:"map",
           layers: ['KML*Delegaciones IGN*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true']
 	     });
