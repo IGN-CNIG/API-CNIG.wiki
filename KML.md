@@ -10,19 +10,19 @@ Hay varias formas de añadir capas KML en el API:
 ``` javascript 
 mapajs = M.map({
 	      container:"map",
-          layers: ["KML*capaKML*http://................./kml/1273/item/329*true"]
+          layers: ['KML*Delegaciones IGN*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true']
 	     });
 ```
 2.- Mediante los métodos addKML/addLayers:
 ``` javascript
 //modo objeto 
 mapajs.addKML(new M.layer.KML({
-                url: "http://.........................../kml/1273/item/329",
+                url: 'KML*Delegaciones IGN*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true',
                 name: "capaKML",
                 extract: true
               }));
 //modo cadena
-mapajs.addKML("KML*capaKML*http://......................./kml/1273/item/329*true");
+mapajs.addKML('KML*Delegaciones IGN*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true');
 ```
 Los parametros indicados corresponden a:
 * **url**: url del fichero o servicio
