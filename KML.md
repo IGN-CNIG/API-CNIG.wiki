@@ -17,12 +17,13 @@ const mapajs = M.map({
 ```
 2.- Mediante los métodos addKML/addLayers:
 ``` javascript
-//modo objeto 
-mapajs.addKML(new M.layer.KML({
+//modo objeto
+const kml = new M.layer.KML({
                 url: 'KML*Delegaciones IGN*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml',
                 name: "capaKML",
                 extract: true
-              }));
+}); 
+mapajs.addKML(kml);
 //modo cadena
 mapajs.addKML('KML*Delegaciones IGN*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true');
 ```
