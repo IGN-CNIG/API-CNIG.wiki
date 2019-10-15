@@ -2,7 +2,7 @@
 
 1.- Añadiéndolas en el constructor del mapa  
 ``` javascript
-  mapajs = M.map({
+const mapajs = M.map({
     container: "map",
     layers: ["WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*EPSG:25830*PNOA"],
     center: [363063, 4150610],
@@ -14,7 +14,7 @@
 
 2.- Con el método correspondiente:  
 ``` javascript
-  var layer = new M.layer.WMTS({
+const layer = new M.layer.WMTS({
     url: "http://www.ideandalucia.es/geowebcache/service/wmts",
     name: "toporaster",
     matrixSet: "EPSG:25830",
