@@ -8,7 +8,6 @@ Para visualizar capas WFS en el API, se pueden:
 const mapajs = M.map({
   container: "map",
   controls: ["layerswitcher"],
-  wmcfiles: ["cdau"],
   layers: ["WFST*Campamentos*http://geostematicos-sigc.juntadeandalucia.es/geoserver/sepim/ows?*sepim:campamentos*MPOINT"]
 });
 ```
