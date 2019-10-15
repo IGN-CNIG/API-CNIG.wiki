@@ -5,7 +5,7 @@ Para visualizar capas WFS en el API, se pueden:
 1.- Añadir en el constructor del mapa, tanto en modo cadena como objeto:  
 ``` javascript
 // Ejemplo de caps WFS en modo cadena 
-var mapajs = M.map({
+const mapajs = M.map({
   container: "map",
   controls: ["layerswitcher"],
   wmcfiles: ["cdau"],
@@ -14,7 +14,7 @@ var mapajs = M.map({
 ```
 2.- O añadiéndolas con el método correspondiente:
 ``` javascript
-var layer = new M.layer.WFS({
+const layer = new M.layer.WFS({
   url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?",
   namespace: "tematicos",
   name: "Provincias",
