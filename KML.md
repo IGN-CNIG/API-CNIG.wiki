@@ -19,7 +19,7 @@ const mapajs = M.map({
 ``` javascript
 //modo objeto 
 mapajs.addKML(new M.layer.KML({
-                url: 'KML*Delegaciones IGN*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true',
+                url: 'KML*Delegaciones IGN*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml',
                 name: "capaKML",
                 extract: true
               }));
