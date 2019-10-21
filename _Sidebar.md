@@ -20,17 +20,14 @@
 [**Solución de problemas**](Solucion-de-problemas)  
 
 
-[**GUÍA DE DESARROLLO**](Guía-de-desarrollo-de-plugins)  
-&nbsp;[**Paneles, plugins y controles**](Paneles,-plugins-y-controles)  
-&nbsp;[**Ciclo de vida**](Ciclo-de-vida)  
-
-&nbsp;[**facade/js/miPlugin.js**](facade-js-miplugin.js)  
-&nbsp;[**facade/js/miPluginControl.js**](facade-js-mipluginControl.js)  
-&nbsp;[**facade/assets/css/miplugin.css**](facade-assets-css-miplugin.css)  
-
-&nbsp;[**impl/ol/js/miPluginControl.js**](impl-js-mipluginControl.js)  
-
-&nbsp;[**templates/miplugin.html**](templates-miplugin.html)  
-
-&nbsp;[**Gestión de parámetros**](Gestión-de-parámetros)  
-&nbsp;[**Gestión de eventos**](Gesti%C3%B3n-de-eventos)  
+[**GUÍA DE DESARROLLO**](Guía-de-desarrollo-de-plugins)
+  
+[**Paneles, plugins y controles**](Paneles,-plugins-y-controles)  
+[**Ciclo de vida**](Ciclo-de-vida)  
+[**facade/js/miPlugin.js**](facade-js-miplugin.js)  
+[**facade/js/miPluginControl.js**](facade-js-mipluginControl.js)  
+[**facade/assets/css/miplugin.css**](facade-assets-css-miplugin.css)  
+[**impl/ol/js/miPluginControl.js**](impl-js-mipluginControl.js)  
+[**templates/miplugin.html**](templates-miplugin.html)  
+[**Gestión de parámetros**](Gestión-de-parámetros)  
+[**Gestión de eventos**](Gesti%C3%B3n-de-eventos)  
