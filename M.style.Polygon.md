@@ -1,4 +1,4 @@
-![polygon](https://raw.githubusercontent.com/wiki/sigcorporativo-ja/Mapea4/images/mind_map_polygon.png)  
+![image](https://user-images.githubusercontent.com/50570110/67196466-26837100-f3fb-11e9-946b-96e606a3237d.png)
 Un estilo poligonal puede ser tan simple o complejo como queramos. En base a la simbología que queramos definir, habrá que usar unos u otros parámetros de entre todos los existentes. Ejemplos:  
 ```javascript  
 // Polígono verde
