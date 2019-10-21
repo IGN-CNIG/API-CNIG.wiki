@@ -19,14 +19,14 @@ M.dialog.info('Mensaje informativo').then(function(){
 El mapa dispone de un objeto Popup que puede gestionarse de la siguiente manera:  
 ```javascript  
 // Acceso
-var popup = mapajs.getPopup();
+const popup = mapajs.getPopup();
 // Eliminación
 mapajs.removePopup();
 ```
 Para construirlo, necesitamos una pestaña con el contenido, y unas coordenadas para añadirlo al mapa:  
 ```javascript  
 // Creamos un objeto tab 
-  var featureTabOpts = {
+  const featureTabOpts = {
     'icon': 'g-cartografia-pin',
     'title': 'Título de la pestaña',
     'content': 'Código html que se quiere mostrar en la pestaña'
@@ -47,7 +47,7 @@ El API incluye un mecanismo para realizar peticiones AJAX, haciendo uso de proxy
 
 ```javascript
 //Creamos el mapa
-var mapajs = M.map({
+const mapajs = M.map({
   container: "map",
   wmcfiles: ["cdau"]
 });
