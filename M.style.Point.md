@@ -1,4 +1,4 @@
-![point](https://raw.githubusercontent.com/wiki/sigcorporativo-ja/Mapea4/images/mind_map_point.png)
+![mind_map_point](https://user-images.githubusercontent.com/50570110/67196350-ede39780-f3fa-11e9-85f1-e82f34b4126d.png)
 
 La simbología que deseemos crear es la que establece qué parámetros son necesarios, sin que existan parámetros intrínsecamente obligatorios. Así por ejemplo, serían válidos todos los siguientes estilos:  
 ```javascript  
