@@ -22,7 +22,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
  <u>tiled</u>: 'true' si queremos dividir la capa en tiles, 'false' en caso contrario </td>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u>
+            <td colspan="2"><u>Ejemplo:</u><a href="https://componentes.ign.es/api-core/?layers=WMS*Capa WMS*https://www.ign.es/wms-inspire/unidades-administrativas?*false*false&center=-1264453.9015709583,4323899.840546544&zoom=5">https://componentes.ign.es/api-core/?layers=WMS*Capa WMS*https://www.ign.es/wms-inspire/unidades-administrativas?*false*false&center=-1264453.9015709583,4323899.840546544&zoom=5</a>
           </tr>
 	  <tr>
             <td>Parámetros WMTS</td>
@@ -30,7 +30,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
  <u>Identificador de la capa</u>: nombre de la capa OGC<br>- <u>Identificador del MatrixSet:</u>: Sistema de referencia<br>- <u>Descripción de la capa:</u>: nombre en TOC<br>- <u>transparencia</u>: 'false' si es una capa base, 'true' en caso contrario<br>- <u>Formato de imagen a consumir:</u>: image/jpeg<br>- <u>Mostrarse en el TOC:</u>: true/false<br>-  <u>Consultable:</u>: true/false<br>-  <u>Visible:</u>: true/false</td>
           </tr>
            <tr>
-            <td colspan="2"><u>Ejemplo: </u><a href='https://mapea-lite.desarrollo.guadaltel.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true'>https://mapea-lite.desarrollo.guadaltel.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true</a></td>
+            <td colspan="2"><u>Ejemplo: </u><a href=https://componentes.ign.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5'>https://componentes.ign.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5</a></td>
           </tr>
 	  <tr>
             <td>Parámetros kml</td>
@@ -99,7 +99,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
           </tr>
 <tr>
             <td rowspan="3"><b>controls</b></td>
-            <td colspan="2">controles a incluir en el mapa, la petición <a href='https://api-ign-lite.desarrollo.guadaltel.es/api-core/api/actions/controls'>https://api-ign-lite.desarrollo.guadaltel.es/api-core/api/actions/controls</a>, devuelve los disponibles</td>
+            <td colspan="2">controles a incluir en el mapa, la petición <a href='https://componentes.ign.es/api-core/api/actions/controls'>https://componentes.ign.es/api-core/api/actions/controls</a>, devuelve los disponibles</td>
           </tr>
           <tr>
             <td>Parámetros</td>
@@ -119,7 +119,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
           </tr>
 <tr>
             <td rowspan="3"><b>Plugins</b></td>
-            <td colspan="2">añade otras herramientas al mapa, la petición <a href='https://api-ign-lite.desarrollo.guadaltel.es/api-core/api/actions/plugins'>https://api-ign-lite.desarrollo.guadaltel.es/api-core/api/actions/plugins</a>, devuelve los disponibles</td>
+            <td colspan="2">añade otras herramientas al mapa, la petición <a href='https://componentes.ign.es/api-core/api/actions/plugins'>https://componentes.ign.es/api-core/api/actions/plugins</a>, devuelve los disponibles</td>
           </tr>
           <tr>
             <td>Parámetros</td>
