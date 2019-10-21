@@ -1,7 +1,7 @@
 Supongamos que nuestro plugin acepta en su método constructor uno o varios parámetros que necesita usar internamente, o en su vista/template. Por ejemplo, que muestre en un selector html una serie de escalas pasadas al plugin:
 
 ```javascript
-var myPlugin = new M.plugin.miplugin({
+const myPlugin = new M.plugin.miplugin({
       "escalas": [{
           "valor": "1250000",
           "numero": "1.000.000"
