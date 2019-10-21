@@ -1,5 +1,5 @@
 [**INICIO**](https://github.com/administradorcnig/APICore/wiki/Home)   
-[**Primeros pasos**](https://github.com/administradorcnig/APICore/wiki/Primeros-pasos)  
+[**Primeros pasos**](/wiki/Primeros-pasos)  
 [**Personalizar el mapa**](https://github.com/administradorcnig/APICore/wiki/Personalizar-el-mapa)  
 &nbsp; [**> Capas raster**](https://github.com/administradorcnig/APICore/wiki/Capas-raster)  
 [WMS](https://github.com/administradorcnig/APICore/wiki/WMS), [WMTS](https://github.com/administradorcnig/APICore/wiki/WMTS)  
