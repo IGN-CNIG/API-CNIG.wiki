@@ -15,9 +15,9 @@ mapajs.addControls([
     new M.control.panzoombar()]);
 
 // Obtener array de controles del mapa
-var controles = mapajs.getControls();
+const controles = mapajs.getControls();
 // Filtrar controles por nombre
-var controlTOC = mapajs.getControls({name:'layerswitcher'})[0];
+const controlTOC = mapajs.getControls({name:'layerswitcher'})[0];
 ``` 
 Estos son los controles básicos que incluye el API:
 
@@ -37,7 +37,7 @@ mapajs.addControls(new M.control.GetFeatureInfo(
 ``` 
 Los controles también pueden activarse o desactivarse por código:
 ```javascript
-var ctrlLocation = mapajs.getControls({name:'location'})[0];
+const ctrlLocation = mapajs.getControls({name:'location'})[0];
 ctrlLocation.activate(); //para activarlo
 ctrlLocation.deactivate(); //para desactivarlo
 ``` 
