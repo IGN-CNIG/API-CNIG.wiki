@@ -67,7 +67,7 @@ Los parámetros **url** y **name** especifican la url del servicio y el nombre d
 Opcionalmente, pueden especificarse las **resoluciones mínima y máxima** de dibujado de las capas, con lo que se establecerían los niveles de zoom en los que sería visible. Esto se hace en un segundo array de opciones, mediante los parámetros 'maxResolution' y 'minResolution':  
 
 ```javascript
- var layerWMS = new M.layer.WMS({
+ const layerWMS = new M.layer.WMS({
         url: 'http://www.callejerodeandalucia.es/servicios/base/wms?',
         name: 'CDAU_toponimia',
         legend: 'Toponimia',
