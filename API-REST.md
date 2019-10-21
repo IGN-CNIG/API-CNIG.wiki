@@ -150,7 +150,7 @@ A través del API REST se puede incluir un visualizador interactivo en cualquier
 Esto puede integrarse directamente en un iframe:
 
 ```html
-<iframe height="350px" width="500px" src="https://componentes.ign.es/api-core/api/js"></iframe>
+ <iframe height="600px" width="500px" src="http://componentes.ign.es/api-core/visor.jsp"></iframe>
 ```
 > :bulb: <a> En la mayoría de los mapas, puede utilizarse cualquier tamaño de iframe, pero para la correcta visualización y funcionamiento del mismo cuando hay bastantes controles, el tamaño mínimo de este iframe debe de ser width="600" height="400" </a>
 
