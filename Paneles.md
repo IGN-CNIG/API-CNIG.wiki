@@ -1,7 +1,7 @@
 El API proporciona una serie de paneles que facilitan la organización de plugins y controles sobre el mapa. Para crear uno de estos paneles se proporciona el objeto del tipo _M.ui.Panel_:
 
 ```javascript
-var panelExtra = new M.ui.Panel('toolsExtra', {
+const panelExtra = new M.ui.Panel('toolsExtra', {
   "collapsible": true,
   "className": 'm-tools',
   "collapsedButtonClass": 'g-cartografia-herramienta',
@@ -36,7 +36,7 @@ Es posible especificar varias clases de manera que se puedan extender las existe
 **Gestión de paneles**  
 En cualquier momento pueden recuperarse los paneles existentes en el mapa, filtrando por el nombre si así se desea:  
  ```javascript
-    var panel = mapajs.getPanels('miPanel')[0];
+    const panel = mapajs.getPanels('miPanel')[0];
  ```
 
 Además de en el constructor, se puede manipular el estilo del panel accediendo directamente su template:    
@@ -47,5 +47,5 @@ Los paneles pueden abrirse/cerrarse mediante instrucciones a través de sus mét
 
 Los paneles son contendores directos de [controles](https://github.com/sigcorporativo-ja/Mapea4/wiki/Controles-b%C3%A1sicos), ya sean básicos o de plugins, y pueden obtenerse así:  
  ```javascript
-    var controles = panel.getControls();
+    const controles = panel.getControls();
  ```
