@@ -9,7 +9,7 @@ Cada tipo de diálogo tiene asociado un color diferente, y se cierran cuando el 
 
 ```javascript  
 M.dialog.info('Mensaje informativo').then(function(){
-	$(".m-dialog button").first().on("click",function(){
+	$(".m-dialog button").addEventListener("click",function(){
   	alert("botón de diálogo pinchado");
   });
 ```
