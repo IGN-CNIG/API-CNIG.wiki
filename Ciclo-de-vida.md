@@ -2,7 +2,7 @@ Conocida la estructura que organiza los paneles, plugins y controles, veamos aho
 
 1.- Se instancia un plugin que, en su constructor, define sus atributos.  
 ```javascript
- var p = new M.plugin.miPlugin();
+ const p = new M.plugin.miPlugin();
 ```  
 
 2.- Se añade el plugin a un mapa. El mapa llama al método _addTo_ del plugin (3).  
