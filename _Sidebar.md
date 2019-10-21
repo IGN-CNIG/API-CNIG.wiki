@@ -15,7 +15,7 @@
 [**Proxys**](Proxys)  
 [**Eventos**](Eventos)  
 [**Utilidades**](Utilidades)  
-[**Acceso librerías base**](Acceso-libreria-base)  
+[**Acceso librerías base**](Acceso-librería-base)  
 [**API REST**](API-REST)  
 [**Solución de problemas**](Solucion-de-problemas)  
 
