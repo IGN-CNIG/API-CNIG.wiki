@@ -1,4 +1,4 @@
-[**INICIO**](wiki/Home)   
+[**INICIO**](Home)   
 [**Primeros pasos**](Primeros-pasos)  
 [**Personalizar el mapa**](Personalizar-el-mapa)  
 &nbsp; [**> Capas raster**](Capas-raster)  
