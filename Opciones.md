@@ -16,7 +16,7 @@ Cada uno de estos parámetros **puede especificarse directamente en el construct
 
 ### En tiempo de construcción
 ```javascript
-var mapajs = M.map({
+const mapajs = M.map({
   container: "map",
   controls: ["scale", "location"],
   center: {
@@ -34,28 +34,28 @@ var mapajs = M.map({
 mapajs.setZoom(5);
 ```
 ```javascript
-var zoom = mapajs.getZoom();
+const zoom = mapajs.getZoom();
 ```
 ### bbox
 ```javascript
 mapajs.setBbox([323020,4126873,374759,4152013]);
 ```
 ```javascript
-var bbox = mapajs.getBbox();
+const bbox = mapajs.getBbox();
 ```
 ### maxExtent
 ```javascript
 mapajs.setMaxExtent ([323020,4126873,374759,4152013]);
 ```
 ```javascript
-var maxExtent = mapajs.getMaxExtent();
+const maxExtent = mapajs.getMaxExtent();
 ```
 ### projection  
 ```javascript
 mapajs.setProjection ("EPSG:4326*d");
 ```
 ```javascript
-var projection = mapajs.getProjection();
+const projection = mapajs.getProjection();
 ```  
 Hay que tener en cuenta que si se cambia el sistema de referencia del mapa, las coordenadas que usemos a partir de ese momento deben ser las del nuevo sistema.  
 ### center
@@ -68,7 +68,7 @@ mapajs.setCenter({x:211000,
 > :bulb: <a> El parámetro _draw_ indica si queremos añadir una chincheta en el punto central establecido</a>
 
 ```javascript
-var center mapajs.getCenter();
+const center mapajs.getCenter();
 
 ```
 ### label
@@ -82,7 +82,7 @@ mapajs.addLabel("texto <b>con html</b>");
 mapajs.removeLabel();
 ```
 ```javascript
-var label = mapajs.getLabel();
+const label = mapajs.getLabel();
 ```
 ### resolutions  
 Las resoluciones del mapa establecen las escalas a las que se visualizan las capas en cada nivel de zoom. Si fijamos manualmente las resoluciones, hay que tener en cuenta dos factores:  
@@ -98,7 +98,7 @@ mapajs.setResolutions([490.4640841686878, 296.4735539465016]);
 console.log(mapajs.getResolutions());
 
 // También podemos definir las resoluciones en el constructor
-mapajs = M.map({
+const mapajs = M.map({
      container: 'map',
      resolutions: [490.4640841686878, 296.4735539465016, 179.21101876124024],
      projection : 'EPSG:25830*m'
