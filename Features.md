@@ -1,4 +1,4 @@
-Un **feature** representa un fenómeno o elemento geográfico de una [capa vectorial](https://github.com/administradorcnig/APICore/wiki/Capas-vectoriales). Está formado por un _identificador_, una _geometría_ y una serie de atributos alfanuméricos o _propiedades_. Cuando un servidor de mapas nos devuelve una capa vectorial, nos está mandando el conjunto de todos los features o elementos que la forman:  
+Un **feature** representa un fenómeno o elemento geográfico de una [capa vectorial](../wiki/Capas-vectoriales). Está formado por un _identificador_, una _geometría_ y una serie de atributos alfanuméricos o _propiedades_. Cuando un servidor de mapas nos devuelve una capa vectorial, nos está mandando el conjunto de todos los features o elementos que la forman:  
 
 ``` javascript
 const mapajs = M.map({

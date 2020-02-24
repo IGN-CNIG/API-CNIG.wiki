@@ -2,7 +2,7 @@ Las **capas** son para API-IGN la información espacial que mostrar en el mapa. 
 
 API-IGN soporta los siguientes tipos de capas raster:
   
-[WMS](https://github.com/administradorcnig/APICore/wiki/WMS), [WMTS](https://github.com/administradorcnig/APICore/wiki/WMTS)
+[WMS](../wiki/WMS), [WMTS](../wiki/WMTS)
 
 Existen varios métodos que permiten gestionar las capas de un mapa.  
 

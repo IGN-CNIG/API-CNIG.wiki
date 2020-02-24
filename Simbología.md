@@ -3,9 +3,9 @@ Las capa vectoriales están formadas por elementos o features que poseen informa
 Dichos estilos pueden ser:
 
 1. **Básicos** - el usuario define las características de la simbología que quiera establecer, según el tipo de geometría de la capa: colores de relleno, transparencias, etiquetado, etc.   
-* [Simbología para puntos](https://github.com/administradorcnig/APICore/wiki/M.style.Point).
-* [Simbología para líneas](https://github.com/administradorcnig/APICore/wiki/M.style.Line).
-* [Simbología para polígonos](https://github.com/administradorcnig/APICore/wiki/M.style.Polygon).
+* [Simbología para puntos](../wiki/M.style.Point).
+* [Simbología para líneas](../wiki/M.style.Line).
+* [Simbología para polígonos](../wiki/M.style.Polygon).
 
 Puede obtenerse más información de cada uno de estos tipos en sus secciones correspondientes de esta wiki.  
 

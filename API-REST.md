@@ -112,7 +112,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
 - <u>rotate</u>: rotación del mapa<br>
 - <u>backgroundlayers</u>: selector de capa basea<br>
 - <u>location</u>: centrado en la posición del usuario<br>
-  :bulb: Más información en <a href='https://github.com/administradorcnig/APICore/wiki/Controles-b%C3%A1sicos'>Controles básicos</a>
+  :bulb: Más información en <a href='../wiki/Controles-b%C3%A1sicos'>Controles básicos</a>
           </tr>
           <tr>
             <td colspan="2"><u>Ejemplo:</u>
@@ -131,7 +131,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
 - <u>toc</u>: Tabla de contenidos simple para la activación/desactivación de la visualización de capas<br>
 - <u>xylocator</u>: Herramienta para localizar unas coordenadas sobre el mapa, dadas en un sisema de referencia determinado<br>
 - <u>zoomextent</u>: Habilita la realización de zoom a la extensión del mapa<br>
-  :bulb: Más información en <a href='https://github.com/administradorcnig/APICore/wiki/Plugins'>Plugins</a>
+  :bulb: Más información en <a href='../wiki/Plugins'>Plugins</a>
           </tr>
           <tr>
             <td colspan="2"><u>Ejemplo:</u>

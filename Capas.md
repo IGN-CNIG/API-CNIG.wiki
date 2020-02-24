@@ -1,6 +1,6 @@
 Las **capas** son para Mapea los proveedores de información espacial que mostrar en el mapa. Existen diversos formatos bajo los que ofrecer esas capas, y estos son los que acepta Mapea:
   
-[WMS](https://github.com/administradorcnig/APICore/wiki/WMS), [WFS](https://github.com/administradorcnig/APICore/wiki/WFS), [WMTS](https://github.com/administradorcnig/APICore/wiki/WMTS), [KML](https://github.com/administradorcnig/APICore/wiki/KML), [GeoJSON](https://github.com/administradorcnig/APICore/wiki/GeoJSON).  
+[WMS](../wiki/WMS), [WFS](../wiki/WFS), [WMTS](../wiki/WMTS), [KML](../wiki/KML), [GeoJSON](../wiki/GeoJSON).  
 
 Existen varios métodos que permiten gestionar las capas de un mapa.  
 
