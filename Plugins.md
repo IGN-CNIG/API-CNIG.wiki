@@ -19,9 +19,9 @@ Plugin | Descripción
 [xylocator](../blob/master/api-ign-js/src/plugins/xylocator/README.md) | Herramienta para localizar unas coordenadas sobre el mapa, dadas en un sisema de referencia determinado
 [zoomextent](../blob/master/api-ign-js/src/plugins/zoomextent/README.md) | Plugin que permite realizar zoom con una caja sobre el mapa
 [geometrydraw](../blob/master/api-ign-js/src/plugins/geometrydraw/README.md) | Plugin que permite el dibujo y edición de geometrías sobre un mapa, así como su descarga.
-[ignhelp](https://github.com/administradorcnig/APICore/blob/master/api-ign-js/src/plugins/ignhelp/README.md) | Plugin que muestra información sobre el visor y acceso al manual de uso.
-[measurebar](https://github.com/administradorcnig/APICore/blob/master/api-ign-js/src/plugins/measurebar/README.md) | Herramienta de medición de áreas y distancias.
-[overviewmap](https://github.com/administradorcnig/APICore/blob/master/api-ign-js/src/plugins/overviewmap/README.md) | Mapa de localización de la vista
+[ignhelp](../blob/master/api-ign-js/src/plugins/ignhelp/README.md) | Plugin que muestra información sobre el visor y acceso al manual de uso.
+[measurebar](../blob/master/api-ign-js/src/plugins/measurebar/README.md) | Herramienta de medición de áreas y distancias.
+[overviewmap](../blob/master/api-ign-js/src/plugins/overviewmap/README.md) | Mapa de localización de la vista
 
 En la carpeta principal de cada uno existe un fichero README.md que lo documenta: _descripción_, _ficheros de recursos_ y _ejemplos_.  
 
