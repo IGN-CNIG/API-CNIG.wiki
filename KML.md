@@ -12,7 +12,7 @@ const mapajs = M.map({
 	  container:"map",
           controls: ['backgroundlayers'],
           projection: 'EPSG:3857*m',
-          layers: ['KML*Delegaciones IGN*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true']
+          layers: ['KML*Delegaciones IGN*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false']
 });
 ```
 2.- Mediante los métodos addKML/addLayers:
@@ -27,7 +27,7 @@ const kml = new M.layer.KML({
 mapajs.addKML(kml);
 
 //modo cadena
-mapajs.addKML('KML*Delegaciones IGN*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true');
+mapajs.addKML('KML*Delegaciones IGN*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false');
 ```
 Los parametros indicados corresponden a:
 * **url**: url del fichero o servicio
