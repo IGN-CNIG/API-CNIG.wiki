@@ -30,9 +30,9 @@ mapajs.addKML(kml);
 mapajs.addKML('KML*Delegaciones IGN*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false');
 ```
 Los parametros indicados corresponden a:
-* **url**: url del fichero o servicio
-* **name**: nombre de la capa que aparecerá en la leyenda
-* **extract**: indica si debe mostrar el popup de información al pinchar sobre un elemento
+* **url**: url del fichero o servicio -> https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml
+* **name**: nombre de la capa que aparecerá en la leyenda -> Delegaciones IGN
+* **extract**: indica si debe mostrar el popup de información al pinchar sobre un elemento -> false
 
 Los métodos de mapa _getKML(layer)_ y _removeKML(layer)_ permiten gestionar las capas KML existentes.  
 
