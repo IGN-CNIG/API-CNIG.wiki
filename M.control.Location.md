@@ -1,4 +1,4 @@
-# M.control.location
+# M.control.Location
 
 Control que añade un botón de centrado en la posición del usuario.
 
