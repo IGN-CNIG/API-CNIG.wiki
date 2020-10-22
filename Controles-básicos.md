@@ -3,7 +3,7 @@ El API dispone de una serie de **controles básicos**, que se especifican median
 ```javascript
 mapajs = M.map({
      container:"map",
-     controls:['scale','location','backgroundlayers','mouse']
+     controls:['scale','location','backgroundlayers']
 });
 ``` 
 ```javascript
@@ -11,8 +11,8 @@ mapajs = M.map({
 mapajs.addControls(['scale','location','backgroundlayers']);
 
 mapajs.addControls([
-    new M.control.rotate(),
-    new M.control.panzoombar()]);
+    new M.control.Rotate(),
+    new M.control.Panzoombar()]);
 
 // Obtener array de controles del mapa
 const controles = mapajs.getControls();
@@ -20,15 +20,16 @@ const controles = mapajs.getControls();
 const controlTOC = mapajs.getControls({name:'layerswitcher'})[0];
 ``` 
 Estos son los controles básicos que incluye el API:
+[http://componentes.cnig.es/api-core/api/actions/controls](http://componentes.cnig.es/api-core/api/actions/controls)
 
-- **[panzoombar](../wiki/M.control.panzoombar)**: Añade una barra de desplazamiento para acercarse/alejarse del mapa.
-- **[panzoom](../wiki/M.control.panzoom)**: Añade la funcionalidad de desplazamiento con el ratón
-- **[scale](../wiki/M.control.scale)**: añade escala numérica
-- **[scaleline](../wiki/M.control.scaleline)**: añade escala gráfica     
-- **[location](../wiki/M.control.location)**: Añade un botón de centrado en la posición del usuario. Se le puede indicar si se desea posicionamiento continuo (_tracking_, por defecto a _true_) y alta precisión (_highAccuracy_, por defecto a false)
-- **[rotate](../wiki/M.control.rotate)**: Añade la funcionalidad de rotar el mapa
-- **[backgroundlayers](../wiki/M.control.backgroundlayers)**: Añade selector de capas base
-- **[getfeatureinfo](../wiki/M.control.getfeatureinfo)**: Añade la herramienta de consulta de información sobre capas WMS y WMST a través de su servicio getFeatureInfo. Por defecto, espera Html como formato de respuesta. Otros formatos soportados son '_gml_' y '_plain_'. Admite también un buffer en pixeles opcional:
+- **[panzoombar](../wiki/M.control.Panzoombar)**: Añade una barra de desplazamiento para acercarse/alejarse del mapa.
+- **[panzoom](../wiki/M.control.Panzoom)**: Añade botones de '+' y '-' para acercarse y alejarse del mapa.
+- **[scale](../wiki/M.control.Scale)**: añade escala numérica
+- **[scaleline](../wiki/M.control.Scaleline)**: añade escala gráfica     
+- **[location](../wiki/M.control.Location)**: Añade un botón de centrado en la posición del usuario. Se le puede indicar si se desea posicionamiento continuo (_tracking_, por defecto a _true_) y alta precisión (_highAccuracy_, por defecto a false)
+- **[rotate](../wiki/M.control.Rotate)**: Añade la funcionalidad girar el mapa para que el Norte esté arriba.a
+- **[backgroundlayers](../wiki/M.control.Backgroundlayers)**: Añade selector de capas base
+- **[getfeatureinfo](../wiki/M.control.Getfeatureinfo)**: Añade la herramienta de consulta de información sobre capas WMS y WMST a través de su servicio getFeatureInfo. Por defecto, espera Html como formato de respuesta. Otros formatos soportados son '_gml_' y '_plain_'. Admite también un buffer en pixeles opcional:
 
 ```javascript
 mapajs.addControls(new M.control.GetFeatureInfo(
