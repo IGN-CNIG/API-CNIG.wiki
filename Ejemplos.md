@@ -5,7 +5,14 @@ El núcleo de la API cuenta con una serie de [controles básicos](https://compon
 
 A continuación se muestran algunos ejemplos construidos con la API REST y con la API JavaScript
 
-**API REST
+**API REST**
+* [Visualizador](https://componentes.cnig.es/api-core/?controls=panzoom,scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers&
+center=-118114.81174504594,
+4397718.761898104&
+zoom=6&
+projection=EPSG:3857*m&
+layers=
+KML*Delegaciones*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true)
 
 . Algunos ejemplos de estos plugins que pueden ser integrados pueden verse en:
 
