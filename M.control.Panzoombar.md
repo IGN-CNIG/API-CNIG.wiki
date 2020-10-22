@@ -1,4 +1,4 @@
-# M.control.panzoombar
+# M.control.Panzoombar
 
 Control que añade una barra de desplazamiento para acercarse/alejarse del mapa.
 
