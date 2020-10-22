@@ -1,4 +1,4 @@
-# M.control.rotate
+# M.control.Rotate
 
 Control que gira el mapa para que el Norte esté arriba.
 
