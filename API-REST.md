@@ -22,7 +22,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
  <u>tiled</u>: 'true' si queremos dividir la capa en tiles, 'false' en caso contrario </td>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u><a href="https://componentes.ign.es/api-core/?layers=WMS*Capa WMS*https://www.ign.es/wms-inspire/unidades-administrativas?*false*false&center=-1264453.9015709583,4323899.840546544&zoom=5">https://componentes.ign.es/api-core/?layers=WMS*Capa WMS*https://www.ign.es/wms-inspire/unidades-administrativas?*false*false&center=-1264453.9015709583,4323899.840546544&zoom=5</a>
+            <td colspan="2"><u>Ejemplo:</u><a href="https://componentes.cnig.es/api-core/?layers=WMS*Capa WMS*https://www.ign.es/wms-inspire/unidades-administrativas?*false*false&center=-1264453.9015709583,4323899.840546544&zoom=5">https://componentes.cnig.es/api-core/?layers=WMS*Capa WMS*https://www.ign.es/wms-inspire/unidades-administrativas?*false*false&center=-1264453.9015709583,4323899.840546544&zoom=5</a>
           </tr>
 	  <tr>
             <td>Parámetros WMTS</td>
@@ -30,7 +30,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
  <u>Identificador de la capa</u>: nombre de la capa OGC<br>- <u>Identificador del MatrixSet:</u>: Sistema de referencia<br>- <u>Descripción de la capa:</u>: nombre en TOC<br>- <u>transparencia</u>: 'false' si es una capa base, 'true' en caso contrario<br>- <u>Formato de imagen a consumir:</u>: image/jpeg<br>- <u>Mostrarse en el TOC:</u>: true/false<br>-  <u>Consultable:</u>: true/false<br>-  <u>Visible:</u>: true/false</td>
           </tr>
            <tr>
-            <td colspan="2"><u>Ejemplo: </u><a href=https://componentes.ign.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5'>https://componentes.ign.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5</a></td>
+            <td colspan="2"><u>Ejemplo: </u><a href=https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5'>https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5</a></td>
           </tr>
 	  <tr>
             <td>Parámetros kml</td>
@@ -99,7 +99,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
           </tr>
 <tr>
             <td rowspan="3"><b>controls</b></td>
-            <td colspan="2">controles a incluir en el mapa, la petición <a href='https://componentes.ign.es/api-core/api/actions/controls'>https://componentes.ign.es/api-core/api/actions/controls</a>, devuelve los disponibles</td>
+            <td colspan="2">controles a incluir en el mapa, la petición <a href='https://componentes.cnig.es/api-core/api/actions/controls'>https://componentes.cnig.es/api-core/api/actions/controls</a>, devuelve los disponibles</td>
           </tr>
           <tr>
             <td>Parámetros</td>
@@ -119,16 +119,25 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
           </tr>
 <tr>
             <td rowspan="3"><b>Plugins</b></td>
-            <td colspan="2">añade otras herramientas al mapa, la petición <a href='https://componentes.ign.es/api-core/api/actions/plugins'>https://componentes.ign.es/api-core/api/actions/plugins</a>, devuelve los disponibles</td>
+            <td colspan="2">añade otras herramientas al mapa, la petición <a href='https://componentes.cnig.es/api-core/api/actions/plugins'>https://componentes.cnig.es/api-core/api/actions/plugins</a>, devuelve los disponibles</td>
           </tr>
           <tr>
             <td>Parámetros</td>
             <td>Pueden añadirse las siguientes utilidades:<br>
-- <u>attributions</u>: Habilita la visualización de atribuciones de las capas del mapa <br>
+- <u>attributions</u>: Habilita la visualización de atribuciones de las capas del mapa<br>
+- <u>backimglayer</u>: Habilita la elección de capas de fondo mediante imágenes o thumbnails<br>
+- <u>geometrydraw</u>: Habilita el dibujo y edición de geometrías sobre un mapa, así como su descarga<br>
 - <u>ignsearch</u>: Habilita las búsquedas de direcciones y topónimos sobre los servicios del IGN. Incluye utilidad de geocodificación inversa<br>
+- <u>measurebar</u>: Habilita la medición de áreas y distancias<br>
 - <u>mousesrs</u>: Muestra las coordenadas del ratón sobre el mapa y sistema de referencia<br>
+- <u>popup</u>: Muestra información sobre el visor y acceso al manual de uso<br>
+- <u>predefinedzoom</u>: Habilita centrar la vista en ún área predefinida<br>
+- <u>printermap</u>: Habilita imprimir el mapa mostrado<br>
+- <u>rescale</u>: Habilita hacer zoom a partir de valores introducidos por el usuario<br>
+- <u>selectiondraw</u>: Habilita dibujar geometrías y obtenerlas al terminar para ser mostradas o para lanzar filtros espaciales<br>
 - <u>sharemap</u>: Habilita la compartición de la visión actual del mapa<br>
 - <u>toc</u>: Tabla de contenidos simple para la activación/desactivación de la visualización de capas<br>
+- <u>viewhistory</u>: Habilita navegar entre las vistas visitadas del mapa<br>
 - <u>xylocator</u>: Herramienta para localizar unas coordenadas sobre el mapa, dadas en un sisema de referencia determinado<br>
 - <u>zoomextent</u>: Habilita la realización de zoom a la extensión del mapa<br>
   :bulb: Más información en <a href='../wiki/Plugins'>Plugins</a>
@@ -150,7 +159,7 @@ A través del API REST se puede incluir un visualizador interactivo en cualquier
 Esto puede integrarse directamente en un iframe:
 
 ```html
- <iframe height="600px" width="500px" src="http://componentes.ign.es/api-core/visor.jsp"></iframe>
+ <iframe height="600px" width="500px" src="http://componentes.cnig.es/api-core/visor.jsp"></iframe>
 ```
 > :bulb: <a> En la mayoría de los mapas, puede utilizarse cualquier tamaño de iframe, pero para la correcta visualización y funcionamiento del mismo cuando hay bastantes controles, el tamaño mínimo de este iframe debe de ser width="600" height="400" </a>
 
