@@ -13,7 +13,7 @@ El API CNIG se presenta como una solución gratuita para la incorporación de cl
 La API se encuentra disponible en la URL:
 [http://componentes.cnig.es/api-core/](http://componentes.cnig.es/api-core/)
 
-A continuación mostramos un ejemplo base completo de la explotación del API. Este ejemplo puede verse funcionando en el siguiente [enlace](https://componentes.cnig.es/api-core/visor.jsp).
+A continuación mostramos un ejemplo base completo de la explotación de la API JavaScript. Este ejemplo puede verse funcionando en el siguiente [enlace](https://componentes.cnig.es/api-core/visor.jsp).
 
 ```html
 <!DOCTYPE html>
