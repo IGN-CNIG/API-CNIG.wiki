@@ -1,4 +1,4 @@
-# M.control.getfeatureinfo
+# M.control.GetFeatureInfo
 
 Control que añade la herramienta de consulta de información sobre capas WMS y WMST a través de su servicio getFeatureInfo.
 
