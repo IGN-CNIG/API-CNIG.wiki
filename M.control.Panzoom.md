@@ -1,4 +1,4 @@
-# M.control.panzoom
+# M.control.Panzoom
 
 Control que añade botones de '+' y '-' para acercarse y alejarse del mapa.
 
