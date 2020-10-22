@@ -17,4 +17,4 @@ var bbox = capaVectorial.getFeaturesExtent();
 capaVectorial.clear();
 
 ``` 
-En la sección [features](../wiki/features) puede obtener más información relativa a este tipo de capas.  
+En la sección [features](../wiki/features) puede obtener más información relativa a este tipo de capas. 
