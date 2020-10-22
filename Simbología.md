@@ -68,7 +68,7 @@ let estiloFeature = new M.style.Point({
   radius: 8
 });
 
-feature.setStyle(estiloFeature):
+feature.setStyle(estiloFeature);
 ```  
 El estilo de una capa aplica a todos sus features por defecto, sin que estos tengan que tener ningún estilo asociado. Pero en caso de tenerlo, un estilo a nivel de feature tiene preferencia a la hora de dibujarse respecto al de la capa. 
 
