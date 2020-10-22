@@ -4,7 +4,7 @@ El API CNIG es una herramienta que permite integrar de una forma muy sencilla un
 
 Para adaptarse a las necesidades de los usuarios y ser mucho más flexible, el API CNIG cuenta con dos APIs. De esta manera, es el propio usuario el que selecciona la que más se adapta a las necesidades que necesite cubrir.
 
-A través de una API REST muy sencilla y documentada permite incluir un visualizador interactivo en cualquier página web sin necesidad de disponer de conocimientos específicos en programación ni en el ámbito de los SIG. A través de una API JavaScript que permite crear desde visualizadores de mapas básico hasta otros de mayor complejidad. El API CNIG se presenta como una solución gratuita para la incorporación de clientes de mapas interactivos en nuestras páginas web muy facilmente.
+A través de una API REST muy sencilla y [documentada](https://github.com/administradorcnig/APICore/wiki/API-REST) permite incluir un visualizador interactivo en cualquier página web sin necesidad de disponer de conocimientos específicos en programación ni en el ámbito de los SIG. A través de una API JavaScript que permite crear desde visualizadores de mapas básico hasta otros de mayor complejidad. El API CNIG se presenta como una solución gratuita para la incorporación de clientes de mapas interactivos en nuestras páginas web muy facilmente.
 
 La API se encuentra disponible en la URL:
 [http://componentes.cnig.es/api-core/](http://componentes.cnig.es/api-core/)
