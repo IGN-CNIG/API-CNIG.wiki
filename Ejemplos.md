@@ -1,7 +1,7 @@
 La API se encuentra disponible en la URL:
 [http://componentes.cnig.es/api-core/](http://componentes.cnig.es/api-core/)
 
-El núcleo de la API cuenta con una serie de [controles básicos](https://componentes.cnig.es/api-core/api/actions/controls). Este núcleo o CORE se extiende a partir de diferentes plugins.
+El núcleo de la API cuenta con una serie de [controles básicos](https://componentes.cnig.es/api-core/api/actions/controls). Este núcleo o CORE se extiende a partir de diferentes [plugins](https://componentes.cnig.es/api-core/api/actions/plugins).
 
 A continuación se muestran algunos ejemplos construidos con la API REST y con la API JavaScript
 
