@@ -1,4 +1,4 @@
-# M.control.scale
+# M.control.Scale
 
 Control que muestra escala numérica.
 
