@@ -15,10 +15,10 @@ const mapajs = M.map({
 2.- Con el método correspondiente:  
 ``` javascript
 const layer = new M.layer.WMTS({
-    url: "http://www.ideandalucia.es/geowebcache/service/wmts",
-    name: "toporaster",
+    url: "http://www.ign.es/wmts/pnoa-ma",
+    name: "OI.OrthoimageCoverage",
     matrixSet: "EPSG:25830",
-    legend: "Toporaster"
+    legend: "PNOA"
   },
   {
     format: 'image/png'
