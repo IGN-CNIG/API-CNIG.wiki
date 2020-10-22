@@ -1,6 +1,12 @@
-Las **capas** son para Mapea los proveedores de información espacial que mostrar en el mapa. Existen diversos formatos bajo los que ofrecer esas capas, y estos son los que acepta Mapea:
-  
-[WMS](../wiki/WMS), [WFS](../wiki/WFS), [WMTS](../wiki/WMTS), [KML](../wiki/KML), [GeoJSON](../wiki/GeoJSON).  
+Las **capas** son para API CNIG los proveedores de información espacial que mostrar en el mapa. Existen diversos formatos bajo los que ofrecer esas capas, y estos son los que acepta API CNIG:
+
+* **[Capas Raster](../wiki/Capas-raster)**
+
+[WMS](../wiki/WMS), [WMTS](../wiki/WMTS).
+
+* **[Capas Vectoriales](../wiki/Capas-vectoriales)**
+
+[WFS](../wiki/WFS), [KML](../wiki/KML), [GeoJSON](../wiki/GeoJSON).
 
 Existen varios métodos que permiten gestionar las capas de un mapa.  
 
@@ -16,4 +22,3 @@ var layersWFS = mapajs.getWFS(); // todas las capas WFS
 // Buscar las capas base, si hay alguna
 var capasBase = mapajs.getBaseLayers(); // capas WMS o WMTS que sean base
 ```   
- 
