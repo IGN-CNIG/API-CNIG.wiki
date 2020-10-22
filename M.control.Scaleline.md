@@ -1,4 +1,4 @@
-# M.control.scaleline
+# M.control.Scaleline
 
 Control que muestra escala gráfica.
 
