@@ -1,4 +1,4 @@
-# M.control.backgroundlayers
+# M.control.Backgroundlayers
 
 Control que añade tantos botones al mapa como capas base haya, y permite cambiar la capa base.
 
