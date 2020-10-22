@@ -1,9 +1,15 @@
 La API se encuentra disponible en la URL:
 [http://componentes.cnig.es/api-core/](http://componentes.cnig.es/api-core/)
 
-El núcleo de la API se extiende a través de diferentes plugins, cuyo código y funcionamiento están documentados en próximos apartados. Algunos ejemplos de estos plugins que pueden ser integrados pueden verse en:
+El núcleo de la API cuenta con una serie de [controles básicos](https://componentes.cnig.es/api-core/api/actions/controls). Este núcleo o CORE se extiende a partir de diferentes plugins.
 
-* [Visor](http://componentes.cnig.es/api-core/backimglayer.jsp)
+A continuación se muestran algunos ejemplos construidos con la API REST y con la API JavaScript
+
+**API REST
+
+. Algunos ejemplos de estos plugins que pueden ser integrados pueden verse en:
+
+* [Visualizador](http://componentes.cnig.es/api-core/backimglayer.jsp)
 * [Vectorial KML](http://componentes.cnig.es/api-core/visor.jsp)
 * [Web Semántica](http://componentes.cnig.es/api-core/WebSemantica.jsp)
 * [Selección por dibujo](http://componentes.cnig.es/api-core/selectiondraw.jsp)
