@@ -1,5 +1,6 @@
 ![image](https://user-images.githubusercontent.com/50570110/67196466-26837100-f3fb-11e9-946b-96e606a3237d.png)
 Un estilo poligonal puede ser tan simple o complejo como queramos. En base a la simbología que queramos definir, habrá que usar unos u otros parámetros de entre todos los existentes. Ejemplos:  
+
 ```javascript  
 // Polígono verde
 let estilo1 = new M.style.Polygon({
@@ -29,7 +30,7 @@ let stylePol = new M.style.Polygon({
      opacity: 0.5,      // Opacidad del relleno
      // Patrón de relleno
      pattern: {
-       name: M.style.pattern.SQUARE,  // Nombre del patron
+       name: M.style.pattern.SQUARE,  // Nombre del patron 
        size: 5,                       // Tamaño del patrón
        scale: 1.3,                    // Escala del patrón
        spacing: 80,     
@@ -81,3 +82,5 @@ let stylePol = new M.style.Polygon({
 });
 ```
 > :bulb: Para las capas poligonales, el API aplica el estilo por defecto _M.style.Polygon.DEFAULT_. Para cambiarlo, basta con redefinir dicha constante.  
+
+> Otros M.style.pattern: HATCH | CROSS | DOT | CIRCLE | SQUARE | TILE | WOVEN | CROSSES | CAPS | NYLON | HEXAGON | CEMETRY | SAND | CONGLOMERATE | GRAVEL | BRICK | DOLOMITE | COAL | BRECCIA | CLAY | FLOODED | CHAOS | GRASS | SWAMP | WAVE | VINE | FOREST | SCRUB | TREE | PINE | PINES | ROCK | ROCKS | CHARACTER | ICON | IMAGE
