@@ -18,7 +18,7 @@ Ejemplo de ficheros a añadir para un plugin:
 ```
 
 
-El conjunto de plugins que extiende el core de la API CNIG pueden verse en su [página de test](https://componentes.cnig.es/api-core/test.html), donde además es posible observar y cambiar la parametrización.
+El conjunto de plugins que extiende el core de la API CNIG pueden verse en su [**página de test**](https://componentes.cnig.es/api-core/test.html), donde además es posible observar y cambiar la parametrización.
 
 Para conocer con mas detalle los parámetros y configuración de los plugins puede consultar su documentación a continuación:
 
