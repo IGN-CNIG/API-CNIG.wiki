@@ -125,21 +125,40 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
             <td>Parámetros</td>
             <td>Pueden añadirse las siguientes utilidades:<br>
 - <u>attributions</u>: Habilita la visualización de atribuciones de las capas del mapa<br>
-- <u>backimglayer</u>: Habilita la elección de capas de fondo mediante imágenes o thumbnails<br>
-- <u>geometrydraw</u>: Habilita el dibujo y edición de geometrías sobre un mapa, así como su descarga<br>
-- <u>ignsearch</u>: Habilita las búsquedas de direcciones y topónimos sobre los servicios del IGN. Incluye utilidad de geocodificación inversa<br>
-- <u>measurebar</u>: Habilita la medición de áreas y distancias<br>
+- <u>backimglayer</u>: Plugin que permite la elección de capas de fondo mediante imágenes o thumbnails<br>
+- <u>beautytoc</u>: Plugin que permite consultar la cobertura de vuelo sobre la vista.<br>
+- <u>buffer</u>: Plugin que permite el cálculo de áreas de influencia sobre geometrías que se van dibujando sobre la vista.<br>
+- <u>comparepanel</u>: Plugin recopila los comparadores.<br>
+- <u>contactlink</u>: Plugin que provee de enlaces a sitios, redes sociales y correo institucionales.<br>
+- <u>fulltoc</u>: Plugin que permite gestionar y cargar wms y wmts y configurar opacidad, estilos, visibilidad y consulta de metadatos.<br>
+- <u>geometrydraw</u>: Plugin que permite el dibujo y edición de geometrías sobre un mapa, así como su descarga.<br>
+- <u>georefimage</u>: Plugin que permite la descarga de la imagen georeferenciada que se muestra en pantalla.<br>
+- <u>ignsearch</u>: Habilita las búsquedas de direcciones y topónimos sobre los servicios del IGN. Incluye utilidad de geocodificación inversa.<br>
+- <u>ignsearchlocator</u>: Plugin que permite la búsqueda de Direcciones postales y Topónimos.<br>
+- <u>infocatastro</u>: Plugin que muestra la referencia catastral para un punto y provee de enlace a la información de la DGC.<br>
+- <u>infocoordinates</u>: Plugin que muestra las coordenadas de los puntos que se van señalando en el mapa.<br>
+- <u>information</u>: Plugin que muestra información GetFeatureInfo mediante activación de plugin<br>
+- <u>lyrcompare</u>: Plugin que permite comparar varias capas sobre una cartografía base.<br>
+- <u>measurebar</u>: Herramienta de medición de áreas y distancias.<br>
+- <u>mirrorpanel</u>: Plugin que permite comparar varias capas dividiendo la pantalla en varias partes.<br>
 - <u>mousesrs</u>: Muestra las coordenadas del ratón sobre el mapa y sistema de referencia<br>
-- <u>popup</u>: Muestra información sobre el visor y acceso al manual de uso<br>
-- <u>predefinedzoom</u>: Habilita centrar la vista en ún área predefinida<br>
-- <u>printermap</u>: Habilita imprimir el mapa mostrado<br>
-- <u>rescale</u>: Habilita hacer zoom a partir de valores introducidos por el usuario<br>
-- <u>selectiondraw</u>: Habilita dibujar geometrías y obtenerlas al terminar para ser mostradas o para lanzar filtros espaciales<br>
-- <u>sharemap</u>: Habilita la compartición de la visión actual del mapa<br>
-- <u>toc</u>: Tabla de contenidos simple para la activación/desactivación de la visualización de capas<br>
-- <u>viewhistory</u>: Habilita navegar entre las vistas visitadas del mapa<br>
+- <u>overviewmap</u>: Mapa de localización sobre la vista.<br>
+- <u>popup</u>: Plugin que muestra información sobre el visor y acceso al manual de uso.<br>
+- <u>predefinedzoom</u>: Plugin que permite centrar la vista en ún área predefinida<br>
+- <u>printermap</u>: Plugin que permite imprimir el mapa mostrado<br>
+- <u>rescale</u>: Utilidad que permite hacer zoom a partir de valores introducidos por el usuario<br>
+- <u>selectiondraw</u>: Plugin que permite dibujar geometrías y obtenerlas al terminar para ser mostradas o para lanzar filtros espaciales<br>
+- <u>selectionzoom</u>: Plugin que permite la elección de cada de fondo mediante previsualización de las posibles capas.<br>
+- <u>sharemap</u>: Habilita la compartición de la visión actual del mapa.<br>
+- <u>timeline</u>: Plugin de línea del tiempo.<br>
+- <u>toc</u>: Tabla de contenidos simple para la activación/desactivación de la visualización de capas.<br>
+- <u>topographicprofile</u>: Muestra la topografía de una zona marcada por el usuario.<br>
+- <u>transparency</u>: Plugin que permite aplicar un efecto de transparencia a la capa seleccionada.<br>
+- <u>vectors</u>: Plugin que permite el dibujo y edición de geometrías sobre un mapa, así como su descarga.<br>
+- <u>viewhistory</u>: Plugin que permite navegar entre las vistas visitadas del mapa (anterior y posterior)<br>
 - <u>xylocator</u>: Herramienta para localizar unas coordenadas sobre el mapa, dadas en un sisema de referencia determinado<br>
-- <u>zoomextent</u>: Habilita la realización de zoom a la extensión del mapa<br>
+- <u>zoomextent</u>: Plugin que permite realizar zoom con una caja sobre el mapa<br>
+- <u>zoompanel</u>: Plugin que ofrece diferentes herramientas de zoom.<br>
   :bulb: Más información en <a href='../wiki/Plugins'>Plugins</a>
           </tr>
           <tr>
