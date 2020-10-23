@@ -1,4 +1,4 @@
-El API prové de un servicio rest que, mediante una url, permite construir un visualizador sin conocimientos previos. El visualizador puede ser incrustada en cualquier web mediante un iframe.
+El API provee de un servicio rest que, mediante una url, permite construir un visualizador sin conocimientos previos. El visualizador puede ser incrustada en cualquier web mediante un iframe.
 
 Por tanto, mediante parámetros en la url, podremos configurar un mapa, los parámetros posibles a configurar son: 
 
@@ -19,26 +19,35 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
  <u>urlServicio</u>: url al servicio OGC<br>- 
  <u>nombreCapa</u>: nombre de la capa OGC<br>- 
  <u>transparent</u>: 'false' si es una capa base, 'true' en caso contrario<br>- 
- <u>tiled</u>: 'true' si queremos dividir la capa en tiles, 'false' en caso contrario </td>
+ <u>tiled</u>: 'true' si queremos dividir la capa en tiles, 'false' en caso contrario<br>- 
+ <u>userMaxExtent</u>: Extensión máxima dada por el usuario<br>- 
+ <u>version</u>:version de la capa<br>- 
+<u>Mostrarse en el TOC</u>: true/false<br>- 
+<u>Consultable</u>: true/false<br>- 
+<u>Visible</u>: true/false</td>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u><a href="https://componentes.cnig.es/api-core/?layers=WMS*Capa WMS*https://www.ign.es/wms-inspire/unidades-administrativas?*false*false&center=-1264453.9015709583,4323899.840546544&zoom=5">https://componentes.cnig.es/api-core/?layers=WMS*Capa WMS*https://www.ign.es/wms-inspire/unidades-administrativas?*false*false&center=-1264453.9015709583,4323899.840546544&zoom=5</a>
+            <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*true**1.3.0*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5">https://componentes.cnig.es/api-core/?layers=WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*true**1.3.0*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5</a>
           </tr>
 	  <tr>
             <td>Parámetros WMTS</td>
             <td>- <u>tipoCapa</u>: WMTS<br>- <u>urlServicio</u>: url al servicio OGC<br>-
- <u>Identificador de la capa</u>: nombre de la capa OGC<br>- <u>Identificador del MatrixSet:</u>: Sistema de referencia<br>- <u>Descripción de la capa:</u>: nombre en TOC<br>- <u>transparencia</u>: 'false' si es una capa base, 'true' en caso contrario<br>- <u>Formato de imagen a consumir:</u>: image/jpeg<br>- <u>Mostrarse en el TOC:</u>: true/false<br>-  <u>Consultable:</u>: true/false<br>-  <u>Visible:</u>: true/false</td>
+ <u>Identificador de la capa</u>: nombre de la capa OGC<br>- <u>Identificador del MatrixSet</u>: Sistema de referencia<br>- <u>Descripción de la capa</u>: nombre en TOC<br>- <u>transparencia</u>: 'false' si es una capa base, 'true' en caso contrario<br>- <u>Formato de imagen a consumir</u>: image/jpeg<br>- <u>Mostrarse en el TOC</u>: true/false<br>-  <u>Consultable</u>: true/false<br>-  <u>Visible</u>: true/false</td>
           </tr>
            <tr>
-            <td colspan="2"><u>Ejemplo: </u><a href=https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5'>https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5">https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5</a></td>
           </tr>
 	  <tr>
             <td>Parámetros kml</td>
-            <td>- <u>tipoCapa</u>: kml<br>- <u>url</u>: url de la capa<br>-
- <u>Identificador de la capa</u>: nombre del kml<br>- <u>Descripción de la capa:</u>: nombre en TOC<br>- <u>transparencia</u>: indica soporta transparencia. True (no es capa base)/false (es capa base)<br>- <u>Mostrarse en el TOC:</u>: true/false<br>- <u>extract:</u>:control de solicitud de info al kml. true (info desactivada), false (info habilitada)<br></td>
+            <td>- <u>tipoCapa</u>: kml<br>-  
+            <u>Identificador de la capa</u>: nombre del kml<br>- 
+            <u>url</u>: url de la capa<br>-
+            <u>extract</u>: control de solicitud de info al kml. true (info desactivada), false (info habilitada)<br>-
+            <u>Etiquetas</u>: true/false<br>- 
+            <u>Visible</u>: true/false</td>
           </tr>
            <tr>
-            <td colspan="2"><u>Ejemplo:
+            <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=KML*Delegaciones*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true">https://componentes.cnig.es/api-core/?layers=KML*Delegaciones*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>zoom</b></td>
@@ -49,7 +58,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
             <td>- <u>nivelZoom</u>: número entero que indica el nivel de zoom a aplicar
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u>
+            <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5">https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544<b>&zoom=5</b></a></td>
           </tr>
 
 <tr>
@@ -62,7 +71,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
  <u>dibujar chincheta</u>: 'false' para solo centrar y 'true' para dibujar una chincheta</td>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u>
+            <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544*true&zoom=5">https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true<b>&center=-1264453.9015709583,4323899.840546544*true</b>&zoom=5</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>label</b></td>
@@ -73,7 +82,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
             <td>- <u>texto</u>: texto a mostrar. soporta código html
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u>
+            <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5&label=Centro">https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5<b>&label=Centro</b></a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>bbox</b></td>
@@ -84,22 +93,22 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
             <td>- <u>minX</u>: coordenada menor eje X<br>- <u>minY</u>: coordenada menor eje Y<br>- <u>maxX</u>: coordenada mayor eje X<br>- <u>maxY</u>: coordenada mayor eje Y
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> 
+            <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&zoom=5&bbox=-682582.6625866239,4477528.242889054,-651702.1031594126,4508408.802316265">https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&zoom=5<b>&bbox=-682582.6625866239,4477528.242889054,-651702.1031594126,4508408.802316265</b></a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>maxextent</b></td>
-            <td colspan="2">máxima extensión permitida; a diferencia del bbox, no se dibujará el mapa fuera de los límites establecidos</td>
+            <td colspan="2">máxima extensión permitida; a diferencia del bbox, no se dibujará el mapa fuera de los límites establecidos</td><a href=""></a></td>
           </tr>
           <tr>
             <td>Parámetros</td>
             <td>- <u>minX</u>: coordenada menor eje X<br>- <u>minY</u>: coordenada menor eje Y<br>- <u>maxX</u>: coordenada mayor eje X<br>- <u>maxY</u>: coordenada mayor eje Y
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u>
+            <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5&maxextent=96388.1179,3959795.9442,621889.9370,4299792.1070">https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5<b>&maxextent=96388.1179,3959795.9442,621889.9370,4299792.1070</b></a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>controls</b></td>
-            <td colspan="2">controles a incluir en el mapa, la petición <a href='https://componentes.cnig.es/api-core/api/actions/controls'>https://componentes.cnig.es/api-core/api/actions/controls</a>, devuelve los disponibles</td>
+            <td colspan="2">controles a incluir en el mapa, la petición <a href='https://componentes.cnig.es/api-core/api/actions/controls'>https://componentes.cnig.es/api-core/api/actions/controls</a>, devuelve los disponibles</a></td>
           </tr>
           <tr>
             <td>Parámetros</td>
@@ -115,7 +124,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
   :bulb: Más información en <a href='../wiki/Controles-b%C3%A1sicos'>Controles básicos</a>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u>
+            <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?controls=location">https://componentes.cnig.es/api-core/?controls=location</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>Plugins</b></td>
@@ -162,7 +171,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
   :bulb: Más información en <a href='../wiki/Plugins'>Plugins</a>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u>
+            <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?ignsearch">https://componentes.cnig.es/api-core/?ignsearch</td>
           </tr>
         </tbody>
       </table>
@@ -173,7 +182,9 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
 El API puede ser integrado en paǵinas web mediante el uso de iframes.
 A través del API REST se puede incluir un visualizador interactivo en cualquier página web sin necesidad de disponer de conocimientos específicos en programación ni en el ámbito de los SIG. Para ello únicamente es necesario que el usuario configure el mapa a visualizar a través de una URL:
 
-**INCORPORAR EJEMPLO**
+```
+http://componentes.cnig.es/api-core/visor.jsp
+```
 
 Esto puede integrarse directamente en un iframe:
 
