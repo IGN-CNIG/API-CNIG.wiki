@@ -27,7 +27,7 @@ Plugin | Descripción
 [attributions](../blob/master/api-ign-js/src/plugins/attributions/README.md) | Habilita la visualización de atribuciones de las capas del mapa
 [backimglayer](../blob/master/api-ign-js/src/plugins/backimglayer/README.md) | Plugin que permite la elección de capas de fondo mediante imágenes o thumbnails
 [beautytoc](../blob/master/api-ign-js/src/plugins/beautytoc/README.md) | Plugin que permite consultar la cobertura de vuelo sobre la vista.
-[buffer](../blob/master/api-ign-js/src/plugins/buffer/README.md) | Plugin que permite el cálculo de áreas de influencia sobre geometrías que se van dibujando sobre la vista.
+[buffer](../blob/master/api-ign-js/src/plugins/buffer/docs/README.md) | Plugin que permite el cálculo de áreas de influencia sobre geometrías que se van dibujando sobre la vista.
 [comparepanel](../blob/master/api-ign-js/src/plugins/comparepanel/README.md) | Plugin recopila los comparadores.
 [contactlink](../blob/master/api-ign-js/src/plugins/contactlink/README.md) | Plugin que provee de enlaces a sitios, redes sociales y correo institucionales.
 [fulltoc](../blob/master/api-ign-js/src/plugins/fulltoc/README.md) | Plugin que permite gestionar y cargar wms y wmts y configurar opacidad, estilos, visibilidad y consulta de metadatos.
