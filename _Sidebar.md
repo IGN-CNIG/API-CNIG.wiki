@@ -1,5 +1,4 @@
 [**INICIO**](Home)   
-[**Ejemplos**](Ejemplos)   
 [**Primeros pasos**](Primeros-pasos)  
 [**Personalizar el mapa**](Personalizar-el-mapa)  
 &nbsp; [**> Capas raster**](Capas-raster)  
@@ -18,6 +17,7 @@
 [**Utilidades**](Utilidades)  
 [**Acceso librerías base**](Acceso-librería-base)  
 [**API REST**](API-REST)  
+[**Ejemplos**](Ejemplos)   
 [**Solución de problemas**](Solucion-de-problemas)  
 
 
