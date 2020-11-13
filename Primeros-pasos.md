@@ -3,13 +3,13 @@ Para añadir un mapa básico a tu página web, realiza los siguientes pasos:
 1.- Importa los siguientes ficheros en tu html:
 ```html
 <!-- fichero estilos -->
-<link href="https://componentes.ign.es/api-core/assets/css/apiign-x.y.z.ol.min.css" rel="stylesheet" />
+<link href="https://componentes.ign.es/api-core/assets/css/apiign.ol.min.css" rel="stylesheet" />
 
 <!-- ficheros javascript -->
-<script type="text/javascript" src="https://componentes.ign.es/api-core/js/apiign-x.y.z.ol.min.js"></script>
-<script type="text/javascript" src="https://componentes.ign.es/api-core/js/configuration-x.y.z.js"></script>
+<script type="text/javascript" src="https://componentes.ign.es/api-core/js/apiign.ol.min.js"></script>
+<script type="text/javascript" src="https://componentes.ign.es/api-core/js/configuration.js"></script>
 ```
-Donde _x.y.z_ es el número de la versión a integrar. La versión más reciente es la **1.0.0**  
+
   
 2.- Añade un elemento _div_ donde quieras que se muestre el mapa, asignándole un _id_:
 ```html
