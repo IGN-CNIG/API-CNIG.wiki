@@ -2,11 +2,11 @@ Los [**plugins**](https://componentes.cnig.es/api-core/test.html) o componentes 
 
 Por esa razón, cada plugin tiene sus propios ficheros de recursos, que deben importarse junto a los del core, tal como se indica en la sección de [primeros pasos de esta wiki](../wiki/Primeros-pasos).
 
-Ejemplo de ficheros a añadir para un plugin:
+Ejemplo de ficheros a añadir para el plugin *ignsearch*, que habilita las búsquedas de direcciones y topónimos sobre los servicios del IGN:
 ```html
 <!-- Estilo -->
 <link type="text/css" rel="stylesheet" href="https://componentes.cnig.es/api-core/assets/css/apiign.ol.min.css">
-<link href="https://componentes.cnig.es/api-core/plugins/ignsearch/ignsearch.ol.min.css" rel="stylesheet" />
+*<link href="https://componentes.cnig.es/api-core/plugins/ignsearch/ignsearch.ol.min.css" rel="stylesheet" />*
 
 ...
 
@@ -14,7 +14,7 @@ Ejemplo de ficheros a añadir para un plugin:
 <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/apiign.ol.min.js"></script>
 <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/configuration.js"></script>
 
-<script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/ignsearch/ignsearch.ol.min.js"></script>
+*<script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/ignsearch/ignsearch.ol.min.js"></script>*
 ```
 
 
