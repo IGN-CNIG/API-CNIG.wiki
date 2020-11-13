@@ -6,7 +6,9 @@ Ejemplo de ficheros a añadir para el plugin *ignsearch*, que habilita las búsq
 ```html
 <!-- Estilo -->
 <link type="text/css" rel="stylesheet" href="https://componentes.cnig.es/api-core/assets/css/apiign.ol.min.css">
-*<link href="https://componentes.cnig.es/api-core/plugins/ignsearch/ignsearch.ol.min.css" rel="stylesheet" />*
+
+<!-- Estilo para ignsearch-->
+<link href="https://componentes.cnig.es/api-core/plugins/ignsearch/ignsearch.ol.min.css" rel="stylesheet" />
 
 ...
 
@@ -14,7 +16,8 @@ Ejemplo de ficheros a añadir para el plugin *ignsearch*, que habilita las búsq
 <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/apiign.ol.min.js"></script>
 <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/configuration.js"></script>
 
-*<script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/ignsearch/ignsearch.ol.min.js"></script>*
+<!-- Javascript ignsearch-->
+<script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/ignsearch/ignsearch.ol.min.js"></script>
 ```
 
 
