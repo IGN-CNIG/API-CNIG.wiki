@@ -18,9 +18,12 @@ Donde _x.y.z_ es el número de la versión a integrar. La versión más reciente
 
 3.- Crea el mapa mediante la siguiente instrucción javascript, especificando el _id_ del _div_ que hemos creado:  
 ```javascript 
+
+<script type="text/javascript">
 mapajs = M.map({
    container:"map"
 });
+</script>
 ```
 Como no hemos especificado qué datos o capas queremos ver, por defecto API-IGN muestra el **ign-base**, consulta otras secciones de esta wiki para ver cómo cambiarlo y mostrar la información geográfica que quieras. 
 
