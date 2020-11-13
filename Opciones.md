@@ -25,13 +25,13 @@ const mapajs = M.map({
     draw: true
   },
   projection: "EPSG:25830*m",
-  zoom: 5
+  zoom: 9
 });
 ```
 
 ### zoom
 ```javascript
-mapajs.setZoom(5);
+mapajs.setZoom(9);
 ```
 ```javascript
 const zoom = mapajs.getZoom();
