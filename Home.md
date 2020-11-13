@@ -146,5 +146,3 @@ A continuación mostramos un ejemplo base completo de la explotación de la API 
 
 </html>
 ```
-
-**Ceci**lia
