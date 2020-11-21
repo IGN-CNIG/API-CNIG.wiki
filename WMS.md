@@ -46,10 +46,10 @@ const map = M.map({
 
 // Instanciamos la capa WMS
 const layer = new M.layer.WMS({
-     url: 'http://www.ign.es/wms-inspire/mapa-raster?',
-     name: 'mtn_rasterizado',
-     legend: 'Mapa raster del IGN',
-     tiled: false,
+    url: 'https://www.ign.es/wms-inspire/unidades-administrativas?',
+    name: 'AU.AdministrativeUnit',
+    legend: 'Unidades Administrativas',
+    tiled: false,
 }, {})
 
 // La añadimos al mapa
