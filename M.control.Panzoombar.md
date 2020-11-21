@@ -4,8 +4,8 @@ Control que añade una barra de desplazamiento para acercarse/alejarse del mapa.
 
 ## Dependencias
 
-- apiign-1.0.0.ol.min.js
-- apiign-1.0.0.ol.min.css
+- apiign.ol.min.js
+- apiign.ol.min.css
 
 ## Parámetros
 
