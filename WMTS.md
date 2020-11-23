@@ -35,7 +35,7 @@ const ocupacionSuelo = new M.layer.WMTS({
     matrixSet: 'GoogleMapsCompatible',
     visibility: true,
 }, {});
-  mapajs.addLayers(ocupacionSuelo );
+  mapajs.addLayers(ocupacionSuelo);
 ```
 
 Donde:  
