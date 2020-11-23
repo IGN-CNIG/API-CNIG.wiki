@@ -26,6 +26,18 @@ const layer = new M.layer.WMTS({
 
   mapajs.addWMTS(layer);
 ```
+3.- Con el método correspondiente y AddLayers:  
+``` javascript
+const ocupacionSuelo = new M.layer.WMTS({
+    url: 'https://wmts-mapa-lidar.idee.es/lidar',
+    name: 'EL.GridCoverageDSM',
+    legend: 'Modelo Digital de Superficies LiDAR',
+    matrixSet: 'GoogleMapsCompatible',
+    visibility: true,
+}, {});
+  mapajs.addLayers(ocupacionSuelo );
+```
+
 Donde:  
 * **url**: Url del servicio WMTS.
 * **name**: Identifier de la Layer en el Capabilities del servicio.
