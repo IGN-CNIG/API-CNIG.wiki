@@ -62,7 +62,7 @@ Plugin | Descripción
 [viewhistory](../blob/master/api-ign-js/src/plugins/viewhistory/README.md) | Plugin que permite navegar entre las vistas visitadas del mapa (anterior y posterior)
 [xylocator](../blob/master/api-ign-js/src/plugins/xylocator/README.md) | Herramienta para localizar unas coordenadas sobre el mapa, dadas en un sisema de referencia determinado
 [zoomextent](../blob/master/api-ign-js/src/plugins/zoomextent/README.md) | Plugin que permite realizar zoom con una caja sobre el mapa
-[zoompanel](../blob/master/api-ign-js/src/plugins/zoomextent/README.md) | Plugin que ofrece diferentes herramientas de zoom.
+[zoompanel](../blob/master/api-ign-js/src/plugins/zoompanel/README.md) | Plugin que ofrece diferentes herramientas de zoom.
 
 En la carpeta principal de cada uno existe un fichero README.md que lo documenta: _descripción_, _ficheros de recursos_ y _ejemplos_.  
 
