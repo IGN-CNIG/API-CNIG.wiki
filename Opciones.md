@@ -14,7 +14,7 @@ Parámetro | Descripción
 
 Cada uno de estos parámetros **puede especificarse directamente en el constructor o bien a través de su método _setter_ correspondiente**, al igual que puede obtenerse su valor actual con su método _getter_
 
-### En tiempo de construcción
+### En la construcción del objeto Mapa
 ```javascript
 const mapajs = M.map({
   container: "map",
