@@ -17,6 +17,7 @@
 [**Utilidades**](Utilidades)  
 [**Acceso librerías base**](Acceso-librería-base)  
 [**API REST**](API-REST)  
+[**Parametrización Visualizadores**](Parametrizaci%C3%B3n-Visualizadores)  
 [**Ejemplos**](Ejemplos)   
 [**Solución de problemas**](Solucion-de-problemas)  
 
