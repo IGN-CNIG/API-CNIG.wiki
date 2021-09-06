@@ -2,7 +2,7 @@ Las **capas** son para API CNIG la información espacial que mostrar en el mapa.
 
 API CNIG soporta los siguientes tipos de capas raster:
   
-[WMS](../wiki/WMS), [WMTS](../wiki/WMTS)
+[WMS](../wiki/WMS), [WMTS](../wiki/WMTS), [TMS](../wiki/TMS), [XYZ](../wiki/XYZ)
 
 Existen varios métodos que permiten gestionar las capas de un mapa.  
 
