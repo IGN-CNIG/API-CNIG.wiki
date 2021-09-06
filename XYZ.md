@@ -1,4 +1,9 @@
-Las **capas XYZ** son servicios de información geográfica en forma de *tiles*. Cada *tile* representa una combinación de tres parámetros. Las capas XYZ presentan la siguiente estructura https://rts.larioja.org/mapa-base/rioja/{z}/{x}/{y}.png . **{z}** especifica el nivel de zoom, **{x}** el número de columna e **{y}** el número de fila. Se pueden construir de varias maneras:
+Las **capas XYZ** son servicios de información geográfica en forma de *tiles*. Cada *tile* representa una combinación de tres parámetros. Las capas XYZ presentan la siguiente estructura 
+```html
+https://www.ign.es/web/catalogo-cartoteca/resources/webmaps/data/cresques/{z}/{x}/{y}.jpg
+```
+
+En donde **{z}** especifica el nivel de zoom, **{x}** el número de columna e **{y}** el número de fila. Se pueden construir de varias maneras:
 
 1.- Añadiéndolas en el constructor del mapa:
 
@@ -7,7 +12,7 @@ const mapa = M.map({
   container: 'map',
   getfeatureinfo: 'plain',
   projection: 'EPSG:3857*m',
-  layers: ["XYZ*XYZLaRioja*https://rts.larioja.org/mapa-base/rioja/{z}/{x}/{y}.png*true*true"],
+  layers: ["XYZ*AtlasDeCresques*https://www.ign.es/web/catalogo-cartoteca/resources/webmaps/data/cresques/{z}/{x}/{y}.jpg*true*true"],
   zoom: 7,
   center: [-491123.5838198825, 4868765.072772329],
 });
@@ -17,8 +22,8 @@ const mapa = M.map({
 
 ```javascript
 const xyz = new M.layer.XYZ({
-  url: 'https://rts.larioja.org/mapa-base/rioja/{z}/{x}/{y}.png',
-  name: 'XYZLaRioja',
+  url: 'https://www.ign.es/web/catalogo-cartoteca/resources/webmaps/data/cresques/{z}/{x}/{y}.jpg',
+  name: 'AtlasDeCresques',
   projection: 'EPSG:3857',
   visibility: true,
 });
