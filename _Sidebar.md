@@ -2,9 +2,9 @@
 [**Primeros pasos**](Primeros-pasos)  
 [**Personalizar el mapa**](Personalizar-el-mapa)  
 &nbsp; [**> Capas raster**](Capas-raster)  
-[WMS](WMS), [WMTS](WMTS)  
+[WMS](WMS), [WMTS](WMTS) , [XYZ](XYZ). 
 &nbsp; [**> Capas vectoriales**](Capas-vectoriales)    
-[WFS](WFS),  [GeoJSON](GeoJSON), [KML](KML) , [XYZ](XYZ) , 
+[WFS](WFS),  [GeoJSON](GeoJSON), [KML](KML) ,  
 [Features](features)  
 [Simbología](Simbolog%C3%ADa)  
 &nbsp;&nbsp;&nbsp;[&#8226; Puntos](M.style.Point), [Líneas](M.style.Line), [Polígonos](M.style.Polygon)  
