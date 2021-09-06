@@ -2,7 +2,8 @@
 [**Primeros pasos**](Primeros-pasos)  
 [**Personalizar el mapa**](Personalizar-el-mapa)  
 &nbsp; [**> Capas raster**](Capas-raster)  
-[WMS](WMS), [WMTS](WMTS) , [XYZ](XYZ). 
+[WMS](WMS), [WMTS](WMTS) , [XYZ](XYZ).
+ 
 &nbsp; [**> Capas vectoriales**](Capas-vectoriales)    
 [WFS](WFS),  [GeoJSON](GeoJSON), [KML](KML) ,  
 [Features](features)  
