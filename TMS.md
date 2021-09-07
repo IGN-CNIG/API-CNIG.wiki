@@ -40,3 +40,13 @@ Donde:
 * **name**: Identificador de la capa.
 * **projection**: La proyección destino de la capa.
 * **visibility**: Indica si la capa estará por defecto visible o no.
+
+Otros servicios TMS del IGN son:
+
+```html
+https://tms-mapa-raster.ign.es/1.0.0/mapa-raster/{z}/{x}/{-y}.jpeg
+https://tms-pnoa-ma.ign.es/1.0.0/pnoa-ma/{z}/{x}/{-y}.jpeg
+```
+
+
+
