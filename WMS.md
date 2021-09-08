@@ -50,19 +50,22 @@ const layer = new M.layer.WMS({
     name: 'AU.AdministrativeUnit',
     legend: 'Unidades Administrativas',
     tiled: false,
-}, {})
+}, {
+visibility: false,})
 
 // La añadimos al mapa
 map.addLayers(layer);
 // También puede usarse map.addWMS(layer)
 // En caso de que tuvieramos layer1, layer2 podríamos hacer
 // map.addLayers([layer1, layer2]) o map.addWMS([layer1, layer2])
+// En este caso al tener el parámetro visibility como 'false' no se visualiza.
 ```    
 
 Los parámetros **url** y **name** especifican la url del servicio y el nombre de la capa en el mismo. Los otros parámetros indican:  
 * **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.  
 * **transparent**: '_false_' si es una capa base, '_true_' en caso contrario.  
 * **tiled**: '_true_' si queremos dividir la capa en tiles, '_false_' en caso contrario.  
+* **visibility**: '_true_' si la capa es visible, '_false_' si queremos que no lo sea. En este caso la capa sería detectado por los plugins de tablas de contenidos y aparecería como no visible.
 
 Opcionalmente, pueden especificarse las **resoluciones mínima y máxima** de dibujado de las capas, con lo que se establecerían los niveles de zoom en los que sería visible. Esto se hace en un segundo array de opciones, mediante los parámetros 'maxResolution' y 'minResolution':  
 
