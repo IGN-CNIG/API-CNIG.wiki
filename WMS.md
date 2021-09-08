@@ -50,8 +50,8 @@ const layer = new M.layer.WMS({
     name: 'AU.AdministrativeUnit',
     legend: 'Unidades Administrativas',
     tiled: false,
-}, {
-visibility: false,})
+    visibility: false,
+}, {})
 
 // La añadimos al mapa
 map.addLayers(layer);
