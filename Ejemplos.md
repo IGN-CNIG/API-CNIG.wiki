@@ -1,5 +1,5 @@
 La API se encuentra disponible en la URL:
-[http://componentes.cnig.es/api-core/](http://componentes.cnig.es/api-core/)
+[https://componentes.cnig.es/api-core/](https://componentes.cnig.es/api-core/)
 
 El núcleo de la API cuenta con una serie de [controles básicos](https://componentes.cnig.es/api-core/api/actions/controls). Este núcleo o CORE se extiende a partir de diferentes [plugins](https://componentes.cnig.es/api-core/api/actions/plugins).
 
@@ -14,6 +14,6 @@ Es posible parametrizar los visualizadores desarrollados con la API-CNIG indican
 
 **API JavaScript**:
 
-* [Visualizador](http://componentes.cnig.es/api-core/backimglayer.jsp)
-* [Vectorial KML](http://componentes.cnig.es/api-core/visor.jsp)
-* [Visualizador en Geográficas](http://componentes.cnig.es/api-core/WebSemantica.jsp)
+* [Visualizador](https://componentes.cnig.es/api-core/backimglayer.jsp)
+* [Vectorial KML](https://componentes.cnig.es/api-core/visor.jsp)
+* [Visualizador en Geográficas](https://componentes.cnig.es/api-core/WebSemantica.jsp)
