@@ -3,11 +3,11 @@ Para añadir un mapa básico a tu página web, realiza los siguientes pasos:
 1.- Importa los siguientes ficheros en tu html:
 ```html
 <!-- fichero estilos -->
-<link href="https://componentes.ign.es/api-core/assets/css/apiign.ol.min.css" rel="stylesheet" />
+<link href="https://componentes.cnig.es/api-core/assets/css/apiign.ol.min.css" rel="stylesheet" />
 
 <!-- ficheros javascript -->
-<script type="text/javascript" src="https://componentes.ign.es/api-core/js/apiign.ol.min.js"></script>
-<script type="text/javascript" src="https://componentes.ign.es/api-core/js/configuration.js"></script>
+<script type="text/javascript" src="https://componentes.cnig.es/api-core/js/apiign.ol.min.js"></script>
+<script type="text/javascript" src="https://componentes.cnig.es/api-core/js/configuration.js"></script>
 ```
 
   
