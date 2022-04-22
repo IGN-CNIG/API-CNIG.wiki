@@ -50,6 +50,7 @@ Plugin | Descripción
 [popup](../blob/master/api-ign-js/src/plugins/popup/README.md) | Plugin que muestra información sobre el visor y acceso al manual de uso.
 [predefinedzoom](../blob/master/api-ign-js/src/plugins/predefinedzoom/README.md) | Plugin que permite centrar la vista en ún área predefinida
 [printermap](../blob/master/api-ign-js/src/plugins/printermap/README.md) | Plugin que permite imprimir el mapa mostrado
+[queryattributes](../blob/master/api-ign-js/src/plugins/queryattributes/README.md) | Plugin aplicar filtros sobre las capas de un mapa y visualizar de forma gráfica las features que cumplen los filtros. Permite guardar consultas, combinarlas y exportar los resultados de estas.
 [rescale](../blob/master/api-ign-js/src/plugins/rescale/README.md) | Utilidad que permite hacer zoom a partir de valores introducidos por el usuario
 [selectiondraw](../blob/entregas/api-ign-js/src/plugins/selectiondraw/README.md) | Plugin que permite dibujar geometrías y obtenerlas al terminar para ser mostradas o para lanzar filtros espaciales
 [selectionzoom](../blob/entregas/api-ign-js/src/plugins/selectionzoom/README.md) | Plugin que permite la elección de cada de fondo mediante previsualización de las posibles capas.
