@@ -16,7 +16,7 @@ const mapa = M.map({
   container: 'map',
   getfeatureinfo: 'plain',
   projection: 'EPSG:3857*m',
-  layers: ["TMS*TMSBaseIGN*https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg*true*true"],
+  layers: ["TMS*TMSBaseIGN*https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg*true*false"],
   zoom: 7,
   center: [-491123.5838198825, 4868765.072772329],
 });
