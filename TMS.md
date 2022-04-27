@@ -21,6 +21,17 @@ const mapa = M.map({
   center: [-491123.5838198825, 4868765.072772329],
 });
 ```
+Ejemplo de uso para cargar mediante API-REST:
+
+https://componentes.cnig.es/api-core/?layers=TMS*TMSBaseIGN*https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/%7Bz%7D%2F%7Bx%7D%2F%7B-y%7D.jpeg*true*false
+
+Parámetros:
+* **1 (TMS)**: Tipo de capa.
+* **2 (TMSBaseIGN)**: Identificador de la capa.
+* **3 (https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/%7Bz%7D%2F%7Bx%7D%2F%7B-y%7D.jpeg)**: Url del servicio TMS (aquí habrá que codificar  los carácteres "{" y "}" para poder usar por url.
+* **4 (true)**: Indica si la capa estará por defecto visible o no.
+* **5 (false)**: Indica si la capa será transparente o no.
+
 
 Con el método correspondiente:
 
