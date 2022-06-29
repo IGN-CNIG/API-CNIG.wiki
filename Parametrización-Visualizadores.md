@@ -17,3 +17,5 @@ Donde:
 
 El mismo ejemplo para el visualizador de fototeca sería:
 * **http://fototeca.cnig.es/fototeca/?zoom=14&srs=EPSG:4326&center=-7.1,38.68**
+
+Con esta parametrización cualquier visor podrá usar el plugin **sharemap** para compartir una url apuntando a sí mismo arrastrando estos parámetros. De igual forma que pasaría con el plugin **contactlink** con los visores Fototeca y Comparador PNOA.
