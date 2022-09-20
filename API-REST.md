@@ -51,18 +51,37 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
           </tr>
            <tr>
             <td>Parámetros TMS</td>
+            <td>- <u>tipoCapa</u>: TMS<br>-  
+            <u>Identificador de la capa</u>: Nombre de la capa<br>- 
+            <u>url</u>: url del servicio<br>-
+            <u>Visible</u>: true/false<br>- 
+            <u>Transparente</u>: true/false<br>- 
+            <u>tileGridMaxZoom</u>: Indica el valor máximo de zoom a poder visualizar (los zooms superiores se generan aumentando el último).</td>
           </tr>
            <tr>
             <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=TMS*TMSBaseIGN*https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg*true*false*17">https://componentes.cnig.es/api-core/?layers=TMS*TMSBaseIGN*https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg*true*false*17</a></td>
           </tr>
            <tr>
             <td>Parámetros XYZ</td>
+            <td>- <u>tipoCapa</u>: XYZ<br>-  
+            <u>Identificador de la capa</u>: Nombre de la capa<br>- 
+            <u>url</u>: url del servicio<br>-
+            <u>Visible</u>: true/false<br>- 
+            <u>Transparente</u>: true/false</td>
           </tr>
            <tr>
             <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=XYZ*PNOA-MA*https://tms-pnoa-ma.idee.es/1.0.0/pnoa-ma/{z}/{x}/{-y}.jpeg*true*false">https://componentes.cnig.es/api-core/?layers=XYZ*PNOA-MA*https://tms-pnoa-ma.idee.es/1.0.0/pnoa-ma/{z}/{x}/{-y}.jpeg*true*false</a></td>
           </tr>
           <tr>
             <td>Parámetros WFS</td>
+            <td>- <u>tipoCapa</u>: WFST<br>-  
+            <u>Identificador de la capa</u>: Leyenda de la capa<br>- 
+            <u>url</u>: url del servicio<br>-
+            <u>namespace:name</u>: nombre de la capa con namespace<br>-
+            <u>geometry</u>: tipo de geometría, MPOIN, MLINE o MPOLYGON<br>- 
+            <u>ids</u>: identificadores por los que queremos filtrar los features<br>-
+            <u>cql</u>: Sentencia CQL para filtrar los features<br>-
+            <u>style</u>: base64 del estilo a aplicar (se crea el estilo en JavaScript y se llama al método serialize)</td>
           </tr>
            <tr>
             <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=WFST*Campamentos*http://geostematicos-sigc.juntadeandalucia.es/geoserver/sepim/ows?*sepim:campamentos*MPOINT">https://componentes.cnig.es/api-core/?layers=WFST*Campamentos*http://geostematicos-sigc.juntadeandalucia.es/geoserver/sepim/ows?*sepim:campamentos*MPOINT</a></td>
