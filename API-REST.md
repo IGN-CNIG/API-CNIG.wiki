@@ -47,7 +47,7 @@ Por tanto, mediante par√°metros en la url, podremos configurar un mapa, los par√
             <u>Visible</u>: true/false</td>
           </tr>
            <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=KML*Delegaciones*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true">https://componentes.cnig.es/api-core/?layers=KML*Delegaciones*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=KML*Delegaciones%20IGN*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*true*true">https://componentes.cnig.es/api-core/?layers=KML*Delegaciones%20IGN*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*true*true</a></td>
           </tr>
 <tr>
             <td rowspan="3"><b>zoom</b></td>
