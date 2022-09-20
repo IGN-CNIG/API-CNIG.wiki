@@ -27,7 +27,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
 <u>Visible</u>: true/false</td>
           </tr>
           <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a target="_blank" href="https://componentes.cnig.es/api-core/?layers=WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*true**1.3.0*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5">https://componentes.cnig.es/api-core/?layers=WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*true**1.3.0*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5</a>
+            <td colspan="2"><u>Ejemplo:</u> <a target="_blank" rel="noopener noreferrer" href="https://componentes.cnig.es/api-core/?layers=WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*true**1.3.0*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5">https://componentes.cnig.es/api-core/?layers=WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*true**1.3.0*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5</a>
           </tr>
 	  <tr>
             <td>Parámetros WMTS</td>
