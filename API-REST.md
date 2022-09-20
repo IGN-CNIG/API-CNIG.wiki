@@ -10,7 +10,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
             <th colspan="2" scope="col"><b>Descripción</b></th>
           </tr>
 <tr>
-            <td rowspan="7"><b>layers</b></td>
+            <td rowspan="17"><b>layers</b></td>
             <td colspan="2">indica el/las capas a cargar</td>
           </tr>
           <tr>
@@ -49,7 +49,44 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
            <tr>
             <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=KML*Delegaciones%20IGN*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*true*true">https://componentes.cnig.es/api-core/?layers=KML*Delegaciones%20IGN*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*true*true</a></td>
           </tr>
+           <tr>
+            <td>Parámetros TMS</td>
+          </tr>
+           <tr>
+            <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=TMS*TMSBaseIGN*https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg*true*false*17">https://componentes.cnig.es/api-core/?layers=TMS*TMSBaseIGN*https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg*true*false*17</a></td>
+          </tr>
+           <tr>
+            <td>Parámetros XYZ</td>
+          </tr>
+           <tr>
+            <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=XYZ*PNOA-MA*https://tms-pnoa-ma.idee.es/1.0.0/pnoa-ma/{z}/{x}/{-y}.jpeg*true*false">https://componentes.cnig.es/api-core/?layers=XYZ*PNOA-MA*https://tms-pnoa-ma.idee.es/1.0.0/pnoa-ma/{z}/{x}/{-y}.jpeg*true*false</a></td>
+          </tr>
+          <tr>
+            <td>Parámetros WFS</td>
+          </tr>
+           <tr>
+            <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=WFST*Campamentos*http://geostematicos-sigc.juntadeandalucia.es/geoserver/sepim/ows?*sepim:campamentos*MPOINT">https://componentes.cnig.es/api-core/?layers=WFST*Campamentos*http://geostematicos-sigc.juntadeandalucia.es/geoserver/sepim/ows?*sepim:campamentos*MPOINT</a></td>
+          </tr>
 <tr>
+            <td>Parámetros OSM</td>
+           <td>- <u>tipoCapa</u>: OSM</td>
+          </tr>
+           <tr>
+            <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=OSM">https://componentes.cnig.es/api-core/?layers=OSM</a></td>
+          </tr>
+</tr>
+<tr>
+            <td>Parámetros GeoJSON</td>
+            <td>- <u>tipoCapa</u>: GeoJSON<br>-  
+            <u>Nombre de la capa</u>: nombre del geojson<br>- 
+            <u>url</u>: url de la capa<br>-
+            <u>extract</u>: control de solicitud de info al geojson. true (info desactivada), false (info habilitada)<br>-
+            <u>style</u>: base64 del estilo a aplicar (se crea el estilo en JavaScript y se llama al método serialize)</td>
+          </tr>
+           <tr>
+            <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=GeoJSON*provincias*https://github.com/codeforgermany/click_that_hood/raw/main/public/data/spain-provinces.geojson*true*">https://componentes.cnig.es/api-core/?layers=GeoJSON*provincias*https://github.com/codeforgermany/click_that_hood/raw/main/public/data/spain-provinces.geojson*true*</a></td>
+          </tr>
+           <tr>
             <td rowspan="3"><b>zoom</b></td>
             <td colspan="2">nivel de zoom aplicado</td>
           </tr>
