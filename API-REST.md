@@ -99,7 +99,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
            <td>- <u>tipoCapa</u>: MVT<br>
 		    - <u>url</u>: url de la capa<br> 
             - <u>Nombre de la capa</u>: nombre del mvt<br>
-            - <u>Proyección</u>: SRS usado por la capa.<br></td>
+            - <u>Proyección</u>: SRS usado por la capa<br></td>
           </tr>
            <tr>
             <td colspan="2"><u>Ejemplo:</u> <a href="https://mapea-lite.desarrollo.guadaltel.es/api-core/?layers=MVT*https://ahocevar.com/geoserver/gwc/service/tms/1.0.0/ne:ne_10m_admin_0_countries@EPSG%3A900913@pbf/{z}/{x}/{-y}.pbf*vectortile">https://mapea-lite.desarrollo.guadaltel.es/api-core/?layers=MVT*https://ahocevar.com/geoserver/gwc/service/tms/1.0.0/ne:ne_10m_admin_0_countries@EPSG%3A900913@pbf/{z}/{x}/{-y}.pbf*vectortile</a></td>
