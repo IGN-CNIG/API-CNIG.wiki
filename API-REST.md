@@ -103,7 +103,12 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
             <u>style</u>: base64 del estilo a aplicar (se crea el estilo en JavaScript y se llama al método serialize)</td>
           </tr>
            <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=GeoJSON*provincias*https://github.com/codeforgermany/click_that_hood/raw/main/public/data/spain-provinces.geojson*true*">https://componentes.cnig.es/api-core/?layers=GeoJSON*provincias*https://github.com/codeforgermany/click_that_hood/raw/main/public/data/spain-provinces.geojson*true*</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=GeoJSON*provincias*https://github.com/codeforgermany/click_that_hood/raw/main/public/data/spain-provinces.geojson*true*">https://componentes.cnig.es/api-core/?layers=GeoJSON*provincias*https://github.com/codeforgermany/click_that_hood/raw/main/public/data/spain-provinces.geojson*true*</a>
+<br>
+<u>Ejemplo con el parámetro style:</u> <a
+        href="https://mapea-lite.desarrollo.guadaltel.es/api-core/?layers=GeoJSON*coberturas*http://visores-cnig-gestion-publico.desarrollo.guadaltel.es/comparador_pnoa/coberturas.geojson*true*eyJwYXJhbWV0ZXJzIjpbeyJmaWxsIjp7ImNvbG9yIjoicmdiYSgyNTUsIDI1NSwgMjU1LCAwLjQpIiwib3BhY2l0eSI6MC40fSwic3Ryb2tlIjp7ImNvbG9yIjoiI0ZGRDczMyIsIndpZHRoIjoxLjV9LCJyYWRpdXMiOjV9XSwiZGVzZXJpYWxpemVkTWV0aG9kIjoiKChzZXJpYWxpemVkUGFyYW1ldGVycykgPT4gTS5zdHlsZS5TaW1wbGUuZGVzZXJpYWxpemUoc2VyaWFsaXplZFBhcmFtZXRlcnMsICdNLnN0eWxlLlBvbHlnb24nKSkifQ==">
+        https://mapea-lite.desarrollo.guadaltel.es/api-core/?layers=GeoJSON*coberturas*http://visores-cnig-gestion-publico.desarrollo.guadaltel.es/comparador_pnoa/coberturas.geojson*true*eyJwYXJhbWV0ZXJzIjpbeyJmaWxsIjp7ImNvbG9yIjoicmdiYSgyNTUsIDI1NSwgMjU1LCAwLjQpIiwib3BhY2l0eSI6MC40fSwic3Ryb2tlIjp7ImNvbG9yIjoiI0ZGRDczMyIsIndpZHRoIjoxLjV9LCJyYWRpdXMiOjV9XSwiZGVzZXJpYWxpemVkTWV0aG9kIjoiKChzZXJpYWxpemVkUGFyYW1ldGVycykgPT4gTS5zdHlsZS5TaW1wbGUuZGVzZXJpYWxpemUoc2VyaWFsaXplZFBhcmFtZXRlcnMsICdNLnN0eWxlLlBvbHlnb24nKSkifQ==</a>
+</td>
           </tr>
            <tr>
             <td rowspan="3"><b>zoom</b></td>
