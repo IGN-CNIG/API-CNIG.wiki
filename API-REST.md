@@ -10,10 +10,10 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
             <th colspan="2" scope="col"><b>Descripción</b></th>
           </tr>
 <tr>
-            <td rowspan="17"><b>layers</b></td>
+            <td rowspan="19"><b>layers</b></td>
             <td colspan="2">indica el/las capas a cargar</td>
-          </tr>
-          <tr>
+</tr> 
+<tr>
             <td>Parámetros WMS</td>
             <td>- <u>tipoCapa</u>: WMS<br>- <u>nombreLeyenda</u>: nombre que aparecerá en la leyenda<br>- 
  <u>urlServicio</u>: url al servicio OGC<br>- 
@@ -25,18 +25,18 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
 <u>Mostrarse en el TOC</u>: true/false<br>- 
 <u>Consultable</u>: true/false<br>- 
 <u>Visible</u>: true/false</td>
-          </tr>
-          <tr>
+</tr>
+<tr>
             <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*true**1.3.0*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5">https://componentes.cnig.es/api-core/?layers=WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*true**1.3.0*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5</a>
-          </tr>
-	  <tr>
+</tr>
+<tr>
             <td>Parámetros WMTS</td>
             <td>- <u>tipoCapa</u>: WMTS<br>- <u>urlServicio</u>: url al servicio OGC<br>-
  <u>Identificador de la capa</u>: nombre de la capa OGC<br>- <u>Identificador del MatrixSet</u>: Sistema de referencia<br>- <u>Descripción de la capa</u>: nombre en TOC<br>- <u>transparencia</u>: 'false' si es una capa base, 'true' en caso contrario<br>- <u>Formato de imagen a consumir</u>: image/jpeg<br>- <u>Mostrarse en el TOC</u>: true/false<br>-  <u>Consultable</u>: true/false<br>-  <u>Visible</u>: true/false</td>
-          </tr>
-           <tr>
+</tr>
+<tr>
             <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5">https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5</a></td>
-          </tr>
+</tr>
 	  <tr>
             <td>Parámetros KML</td>
             <td>- <u>tipoCapa</u>: kml<br>-  
@@ -92,6 +92,17 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
           </tr>
            <tr>
             <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=OSM">https://componentes.cnig.es/api-core/?layers=OSM</a></td>
+          </tr>
+</tr>
+<tr>
+            <td>Parámetros MVT</td>
+           <td>- <u>tipoCapa</u>: MVT<br>
+		    - <u>url</u>: url de la capa<br> 
+            - <u>Nombre de la capa</u>: nombre del mvt<br>
+            - <u>Proyección</u>: SRS usado por la capa.<br></td>
+          </tr>
+           <tr>
+            <td colspan="2"><u>Ejemplo:</u> <a href="https://mapea-lite.desarrollo.guadaltel.es/api-core/?layers=MVT*https://ahocevar.com/geoserver/gwc/service/tms/1.0.0/ne:ne_10m_admin_0_countries@EPSG%3A900913@pbf/{z}/{x}/{-y}.pbf*vectortile">https://mapea-lite.desarrollo.guadaltel.es/api-core/?layers=MVT*https://ahocevar.com/geoserver/gwc/service/tms/1.0.0/ne:ne_10m_admin_0_countries@EPSG%3A900913@pbf/{z}/{x}/{-y}.pbf*vectortile</a></td>
           </tr>
 </tr>
 <tr>
