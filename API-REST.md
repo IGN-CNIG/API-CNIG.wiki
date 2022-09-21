@@ -99,7 +99,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
             <td>- <u>tipoCapa</u>: GeoJSON<br>-  
             <u>Nombre de la capa</u>: nombre del geojson<br>- 
             <u>url</u>: url de la capa<br>-
-            <u>extract</u>: control de solicitud de info al geojson. true (info desactivada), false (info habilitada)<br>-
+            <u>extract</u>: control de solicitud de info al geojson. false (info desactivada), true (info habilitada)<br>-
             <u>style</u>: base64 del estilo a aplicar (se crea el estilo en JavaScript y se llama al método serialize)</td>
           </tr>
            <tr>
