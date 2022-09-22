@@ -74,7 +74,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
           </tr>
           <tr>
             <td>Parámetros WFS</td>
-            <td>- <u>tipoCapa</u>: WFST<br>-  
+            <td>- <u>tipoCapa</u>:  WFS / WFST<br>-  
             <u>Identificador de la capa</u>: Leyenda de la capa<br>- 
             <u>url</u>: url del servicio<br>-
             <u>namespace:name</u>: nombre de la capa con namespace<br>-
