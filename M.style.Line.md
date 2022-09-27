@@ -74,7 +74,7 @@ let line = new M.style.Line({
      rotation: 0.5,                  // Ángulo de rotación
      align: M.style.align.LEFT,      // Alineación horizontal. CENTER|LEFT|RIGHT
      baseline: M.style.baseline.TOP, // Alineación vertical. TOP|BOTTOM|MIDDLE
-     textoverflow: 'hidden',
+     textoverflow: true,
      minwidth: 60,
      // IMPORTANTE: puede afectar seriamente al rendimiento
      path: true                     // Seguimiento de la geometría
