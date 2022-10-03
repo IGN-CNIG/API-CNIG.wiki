@@ -2,3 +2,34 @@ La personalización del mapa que queremos construir recae en las siguientes cate
 * **Capas**: Son los datos a mostrar, y conforman el mapa que se dibujará. Actualmente, Mapea acepta los principales orígenes de datos OGC: _WMS_, _WFS_, _KML_, _WMTS_, y _Geojson_. [Más información sobre las Capas](../wiki/Capas)  
 * **Controles**: Son las herramientas que incluye el mapa y que permiten trabajar con él, tales como herramientas de medición, de coordenadas, etc. Se dividen en dos categorías: _básicos_ y _plugins_. [Más información sobre los Controles](../wiki/Controles-básicos)   
 * **Opciones**: Permiten establecer características concretas del mapa o del área a visualizar, como son el centrado en un punto, nivel de zool inicial, sistema de referencia, etc. [Consulta las Opciones existentes](../wiki/Opciones)
+* **Traducción**: Permiten establecer un idioma concreto al mapa, controles y plugins. 
+  * M.language.getTranslation([nombre_idioma]): Retorna un JSON con todas las traducciones.
+  * M.plugin.[nombre_plugin].getJSONTranslations([nombre_idioma]): Retorna un JSON con las traducciones de un plugin.
+  * M.language.addTranslation([nombre_idioma]): Permite establecer un idioma concretro al mapa, se tiene que declarar antes que M.map.  
+```javascript
+M.language.addTranslation('ca', {
+    "scale": {
+        "title": "Escala",
+        "scale": "Escala",
+        "level": "Nivel"
+    },
+    "attributions": {
+        "exception": {
+            "impl": "La implementació no pot crear controls de Attribution.",
+            "mode": "L'opció 'mode' no s'ha establert correctament. Consell: {mode: 1 | 2 | 3}.",
+            "type": "L'opció 'type' no ha estat establerta. Quan l'opció 'url' és usada el plugin necessita l'opció 'type'. Valors = geojson | kml | topojson.",
+            "layer_name": "L'opció 'layerName' no s'ha establert. Quan l'opció 'url' s'utilitza el connector necessita l'opció 'layerName'."
+        },
+        "attribution": "atribució",
+        "tooltip": "Reconeixements"
+    }
+});
+
+M.language.setLang('ca');
+
+const mapa = new M.map({
+    container: 'map',
+    bbox: [-1715858.410945638, 4318997.846225591, 632287.0979749766, 4797187.895177655],
+    controls: ['scale*true'],
+});
+```
