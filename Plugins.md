@@ -37,7 +37,6 @@ Plugin | Descripción
 [fulltoc](../blob/master/api-ign-js/src/plugins/fulltoc/README.md) | Plugin que permite gestionar y cargar wms y wmts y configurar opacidad, estilos, visibilidad y consulta de metadatos.
 [geometrydraw](../blob/master/api-ign-js/src/plugins/geometrydraw/README.md) | Plugin que permite el dibujo y edición de geometrías sobre un mapa, así como su descarga.
 [georefimage](../blob/master/api-ign-js/src/plugins/georefimage/README.md) | Plugin que permite la descarga de la imagen georeferenciada que se muestra en pantalla.
-[ignsearch](../blob/master/api-ign-js/src/plugins/ignsearch/README.md) | Habilita las búsquedas de direcciones y topónimos sobre los servicios del IGN. Incluye utilidad de geocodificación inversa.
 [ignsearchlocator](../blob/master/api-ign-js/src/plugins/ignsearchlocator/README.md) | Plugin que permite la búsqueda de Direcciones postales y Topónimos.
 [infocatastro](../blob/master/api-ign-js/src/plugins/infocatastro/README.md) | Plugin que muestra la referencia catastral para un punto y provee de enlace a la información de la DGC.
 [infocoordinates](../blob/master/api-ign-js/src/plugins/infocoordinates/README.md) | Plugin que muestra las coordenadas de los puntos que se van señalando en el mapa.
