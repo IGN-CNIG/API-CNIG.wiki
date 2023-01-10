@@ -102,7 +102,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
             - <u>Proyección</u>: SRS usado por la capa<br></td>
           </tr>
            <tr>
-            <td colspan="2"><u>Ejemplo:</u> <a href="https://mapea-lite.desarrollo.guadaltel.es/api-core/?layers=MVT*https://ahocevar.com/geoserver/gwc/service/tms/1.0.0/ne:ne_10m_admin_0_countries@EPSG%3A900913@pbf/{z}/{x}/{-y}.pbf*vectortile">https://mapea-lite.desarrollo.guadaltel.es/api-core/?layers=MVT*https://ahocevar.com/geoserver/gwc/service/tms/1.0.0/ne:ne_10m_admin_0_countries@EPSG%3A900913@pbf/{z}/{x}/{-y}.pbf*vectortile</a></td>
+            <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=MVT*https://ahocevar.com/geoserver/gwc/service/tms/1.0.0/ne:ne_10m_admin_0_countries@EPSG%3A900913@pbf/{z}/{x}/{-y}.pbf*vectortile">https://componentes.cnig.es/api-core/?layers=MVT*https://ahocevar.com/geoserver/gwc/service/tms/1.0.0/ne:ne_10m_admin_0_countries@EPSG%3A900913@pbf/{z}/{x}/{-y}.pbf*vectortile</a></td>
           </tr>
 </tr>
 <tr>
@@ -117,8 +117,8 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
             <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=GeoJSON*provincias*https://github.com/codeforgermany/click_that_hood/raw/main/public/data/spain-provinces.geojson*true*">https://componentes.cnig.es/api-core/?layers=GeoJSON*provincias*https://github.com/codeforgermany/click_that_hood/raw/main/public/data/spain-provinces.geojson*true*</a>
 <br>
 <u>Ejemplo con el parámetro style:</u> <a
-        href="https://mapea-lite.desarrollo.guadaltel.es/api-core/?layers=GeoJSON*coberturas*http://visores-cnig-gestion-publico.desarrollo.guadaltel.es/comparador_pnoa/coberturas.geojson*true*eyJwYXJhbWV0ZXJzIjpbeyJmaWxsIjp7ImNvbG9yIjoicmdiYSgyNTUsIDI1NSwgMjU1LCAwLjQpIiwib3BhY2l0eSI6MC40fSwic3Ryb2tlIjp7ImNvbG9yIjoiI0ZGRDczMyIsIndpZHRoIjoxLjV9LCJyYWRpdXMiOjV9XSwiZGVzZXJpYWxpemVkTWV0aG9kIjoiKChzZXJpYWxpemVkUGFyYW1ldGVycykgPT4gTS5zdHlsZS5TaW1wbGUuZGVzZXJpYWxpemUoc2VyaWFsaXplZFBhcmFtZXRlcnMsICdNLnN0eWxlLlBvbHlnb24nKSkifQ==">
-        https://mapea-lite.desarrollo.guadaltel.es/api-core/?layers=GeoJSON*coberturas*http://visores-cnig-gestion-publico.desarrollo.guadaltel.es/comparador_pnoa/coberturas.geojson*true*eyJwYXJhbWV0ZXJzIjpbeyJmaWxsIjp7ImNvbG9yIjoicmdiYSgyNTUsIDI1NSwgMjU1LCAwLjQpIiwib3BhY2l0eSI6MC40fSwic3Ryb2tlIjp7ImNvbG9yIjoiI0ZGRDczMyIsIndpZHRoIjoxLjV9LCJyYWRpdXMiOjV9XSwiZGVzZXJpYWxpemVkTWV0aG9kIjoiKChzZXJpYWxpemVkUGFyYW1ldGVycykgPT4gTS5zdHlsZS5TaW1wbGUuZGVzZXJpYWxpemUoc2VyaWFsaXplZFBhcmFtZXRlcnMsICdNLnN0eWxlLlBvbHlnb24nKSkifQ==</a>
+        href="https://componentes.cnig.es/api-core/?layers=GeoJSON*coberturas*http://visores-cnig-gestion-publico.desarrollo.guadaltel.es/comparador_pnoa/coberturas.geojson*true*eyJwYXJhbWV0ZXJzIjpbeyJmaWxsIjp7ImNvbG9yIjoicmdiYSgyNTUsIDI1NSwgMjU1LCAwLjQpIiwib3BhY2l0eSI6MC40fSwic3Ryb2tlIjp7ImNvbG9yIjoiI0ZGRDczMyIsIndpZHRoIjoxLjV9LCJyYWRpdXMiOjV9XSwiZGVzZXJpYWxpemVkTWV0aG9kIjoiKChzZXJpYWxpemVkUGFyYW1ldGVycykgPT4gTS5zdHlsZS5TaW1wbGUuZGVzZXJpYWxpemUoc2VyaWFsaXplZFBhcmFtZXRlcnMsICdNLnN0eWxlLlBvbHlnb24nKSkifQ==">
+        https://componentes.cnig.es/api-core/?layers=GeoJSON*coberturas*http://visores-cnig-gestion-publico.desarrollo.guadaltel.es/comparador_pnoa/coberturas.geojson*true*eyJwYXJhbWV0ZXJzIjpbeyJmaWxsIjp7ImNvbG9yIjoicmdiYSgyNTUsIDI1NSwgMjU1LCAwLjQpIiwib3BhY2l0eSI6MC40fSwic3Ryb2tlIjp7ImNvbG9yIjoiI0ZGRDczMyIsIndpZHRoIjoxLjV9LCJyYWRpdXMiOjV9XSwiZGVzZXJpYWxpemVkTWV0aG9kIjoiKChzZXJpYWxpemVkUGFyYW1ldGVycykgPT4gTS5zdHlsZS5TaW1wbGUuZGVzZXJpYWxpemUoc2VyaWFsaXplZFBhcmFtZXRlcnMsICdNLnN0eWxlLlBvbHlnb24nKSkifQ==</a>
 </td>
           </tr>
            <tr>
