@@ -60,14 +60,6 @@ var rangos_usuario = [10, 20, 30, 40, 50];
 let choropleth = new M.style.Choropleth("u_cod_prov", ["red", "blue"], () => rangos_usuario);
 layer.setStyle(choropleth);
 ```
-Es posible también activar y desactivar mediante código la interacción con los clusters:
-```javascript
-// desactiva la interacción
-layer.getStyle().removeSelectInteraction(); 
-// Activa la interacción
-layer.getStyle().addSelectInteraction();
-```
-
 
 
 
