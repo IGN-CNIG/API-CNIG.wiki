@@ -7,6 +7,7 @@
 [WFS](WFS),  [GeoJSON](GeoJSON), [KML](KML) ,  
 [Features](features)  
 [Simbología](Simbolog%C3%ADa)  
+&nbsp;&nbsp;&nbsp;&#8226; Genérica (Puntos, Líneas, Polígonos)  
 &nbsp;&nbsp;&nbsp;&#8226; Básica ([Puntos](M.style.Point), [Líneas](M.style.Line), [Polígonos](M.style.Polygon))  
 &nbsp;[**> Controles básicos**](Controles-b%C3%A1sicos)  
 &nbsp;[**> Opciones**](Opciones)  
