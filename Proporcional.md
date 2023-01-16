@@ -111,13 +111,20 @@ let estiloPunto = new M.style.Generic({
 });
 
 let proportionalStyle = new M.style.Proportional('tot_ibi', 
-                                                 sizeMin, sizeMax, estiloPunto,
-                                                 null, {flannery: true});
+                                                 sizeMin, 
+                                                 sizeMax, 
+                                                 estiloPunto,
+                                                 null, 
+                                                {flannery: true});
 ```
 En el caso de que no se defina ninguna función personalizada y el escalado de flannery tenga el valor false o no se añada como parámetro al constructor se utilizará el escalado absoluto.
 ```javascript
-let proportionalStyle = new M.style.Proportional('tot_ibi', sizeMin, sizeMax,
-                                                 estiloPunto, null, {flannery: false});
+let proportionalStyle = new M.style.Proportional('tot_ibi', 
+                                                 sizeMin, 
+                                                 sizeMax,
+                                                 estiloPunto, 
+                                                 null, 
+                                                 {flannery: false});
 
 let proportionalStyle = new M.style.Proportional('tot_ibi', sizeMin, sizeMax);
 ```
