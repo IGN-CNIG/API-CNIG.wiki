@@ -190,7 +190,7 @@ A continuación se describen todos los parámetros posibles, siempre teniendo en
 ```javascript
 let line = new M.style.Generic({
  line: {
-    // Relleno de la linea
+    // Relleno de la línea
     fill: {
       color: 'yellow',  // Color de relleno
       width: 3,         // Grosor de la linea 
@@ -208,22 +208,23 @@ let line = new M.style.Generic({
         color: '#FF0000',  // Color del patrón
         rotation: 0,	// Ángulo de rotación
         offset: 5,		// Desplazamiento del patrón
-        spacing: 2	// Espacio
+        spacing: 2,	// Espacio
+        class: 'g-cartografia-save', 
         // Si name = Image
         src: 'http://url_imagen',	// Url de la imagen para el patrón.
       }
     },
-    // borde exterior de la linea
+    // borde exterior de la línea
     stroke: {
       color: '#C8FE2E',   // Color del borde exterior
       width: 5,           // Grosor del borde, superior al de fill
       linedash: [5,5,20], // Patrón de distancias
       linedashoffset: 1,  // Offset de fase
-      linecap: 'square',  // Estilo de final de linea. round|square|butt
+      linecap: 'square',  // Estilo de final de línea. round|square|butt
       linejoin: 'miter',  // Estilo de conexión de segmentos. miter|round|bevel
       miterlimit: 15      // Tamaño máximo segmento de conexión
    },
-    // etiquetado de la linea
+    // etiquetado de la línea
     label: {
       text: function(feature) {         // Texto o función de etiquetado
        return feature.getAttribute('nombre');
@@ -305,6 +306,7 @@ let stylePol = new M.style.Generic({
             rotation: 20,                   // Rotación del patrón
             offset: 21,   
             color: '#fff',	// Color del patrón
+            class: 'g-cartografia-save', 
        // si name = IMAGE
             src: 'http://url_imagen',
      }
@@ -333,6 +335,7 @@ let stylePol = new M.style.Generic({
           rotation: 0,	// Ángulo de rotación
           offset: 5,	// Desplazamiento del patrón
           spacing: 2,	// Espacio
+          class: 'g-cartografia-save', 
         // Si name = Image
           src: 'http://url_imagen',		// Url de la imagen para el patrón.
       }
