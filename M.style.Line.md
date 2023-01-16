@@ -66,7 +66,8 @@ let line = new M.style.Line({
       linedashoffset: 1,  // Offset de fase
       linecap: 'square',  // Estilo de final de línea. round|square|butt
       linejoin: 'miter',  // Estilo de conexión de segmentos. miter|round|bevel
-      miterlimit: 15      // Tamaño máximo segmento de conexión
+      miterlimit: 15,      // Tamaño máximo segmento de conexión
+      opacity: 1,
    },
     // etiquetado de la línea
     label: {
