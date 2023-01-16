@@ -16,9 +16,9 @@ let estilo1 = new M.style.Generic({
 Solo son necesarias las definiciones que apliquen a la capa. Es decir, si la capa contiene únicamente elementos de tipo punto, bastaría con incluir la definición 'point'. Si la capa contiene elementos de tipo punto y poligonal, bastaría con incluir las definiciones 'point' y 'polygon'. El estilo definido para un tipo de geometría que no exista en la capa se ignora. 
 
 A continuación se describen los parámetros de cada tipo de geometría:  
-&nbsp;&nbsp;&nbsp;&#8226; [Point](M.style.Generic#point)  
-&nbsp;&nbsp;&nbsp;&#8226; Line  
-&nbsp;&nbsp;&nbsp;&#8226; Polygon  
+* [Point](M.style.Generic#point) 
+* Line
+* Polygon
 
 ## Point
 La simbología que deseemos crear es la que establece qué parámetros son necesarios, sin que existan parámetros intrínsecamente obligatorios. Así por ejemplo, serían válidos todos los siguientes estilos: 
