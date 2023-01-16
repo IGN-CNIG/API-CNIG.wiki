@@ -194,10 +194,13 @@ let line = new M.style.Generic({
     fill: {
       color: 'yellow',  // Color de relleno
       width: 3,         // Grosor de la linea 
-      opacity: 0.5,     // Transparencia. 0 (transparente) | 1 (opaca)
+      opacity: 0.5,     // Transparencia. 0(transparente)|1(opaca)
       // Patrones para la línea
       pattern: {
-        name: 'hatch',	// Nombre del patrón. hatch | cross | dot | circle | square | tile | woven | crosses 			// | caps | nylon | hexagon | cemetry | sand | conglomerate | gravel | brick				// | dolomite | coal | breccia | clay | flooded | chaos | grass | swamp | wave				// | vine | forest | scrub | tree | pine | pines | rock | rocks | Image
+        name: 'hatch',	// Nombre del patrón. hatch|cross|dot|circle|square|tile|woven|crosses 			 
+        // caps|nylon|hexagon|cemetry|sand|conglomerate|gravel|brick|dolomite
+        // coal|breccia|clay|flooded|chaos|grass|swamp|wave|vine|forest|scrub
+        // tree|pine|pines|rock|rocks|Image
         size: 1,	// Tamaño del patrón
         scale: 3,	// Escalado del patrón
         // SOLO ICONO:
@@ -216,8 +219,8 @@ let line = new M.style.Generic({
       width: 5,           // Grosor del borde, superior al de fill
       linedash: [5,5,20], // Patrón de distancias
       linedashoffset: 1,  // Offset de fase
-      linecap: 'square',  // Estilo de final de linea. round | square | butt
-      linejoin: 'miter',  // Estilo de conexión de segmentos. miter | round | bevel
+      linecap: 'square',  // Estilo de final de linea. round|square|butt
+      linejoin: 'miter',  // Estilo de conexión de segmentos. miter|round|bevel
       miterlimit: 15      // Tamaño máximo segmento de conexión
    },
     // etiquetado de la linea
@@ -235,16 +238,17 @@ let line = new M.style.Generic({
        width: 3,            // Grosor del halo
        linedash: [5,5,20],  // Patrón de distancias
        linedashoffset: 1,   // Offset de fase
-       linecap: 'square',   // Estilo de final de linea. round | square | butt
-       linejoin: 'miter',   // Estilo de conexión de segmentos. miter | round | bevel
+       linecap: 'square',   // Estilo de final de línea. round|square|butt
+       linejoin: 'miter',   // Estilo de conexión de segmentos. miter|round|bevel
        miterlimit: 15       // Tamaño máximo segmento de conexión   
      },
      rotate: false,                  // Rotación con dispositivo
      rotation: 0.5,                  // Ángulo de rotación
-     align: M.style.align.LEFT,     // Alineación. RIGHT | LEFT | CENTER
-     baseline: M.style.baseline.TOP, // Altura de la etiqueta. TOP | BOTTOM | MIDDLE | 					         // ALPHABETIC | HANGING | IDEOGRAPHIC
+     align: M.style.align.LEFT,     // Alineación. RIGHT|LEFT|CENTER
+     baseline: M.style.baseline.TOP, // Altura de la etiqueta. TOP|BOTTOM|MIDDLE | 					         
+     // ALPHABETIC | HANGING | IDEOGRAPHIC
      smooth: true,
-     textoverflow: 'hidden', // Desbordamiento de texto ellipsis | hidden | visible
+     textoverflow: 'hidden', // Desbordamiento de texto ellipsis|hidden|visible
      minwidth: 60,
      // IMPORTANTE: puede afectar seriamente al rendimiento
      path: true                     // Seguimiento de la geometría
