@@ -1,5 +1,7 @@
 Los **mapas de calor** o **heatmaps** son mapas que muestran _la intensidad relativa de los elementos de una capa de puntos_. El valor que dará **peso** a la intensidad viene definido por un atributo de dichos elementos, y el color o la representación de esa escala de intensidad vendrá dada por una rampa de colores o **gradiente** determinada. 
 
+![heatmap](https://user-images.githubusercontent.com/50570110/212694060-4a4a509c-7924-44f9-b6cb-0d897083fcab.png)
+
 ```javascript
 let style = new M.style.Heatmap(peso, {options});
 ```
