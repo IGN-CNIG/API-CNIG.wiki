@@ -36,9 +36,9 @@ Con este constructor, definiremos las características de las variables a repres
 // values - los valores que recibe la gráfica
 // feature - el feature representado
 text {string}: function(value, values, feature) {
-       // Se calcula el porcentaje de este valor respecto a los demás de la gráfica
-       return Math.round(value / values.reduce((tot, curr) => tot + curr) * 100) + '%'
-      }
+  // Se calcula el porcentaje de este valor respecto a los demás de la gráfica
+  return Math.round(value / values.reduce((tot, curr) => tot + curr) * 100) + '%'
+}
 ```
 Por ejemplo, supongamos que tenemos una capa de provincias con información sobre el número de habitantes clasificada por rangos de edad, donde cada rango es un atributo de la capa. En ese caso: 
 ```javascript
