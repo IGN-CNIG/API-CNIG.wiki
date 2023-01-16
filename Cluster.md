@@ -1,6 +1,6 @@
 Cuando tenemos muchos elementos en un mapa, si el zoom es demasiado alejado, no conseguiremos distinguir unos elementos de otros. Para solucionar esto, una de las técnicas más utilizadas es la generación de _clusters_ que agrupan los elementos dependiendo del nivel de zoom, desplegándose a medida que vamos acercando el mismo.
 
-![wiki_cluster1](https://user-images.githubusercontent.com/50570110/212689709-df29d0d1-bd3d-40dd-9fa1-afae313a3d39.png)
+![wiki_cluster1](https://user-images.githubusercontent.com/50570110/212697397-9a08f83b-50c1-4957-9607-cec3528f9ab5.PNG)
 
 En API-CNIG, se ha hecho una implementación completa de los _clusters_ a través de la API de estilos y, siendo muy simple la generación de los _clusters_ por defecto: 
 ```javascript
