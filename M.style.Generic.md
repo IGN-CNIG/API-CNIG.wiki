@@ -2,15 +2,15 @@ Permite definir las características de todos los atributos de la simbología, p
 
 ```javascript
 let estilo1 = new M.style.Generic({
-   point: {
-     // Definición atributos para puntos
-   },
-   polygon: {
+  point: {
+    // Definición atributos para puntos
+  },
+  polygon: {
     // Definición atributos para polígonos
-   },
-   line: {
-    // Definición atributos para lineas
-   }
+  },
+  line: {
+    // Definición atributos para líneas
+  }
 });
 ```
 Solo son necesarias las definiciones que apliquen a la capa. Es decir, si la capa contiene únicamente elementos de tipo punto, bastaría con incluir la definición 'point'. Si la capa contiene elementos de tipo punto y poligonal, bastaría con incluir las definiciones 'point' y 'polygon'. El estilo definido para un tipo de geometría que no exista en la capa se ignora. 
@@ -26,36 +26,36 @@ La simbología que deseemos crear es la que establece qué parámetros son neces
 // Punto con relleno rojo
 let estilo1 = new M.style.Generic({
   point: {
-   fill: {  
-     color: 'red',
-   }
- }
+    fill: {  
+      color: 'red',
+    }
+  }
 });
 
 // Punto de tamaño 5 con relleno verde semitransparente y borde rojo
 let estilo2 = new M.style.Generic({
   point: {
-   radius: 5, 
-   fill: {  
-     color: 'green',
-     opacity: 0.5
-   },
-   stroke: {
-     color: '#FF0000'
-   }
- }
+    radius: 5, 
+    fill: {  
+      color: 'green',
+      opacity: 0.5
+    },
+    stroke: {
+      color: '#FF0000'
+    }
+  }
 });
 
 // Punto con icono y etiqueta con su nombre
 let estilo3 = new M.style.Generic({
- point: {
-  icon: {
-    src: 'http://URL_ICONO/icono.png'
-  },
-  label: {
-    text: '{{nombre}}'
+  point: {
+    icon: {
+      src: 'http://URL_ICONO/icono.png'
+    },
+    label: {
+      text: '{{nombre}}'
+    }
   }
- }
 });
 ```
 A continuación se describen todos los parámetros posibles, siempre teniendo en cuenta lo anteriormente comentado respecto a la obligatoriedad de los mismos: 
@@ -155,36 +155,36 @@ Al igual que con los otros tipos de simbología, la simbología lineal que desee
 ```javascript
 // linea amarilla de grosor dos
 let estilo1 = new M.style.Generic({
- line: {
+  line: {
     fill: {
-       color: 'yellow',
-       width: 2
+      color: 'yellow',
+      width: 2
     }
- }
+  }
 });
 
 // linea roja semitransparente con borde negro y etiqueta
 let estilo2 = new M.style.Generic({
- line: {
-    fill: {
-       color: 'red',
-       width: 3,
-       opacity: 0.5,
+  line: {
+    'fill': {
+      color: 'red',
+      width: 3,
+      opacity: 0.5,
     },
     // borde exterior de la linea
     'stroke': {
-       color: '#000000',
-       width: 5,
+      color: '#000000',
+      width: 5,
     },
     // etiquetado de la linea
     'label': {
-       // texto o función de etiquetado
-       text: function(feature) {
+      // texto o función de etiquetado
+      text: function(feature) {
         return feature.getAttribute('nombre');
-       },
-       font: 'bold italic 10px Comic Sans MS',
-     }
- }
+      },
+      font: 'bold italic 10px Comic Sans MS',
+    }
+  }
 });
 ```
 A continuación se describen todos los parámetros posibles, siempre teniendo en cuenta que solo son necesarios los que se requieran para cada estilo: 
@@ -264,25 +264,25 @@ Un estilo poligonal puede ser tan simple o complejo como queramos. En base a la 
 ```javascript
 // Polígono verde
 let estilo1 = new M.style.Generic({
- polygon: {
-   fill: {
-     color: 'green'
-   }
- }
+  polygon: {
+    fill: {
+      color: 'green'
+    }
+  }
 });
 
 // Polígono rosa semitransparente con borde rojo de grosor dos
 let estilo2 = new M.style.Generic({
- polygon: {
-   fill: {
-     color: 'pink',
-     opacity: 0.5,
-   },
-   stroke: {
-     color: '#FF0000',
-     width: 2
-   }
- }
+  polygon: {
+    fill: {
+      color: 'pink',
+      opacity: 0.5,
+    },
+    stroke: {
+      color: '#FF0000',
+      width: 2
+    }
+  }
 });
 ```
 A continuación se presenta una lista de todos los parámetros posibles: 
