@@ -57,6 +57,7 @@ let stylePol = new M.style.Polygon({
      linecap: 'square',   // Estilo de final de línea. round|square|butt
      linejoin: 'miter',   // Estilo de conexión de segmentos. miter|round|bevel
      miterlimit: 15,       // Tamaño máximo segmento de conexión
+     opacity: 1,
      // Patrón de línea
      pattern: {
        name: 'breccia',	// Nombre del patrón. hatch|cross|dot|circle
