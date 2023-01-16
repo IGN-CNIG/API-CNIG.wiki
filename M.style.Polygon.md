@@ -30,32 +30,52 @@ let stylePol = new M.style.Polygon({
      opacity: 0.5,      // Opacidad del relleno
      // Patrón de relleno
      pattern: {
-       name: M.style.pattern.SQUARE,  // Nombre del patron 
-       size: 5,                       // Tamaño del patrón
+        name: 'square',	// Nombre del patrón. hatch|cross|dot|circle
+        // square|tile|woven|crosses|caps|nylon|hexagon|cemetry
+        // sand|conglomerate|gravel|brick|dolomite|coal|breccia
+        // clay|flooded|chaos|grass|swamp|wave|vine|forest|scrub
+        // tree|pine|pines|rock|rocks|IMAGE
        scale: 1.3,                    // Escala del patrón
-       spacing: 80,     
-       rotation: 20                   // Rotación del patrón
        // SOLO ICONO:
        // Si name = ICON
+            size: 5,                       // Tamaño del patrón
+            spacing: 80,     
+            rotation: 20,                   // Rotación del patrón
+            offset: 21,   
+            color: '#fff',	// Color del patrón
             class: 'g-cartografia-save', 
        // si name = IMAGE
-            src: 'http://www.juntadeandalucia.es/prueba/icon.png',
-            offset: [21, 21],       
-            fill: {
-             color: '#fff',
-             opacity: 0.5
-            }
+            src: 'http://url_imagen',
      }
    },
    //borde del polígono
    stroke: {
-     color: '#ff5588',    // Color de la lína
+     color: '#ff5588',    // Color de la línea
      width: 4,            // Ancho de la línea
      linedash: [5,5,20],  // Patrón de distancias
      linedashoffset: 1,   // Offset de fase
-     linecap: 'square',   // Estilo de final de linea. round|square|butt
+     linecap: 'square',   // Estilo de final de línea. round|square|butt
      linejoin: 'miter',   // Estilo de conexión de segmentos. miter|round|bevel
-     miterlimit: 15       // Tamaño máximo segmento de conexión
+     miterlimit: 15,       // Tamaño máximo segmento de conexión
+     // Patrón de línea
+     pattern: {
+       name: 'breccia',	// Nombre del patrón. hatch|cross|dot|circle
+        // square|tile|woven|crosses|caps|nylon|hexagon|cemetry
+        // sand|conglomerate|gravel|brick|dolomite|coal|breccia
+        // clay|flooded|chaos|grass|swamp|wave|vine|forest|scrub
+        // tree|pine|pines|rock|rocks|IMAGE
+        size: 1,	// Tamaño del patrón
+        scale: 3,	// Escalado del patrón
+        // SOLO ICONO:
+        // Si name = ICON
+          color: '#FF0000',  // Color del patrón
+          rotation: 0,	// Ángulo de rotación
+          offset: 5,	// Desplazamiento del patrón
+          spacing: 2,	// Espacio
+          class: 'g-cartografia-save', 
+        // Si name = Image
+          src: 'http://url_imagen',		// Url de la imagen para el patrón.
+      }
    },
    //etiqueta del polígono
    label: {
@@ -70,14 +90,15 @@ let stylePol = new M.style.Polygon({
        width: 5,            // Grosor del halo
        linedash: [5,5,20],  // Patrón de distancias
        linedashoffset: 1,   // Offset de fase
-       linecap: 'square',   // Estilo de final de linea. round|square|butt
+       linecap: 'square',   // Estilo de final de línea. round|square|butt
        linejoin: 'miter',   // Estilo de conexión de segmentos. miter|round|bevel
        miterlimit: 15       // Tamaño máximo segmento de conexión
      },
      rotate: false,                 // Rotación con dispositivo
      rotation: 0.3,                 // Rotación de la etiqueta
      align: M.style.align.RIGHT,    // Alineación horizontal. CENTER|LEFT|RIGHT
-     baseline: M.style.baseline.TOP // Alineación vertical. TOP|BOTTOM|MIDDLE        
+     baseline: M.style.baseline.TOP  // Altura de la etiqueta. TOP|BOTTOM|MIDDLE| 					         
+     // ALPHABETIC|HANGING|IDEOGRAPHIC      
    }
 });
 ```
