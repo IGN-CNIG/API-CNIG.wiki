@@ -14,7 +14,9 @@ let style = new M.style.Heatmap(peso, {options});
 Ejemplos:
 ```javascript
 let style = new M.style.Heatmap();
-let styleO = new M.style.Heatmap(null, {gradient: ['blue', 'cyan', 'green', 'yellow', 'orange', 'red']});
+let styleO = new M.style.Heatmap(null, {
+      gradient: ['blue', 'cyan', 'green', 'yellow', 'orange', 'red']
+});
 let styleT = new M.style.Heatmap('temperatura', {
       blur: 15,
       radius: 10,
