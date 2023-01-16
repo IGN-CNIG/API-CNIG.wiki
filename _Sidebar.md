@@ -10,7 +10,7 @@
 &nbsp;&nbsp;&nbsp;&#8226; [Genérica](M.style.Generic) ([Puntos](M.style.Generic#point), [Líneas](M.style.Generic#line), [Polígonos](M.style.Generic#polygon))  
 &nbsp;&nbsp;&nbsp;&#8226; Básica ([Puntos](M.style.Point), [Líneas](M.style.Line), [Polígonos](M.style.Polygon))  
 &nbsp;&nbsp;&nbsp;&#8226; [Coropletas](Coropletas), [Proporcional](Proporcional), [Categorías](Categorías), [Estadísticos](Estadísticos), [Mapas de Calor](Heatmap)  
-&nbsp;&nbsp;&nbsp;&#8226; [Cluster](Cluster)  
+&nbsp;&nbsp;&nbsp;&#8226; [Cluster](Cluster), [Composición](Composite)  
 &nbsp;[**> Controles básicos**](Controles-b%C3%A1sicos)  
 &nbsp;[**> Opciones**](Opciones)  
 &nbsp;[**> Paneles**](Paneles)    
