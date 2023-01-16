@@ -116,4 +116,3 @@ layer.setStyle(stylechart);
 
 
 
-
