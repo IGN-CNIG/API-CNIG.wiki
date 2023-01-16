@@ -36,91 +36,91 @@ A continuación se describen todos los parámetros posibles, siempre teniendo en
 
 ```javascript  
 M.style.Point({
-   radius: 8, // Radio del punto. Numérico
-   // Relleno 
-   fill: {  
-     color: 'red',  // Color de relleno. Hexadecimal, nominal 
-     opacity: 0.5   // Transparencia. 0(transparente)|1(opaco)
-   },
-   // Borde exterior
-   stroke: {
-     color: '#C8FE2E',   // Color del borde. Hexadecimal, nominal
-     width: 2,           // Grosor en pixeles
-     linedash: [5,5,20], // Patrón de distancias
-     linedashoffset: 1,  // Offset de fase
-     linecap: 'square',  // Estilo de final de línea. round|square|butt
-     linejoin: 'miter',  // Estilo de conexión de segmentos. miter|round|bevel
-     miterlimit: 15,      // Tamaño máximo segmento de conexión
-     opacity: 1,
-   },
-   // Etiquetado
-   label: {
-     text: 'Etiqueta',                // Texto a escribir
-     font: 'bold 19px Comic Sans MS', // Fuente y características
-     color: '#FF0000',                // Color de la fuente
-     rotate: false,                   // Debe o no rotar con la pantalla
-     scale: 0.9,                      // Factor de escala de la fuente
-     offset: [10, 20],
-     // Halo de la fuente
-     stroke: {
-       color: 'yellow',     // Color de relleno del halo
-       width: 2,            // Grosor en píxeles del halo
-       linedash: [5,5,20],  // Patrón de distancias de la línea
-       linedashoffset: 1,   // Offset de fase
-       linecap: 'square',   // Estilo de final de línea. round|square|butt
-       linejoin: 'miter',   // Estilo de conexión de segmentos. miter|round|bevel
-       miterlimit: 15       // Tamaño máximo segmento de conexión
-     },
-     rotation: 0.5,                  // Rotación de la etiqueta 
-     align: M.style.align.RIGHT,     // Alineación. RIGHT|LEFT|CENTER
-     baseline: M.style.baseline.TOP  // Altura de la etiqueta. TOP|BOTTOM|MIDDLE| 					          
-                                     // ALPHABETIC|HANGING|IDEOGRAPHIC
-   },
+  radius: 8, // Radio del punto. Numérico
+  // Relleno
+  fill: {
+    color: 'red', // Color de relleno. Hexadecimal, nominal
+    opacity: 0.5, // Transparencia. 0(transparente)|1(opaco)
+  },
+  // Borde exterior
+  stroke: {
+    color: '#C8FE2E', // Color del borde. Hexadecimal, nominal
+    width: 2, // Grosor en pixeles
+    linedash: [5, 5, 20], // Patrón de distancias
+    linedashoffset: 1, // Offset de fase
+    linecap: 'square', // Estilo de final de línea. round|square|butt
+    linejoin: 'miter', // Estilo de conexión de segmentos. miter|round|bevel
+    miterlimit: 15, // Tamaño máximo segmento de conexión
+    opacity: 1,
+  },
+  // Etiquetado
+  label: {
+    text: 'Etiqueta', // Texto a escribir
+    font: 'bold 19px Comic Sans MS', // Fuente y características
+    color: '#FF0000', // Color de la fuente
+    rotate: false, // Debe o no rotar con la pantalla
+    scale: 0.9, // Factor de escala de la fuente
+    offset: [10, 20],
+    // Halo de la fuente
+    stroke: {
+      color: 'yellow', // Color de relleno del halo
+      width: 2, // Grosor en píxeles del halo
+      linedash: [5, 5, 20], // Patrón de distancias de la línea
+      linedashoffset: 1, // Offset de fase
+      linecap: 'square', // Estilo de final de línea. round|square|butt
+      linejoin: 'miter', // Estilo de conexión de segmentos. miter|round|bevel
+      miterlimit: 15, // Tamaño máximo segmento de conexión
+    },
+    rotation: 0.5, // Rotación de la etiqueta
+    align: M.style.align.RIGHT, // Alineación. RIGHT|LEFT|CENTER
+    baseline: M.style.baseline.TOP, // Altura de la etiqueta. TOP|BOTTOM|MIDDLE|
+    // ALPHABETIC|HANGING|IDEOGRAPHIC
+  },
   // Icono tipo imagen
   icon: {
-    src: 'http://url_imagen',  // Url de la imagen
-    rotation: 0.5,             // Rotación de la imagen
-    scale: 0.5,                // Factor de escala
-    opacity: 0.8,              // Transparencia del icono. 0(transparente)|1(opaco)
-    anchor: [0.5, 1.9],        // Desplazamiento respecto al punto
-    anchororigin: 'top-left',  // Ubicación inicial de la coordenada respecto al icono
-    anchorxunits: 'fraction',  // Unidades de desplazamiento de anchor. fraction | pixel
+    src: 'http://url_imagen', // Url de la imagen
+    rotation: 0.5, // Rotación de la imagen
+    scale: 0.5, // Factor de escala
+    opacity: 0.8, // Transparencia del icono. 0(transparente)|1(opaco)
+    anchor: [0.5, 1.9], // Desplazamiento respecto al punto
+    anchororigin: 'top-left', // Ubicación inicial de la coordenada respecto al icono
+    anchorxunits: 'fraction', // Unidades de desplazamiento de anchor. fraction | pixel
     anchoryunits: 'fraction',
-    rotate: false,             // Rotación con dispositivo
+    rotate: false, // Rotación con dispositivo
     // Offset permite recortar la imagen
-    offsetorigin: 'top-left',  // Punto de referencia para el corte. bottom-left/right|top-left/right
-    offset: [10, 0],           // Píxeles a mover el punto de referencia en cada eje
-    size: [5, 15],              // Píxeles a recortar desde el offset en cada eje
+    offsetorigin: 'top-left', // Punto de referencia para el corte. bottom-left/right|top-left/right
+    offset: [10, 0], // Píxeles a mover el punto de referencia en cada eje
+    size: [5, 15], // Píxeles a recortar desde el offset en cada eje
     crossorigin: null,
-    snaptopixel: true,         // Renderizado. true(nítido)|false(desenfoque)
+    snaptopixel: true, // Renderizado. true(nítido)|false(desenfoque)
     // Relleno del SVG
     fill: {
-      color: 'red',  // Color de relleno. Hexadecimal, nominal 
-      opacity: 0.5   // Transparencia. 0(transparente)|1(opaco)
-   },
-   // Halo del SVG
-   stroke: {
+      color: 'red', // Color de relleno. Hexadecimal, nominal
+      opacity: 0.5, // Transparencia. 0(transparente)|1(opaco)
+    },
+    // Halo del SVG
+    stroke: {
       color: 'blue',
-      width: 1
-   }
+      width: 1,
+    },
   },
   // Icono tipo FontSymbol
   icon: {
-    form: M.style.form.LOZENGE,    // Forma del fontsymbol.
+    form: M.style.form.LOZENGE, // Forma del fontsymbol.
     // BAN|BLAZON|BUBBLE|CIRCLE|LOZENGE|MARKER
     // NONE|SHIELD|SIGN|SQUARE|TRIANGLE
-    class: "g-cartografia-alerta",
+    class: 'g-cartografia-alerta',
     fontsize: 0.5,
-    radius: 8,                    // Tamaño
-    rotation: 0,                  // Giro del icono en radianes
-    rotate: false,                // Activar rotación con dispositivo
-    offset: [0, 0],               // Desplazamiento en píxeles en los ejes x,y
+    radius: 8, // Tamaño
+    rotation: 0, // Giro del icono en radianes
+    rotate: false, // Activar rotación con dispositivo
+    offset: [0, 0], // Desplazamiento en píxeles en los ejes x,y
     color: 'blue',
-    fill: '#8A0829',              // Color de relleno
-    gradientcolor: '#088A85',     // Color del borde
-    gradient: true,               // Degradado entre color de borde e interior
-    opacity: 0.5                  // Transparencia. 0(transparente)|1(opaco)
-   }
- });
+    fill: '#8A0829', // Color de relleno
+    gradientcolor: '#088A85', // Color del borde
+    gradient: true, // Degradado entre color de borde e interior
+    opacity: 0.5, // Transparencia. 0(transparente)|1(opaco)
+  },
+});
 ``` 
 > :bulb: Para las capas puntuales, el API aplica el estilo por defecto _M.style.Point.DEFAULT_. Para cambiarlo, basta con redefinir dicha constante.
