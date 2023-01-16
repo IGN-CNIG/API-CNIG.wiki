@@ -66,7 +66,7 @@ M.style.Generic({
    // Relleno 
    fill: {  
      color: 'red',  // Color de relleno. Hexadecimal, nominal 
-     opacity: 0.5   // Transparencia. 0 (transparente) | 1 (opaco)
+     opacity: 0.5   // Transparencia. 0(transparente)|1(opaco)
    },
    // Borde exterior
    stroke: {
@@ -74,8 +74,8 @@ M.style.Generic({
      width: 2,           // Grosor en pixeles
      linedash: [5,5,20], // Patrón de distancias
      linedashoffset: 1,  // Offset de fase
-     linecap: 'square',  // Estilo de final de linea. round | square | butt
-     linejoin: 'miter',  // Estilo de conexión de segmentos. miter | round | bevel
+     linecap: 'square',  // Estilo de final de línea. round|square|butt
+     linejoin: 'miter',  // Estilo de conexión de segmentos. miter|round|bevel
      miterlimit: 15      // Tamaño máximo segmento de conexión
    },
    // Etiquetado
@@ -90,15 +90,16 @@ M.style.Generic({
      stroke: {
        color: 'yellow',     // Color de relleno del halo
        width: 2,            // Grosor en píxeles del halo
-       linedash: [5,5,20],  // Patrón de distancias de la linea
+       linedash: [5,5,20],  // Patrón de distancias de la línea
        linedashoffset: 1,   // Offset de fase
-       linecap: 'square',   // Estilo de final de linea. round | square | butt
-       linejoin: 'miter',   // Estilo de conexión de segmentos. miter | round | bevel
+       linecap: 'square',   // Estilo de final de línea. round|square|butt
+       linejoin: 'miter',   // Estilo de conexión de segmentos. miter|round|bevel
        miterlimit: 15       // Tamaño máximo segmento de conexión
      },
      rotation: 0.5,                  // Rotación de la etiqueta 
-     align: M.style.align.RIGHT,     // Alineación. RIGHT | LEFT | CENTER
-     baseline: M.style.baseline.TOP  // Altura de la etiqueta. TOP | BOTTOM | MIDDLE | 					          // ALPHABETIC | HANGING | IDEOGRAPHIC
+     align: M.style.align.RIGHT,     // Alineación. RIGHT|LEFT|CENTER
+     baseline: M.style.baseline.TOP  // Altura de la etiqueta. TOP|BOTTOM|MIDDLE| 					          
+                                     // ALPHABETIC|HANGING|IDEOGRAPHIC
    },
   // Icono tipo imagen
   icon: {
