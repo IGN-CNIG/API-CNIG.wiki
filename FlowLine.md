@@ -1,5 +1,7 @@
 Las líneas de flujo pueden utilizarse para crear mapas de flujo que sirven para representar movimientos a través de **simbología lineal**.
 
+![flowline](https://user-images.githubusercontent.com/50570110/212698632-5e027e6d-98bb-4ca6-adb0-21d0525d318f.png)
+
 ```javascript
 let style = new M.style.FlowLine({options});
 ```
