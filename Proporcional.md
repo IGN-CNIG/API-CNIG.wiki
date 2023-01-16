@@ -40,17 +40,17 @@ mapajs.addLayers(layer);
 
 // definimos un estilo proporcional 
 let styleProp = new M.style.Proportional('tot_ibi', 5, 20, 
-   new M.style.Generic({ //estilo del punto
-     point: {
-       fill: {
-         color: '#000000'
-       },
-       stroke: {
-         color: '#FFFFFF',
-         width: 2
-       }
-     }
-   })
+  new M.style.Generic({ //estilo del punto
+    point: {
+      fill: {
+        color: '#000000'
+      },
+      stroke: {
+        color: '#FFFFFF',
+        width: 2
+      }
+    }
+  })
 );
 
 // lo establecemos a la capa
