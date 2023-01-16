@@ -20,7 +20,7 @@ A continuación se describen los parámetros de cada tipo de geometría:
 * Line
 * Polygon
 
-## Point
+## [Point](#point)
 La simbología que deseemos crear es la que establece qué parámetros son necesarios, sin que existan parámetros intrínsecamente obligatorios. Así por ejemplo, serían válidos todos los siguientes estilos: 
 ```javascript
 // Punto con relleno rojo
