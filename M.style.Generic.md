@@ -292,7 +292,11 @@ let stylePol = new M.style.Generic({
      opacity: 0.5,      // Opacidad del relleno
      // Patrón de relleno
      pattern: {
-        name: 'square',	// Nombre del patrón. hatch | cross | dot | circle | square | tile | woven | crosses 			// | caps | nylon | hexagon | cemetry | sand | conglomerate | gravel | brick				// | dolomite | coal | breccia | clay | flooded | chaos | grass | swamp | wave				// | vine | forest | scrub | tree | pine | pines | rock | rocks | IMAGE
+        name: 'square',	// Nombre del patrón. hatch|cross|dot|circle
+        // square|tile|woven|crosses|caps|nylon|hexagon|cemetry
+        // sand|conglomerate|gravel|brick|dolomite|coal|breccia
+        // clay|flooded|chaos|grass|swamp|wave|vine|forest|scrub
+        // tree|pine|pines|rock|rocks|IMAGE
        scale: 1.3,                    // Escala del patrón
        // SOLO ICONO:
        // Si name = ICON
@@ -311,12 +315,16 @@ let stylePol = new M.style.Generic({
      width: 4,            // Ancho de la línea
      linedash: [5,5,20],  // Patrón de distancias
      linedashoffset: 1,   // Offset de fase
-     linecap: 'square',   // Estilo de final de linea. round | square | butt
-     linejoin: 'miter',   // Estilo de conexión de segmentos. miter | round | bevel
+     linecap: 'square',   // Estilo de final de línea. round|square|butt
+     linejoin: 'miter',   // Estilo de conexión de segmentos. miter|round|bevel
      miterlimit: 15,       // Tamaño máximo segmento de conexión
      // Patrón de línea
      pattern: {
-       name: 'breccia',	// Nombre del patrón. hatch | cross | dot | circle | square | tile | woven | crosses 			// | caps | nylon | hexagon | cemetry | sand | conglomerate | gravel | brick				// | dolomite | coal | breccia | clay | flooded | chaos | grass | swamp | wave				// | vine | forest | scrub | tree | pine | pines | rock | rocks | Image
+       name: 'breccia',	// Nombre del patrón. hatch|cross|dot|circle
+        // square|tile|woven|crosses|caps|nylon|hexagon|cemetry
+        // sand|conglomerate|gravel|brick|dolomite|coal|breccia
+        // clay|flooded|chaos|grass|swamp|wave|vine|forest|scrub
+        // tree|pine|pines|rock|rocks|IMAGE
         size: 1,	// Tamaño del patrón
         scale: 3,	// Escalado del patrón
         // SOLO ICONO:
@@ -331,7 +339,7 @@ let stylePol = new M.style.Generic({
    },
    //etiqueta del polígono
    label: {
-     text: '{{distrito}}',           // Texto etiqueta. fijo | función | atributo
+     text: '{{distrito}}',           // Texto etiqueta. fijo|función|atributo
      font: 'bold 16px Courier New',  // Fuente de la etiqueta
      scale: 0.9,                     // Escala de la etiqueta
      offset: [10, 0],                // Desplazamiento en píxeles
@@ -342,14 +350,15 @@ let stylePol = new M.style.Generic({
        width: 5,            // Grosor del halo
        linedash: [5,5,20],  // Patrón de distancias
        linedashoffset: 1,   // Offset de fase
-       linecap: 'square',   // Estilo de final de linea. round | square | butt
-       linejoin: 'miter',   // Estilo de conexión de segmentos. miter | round | bevel
+       linecap: 'square',   // Estilo de final de línea. round|square|butt
+       linejoin: 'miter',   // Estilo de conexión de segmentos. miter|round|bevel
        miterlimit: 15       // Tamaño máximo segmento de conexión
      },
      rotate: false,                 // Rotación con dispositivo
      rotation: 0.3,                 // Rotación de la etiqueta
-     align: M.style.align.RIGHT,    // Alineación horizontal. CENTER | LEFT | RIGHT
-     baseline: M.style.baseline.TOP  // Altura de la etiqueta. TOP | BOTTOM | MIDDLE | 					         // ALPHABETIC | HANGING | IDEOGRAPHIC      
+     align: M.style.align.RIGHT,    // Alineación horizontal. CENTER|LEFT|RIGHT
+     baseline: M.style.baseline.TOP  // Altura de la etiqueta. TOP|BOTTOM|MIDDLE| 					         
+     // ALPHABETIC|HANGING|IDEOGRAPHIC      
    }
  }
 });
