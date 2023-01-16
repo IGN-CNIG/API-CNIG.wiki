@@ -76,7 +76,8 @@ M.style.Generic({
      linedashoffset: 1,  // Offset de fase
      linecap: 'square',  // Estilo de final de línea. round|square|butt
      linejoin: 'miter',  // Estilo de conexión de segmentos. miter|round|bevel
-     miterlimit: 15      // Tamaño máximo segmento de conexión
+     miterlimit: 15,      // Tamaño máximo segmento de conexión
+     opacity: 1,
    },
    // Etiquetado
    label: {
@@ -222,7 +223,8 @@ let line = new M.style.Generic({
       linedashoffset: 1,  // Offset de fase
       linecap: 'square',  // Estilo de final de línea. round|square|butt
       linejoin: 'miter',  // Estilo de conexión de segmentos. miter|round|bevel
-      miterlimit: 15      // Tamaño máximo segmento de conexión
+      miterlimit: 15,      // Tamaño máximo segmento de conexión
+      opacity: 1,
    },
     // etiquetado de la línea
     label: {
@@ -320,6 +322,7 @@ let stylePol = new M.style.Generic({
      linecap: 'square',   // Estilo de final de línea. round|square|butt
      linejoin: 'miter',   // Estilo de conexión de segmentos. miter|round|bevel
      miterlimit: 15,       // Tamaño máximo segmento de conexión
+     opacity: 1,
      // Patrón de línea
      pattern: {
        name: 'breccia',	// Nombre del patrón. hatch|cross|dot|circle
