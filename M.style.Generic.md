@@ -332,7 +332,7 @@ let stylePol = new M.style.Generic({
           color: '#FF0000',  // Color del patrón
           rotation: 0,	// Ángulo de rotación
           offset: 5,	// Desplazamiento del patrón
-          spacing: 2	// Espacio
+          spacing: 2,	// Espacio
         // Si name = Image
           src: 'http://url_imagen',		// Url de la imagen para el patrón.
       }
