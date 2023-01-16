@@ -9,7 +9,7 @@ let style = new M.style.Heatmap(peso, {options});
 | Parámetro | Descripción |
 | --------- | ----------- |
 | **peso** | {string} - atributo o función que establece el peso en la intensidad (_opcional_) |
-| **options** | {object} - valores **opcionales** del mapa de calor: <br/> **gradient**: Array<string> - los colores que definen el gradiente de intensidad <br/> **blur**: {number} - tamaño de la borrosidad en pixeles <br/> **radius**: {number} - radio de influencia del punto en pixeles |
+| **options** | {object} - valores **opcionales** del mapa de calor: <br/> **gradient**: Array\<string\> - los colores que definen el gradiente de intensidad <br/> **blur**: {number} - tamaño de la borrosidad en pixeles <br/> **radius**: {number} - radio de influencia del punto en pixeles |
 
 Ejemplos:
 ```javascript
