@@ -146,8 +146,6 @@ Si ninguno de los filtros disponibles se adaptan a nuestras necesidades, Mapea t
 ```javascript
 let mapajs = M.map({
    container: "map",
-   wmcfile: "callejero",
-   controls: ["layerswitcher"]
  });
 
  var lyProvincias = new M.layer.WFS({
