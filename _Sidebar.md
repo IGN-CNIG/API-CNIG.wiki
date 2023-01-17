@@ -6,6 +6,7 @@
 &nbsp; [**> Capas vectoriales**](Capas-vectoriales)    
 [WFS](WFS),  [GeoJSON](GeoJSON), [KML](KML) ,  
 [Features](features)  
+[Filtros](filtros)  
 [Simbología](Simbolog%C3%ADa)  
 &nbsp;&nbsp;&nbsp;&#8226; [Genérica](M.style.Generic) ([Puntos](M.style.Generic#point), [Líneas](M.style.Generic#line), [Polígonos](M.style.Generic#polygon))  
 &nbsp;&nbsp;&nbsp;&#8226; Básica ([Puntos](M.style.Point), [Líneas](M.style.Line), [Polígonos](M.style.Polygon))  
