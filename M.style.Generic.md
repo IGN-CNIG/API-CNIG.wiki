@@ -153,6 +153,8 @@ M.style.Generic({
 });
 ```
 ## Line<a id='line'></a>
+![mind_map_line_v1](https://user-images.githubusercontent.com/50570110/212869654-74c8bcc1-075b-480a-8da7-7a923f03983b.jpg)
+
 Al igual que con los otros tipos de simbología, la simbología lineal que deseemos crear es la que establece qué parámetros usar, de entre todos los disponibles. Así por ejemplo, serían válidos todos los siguientes estilos: 
 ```javascript
 // linea amarilla de grosor dos
