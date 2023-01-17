@@ -1,4 +1,4 @@
-![mind_map_point](https://user-images.githubusercontent.com/50570110/67196350-ede39780-f3fa-11e9-85f1-e82f34b4126d.png)
+![mind_map_point](https://user-images.githubusercontent.com/50570110/212845420-6183de2d-08ce-43c3-b5f8-09fe8ae6f008.jpg)
 
 La simbología que deseemos crear es la que establece qué parámetros son necesarios, sin que existan parámetros intrínsecamente obligatorios. Así por ejemplo, serían válidos todos los siguientes estilos:  
 ```javascript  
