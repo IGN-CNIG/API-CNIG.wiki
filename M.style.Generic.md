@@ -262,6 +262,8 @@ let line = new M.style.Generic({
 });
 ```
 ## Polygon<a id='polygon'></a>
+![mind_map_polygon_v1](https://user-images.githubusercontent.com/50570110/212857593-a35576a1-17ce-4520-8879-eb4282cadfc9.jpg)
+
 Un estilo poligonal puede ser tan simple o complejo como queramos. En base a la simbología que queramos definir, habrá que usar unos u otros parámetros de entre todos los existentes. Ejemplos: 
 ```javascript
 // Polígono verde
