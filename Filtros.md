@@ -141,7 +141,7 @@ lyProvincias.setCQL(filtroCQL);
 
 **Filtros personalizados**
 
-Si ninguno de los filtros disponibles se adaptan a nuestras necesidades, Mapea también ofrece la posibilidad de definir cualquier filtro mediante una función, de forma que no quedamos limitados a la hora de poder realizar cualquier filtro:
+Si ninguno de los filtros disponibles se adaptan a nuestras necesidades, también se ofrece la posibilidad de definir cualquier filtro mediante una función, de forma que no quedamos limitados a la hora de poder realizar cualquier filtro:
 
 ```javascript
 let mapajs = M.map({
