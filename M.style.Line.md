@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/50570110/67196416-110e4700-f3fb-11e9-8486-9fd2946b97bc.png)  
+![mind_map_line_v1](https://user-images.githubusercontent.com/50570110/212869654-74c8bcc1-075b-480a-8da7-7a923f03983b.jpg)
 Al igual que con el resto de simbología básica, la simbología lineal que deseemos crear es la que establece qué parámetros usar, de entre todos los disponibles. Así por ejemplo, serían válidos todos los siguientes estilos:  
 ```javascript  
 // linea amarilla de grosor dos
