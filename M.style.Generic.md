@@ -21,6 +21,8 @@ A continuación se describen los parámetros de cada tipo de geometría:
 * [Polygon](M.style.Generic#polygon)
 
 ## Point<a id='point'></a>
+![mind_map_point](https://user-images.githubusercontent.com/50570110/212845420-6183de2d-08ce-43c3-b5f8-09fe8ae6f008.jpg)
+
 La simbología que deseemos crear es la que establece qué parámetros son necesarios, sin que existan parámetros intrínsecamente obligatorios. Así por ejemplo, serían válidos todos los siguientes estilos: 
 ```javascript
 // Punto con relleno rojo
