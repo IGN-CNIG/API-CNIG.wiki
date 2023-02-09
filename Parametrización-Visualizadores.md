@@ -1,6 +1,6 @@
 Un ejemplo de parametrización sería:
 
-* **https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68**
+* **https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68&layers=<capas>**
 
 Donde:
 'https://www.ign.es/iberpix/visor/' es la URL del visualizador Iberpix.
@@ -19,3 +19,10 @@ El mismo ejemplo para el visualizador de fototeca sería:
 * **http://fototeca.cnig.es/fototeca/?zoom=14&srs=EPSG:4326&center=-7.1,38.68**
 
 Con esta parametrización cualquier visor podrá usar el plugin **sharemap** para compartir una url apuntando a sí mismo arrastrando estos parámetros. De igual forma que pasaría con el plugin **contactlink** con los visores Fototeca y Comparador PNOA.
+
+
+Para facilitar al usuario la creación de visualizadores, se ha creado una configuración en el core de la API-CNIG para recoger los valores de los parámetros center, zoom, srs y layers que se le manda al visor por URL:
+* M.config.MAP_VIEWER_CENTER
+* M.config.MAP_VIEWER_ZOOM
+* M.config.MAP_VIEWER_SRS
+* M.config.MAP_VIEWER_LAYERS
