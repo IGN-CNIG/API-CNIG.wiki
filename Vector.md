@@ -1,4 +1,4 @@
-Las capas de tipo Vector es la base de todas las capas vectoriales, de esta capa heredan todas las demás capas vectoriales de la API-CNIG.
+Las capas de tipo Vector es la base de todas las capas vectoriales, de esta capa heredan todas las capas vectoriales de la API-CNIG.
 ```JavaScript
 const capaVectorial = new M.layer.Vector({ 
       name: 'capaVectorial'
