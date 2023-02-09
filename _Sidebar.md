@@ -4,7 +4,7 @@
 &nbsp; [**> Capas raster**](Capas-raster)  
 [WMS](WMS), [WMTS](WMTS), [TMS](TMS), [XYZ](XYZ)   
 &nbsp; [**> Capas vectoriales**](Capas-vectoriales)    
-[WFS](WFS),  [GeoJSON](GeoJSON), [KML](KML) ,  
+[WFS](WFS), [GeoJSON](GeoJSON), [KML](KML), [MVT](MVT)
 [Features](features)  
 [Filtros](filtros)  
 [Simbología](Simbolog%C3%ADa)  
