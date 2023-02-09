@@ -5,7 +5,10 @@ La personalización del mapa que queremos construir recae en las siguientes cate
 * **Traducción**: Permiten establecer un idioma concreto al mapa, controles y plugins. 
   * M.language.getTranslation([nombre_idioma]): Retorna un JSON con todas las traducciones.
   * M.plugin.[nombre_plugin].getJSONTranslations([nombre_idioma]): Retorna un JSON con las traducciones de un plugin.
-  * M.language.addTranslation([nombre_idioma]): Permite establecer un idioma concretro al mapa, se tiene que declarar antes que M.map.  
+  * M.language.addTranslation([nombre_idioma]): Permite establecer un idioma concretro al mapa, se tiene que declarar antes que M.map. 
+  * M.language.getLang(): Devuelve el idioma actual.
+  * M.language.setLang(): Modifica el idioma.
+
 ```javascript
 M.language.addTranslation('ca', {
     "scale": {
