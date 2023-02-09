@@ -14,6 +14,8 @@ Donde:
 >_'srs=EPSG:4326'_ Indica el sistema de referencia según el código EPSG.
 >
 >_'center=-7.1,38.68'_ indica las coordenadas donde se centra el visualizador en notación decimal para sistemas de coordenadas geográficos y en metros para proyectados.
+>
+>_'layers=listado_capas'_ indica las capas que se desean añadir al visor.
 
 El mismo ejemplo para el visualizador de fototeca sería:
 * **http://fototeca.cnig.es/fototeca/?zoom=14&srs=EPSG:4326&center=-7.1,38.68**
@@ -26,3 +28,12 @@ Para facilitar al usuario la creación de visualizadores, se ha creado una confi
 * M.config.MAP_VIEWER_ZOOM
 * M.config.MAP_VIEWER_SRS
 * M.config.MAP_VIEWER_LAYERS
+
+Ejemplo de uso:
+  const zoom = M.config.MAP_VIEWER_ZOOM || 5;
+  const center = M.config.MAP_VIEWER_CENTER || [-428106.86611520057, 4334472.25393817];
+  const mouseProjection = M.config.MAP_VIEWER_SRS || 'EPSG:4326';
+  const layers = M.config.MAP_VIEWER_LAYERS || [];
+
+De esta forma, si el usuario indica por URL los parámetros zoom, center, srs y/o layers se le asignará dichos valores a las variables de configuración correspondiente (M.config.MAP_VIEWER_XXX) y se podrá hacer uso de ellas.
+En caso de que no se reciba por parámetros tendrán un valor por defecto indicado por el desarrollador del visor.
