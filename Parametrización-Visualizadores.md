@@ -1,6 +1,6 @@
 Un ejemplo de parametrización sería:
 
-* **https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68&layers=<capas>**
+* **https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68&layers=lista_capas**
 
 Donde:
 'https://www.ign.es/iberpix/visor/' es la URL del visualizador Iberpix.
