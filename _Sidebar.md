@@ -15,6 +15,7 @@
 &nbsp;[**> Controles básicos**](Controles-b%C3%A1sicos)  
 &nbsp;[**> Opciones**](Opciones)  
 &nbsp;[**> Paneles**](Paneles)    
+[**Proyecciones**](Proyecciones)  
 [**Plugins**](Plugins)  
 [**Proxys**](Proxys)  
 [**Eventos**](Eventos)  
