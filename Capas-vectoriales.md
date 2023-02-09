@@ -1,6 +1,6 @@
 A diferencia de las capas raster, donde el cliente recibe una imagen de la misma generada por el servidor de mapas, las capas vectoriales se descargan al cliente, y éste es el que las representa. El API soporta los siguientes tipos de capas vectoriales:  
 
-[WFS](../wiki/WFS), [GeoJSON](../wiki/GeoJSON), [KML](../wiki/KML), [MVT](../wiki/MVT), [Vector](../wiki/Vector)    
+[Vector](../wiki/Vector), [WFS](../wiki/WFS), [GeoJSON](../wiki/GeoJSON), [KML](../wiki/KML), [MVT](../wiki/MVT)   
 
 El cliente dispone de los elementos geográficos o **features** que forman la capa, y de cada uno de ellos posee a su vez todos sus atributos, tanto su geometría como los campos alfanuméricos.  
 
