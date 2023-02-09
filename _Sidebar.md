@@ -27,6 +27,7 @@
 
 
 [**GUÍA DE DESARROLLO**](Guía-de-desarrollo-de-plugins)
+[**Documentación JSDOC**](documentación-jsdoc)
   
 [**Paneles, plugins y controles**](Paneles,-plugins-y-controles)  
 [**Ciclo de vida**](Ciclo-de-vida)  
