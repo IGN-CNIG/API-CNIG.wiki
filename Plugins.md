@@ -43,7 +43,7 @@ Plugin | Descripción
 [information](../blob/master/api-ign-js/src/plugins/information/README.md) | Plugin que muestra información GetFeatureInfo mediante activación de plugin
 [lyrcompare](../blob/master/api-ign-js/src/plugins/lyrcompare/README.md) | Plugin que permite comparar varias capas sobre una cartografía base.
 [measurebar](../blob/master/api-ign-js/src/plugins/measurebar/README.md) | Herramienta de medición de áreas y distancias.
-[mirrorpanel](../blob/master/api-ign-js/src/plugins/mirrorpanel/README.md) | Plugin que permite comparar varias capas dividiendo la pantalla en varias partes.
+[mirrorpanel](https://github.com/IGN-CNIG/API-CNIG/tree/master/api-ign-js/src/plugins/mirrorpanel#readme) | Plugin que permite comparar varias capas dividiendo la pantalla en varias partes.
 [mousesrs](../blob/master/api-ign-js/src/plugins/mousesrs/README.md) | Muestra las coordenadas del ratón sobre el mapa y sistema de referencia
 [overviewmap](../blob/master/api-ign-js/src/plugins/overviewmap/README.md) | Mapa de localización sobre la vista.
 [popup](../blob/master/api-ign-js/src/plugins/popup/README.md) | Plugin que muestra información sobre el visor y acceso al manual de uso.
