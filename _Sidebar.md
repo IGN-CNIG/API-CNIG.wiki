@@ -27,7 +27,7 @@
 [**Solución de problemas**](Solucion-de-problemas)  
 
 
-[**GUÍA DE DESARROLLO**](Guía-de-desarrollo-de-plugins)
+[**GUÍA DE DESARROLLO**](Guía-de-desarrollo)
 
 [**Documentación JSDOC**](documentación-jsdoc)
   
