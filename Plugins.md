@@ -51,8 +51,8 @@ Plugin | Descripción
 [printermap](../blob/master/api-ign-js/src/plugins/printermap/README.md) | Plugin que permite imprimir el mapa mostrado
 [queryattributes](../blob/master/api-ign-js/src/plugins/queryattributes/README.md) | Plugin aplicar filtros sobre las capas de un mapa y visualizar de forma gráfica las features que cumplen los filtros. Permite guardar consultas, combinarlas y exportar los resultados de estas.
 [rescale](../blob/master/api-ign-js/src/plugins/rescale/README.md) | Utilidad que permite hacer zoom a partir de valores introducidos por el usuario
-[selectiondraw](../blob/entregas/api-ign-js/src/plugins/selectiondraw/README.md) | Plugin que permite dibujar geometrías y obtenerlas al terminar para ser mostradas o para lanzar filtros espaciales
-[selectionzoom](../blob/entregas/api-ign-js/src/plugins/selectionzoom/README.md) | Plugin que permite la elección de cada de fondo mediante previsualización de las posibles capas.
+[selectiondraw](../blob/master/api-ign-js/src/plugins/selectiondraw/README.md) | Plugin que permite dibujar geometrías y obtenerlas al terminar para ser mostradas o para lanzar filtros espaciales
+[selectionzoom](../blob/master/api-ign-js/src/plugins/selectionzoom/README.md) | Plugin que permite la elección de cada de fondo mediante previsualización de las posibles capas.
 [sharemap](../blob/master/api-ign-js/src/plugins/sharemap/README.md) | Habilita la compartición de la visión actual del mapa.
 [timeline](../blob/master/api-ign-js/src/plugins/timeline/README.md) | Plugin de línea del tiempo.
 [toc](../blob/master/api-ign-js/src/plugins/toc/README.md) | Tabla de contenidos simple para la activación/desactivación de la visualización de capas.
