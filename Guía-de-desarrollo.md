@@ -17,6 +17,6 @@ Por último destacar que, como complemento a esta guía, el desarrollador siempr
 La API-CNIG no obliga a utilizar ningún framework o librería para desarrollar proyectos, para su utilización se tendrá que importar los [CDN necesarios](https://github.com/IGN-CNIG/API-CNIG/wiki/Primeros-pasos) para su utilización. 
 
 ## Desarrollo de proyectos con React
-Los visualizadores que realiza el CNIG con la API-CORE utilizan esta librería [React](https://es.reactjs.org/). Es una librería _open source_ para crear interfaces de usuarios. Para desarrollar con esta librería se tendrá que importar los CDN en el archivo index.html que se encuentra en la carpeta public. Con esto se podrá utilizar la API-CORE dentro de la carpeta src.
+Los visualizadores que realiza el CNIG con la API-CORE utilizan esta librería "[React](https://es.reactjs.org/)". Es una librería _open source_ para crear interfaces de usuarios. Para desarrollar con esta librería se tendrá que importar los CDN en el archivo index.html que se encuentra en la carpeta public. Con esto se podrá utilizar la API-CORE dentro de la carpeta src.
 
 Para compilar el proyecto se utilizará `npm run build`, en el caso de utilizar Maven se usará `mvn clean package`. 
