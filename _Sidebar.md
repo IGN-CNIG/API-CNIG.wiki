@@ -28,6 +28,7 @@
 
 
 [**GUÍA DE DESARROLLO**](Guía-de-desarrollo)
+[**Conexiones**](Conexiones)
 
 [**Documentación JSDOC**](documentación-jsdoc)
   
