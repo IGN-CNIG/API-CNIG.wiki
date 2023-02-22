@@ -6,14 +6,6 @@ En los properties de api-ign (api-ign-parent/src/main/filters) se encuentran tre
 
 Esto se tendrá que modificar dentro del .war generado tras la compilación.
 
-
-
-Estructura de la petición, ejemplo: 
-```JavaScript
-// Ejemplo: 
-const petición =`${URL_APICORE}api/database/${search_server}/collections/{earch_table}/items?schema=${search_schema}&limit=${max_results}&bbox=${bbox[0]},${bbox[1]},${bbox[2]},${bbox[3]}&bbox-crs=3857`
-```
-
 # Configuración de la conexión (smtp), envío de emails.
 El servicio de correo se puede configurar en los properties según el entorno de despliegue (api-ign-parent/src/main/filters), las propiedades configurables son las siguientes:
 -  smtp.host: host de la pasarela que usa el servicio de correo.
