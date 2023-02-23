@@ -35,7 +35,7 @@ Donde:
 * **ids**: _Opcional_ - identificadores por los que queremos filtrar los features.
 * **cql**: _Opcional_ - Sentencia CQL para filtrar los features. El método _setCQL(cadena_cql)_ refresca la capa aplicando el nuevo predicado CQL que reciba.  
 * **version**: _Opcional_ - Versión del estandar a usar. Por defecto es 1.0.0.  
-* **extract**: opcional Activa la consulta por click en el feature.
+* **extract**: opcional Activa la consulta por click en el feature, por defecto false.
   * Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo extract a false, para que no sólo se active nuestro manejador.
 
   * Las capas WFS cuenta con métedos get y set para modificar el extract.
