@@ -8,3 +8,4 @@ Para añadir los "features" a la capa, se tienen que crear con [M.Feature](https
 ```JavaScript
 capaVectorial.addFeatures([features])
 ```
+ ⚠️  Las capas vector son unas capas vectoriales básicas, **no tienen el parámetro extract**. El parámetro extract en las capas vectoriales activa la consulta por click en el feature.
