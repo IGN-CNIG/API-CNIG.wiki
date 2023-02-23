@@ -37,6 +37,7 @@ Donde:
 * **version**: _Opcional_ - Versión del estandar a usar. Por defecto es 1.0.0.  
 * **extract**: opcional Activa la consulta por click en el feature.
   * Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo extract a false, para que no sólo se active nuestro manejador.
+
   * Las capas WFS cuenta con métedos get y set para modificar el extract.
 
 **Formato de salida**  
