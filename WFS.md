@@ -36,10 +36,8 @@ Donde:
 * **cql**: _Opcional_ - Sentencia CQL para filtrar los features. El método _setCQL(cadena_cql)_ refresca la capa aplicando el nuevo predicado CQL que reciba.  
 * **version**: _Opcional_ - Versión del estandar a usar. Por defecto es 1.0.0.  
 * **extract**: opcional Activa la consulta por click en el feature.
-
-Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo extract a false, para que no sólo se active nuestro manejador.
-
-Las capas WFS cuenta con métedos get y set para modificar el extract.
+  * Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo extract a false, para que no sólo se active nuestro manejador.
+  * Las capas WFS cuenta con métedos get y set para modificar el extract.
 
 **Formato de salida**  
 API pide las capas WFS al servidor OGC en formato geojson usando por defecto como outputFormat '_application/json_'. Sin embargo, en función del tipo de servidor OGC que esté atendiendo las peticiones (Geoserver, Mapserver, etc.), puede que tenga asignando un nombre diferente. En ese caso, se puede establecer el nombre del outputFormat para las peticiones getFeature y describeFeature, se usan las opciones de usuario '**getFeatureOutputFormat**' y '**describeFeatureTypeOutputFormat**':  
