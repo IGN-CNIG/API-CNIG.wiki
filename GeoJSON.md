@@ -13,6 +13,14 @@ Un ejemplo de GeoJSON:
   }
 }
 ```
+Parámetros disponibles: 
+* **name**: nombre de la capa en la leyenda.   
+* **url**: url del fichero o servicio que genera el GeoJSON.   
+* **extract**: _opcional_, activa la consulta por click en el feature, por defecto false.
+  * Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo extract a false, para que no sólo se active nuestro manejador.
+
+  * Las capas GeoJSON cuenta con métedos get y set para modificar el extract.
+
 Dependiendo la fuente del GeoJSON, para añadirlo al API-IGN:
 > :bulb: <a> En el caso de las capas de tipo GeoJSON, se diferencia si el mismo es servido (_url_) o si por el contrario lo tenemos en local (_source_). </a>
 
@@ -47,7 +55,7 @@ mapajs.addLayers(new M.layer.GeoJSON({
 }));
 
 // También es posible crear una capa vacía
-var layer = new M.layer.GeoJSON({
+const layer = new M.layer.GeoJSON({
   name: "Catastro",
   crs: "25830"
 });
@@ -57,22 +65,12 @@ layer.addFeatures(f);
 ```
 > :warning: <a> Hay que tener en cuenta que, en el caso de no establecer el crs, se tomará el establecido por defecto en el estándar: EPSG:4326 </a>
 
-Donde:
-* **name**: nombre de la capa en la leyenda.   
-* **source**: el propio GeoJSON.  
-* **extract**: _opcional_ Activa la consulta por click en el feature.
 
 2.- GeoJSON servido:
 ``` javascript
-var layer = new M.layer.GeoJSON(
+const layer = new M.layer.GeoJSON(
             {name: "Provincias", 
              url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=tematicos:Provincias&maxFeatures=50&outputFormat=application/json"});
 
 mapajs.addLayers(layer);
 ```
-Donde:
-* **name**: nombre de la capa en la leyenda.   
-* **url**: url del fichero o servicio que genera el GeoJSON.   
-* **extract**: _opcional_ Activa la consulta por click en el feature.
-
-Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo **extract** a _false_, para que no sólo se active nuestro manejador.
