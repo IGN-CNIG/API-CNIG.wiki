@@ -18,5 +18,8 @@ Donde:
 * projection: SRS usado por la capa.
 * opacity: opacidad de la capa (0-1), por defecto 1.
 * visibility: 'true' si la capa es visible, 'false' si queremos que no lo sea. En este caso la capa sería detectado por los plugins de tablas de contenidos y aparecería como no visible.
-* extract: opcional Activa la consulta por click en el feature.
 * mode: Modo de renderizado de la capa. Valores posibles: 'renderizar' | 'característica'.
+* **extract**: opcional Activa la consulta por click en el feature, por defecto false.
+  * Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo extract a false, para que no sólo se active nuestro manejador.
+
+  * Las capas KML cuenta con métedos get y set para modificar el extract.
