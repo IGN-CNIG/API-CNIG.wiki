@@ -15,7 +15,8 @@ Donde:
 >
 >_'center=-7.1,38.68'_ indica las coordenadas donde se centra el visualizador en notación decimal para sistemas de coordenadas geográficos y en metros para proyectados.
 >
->_'layers=listado_capas'_ indica las capas que se desean añadir al visor.
+>_'layers=listado_capas'_ indica las capas que se desean añadir al visor.  
+>
 >Ejemplo: &layers=WMS*Límite%20administrativo*https://www.ign.es/wms-inspire/unidades-administrativas*AU.AdministrativeBoundary*true*false**1.3.0*true*true*true
 
 El mismo ejemplo para el visualizador de fototeca sería:
