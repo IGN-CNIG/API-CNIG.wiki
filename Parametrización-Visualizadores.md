@@ -17,7 +17,7 @@ Donde:
 >
 >_'layers=listado_capas'_ indica las capas que se desean añadir al visor.  
 >
->Ejemplo: &layers=WMS*Límite%20administrativo*https://www.ign.es/wms-inspire/unidades-administrativas*AU.AdministrativeBoundary*true*false**1.3.0*true*true*true
+>Ejemplo: ```&layers=WMS*Límite%20administrativo*https://www.ign.es/wms-inspire/unidades-administrativas*AU.AdministrativeBoundary*true*false**1.3.0*true*true*true
 
 El mismo ejemplo para el visualizador de fototeca sería:
 * **http://fototeca.cnig.es/fototeca/?zoom=14&srs=EPSG:4326&center=-7.1,38.68**
