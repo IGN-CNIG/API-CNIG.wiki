@@ -33,13 +33,13 @@ Para facilitar al usuario la creación de visualizadores, se ha creado una confi
 
 Ejemplo de uso:
 
-  const zoom = M.config.MAP_VIEWER_ZOOM || 5;
+*  const zoom = M.config.MAP_VIEWER_ZOOM || 5;
 
-  const center = M.config.MAP_VIEWER_CENTER || [-428106.86611520057, 4334472.25393817];
+*  const center = M.config.MAP_VIEWER_CENTER || [-428106.86611520057, 4334472.25393817];
 
-  const mouseProjection = M.config.MAP_VIEWER_SRS || 'EPSG:4326';
+*  const mouseProjection = M.config.MAP_VIEWER_SRS || 'EPSG:4326';
 
-  const layers = M.config.MAP_VIEWER_LAYERS || [];
+*  const layers = M.config.MAP_VIEWER_LAYERS || [];
 
 De esta forma, si el usuario indica por URL los parámetros zoom, center, srs y/o layers se le asignará dichos valores a las variables de configuración correspondiente (M.config.MAP_VIEWER_XXX) y se podrá hacer uso de ellas.
 En caso de que no se reciba por parámetros tendrán un valor por defecto indicado por el desarrollador del visor.
