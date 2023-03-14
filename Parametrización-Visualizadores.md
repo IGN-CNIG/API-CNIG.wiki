@@ -42,4 +42,4 @@ Ejemplo de uso:
 *  const layers = M.config.MAP_VIEWER_LAYERS || [];
 
 De esta forma, si el usuario indica por URL los parámetros zoom, center, srs y/o layers se le asignará dichos valores a las variables de configuración correspondiente (M.config.MAP_VIEWER_XXX) y se podrá hacer uso de ellas.
-En caso de que no se reciba por parámetros tendrán un valor por defecto indicado por el desarrollador del visor.
+En caso de que no se reciba por parámetros tendrán un valor por defecto indicado por el desarrollador del visualizador.
