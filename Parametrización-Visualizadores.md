@@ -1,3 +1,10 @@
+Los parámetros GET actuales que puede tener un visualizador son:
+
+* zoom -> nivel de zoom del visualizador al iniciarse
+* srs -> Sistema Geodésico de Referencia y Sistema Cartográfico de Representación en formato EPSG del visualizador
+* center -> coordenadas del centro del visualizador en el SRS anterior
+* layers -> lista de capas en formato string (APIREST) de API-CNIG
+
 Un ejemplo de parametrización sería:
 
 * **https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68&layers=lista_capas**
