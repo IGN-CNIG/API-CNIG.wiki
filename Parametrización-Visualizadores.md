@@ -3,7 +3,7 @@ Un ejemplo de parametrización sería:
 * **https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68&layers=lista_capas**
 
 Donde:
-'https://www.ign.es/iberpix/visor/' es la URL del visualizador Iberpix.
+'https://www.ign.es/iberpix/' es la URL del visualizador Iberpix.
 
 >_'?'_ separa la URL de los parámetros.
 >
@@ -15,26 +15,30 @@ Donde:
 >
 >_'center=-7.1,38.68'_ indica las coordenadas donde se centra el visualizador en notación decimal para sistemas de coordenadas geográficos y en metros para proyectados.
 >
->_'layers=listado_capas'_ indica las capas que se desean añadir al visor.  
+>_'layers=listado_capas'_ indica las capas que se desean añadir al visualizador.  
 >
 >Ejemplo: ```&layers=WMS*Límite%20administrativo*https://www.ign.es/wms-inspire/unidades-administrativas*AU.AdministrativeBoundary*true*false**1.3.0*true*true*true```
 
 El mismo ejemplo para el visualizador de fototeca sería:
 * **http://fototeca.cnig.es/fototeca/?zoom=14&srs=EPSG:4326&center=-7.1,38.68**
 
-Con esta parametrización cualquier visor podrá usar el plugin **sharemap** para compartir una url apuntando a sí mismo arrastrando estos parámetros. De igual forma que pasaría con el plugin **contactlink** con los visores Fototeca y Comparador PNOA.
+Con esta parametrización cualquier visor podrá usar la extensión (plugin) **sharemap** para compartir una URL apuntando a sí mismo arrastrando estos parámetros. De igual forma que pasaría con la extensión  **contactlink** con los visualizadores Fototeca y Comparador PNOA.
 
 
-Para facilitar al usuario la creación de visualizadores, se ha creado una configuración en el core de la API-CNIG para recoger los valores de los parámetros center, zoom, srs y layers que se le manda al visor por URL:
+Para facilitar al usuario la creación de visualizadores, se ha creado una configuración en el núcleo (core) de la API-CNIG para recoger los valores de los parámetros center, zoom, srs y layers que se le manda al visor por URL:
 * M.config.MAP_VIEWER_CENTER
 * M.config.MAP_VIEWER_ZOOM
 * M.config.MAP_VIEWER_SRS
 * M.config.MAP_VIEWER_LAYERS
 
 Ejemplo de uso:
+
   const zoom = M.config.MAP_VIEWER_ZOOM || 5;
+
   const center = M.config.MAP_VIEWER_CENTER || [-428106.86611520057, 4334472.25393817];
+
   const mouseProjection = M.config.MAP_VIEWER_SRS || 'EPSG:4326';
+
   const layers = M.config.MAP_VIEWER_LAYERS || [];
 
 De esta forma, si el usuario indica por URL los parámetros zoom, center, srs y/o layers se le asignará dichos valores a las variables de configuración correspondiente (M.config.MAP_VIEWER_XXX) y se podrá hacer uso de ellas.
