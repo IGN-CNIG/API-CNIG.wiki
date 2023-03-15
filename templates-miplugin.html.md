@@ -9,4 +9,4 @@ La interfaz es por tanto código html tan simple o complejo como requiera, y pue
 
 * Los estilos pueden definirse en el fichero [miplugin.css](../wiki/facade-assets-css-miplugin.css).  
 * En la sección [Gestión de parámetros](../wiki/Gestión-de-parámetros) de esta wiki se explica cómo pueden utilizarse en el template parámetros establecidos por el plugin.
-* El plugin se encarga de la lógica asociada a esta vista, incluida la [gestión de eventos](../wiki/Gesti%C3%B3n-eventos).  
+* El plugin se encarga de la lógica asociada a esta vista, incluida la [gestión de eventos](../wiki/Gestión-de-eventos).  
