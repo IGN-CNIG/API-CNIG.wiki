@@ -149,6 +149,7 @@ M.style.Generic({
     gradient: true, // Degradado entre color de borde e interior
     opacity: 0.5, // Transparencia. 0(transparente)|1(opaco)
   },
+ }
 });
 ```
 ## Line<a id='line'></a>
