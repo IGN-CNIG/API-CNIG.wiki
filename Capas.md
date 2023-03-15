@@ -2,11 +2,11 @@ Las **capas** son para API CNIG los proveedores de información espacial que mos
 
 * **[Capas Raster](../wiki/Capas-raster)**
 
-[WMS](../wiki/WMS), [WMTS](../wiki/WMTS).
+[WMS](../wiki/WMS), [WMTS](../wiki/WMTS), [TMS](../wiki/TMS), [XYZ](../wiki/XYZ) y [OSM](../wiki/OSM).
 
 * **[Capas Vectoriales](../wiki/Capas-vectoriales)**
 
-[WFS](../wiki/WFS), [KML](../wiki/KML), [GeoJSON](../wiki/GeoJSON).
+[WFS](../wiki/WFS), [KML](../wiki/KML), [GeoJSON](../wiki/GeoJSON), [MVT](../wiki/MVT), [Vector](../wiki/Vector) y [XYZ](../wiki/XYZ).
 
 Existen varios métodos que permiten gestionar las capas de un mapa.  
 
