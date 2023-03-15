@@ -99,6 +99,25 @@ Es importante tener en cuenta que, **si hemos asignado un estilo a una capa sin 
 
 > :bulb: Cuidado con las **referencias**. Si asignamos un mismo objeto estilo a una capa y a uno de sus features, y se cambia posteriormente un atributo del estilo en el feature, cambiará en toda la capa, ya que ambos comparten el mismo estilo. Podemos clonar estilos a través de su método _.clone()_.  
 
+Ejemplo clonando estilo:
+```
+// Estilo principal
+let estilo1 = new M.style.Point({
+   radius: 5, 
+   fill: {  
+     color: 'green',
+     opacity: 0.5
+   },
+   stroke: {
+     color: '#FF0000'
+   }
+});
+
+let estilo2 = estilo1.clone(); // Clonamos el estilo
+estilo2.set('radius', 10); // Cambiamos el valor de una propiedad (No afecta al estilo1)
+
+```
+
 ## Dibujado de la leyenda  
 Todo estilo tiene **la capacidad de generar su leyenda automáticamente** en formato base64 a través de la función **_toImage_**. Si el estilo es autocontenido, obtendremos directamente la imagen, pero si el estilo incluye iconos o imágenes externas (por ejemplo urls), obtendremos el _Promise_ correspondiente, que al finalizar podrá devolver la imagen. Esto es útil para incrustar la leyenda en un elemento img de html, en nuestra página, etc:  
 
