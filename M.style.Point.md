@@ -39,12 +39,12 @@ M.style.Point({
   radius: 8, // Radio del punto. Numérico
   // Relleno
   fill: {
-    color: 'red', // Color de relleno. Hexadecimal, nominal
+    color: '#F54700' || 'red', // Color de relleno. Hexadecimal, nominal
     opacity: 0.5, // Transparencia. 0(transparente)|1(opaco)
   },
   // Borde exterior
   stroke: {
-    color: '#C8FE2E', // Color del borde. Hexadecimal, nominal
+    color: '#C8FE2E' || 'green', // Color del borde. Hexadecimal, nominal
     width: 2, // Grosor en pixeles
     linedash: [5, 5, 20], // Patrón de distancias
     linedashoffset: 1, // Offset de fase
@@ -57,13 +57,13 @@ M.style.Point({
   label: {
     text: 'Etiqueta', // Texto a escribir
     font: 'bold 19px Comic Sans MS', // Fuente y características
-    color: '#FF0000', // Color de la fuente
+    color: '#FF0000' || 'red', // Color de la fuente. Hexadecimal, nominal
     rotate: false, // Debe o no rotar con la pantalla
     scale: 0.9, // Factor de escala de la fuente
     offset: [10, 20],
     // Halo de la fuente
     stroke: {
-      color: 'yellow', // Color de relleno del halo
+      color: 'yellow' || '#FFF000', // Color de relleno del halo. Hexadecimal, nominal
       width: 2, // Grosor en píxeles del halo
       linedash: [5, 5, 20], // Patrón de distancias de la línea
       linedashoffset: 1, // Offset de fase
@@ -95,12 +95,12 @@ M.style.Point({
     snaptopixel: true, // Renderizado. true(nítido)|false(desenfoque)
     // Relleno del SVG
     fill: {
-      color: 'red', // Color de relleno. Hexadecimal, nominal
+      color: '#FF0000' || 'red', // Color de relleno. Hexadecimal, nominal
       opacity: 0.5, // Transparencia. 0(transparente)|1(opaco)
     },
     // Halo del SVG
     stroke: {
-      color: 'blue',
+      color: '#006CFF' || 'blue', // Hexadecimal, nominal
       width: 1,
     },
   },
@@ -115,8 +115,8 @@ M.style.Point({
     rotation: 0, // Giro del icono en radianes
     rotate: false, // Activar rotación con dispositivo
     offset: [0, 0], // Desplazamiento en píxeles en los ejes x,y
-    color: 'blue',
-    fill: '#8A0829', // Color de relleno
+    color: '006CFF' || 'blue', // Hexadecimal, nominal
+    fill: '#8A0829' || 'red', // Color de relleno. Hexadecimal, nominal
     gradientcolor: '#088A85', // Color del borde
     gradient: true, // Degradado entre color de borde e interior
     opacity: 0.5, // Transparencia. 0(transparente)|1(opaco)
