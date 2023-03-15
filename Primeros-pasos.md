@@ -37,7 +37,7 @@ mapajs = M.map({
 ```
 Como no hemos especificado qué datos o capas queremos ver, por defecto API-IGN muestra el **ign-base**, consulta otras secciones de esta wiki para ver cómo cambiarlo y mostrar la información geográfica que quieras. 
 
-Ejemplo básico completo:
+Ejemplo básico completo mediante JS:
 ```
 <!DOCTYPE html>
 <html>
@@ -70,16 +70,51 @@ Ejemplo básico completo:
 
 **JSONP**
 
-Además de programarlo directamente, otra alternativa al paso 3 sería llamar al API Rest, que generará el código javascript del visor por nosotros. Para este ejemplo básico, únicamente necesitaría conocer el _id_ del _div_ donde dibujar el mapa:
+Además de programarlo directamente, otra alternativa al paso 4 sería llamar al API Rest, que generará el código javascript del visor por nosotros. Para este ejemplo básico, únicamente necesitaría conocer el _id_ del _div_ donde dibujar el mapa:
 ```html  
 <script type="text/javascript" src="https://componentes.cnig.es/api-core/api/js?container=map"></script>
 ```
 Y en caso de que queramos manipular el objeto mapa después de que nos sea devuelto, podemos indicar como parámetro opcional una función de **callback**:  
 ```javascript  
+<script type="text/javascript">
+  function mifuncion(json) {
+    var mapajs = json;
+    mapajs.addControls(['scale', 'location']);
+  }
+</script>
 <script src="https://componentes.cnig.es/api-core/api/js?container=map&callback=mifuncion">
 </script>
-function mifuncion(json) {
-  var mapajs = json;
-  mapajs.addControls(['scale', 'location']);
-}
+```
+
+Ejemplo completo mediante API Rest:
+```
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- fichero estilos -->
+    <link href="https://componentes.cnig.es/api-core/assets/css/apiign.ol.min.css" rel="stylesheet" />
+    <!-- ficheros javascript -->
+    <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/apiign.ol.min.js"></script>
+    <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/configuration.js"></script>
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div id="map"></div>
+    <script type="text/javascript">
+        function mifuncion(json) {
+            var mapajs = json;
+            mapajs.addControls(['scale', 'location']);
+        }
+    </script>
+    <script src="https://componentes.cnig.es/api-core/api/js?container=map&callback=mifuncion">
+    </script>
+</body>
+</html>
 ```
