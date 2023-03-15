@@ -117,7 +117,7 @@ M.style.Point({
     offset: [0, 0], // Desplazamiento en píxeles en los ejes x,y
     color: '006CFF' || 'blue', // Hexadecimal, nominal
     fill: '#8A0829' || 'red', // Color de relleno. Hexadecimal, nominal
-    gradientcolor: '#088A85', // Color del borde
+    gradientcolor: '#088A85' || 'blue', // Color del borde. Hexadecimal, nominal
     gradient: true, // Degradado entre color de borde e interior
     opacity: 0.5, // Transparencia. 0(transparente)|1(opaco)
   },
