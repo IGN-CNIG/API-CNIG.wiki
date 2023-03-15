@@ -61,7 +61,7 @@ let line = new M.style.Line({
   // borde exterior de la línea
   stroke: {
     color: 'red'||'#C8FE2E', // Color del borde exterior. Hexadecimal, nominal
-    width: 5, // Grosor del borde, superior al de fill
+    width: 5, // Grosor del borde, superior al de fill para su correcta visualización ya que si no quedaría por debajo del relleno
     linedash: [5,5,20], // Patrón de distancias
     linedashoffset: 1, // Offset de fase
     linecap: 'square', // Estilo de final de línea. round (borde redondeado)|square(borde cuadrado ligeramente alargado)|butt(borde cuadrado afilado)
