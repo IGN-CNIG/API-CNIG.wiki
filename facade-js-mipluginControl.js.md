@@ -50,7 +50,7 @@ También podría construirse directamente el HTML creándolo con javascript medi
     });    
   };  
   ```
-2. Externalizar el template indicando una url, para que lo busque ahí. Usamos el método _M.template.compile_ ya que tenemos que realizar una petición para obtener la plantilla y el proceso será asíncrono
+2. Externalizar el template indicando una url, para que lo busque ahí. Usamos el método _M.template.compile_ ya que tenemos que realizar una petición para obtener la plantilla y el proceso será asíncrono.
 ```javascript
   createView(map) {
      return M.template.compile('[http://url/]miplugin.html',{
@@ -59,8 +59,8 @@ También podría construirse directamente el HTML creándolo con javascript medi
   };
   ```
 Hay que tener en cuenta dos cosas:
-* Puede que haya que pasar parámetros a la interfaz. Esto se hace tal como se explica en la sección: [gestión de parámetros](../wiki/parametros). 
-* La vista del control deba tener eventos asociados cuando se interactúa con ella. Para saber más sobre cómo gestionarlos: [gestión de eventos](../wiki/eventos).  
+* Puede que haya que pasar parámetros a la interfaz. Esto se hace tal como se explica en la sección: [gestión de parámetros](../wiki/Gestión-de-parámetros). 
+* La vista del control deba tener eventos asociados cuando se interactúa con ella. Para saber más sobre cómo gestionarlos: [gestión de eventos](../wiki/Gestión-de-eventos).  
 
 Otro aspecto importante de este método es que recibe como parámetro de entrada el mapa al que pertenecerá. En caso de que nuestro control necesite acceder al mismo y sus características, podemos inicializar una variable interna para que haga referencia a dicho mapa, y así esté disponible desde cualquier punto del control en su fachada:  
 ```javascript  
