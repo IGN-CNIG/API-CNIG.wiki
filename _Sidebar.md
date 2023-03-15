@@ -20,13 +20,13 @@
 [**Proxys**](Proxys)  
 [**Eventos**](Eventos)  
 [**Utilidades**](Utilidades) 
-[**Eventos2**](Eventos2)  
 [**Acceso librerías base**](Acceso-librería-base)  
 [**API REST**](API-REST)  
 [**API REST Base de Datos**](API-REST-base-de-datos)  
 [**Parametrización Visualizadores**](Parametrizaci%C3%B3n-Visualizadores)  
 [**Ejemplos**](Ejemplos)   
 [**Solución de problemas**](Solucion-de-problemas)  
+[**i18n**](i18n)  
 
 
 [**GUÍA DE DESARROLLO**](Guía-de-desarrollo)  
