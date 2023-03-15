@@ -62,7 +62,7 @@ let estilo3 = new M.style.Generic({
 ```
 A continuación se describen todos los parámetros posibles, siempre teniendo en cuenta lo anteriormente comentado respecto a la obligatoriedad de los mismos: 
 ```javascript
-M.style.Generic({
+const point = M.style.Generic({
   point:   
    {radius: 8, // Radio del punto. Numérico
   // Relleno
