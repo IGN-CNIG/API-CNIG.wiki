@@ -91,7 +91,7 @@ M.style.Point({
     offsetorigin: 'top-left', // Punto de referencia para el corte. bottom-left/right|top-left/right
     offset: [10, 0], // Píxeles a mover el punto de referencia en cada eje
     size: [5, 15], // Píxeles a recortar desde el offset en cada eje
-    crossorigin: null,
+    crossorigin: null, // null||'Anonymous'(permite la descarga no autenticada de la imagen de origen cruzado)
     snaptopixel: true, // Renderizado. true(nítido)|false(desenfoque)
     // Relleno del SVG
     fill: {
