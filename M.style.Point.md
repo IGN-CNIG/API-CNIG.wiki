@@ -67,8 +67,8 @@ M.style.Point({
       width: 2, // Grosor en píxeles del halo
       linedash: [5, 5, 20], // Patrón de distancias de la línea
       linedashoffset: 1, // Offset de fase
-      linecap: 'square', // Estilo de final de línea. round|square|butt
-      linejoin: 'miter', // Estilo de conexión de segmentos. miter|round|bevel
+      linecap: 'square', // Estilo de final de línea. round (borde redondeado)|square(borde cuadrado ligeramente alargado)|butt(borde cuadrado afilado)
+      linejoin: 'miter', // Estilo de conexión de segmentos. miter(inglete)|round(redondo)|bevel(bisel)
       miterlimit: 15, // Tamaño máximo segmento de conexión
     },
     rotation: 0.5, // Rotación de la etiqueta
