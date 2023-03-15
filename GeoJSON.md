@@ -21,7 +21,7 @@ Parámetros disponibles:
 
   * Las capas GeoJSON cuenta con métedos get y set para modificar el extract.
 
-Dependiendo la fuente del GeoJSON, para añadirlo al API-IGN:
+Dependiendo la fuente del GeoJSON, para añadirlo al API-CNIG:
 > :bulb: <a> En el caso de las capas de tipo GeoJSON, se diferencia si el mismo es servido (_url_) o si por el contrario lo tenemos en local (_source_). </a>
 
 1.- GeoJSON local:  
