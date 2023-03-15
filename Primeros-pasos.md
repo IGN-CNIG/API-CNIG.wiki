@@ -10,13 +10,23 @@ Para añadir un mapa básico a tu página web, realiza los siguientes pasos:
 <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/configuration.js"></script>
 ```
 
+2.- Aplicar un estilo básico para mostrar el mapa. En este caso se desea que el mapa ocupe el 100% de la página:
+```
+html,
+body {
+   margin: 0;
+   padding: 0;
+   height: 100%;
+}
+```
   
-2.- Añade un elemento _div_ donde quieras que se muestre el mapa, asignándole un _id_:
+
+3.- Añade un elemento _div_ donde quieras que se muestre el mapa, asignándole un _id_:
 ```html
 <div id="map"></div>
 ```
 
-3.- Crea el mapa mediante la siguiente instrucción javascript, especificando el _id_ del _div_ que hemos creado:  
+4.- Crea el mapa mediante la siguiente instrucción javascript, especificando el _id_ del _div_ que hemos creado:  
 ```javascript 
 
 <script type="text/javascript">
@@ -26,6 +36,37 @@ mapajs = M.map({
 </script>
 ```
 Como no hemos especificado qué datos o capas queremos ver, por defecto API-IGN muestra el **ign-base**, consulta otras secciones de esta wiki para ver cómo cambiarlo y mostrar la información geográfica que quieras. 
+
+Ejemplo básico completo:
+```
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- fichero estilos -->
+    <link href="https://componentes.cnig.es/api-core/assets/css/apiign.ol.min.css" rel="stylesheet" />
+    <!-- ficheros javascript -->
+    <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/apiign.ol.min.js"></script>
+    <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/configuration.js"></script>
+    <!-- estilo básico -->
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div id="map"></div>
+    <script type="text/javascript">
+        mapajs = M.map({
+            container: "map"
+        });
+    </script>
+</body>
+</html>
+```
 
 **JSONP**
 
