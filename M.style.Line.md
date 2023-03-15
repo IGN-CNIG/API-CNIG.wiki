@@ -96,7 +96,7 @@ let line = new M.style.Line({
     smooth: true,
     textoverflow: 'hidden', // Desbordamiento de texto ellipsis|hidden|visible
     minwidth: 60,
-    path: true, // Seguimiento de la geometría. IMPORTANTE: puede afectar seriamente al rendimiento
+    path: true, // Seguimiento de la geometría. IMPORTANTE: puede afectar seriamente al rendimiento si está activado
   } 
 });
 ```
