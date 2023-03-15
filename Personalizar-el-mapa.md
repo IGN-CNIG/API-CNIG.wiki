@@ -1,5 +1,5 @@
 La personalización del mapa que queremos construir recae en las siguientes categorías:  
-* **Capas**: Son los datos a mostrar, y conforman el mapa que se dibujará. Actualmente, Mapea acepta los principales orígenes de datos OGC: _WMS_, _WFS_, _KML_, _WMTS_, y _Geojson_. [Más información sobre las Capas](../wiki/Capas)  
+* **Capas**: Son los datos a mostrar, y conforman el mapa que se dibujará. Actualmente, Mapea acepta los principales orígenes de datos OGC: _WMS_, _WFS_, _KML_, _WMTS_, y _Geojson_. [Más información sobre las Capas](../wiki/Capas).  
 * **Controles**: Son las herramientas que incluye el mapa y que permiten trabajar con él, tales como herramientas de medición, de coordenadas, etc. Se dividen en dos categorías: _básicos_ y _plugins_. [Más información sobre los Controles](../wiki/Controles-básicos)   
 * **Opciones**: Permiten establecer características concretas del mapa o del área a visualizar, como son el centrado en un punto, nivel de zool inicial, sistema de referencia, etc. [Consulta las Opciones existentes](../wiki/Opciones)
 * **Internacionalización**: Permiten establecer un idioma concreto al mapa, controles y plugins. [Más información](https://github.com/IGN-CNIG/API-CNIG/wiki/i18n).
