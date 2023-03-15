@@ -63,8 +63,8 @@ let estilo3 = new M.style.Generic({
 A continuación se describen todos los parámetros posibles, siempre teniendo en cuenta lo anteriormente comentado respecto a la obligatoriedad de los mismos: 
 ```javascript
 M.style.Generic({
-  point:   
-   {radius: 8, // Radio del punto. Numérico
+  point: {  
+   radius: 8, // Radio del punto. Numérico
   // Relleno
   fill: {
     color: '#F54700' || 'red', // Color de relleno. Hexadecimal, nominal
