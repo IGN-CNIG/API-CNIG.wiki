@@ -48,8 +48,8 @@ M.style.Point({
     width: 2, // Grosor en pixeles
     linedash: [5, 5, 20], // Patrón de distancias
     linedashoffset: 1, // Offset de fase
-    linecap: 'square', // Estilo de final de línea. round|square|butt
-    linejoin: 'miter', // Estilo de conexión de segmentos. miter|round|bevel
+    linecap: 'square', // Estilo de final de línea. round (borde redondeado)|square(borde cuadrado ligeramente alargado)|butt(borde cuadrado afilado)
+    linejoin: 'miter', // Estilo de conexión de segmentos. miter(inglete)|round(redondo)|bevel(bisel)
     miterlimit: 15, // Tamaño máximo segmento de conexión
     opacity: 1,
   },
