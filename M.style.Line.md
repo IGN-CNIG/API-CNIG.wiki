@@ -36,15 +36,15 @@ A continuación se describen todos los parámetros posibles, siempre teniendo en
 let line = new M.style.Line({
   // Relleno de la línea
   fill: {
-    color: 'yellow', // Color de relleno
+    color: '#F54700'||'yellow', // Color de relleno. Hexadecimal, nominal
     width: 3, // Grosor de la linea 
     opacity: 0.5, // Transparencia. 0(transparente)|1(opaca)
     // Patrones para la línea
     pattern: {
-      name: 'hatch', // Nombre del patrón. hatch|cross|dot|circle|square|tile		 
-      // woven|crosses|caps|nylon|hexagon|cemetry|sand|conglomerate|gravel
-      // brick|dolomite|coal|breccia|clay|flooded|chaos|grass|swamp|wave
-      // vine|forest|scrub|tree|pine|pines|rock|rocks|Image
+      name: 'hatch', // Nombre del patrón. hatch(sombreado)|cross(cruz)|dot(punto)|circle(círculo)|square(cuadrado)|tile(mosaico)		 
+      // woven(tejido)|crosses(cruces)|caps(tapas)|nylon(nylon)|hexagon(hexágono)|cemetry(cementerio)|sand(arena)|conglomerate(conglomerado)|gravel(grava)
+      // brick(ladrillo)|dolomite(donomita)|coal(carbón)|breccia(brecha)|clay(arcilla)|flooded(inundado)|chaos(caos)|grass(hierba)|swamp(pantano)|wave(ola)
+      // vine(vid)|forest(bosque)|scrub(matorral)|tree(árbol)|pine(pino)|pines(pinos)|rock(rock)|rocks(rocks)|Image(Imágen)
       size: 1, // Tamaño del patrón
       scale: 3, // Escalado del patrón
       // SOLO ICONO:
