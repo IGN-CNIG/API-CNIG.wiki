@@ -107,8 +107,8 @@ M.style.Point({
   // Icono tipo FontSymbol
   icon: {
     form: M.style.form.LOZENGE, // Forma del fontsymbol.
-    // BAN|BLAZON|BUBBLE|CIRCLE|LOZENGE|MARKER
-    // NONE|SHIELD|SIGN|SQUARE|TRIANGLE
+    // BAN(cículo)|BLAZON(diálogo cuadrado)|BUBBLE(diálogo redondo)|CIRCLE(círculo)|LOZENGE(diamante)|MARKER(diálogo redondeado)
+    // NONE(ninguno)|SHIELD(escudo)|SIGN(triángulo)|SQUARE(cuadrado)|TRIANGLE(triángulo invertido)
     class: 'g-cartografia-alerta',
     fontsize: 0.5,
     radius: 8, // Tamaño
