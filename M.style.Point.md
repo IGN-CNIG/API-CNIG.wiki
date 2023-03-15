@@ -1,70 +1,42 @@
-Permite definir las características de todos los atributos de la simbología, para cada tipo de geometría que queramos que aplique en nuestra capa: 
-
-```javascript
-let estilo1 = new M.style.Generic({
-  point: {
-    // Definición atributos para puntos
-  },
-  polygon: {
-    // Definición atributos para polígonos
-  },
-  line: {
-    // Definición atributos para líneas
-  }
-});
-```
-Solo son necesarias las definiciones que apliquen a la capa. Es decir, si la capa contiene únicamente elementos de tipo punto, bastaría con incluir la definición 'point'. Si la capa contiene elementos de tipo punto y poligonal, bastaría con incluir las definiciones 'point' y 'polygon'. El estilo definido para un tipo de geometría que no exista en la capa se ignora. 
-
-A continuación se describen los parámetros de cada tipo de geometría:  
-* [Point](M.style.Generic#point) 
-* [Line](M.style.Generic#line)
-* [Polygon](M.style.Generic#polygon)
-
-## Point<a id='point'></a>
 ![mind_map_point](https://user-images.githubusercontent.com/50570110/212845420-6183de2d-08ce-43c3-b5f8-09fe8ae6f008.jpg)
 
-La simbología que deseemos crear es la que establece qué parámetros son necesarios, sin que existan parámetros intrínsecamente obligatorios. Así por ejemplo, serían válidos todos los siguientes estilos: 
-```javascript
+La simbología que deseemos crear es la que establece qué parámetros son necesarios, sin que existan parámetros intrínsecamente obligatorios. Así por ejemplo, serían válidos todos los siguientes estilos:  
+```javascript  
 // Punto con relleno rojo
-let estilo1 = new M.style.Generic({
-  point: {
-    fill: {  
-      color: 'red',
-    }
-  }
+let estilo1 = new M.style.Point({
+   fill: {  
+     color: 'red',
+   }
 });
 
 // Punto de tamaño 5 con relleno verde semitransparente y borde rojo
-let estilo2 = new M.style.Generic({
-  point: {
-    radius: 5, 
-    fill: {  
-      color: 'green',
-      opacity: 0.5
-    },
-    stroke: {
-      color: '#FF0000'
-    }
-  }
+let estilo2 = new M.style.Point({
+   radius: 5, 
+   fill: {  
+     color: 'green',
+     opacity: 0.5
+   },
+   stroke: {
+     color: '#FF0000'
+   }
 });
 
 // Punto con icono y etiqueta con su nombre
-let estilo3 = new M.style.Generic({
-  point: {
-    icon: {
-      src: 'http://URL_ICONO/icono.png'
-    },
-    label: {
-      text: '{{nombre}}'
-    }
+let estilo3 = new M.style.Point({
+  icon: {
+    src: 'http://URL_ICONO/icono.png'
+  },
+  label: {
+    text: '{{nombre}}'
   }
 });
+
 ```
-A continuación se describen todos los parámetros posibles, siempre teniendo en cuenta lo anteriormente comentado respecto a la obligatoriedad de los mismos: 
-```javascript
-M.style.Generic({
-  point: {  
-   radius: 8, // Radio del punto. Numérico
+A continuación se describen todos los parámetros posibles, siempre teniendo en cuenta lo anteriormente comentado respecto a la obligatoriedad de los mismos:
+
+```javascript  
+M.style.Point({
+  radius: 8, // Radio del punto. Numérico
   // Relleno
   fill: {
     color: '#F54700' || 'red', // Color de relleno. Hexadecimal, nominal
@@ -149,229 +121,6 @@ M.style.Generic({
     gradient: true, // Degradado entre color de borde e interior
     opacity: 0.5, // Transparencia. 0(transparente)|1(opaco)
   },
- }
 });
-```
-## Line<a id='line'></a>
-![mind_map_line_v1](https://user-images.githubusercontent.com/50570110/212869654-74c8bcc1-075b-480a-8da7-7a923f03983b.jpg)
-
-Al igual que con los otros tipos de simbología, la simbología lineal que deseemos crear es la que establece qué parámetros usar, de entre todos los disponibles. Así por ejemplo, serían válidos todos los siguientes estilos: 
-```javascript
-// linea amarilla de grosor dos
-let estilo1 = new M.style.Generic({
-  line: {
-    fill: {
-      color: 'yellow',
-      width: 2
-    }
-  }
-});
-
-// linea roja semitransparente con borde negro y etiqueta
-let estilo2 = new M.style.Generic({
-  line: {
-    'fill': {
-      color: 'red',
-      width: 3,
-      opacity: 0.5,
-    },
-    // borde exterior de la linea
-    'stroke': {
-      color: '#000000',
-      width: 5,
-    },
-    // etiquetado de la linea
-    'label': {
-      // texto o función de etiquetado
-      text: function(feature) {
-        return feature.getAttribute('nombre');
-      },
-      font: 'bold italic 10px Comic Sans MS',
-    }
-  }
-});
-```
-A continuación se describen todos los parámetros posibles, siempre teniendo en cuenta que solo son necesarios los que se requieran para cada estilo: 
-```javascript
-let line = new M.style.Generic({
-  line: {
-    // Relleno de la línea
-    fill: {
-      color: 'yellow', // Color de relleno
-      width: 3, // Grosor de la linea 
-      opacity: 0.5, // Transparencia. 0(transparente)|1(opaca)
-      // Patrones para la línea
-      pattern: {
-        name: 'hatch', // Nombre del patrón. hatch|cross|dot|circle|square|tile		 
-        // woven|crosses|caps|nylon|hexagon|cemetry|sand|conglomerate|gravel
-        // brick|dolomite|coal|breccia|clay|flooded|chaos|grass|swamp|wave
-        // vine|forest|scrub|tree|pine|pines|rock|rocks|Image
-        size: 1, // Tamaño del patrón
-        scale: 3, // Escalado del patrón
-        // SOLO ICONO:
-        // Si name = ICON
-        color: '#FF0000', // Color del patrón
-        rotation: 0, // Ángulo de rotación
-        offset: 5, // Desplazamiento del patrón
-        spacing: 2, // Espacio
-        class: 'g-cartografia-save', 
-        // Si name = Image
-        src: 'http://url_imagen', // Url de la imagen para el patrón.
-      }
-    },
-    // borde exterior de la línea
-    stroke: {
-      color: '#C8FE2E', // Color del borde exterior
-      width: 5, // Grosor del borde, superior al de fill
-      linedash: [5,5,20], // Patrón de distancias
-      linedashoffset: 1, // Offset de fase
-      linecap: 'square', // Estilo de final de línea. round|square|butt
-      linejoin: 'miter', // Estilo de conexión de segmentos. miter|round|bevel
-      miterlimit: 15, // Tamaño máximo segmento de conexión
-      opacity: 1,
-    },
-    // etiquetado de la línea
-    label: {
-      text: function(feature) { // Texto o función de etiquetado
-       return feature.getAttribute('nombre');
-      },                                
-      font: 'bold 10px Comic Sans MS', // Fuente de etiquetado
-      scale: 0.9, // Escalado a aplicar
-      offset: [10, 20], // Desplazamiento de etiquetado en píxeles
-      color: '#2EFEC8', // Color de la etiqueta
-      // Halo de la etiqueta
-      stroke: {
-       color: '#C8FE2E', // Color del halo
-       width: 3, // Grosor del halo
-       linedash: [5,5,20], // Patrón de distancias
-       linedashoffset: 1, // Offset de fase
-       linecap: 'square', // Estilo de final de línea. round|square|butt
-       linejoin: 'miter', // Estilo de conexión de segmentos. miter|round|bevel
-       miterlimit: 15, // Tamaño máximo segmento de conexión   
-      },
-      rotate: false, // Rotación con dispositivo
-      rotation: 0.5, // Ángulo de rotación
-      align: M.style.align.LEFT, // Alineación. RIGHT|LEFT|CENTER
-      baseline: M.style.baseline.TOP, // Altura de la etiqueta. TOP|BOTTOM|MIDDLE| 					         
-      // ALPHABETIC | HANGING | IDEOGRAPHIC
-      smooth: true,
-      textoverflow: 'hidden', // Desbordamiento de texto ellipsis|hidden|visible
-      minwidth: 60,
-      // IMPORTANTE: puede afectar seriamente al rendimiento
-      path: true, // Seguimiento de la geometría
-    } 
-  }  
-});
-```
-## Polygon<a id='polygon'></a>
-![mind_map_polygon_v1](https://user-images.githubusercontent.com/50570110/212857593-a35576a1-17ce-4520-8879-eb4282cadfc9.jpg)
-
-Un estilo poligonal puede ser tan simple o complejo como queramos. En base a la simbología que queramos definir, habrá que usar unos u otros parámetros de entre todos los existentes. Ejemplos: 
-```javascript
-// Polígono verde
-let estilo1 = new M.style.Generic({
-  polygon: {
-    fill: {
-      color: 'green'
-    }
-  }
-});
-
-// Polígono rosa semitransparente con borde rojo de grosor dos
-let estilo2 = new M.style.Generic({
-  polygon: {
-    fill: {
-      color: 'pink',
-      opacity: 0.5,
-    },
-    stroke: {
-      color: '#FF0000',
-      width: 2
-    }
-  }
-});
-```
-A continuación se presenta una lista de todos los parámetros posibles: 
-```javascript
-let stylePol = new M.style.Generic({
-  polygon: {
-    //Relleno del polígono
-    fill: {
-      color: '#6A0888', // Color de relleno
-      opacity: 0.5, // Opacidad del relleno
-      // Patrón de relleno
-      pattern: {
-        name: 'square', // Nombre del patrón. hatch|cross|dot|circle
-        // square|tile|woven|crosses|caps|nylon|hexagon|cemetry
-        // sand|conglomerate|gravel|brick|dolomite|coal|breccia
-        // clay|flooded|chaos|grass|swamp|wave|vine|forest|scrub
-        // tree|pine|pines|rock|rocks|IMAGE
-        scale: 1.3, // Escala del patrón
-        // SOLO ICONO:
-        // Si name = ICON
-          size: 5, // Tamaño del patrón
-          spacing: 80,     
-          rotation: 20, // Rotación del patrón
-          offset: 21,   
-          color: '#fff', // Color del patrón
-          class: 'g-cartografia-save', 
-        // si name = IMAGE
-          src: 'http://url_imagen',
-      }
-    },
-    //borde del polígono
-    stroke: {
-      color: '#ff5588', // Color de la línea
-      width: 4, // Ancho de la línea
-      linedash: [5,5,20], // Patrón de distancias
-      linedashoffset: 1, // Offset de fase
-      linecap: 'square', // Estilo de final de línea. round|square|butt
-      linejoin: 'miter', // Estilo de conexión de segmentos. miter|round|bevel
-      miterlimit: 15, // Tamaño máximo segmento de conexión
-      opacity: 1,
-      // Patrón de línea
-      pattern: {
-        name: 'breccia', // Nombre del patrón. hatch|cross|dot|circle
-        // square|tile|woven|crosses|caps|nylon|hexagon|cemetry
-        // sand|conglomerate|gravel|brick|dolomite|coal|breccia
-        // clay|flooded|chaos|grass|swamp|wave|vine|forest|scrub
-        // tree|pine|pines|rock|rocks|IMAGE
-        size: 1, // Tamaño del patrón
-        scale: 3, // Escalado del patrón
-        // SOLO ICONO:
-        // Si name = ICON
-          color: '#FF0000', // Color del patrón
-          rotation: 0, // Ángulo de rotación
-          offset: 5, // Desplazamiento del patrón
-          spacing: 2, // Espacio
-          class: 'g-cartografia-save', 
-        // Si name = Image
-          src: 'http://url_imagen', // Url de la imagen para el patrón.
-      }
-    },
-    //etiqueta del polígono
-    label: {
-      text: '{{distrito}}', // Texto etiqueta. fijo|función|atributo
-      font: 'bold 16px Courier New', // Fuente de la etiqueta
-      scale: 0.9, // Escala de la etiqueta
-      offset: [10, 0], // Desplazamiento en píxeles
-      color: '#000', // Color del texto
-      // Halo del texto
-      stroke: {
-        color: '#FFF', // Color del halo
-        width: 5, // Grosor del halo
-        linedash: [5,5,20], // Patrón de distancias
-        linedashoffset: 1, // Offset de fase
-        linecap: 'square', // Estilo de final de línea. round|square|butt
-        linejoin: 'miter', // Estilo de conexión de segmentos. miter|round|bevel
-        miterlimit: 15, // Tamaño máximo segmento de conexión
-      },
-      rotate: false, // Rotación con dispositivo
-      rotation: 0.3, // Rotación de la etiqueta
-      align: M.style.align.RIGHT, // Alineación horizontal. CENTER|LEFT|RIGHT
-      baseline: M.style.baseline.TOP, // Altura de la etiqueta. TOP|BOTTOM|MIDDLE| 					         
-      // ALPHABETIC|HANGING|IDEOGRAPHIC      
-    }
-  }
-});
-```
+``` 
+> :bulb: Para las capas puntuales, el API aplica el estilo por defecto _M.style.Point.DEFAULT_. Para cambiarlo, basta con redefinir dicha constante.
