@@ -44,12 +44,12 @@ let line = new M.style.Line({
       name: 'hatch', // Nombre del patrón. hatch(sombreado)|cross(cruz)|dot(punto)|circle(círculo)|square(cuadrado)|tile(mosaico)		 
       // woven(tejido)|crosses(cruces)|caps(tapas)|nylon(nylon)|hexagon(hexágono)|cemetry(cementerio)|sand(arena)|conglomerate(conglomerado)|gravel(grava)
       // brick(ladrillo)|dolomite(donomita)|coal(carbón)|breccia(brecha)|clay(arcilla)|flooded(inundado)|chaos(caos)|grass(hierba)|swamp(pantano)|wave(ola)
-      // vine(vid)|forest(bosque)|scrub(matorral)|tree(árbol)|pine(pino)|pines(pinos)|rock(rock)|rocks(rocks)|Image(Imágen)
+      // vine(vid)|forest(bosque)|scrub(matorral)|tree(árbol)|pine(pino)|pines(pinos)|rock(rock)|rocks(rocks)
       size: 1, // Tamaño del patrón
       scale: 3, // Escalado del patrón
       // SOLO ICONO:
       // Si name = ICON
-      color: '#FF0000', // Color del patrón
+      color: '#FF0000' || 'red, // Color del patrón.Hexadecimal, nominal
       rotation: 0, // Ángulo de rotación
       offset: 5, // Desplazamiento del patrón
       spacing: 2, // Espacio
@@ -60,12 +60,12 @@ let line = new M.style.Line({
   },
   // borde exterior de la línea
   stroke: {
-    color: '#C8FE2E', // Color del borde exterior
+    color: 'red'||'#C8FE2E', // Color del borde exterior. Hexadecimal, nominal
     width: 5, // Grosor del borde, superior al de fill
     linedash: [5,5,20], // Patrón de distancias
     linedashoffset: 1, // Offset de fase
-    linecap: 'square', // Estilo de final de línea. round|square|butt
-    linejoin: 'miter', // Estilo de conexión de segmentos. miter|round|bevel
+    linecap: 'square', // Estilo de final de línea. round (borde redondeado)|square(borde cuadrado ligeramente alargado)|butt(borde cuadrado afilado)
+    linejoin: 'miter', // Estilo de conexión de segmentos. miter(inglete)|round(redondo)|bevel(bisel)
     miterlimit: 15, // Tamaño máximo segmento de conexión
     opacity: 1,
   },
@@ -77,15 +77,15 @@ let line = new M.style.Line({
     font: 'bold 10px Comic Sans MS', // Fuente de etiquetado
     scale: 0.9, // Escalado a aplicar
     offset: [10, 20], // Desplazamiento de etiquetado en píxeles
-    color: '#2EFEC8', // Color de la etiqueta
+    color: 'red'||'#2EFEC8', // Color de la etiqueta. Hexadecimal, nominal
     // Halo de la etiqueta
     stroke: {
-      color: '#C8FE2E', // Color del halo
+      color: '#C8FE2E', // Color del halo. Hexadecimal, nominal
       width: 3, // Grosor del halo
       linedash: [5,5,20], // Patrón de distancias
       linedashoffset: 1, // Offset de fase
-      linecap: 'square', // Estilo de final de línea. round|square|butt
-      linejoin: 'miter', // Estilo de conexión de segmentos. miter|round|bevel
+      linecap: 'square', // Estilo de final de línea. round (borde redondeado)|square(borde cuadrado ligeramente alargado)|butt(borde cuadrado afilado)
+      linejoin: 'miter', // Estilo de conexión de segmentos. miter(inglete)|round(redondo)|bevel(bisel)
       miterlimit: 15, // Tamaño máximo segmento de conexión   
     },
     rotate: false, // Rotación con dispositivo
@@ -96,8 +96,7 @@ let line = new M.style.Line({
     smooth: true,
     textoverflow: 'hidden', // Desbordamiento de texto ellipsis|hidden|visible
     minwidth: 60,
-    // IMPORTANTE: puede afectar seriamente al rendimiento
-    path: true, // Seguimiento de la geometría
+    path: true, // Seguimiento de la geometría. IMPORTANTE: puede afectar seriamente al rendimiento
   } 
 });
 ```
