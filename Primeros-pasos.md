@@ -74,7 +74,7 @@ Además de programarlo directamente, otra alternativa al paso 4 sería llamar al
 ```html  
 <script type="text/javascript" src="https://componentes.cnig.es/api-core/api/js?container=map"></script>
 ```
-Y en caso de que queramos manipular el objeto mapa después de que nos sea devuelto, podemos indicar como parámetro opcional una función de **callback**:  
+Y en caso de que queramos manipular el objeto mapa después de que nos sea devuelto, podemos indicar como parámetro opcional una función de **[callback](https://developer.mozilla.org/en-US/docs/Glossary/Callback_function)**:  
 ```javascript  
 <script type="text/javascript">
   function mifuncion(json) {
