@@ -19,7 +19,7 @@ constructor() {
 ```
 Los atributos a definir dependerán de las necesidades funcionales. Por lo general, hay cuatro atributos que considerar:  
 
-* El nombre del plugin
+* El nombre del plugin.
 * El objeto mapa.
 * El panel del plugin, en caso de que vaya a tener y gestionarlo.
 * El o los controles que forman parte del plugin.  
