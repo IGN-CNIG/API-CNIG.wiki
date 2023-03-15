@@ -9,7 +9,7 @@ Control que añade un botón de centrado en la posición del usuario.
 
 ## Parámetros
 
-**tracking**: Indica si que desea posicionamiento continuo. Por defecto, *true*.
+**tracking**: Indica si se desea posicionamiento continuo. Por defecto, *true*.
 
 **highAccuracy**: Indica si que desea alta precisión. Por defecto, *false*.
 
