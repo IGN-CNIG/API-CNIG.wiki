@@ -66,7 +66,7 @@ mapajs.getMapImpl().on('click',function(e){
 ***
 **Formateador WKT**
 
-El API incluye un formateador WKT para pasar de features a WKT y viceversa. Se pasa a explicar la api
+El API incluye un formateador WKT para pasar de features a WKT y viceversa. Se pasa a explicar la api:
 
 ```javascript
 // constructor
