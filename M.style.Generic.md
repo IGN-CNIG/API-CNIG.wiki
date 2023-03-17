@@ -296,20 +296,19 @@ let stylePol = new M.style.Generic({
   polygon: {
     //Relleno del polígono
     fill: {
-      color: '#6A0888', // Color de relleno
+      color: '#6A0888'|| 'green', // Color del borde. Hexadecimal, nominal
       opacity: 0.5, // Opacidad del relleno
       // Patrón de relleno
       pattern: {
-        name: 'square', // Nombre del patrón. hatch|cross|dot|circle
-        // square|tile|woven|crosses|caps|nylon|hexagon|cemetry
-        // sand|conglomerate|gravel|brick|dolomite|coal|breccia
-        // clay|flooded|chaos|grass|swamp|wave|vine|forest|scrub
-        // tree|pine|pines|rock|rocks|IMAGE
+        name: 'square', // Nombre del patrón. // hatch(sombreado)|cross(cruz)|dot(punto)|circle(círculo)|square(cuadrado)|tile(mosaico)|		 
+// woven(tejido)|crosses(cruces)|caps(tapas)|nylon(nylon)|hexagon(hexágono)|cemetry(cementerio)|sand(arena)|
+// conglomerate(conglomerado)|gravel(grava)|brick(ladrillo)|dolomite(donomita)|coal(carbón)|breccia(brecha)|
+// clay(arcilla)|flooded(inundado)|chaos(caos)|grass(hierba)|swamp(pantano)|wave(ola)| // vine(vid)|forest(bosque)|scrub(matorral)|tree(árbol)|pine(pino)|pines(pinos)|rock(rock)|rocks(rocks)|IMAGE(Imagen)
         scale: 1.3, // Escala del patrón
         // SOLO ICONO:
         // Si name = ICON
           size: 5, // Tamaño del patrón
-          spacing: 80,     
+          spacing: 80,  // Separación del patrón      
           rotation: 20, // Rotación del patrón
           offset: 21,   
           color: '#fff', // Color del patrón
@@ -320,7 +319,7 @@ let stylePol = new M.style.Generic({
     },
     //borde del polígono
     stroke: {
-      color: '#ff5588', // Color de la línea
+      color: '#C8FE2E' || 'green', // Color del borde. Hexadecimal, nominal
       width: 4, // Ancho de la línea
       linedash: [5,5,20], // Patrón de distancias
       linedashoffset: 1, // Offset de fase
@@ -331,15 +330,15 @@ let stylePol = new M.style.Generic({
       // Patrón de línea
       pattern: {
         name: 'breccia', // Nombre del patrón. hatch|cross|dot|circle
-        // square|tile|woven|crosses|caps|nylon|hexagon|cemetry
-        // sand|conglomerate|gravel|brick|dolomite|coal|breccia
-        // clay|flooded|chaos|grass|swamp|wave|vine|forest|scrub
-        // tree|pine|pines|rock|rocks|IMAGE
+      // square|tile|woven|crosses|caps|nylon|hexagon|cemetry
+      // sand|conglomerate|gravel|brick|dolomite|coal|breccia
+      // clay|flooded|chaos|grass|swamp|wave|vine|forest|scrub
+      // tree|pine|pines|rock|rocks|IMAGE
         size: 1, // Tamaño del patrón
         scale: 3, // Escalado del patrón
         // SOLO ICONO:
         // Si name = ICON
-          color: '#FF0000', // Color del patrón
+          color: '#FF0000' || 'red', // Color del patrón. Hexadecimal, nominal
           rotation: 0, // Ángulo de rotación
           offset: 5, // Desplazamiento del patrón
           spacing: 2, // Espacio
@@ -357,7 +356,7 @@ let stylePol = new M.style.Generic({
       color: '#000', // Color del texto
       // Halo del texto
       stroke: {
-        color: '#FFF', // Color del halo
+        color: '#FF0000' || 'red', // Color de la fuente. Hexadecimal, nominal
         width: 5, // Grosor del halo
         linedash: [5,5,20], // Patrón de distancias
         linedashoffset: 1, // Offset de fase
