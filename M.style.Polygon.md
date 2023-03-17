@@ -41,7 +41,7 @@ let stylePol = new M.style.Polygon({
         spacing: 80, // Separación del patrón     
         rotation: 20, // Rotación del patrón
         offset: 21,   
-        color: '#fff', // Color del patrón
+        color: color: '#FF0000' || 'red', // Color del patrón. Hexadecimal, nominal
         class: 'g-cartografia-save', 
       // si name = IMAGE
         src: 'http://url_imagen',
