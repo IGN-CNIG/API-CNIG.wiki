@@ -26,15 +26,14 @@ A continuación se presenta una lista de todos los parámetros posibles:
 let stylePol = new M.style.Polygon({
   //Relleno del polígono
   fill: {
-    color: '#6A0888', // Color de relleno
+    color: '#6A0888'|| 'green', // Color del borde. Hexadecimal, nominal
     opacity: 0.5, // Opacidad del relleno
     // Patrón de relleno
     pattern: {
-      name: 'square', // Nombre del patrón. hatch|cross|dot|circle
-      // square|tile|woven|crosses|caps|nylon|hexagon|cemetry
-      // sand|conglomerate|gravel|brick|dolomite|coal|breccia
-      // clay|flooded|chaos|grass|swamp|wave|vine|forest|scrub
-      // tree|pine|pines|rock|rocks|IMAGE
+      name: 'square', // Nombre del patrón. hatch(sombreado)|cross(cruz)|dot(punto)|circle(círculo)|square(cuadrado)|tile(mosaico)|		 
+woven(tejido)|crosses(cruces)|caps(tapas)|nylon(nylon)|hexagon(hexágono)|cemetry(cementerio)|sand(arena)|
+conglomerate(conglomerado)|gravel(grava)|brick(ladrillo)|dolomite(donomita)|coal(carbón)|breccia(brecha)|
+clay(arcilla)|flooded(inundado)|chaos(caos)|grass(hierba)|swamp(pantano)|wave(ola)| vine(vid)|forest(bosque)|scrub(matorral)|tree(árbol)|pine(pino)|pines(pinos)|rock(rock)|rocks(rocks)|IMAGE(Imagen)
       scale: 1.3, // Escala del patrón
       // SOLO ICONO:
       // Si name = ICON
