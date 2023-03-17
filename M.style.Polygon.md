@@ -38,7 +38,7 @@ let stylePol = new M.style.Polygon({
       // SOLO ICONO:
       // Si name = ICON
         size: 5, // Tamaño del patrón
-        spacing: 80,     
+        spacing: 80, // Separación del patrón     
         rotation: 20, // Rotación del patrón
         offset: 21,   
         color: '#fff', // Color del patrón
@@ -79,7 +79,7 @@ let stylePol = new M.style.Polygon({
   },
   //etiqueta del polígono
   label: {
-    text: '{{distrito}}', // Texto etiqueta. fijo|función|atributo
+    text: '{{distrito}}', // Texto etiqueta. fijo (texto fijo)|función(función JS que devuelve el valor)|atributo(atributo de la capa)
     font: 'bold 16px Courier New', // Fuente de la etiqueta
     scale: 0.9, // Escala de la etiqueta
     offset: [10, 0], // Desplazamiento en píxeles
