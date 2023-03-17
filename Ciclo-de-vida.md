@@ -21,7 +21,7 @@ Conocida la estructura que organiza los paneles, plugins y controles, veamos aho
     * Añadir el panel al mapa.
   * Si no tiene o no gestiona su propio panel (_controles básicos):  
     * Añadir control al mapa, que llama al método _addTo_ del control (4).  
-  * Cuando los controles se han creado, lanza M.evt.ADDED_TO_MAP  
+  * Cuando los controles se han creado, lanza M.evt.ADDED_TO_MAP.  
 
 4.- Facade - Control - addTo(map) - _en facade/controlbase.js_:  
   * Asigna su variable mapa.
@@ -30,11 +30,11 @@ Conocida la estructura que organiza los paneles, plugins y controles, veamos aho
   * Llama a manageActivation(html)
     * Asigna a this.element_ el html resultante de crear la vista.
     * Si el control tendrá activación/desactivación, lo gestiona.
-  * Añade al mapa su implementación - impl.addTo(map)
-  * Lanza M.evt.ADDED_TO_MAP  
+  * Añade al mapa su implementación - impl.addTo(map).
+  * Lanza M.evt.ADDED_TO_MAP.  
 
 5.- Impl - Control - addTo(map):  
-  * Asigna su variable mapa (fachada)
+  * Asigna su variable mapa (fachada).
   * Declara el resto de lógica que depende de la librería base.
 
 Este ciclo de vida es genérico, y se completa con los atributos, métodos y lógica propia de cada plugin y control, que se integra en el punto donde necesite hacerlo cada caso. Un control puede llamar desde su fachada a los métodos de su implementación, únicamente hay que seguir la regla de no llevarse nada dependiente de la librería base a la fachada.
