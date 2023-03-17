@@ -74,7 +74,7 @@ Es muy importante tener en cuenta que si vinculamos eventos, debemos desvincular
 ```javascript  
 M.plugin.scaleselector.prototype.destroy = function(map) {
    this.control_.unregisterEvents();
-...
+```
 
 En la fachada podemos desvincular los eventos, y llamar si es necesario a la desvinculación de eventos de la implementación, en caso de que los hubiera:
 
@@ -85,7 +85,7 @@ M.control.scaleselectorControl.prototype.unregisterEvents = function() {
      // desvinculamos eventos de implementacion
       this.getImpl().unregisterEvents();
    };
-...
+```
 ```javascript  
 M.impl.control.scaleselectorControl.prototype.unregisterEvents = function() {
    if (!M.utils.isNullOrEmpty(this.facadeMap_)) {
