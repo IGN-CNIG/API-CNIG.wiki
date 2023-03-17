@@ -49,12 +49,12 @@ let stylePol = new M.style.Polygon({
   },
   //borde del polígono
   stroke: {
-    color: '#ff5588', // Color de la línea
+    color: '#C8FE2E' || 'green', // Color del borde. Hexadecimal, nominal
     width: 4, // Ancho de la línea
     linedash: [5,5,20], // Patrón de distancias
     linedashoffset: 1, // Offset de fase
-    linecap: 'square', // Estilo de final de línea. round|square|butt
-    linejoin: 'miter', // Estilo de conexión de segmentos. miter|round|bevel
+    linecap: 'square', // Estilo de final de línea. round (borde redondeado)|square(borde cuadrado ligeramente alargado)|butt(borde cuadrado afilado)
+    linejoin: 'miter', // Estilo de conexión de segmentos. miter(inglete)|round(redondo)|bevel(bisel)
     miterlimit: 15, // Tamaño máximo segmento de conexión
     opacity: 1,
     // Patrón de línea
@@ -86,7 +86,7 @@ let stylePol = new M.style.Polygon({
     color: '#000', // Color del texto
     // Halo del texto
     stroke: {
-      color: '#FFF', // Color del halo
+      color: '#FF0000' || 'red', // Color de la fuente. Hexadecimal, nominal
       width: 5, // Grosor del halo
       linedash: [5,5,20], // Patrón de distancias
       linedashoffset: 1, // Offset de fase
