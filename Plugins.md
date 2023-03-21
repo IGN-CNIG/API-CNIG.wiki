@@ -54,6 +54,7 @@ Plugin | Descripción
 [selectiondraw](../blob/master/api-ign-js/src/plugins/selectiondraw/README.md) | Plugin que permite dibujar geometrías y obtenerlas al terminar para ser mostradas o para lanzar filtros espaciales.
 [selectionzoom](../blob/master/api-ign-js/src/plugins/selectionzoom/README.md) | Plugin que permite la elección de cada de fondo mediante previsualización de las posibles capas.
 [sharemap](../blob/master/api-ign-js/src/plugins/sharemap/README.md) | Habilita la compartición de la visión actual del mapa.
+[stylemanager](../blob/master/api-ign-js/src/plugins/stylemanager/README.md) | Permite la edición de estilos en las capas vectoriales.
 [timeline](../blob/master/api-ign-js/src/plugins/timeline/README.md) | Plugin de línea del tiempo.
 [toc](../blob/master/api-ign-js/src/plugins/toc/README.md) | Tabla de contenidos simple para la activación/desactivación de la visualización de capas.
 [topographicprofile](../blob/master/api-ign-js/src/plugins/topographicprofile/README.md) | Muestra la topografía de una zona marcada por el usuario.
