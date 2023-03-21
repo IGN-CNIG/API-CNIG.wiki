@@ -2,4 +2,4 @@ La API-CNIG dispone de una documentación generada con JSDOC que facilita al usu
 
 Esta documentación está en continua actualización.
 
-Podemos consultarla en: https://componentes.ign.es/api-core/doc/
+Podemos consultarla en: https://componentes.cnig.es/api-core/doc/
