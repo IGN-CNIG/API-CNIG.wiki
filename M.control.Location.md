@@ -11,7 +11,7 @@ Control que añade un botón de centrado en la posición del usuario.
 
 **tracking**: Indica si se desea posicionamiento continuo. Por defecto, *true*.
 
-**highAccuracy**: Indica si que desea alta precisión. Por defecto, *false*.
+**highAccuracy**: Indica si se desea alta precisión. Por defecto, *false*.
 
 ## Ejemplo de uso
 
