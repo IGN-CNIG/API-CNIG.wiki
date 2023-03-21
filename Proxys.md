@@ -14,7 +14,7 @@ El programador _no necesita hacer uso explícito de este proxy_, el api se hace 
 
 **Proxy POST**  
 
-Para algunas comunicaciones donde se adjunta un alto volumen de información, como por ejemplo en las peticiones WFST, no es viable el uso del proxy JSONP, debido a las limitaciones que establecen las peticiones GET. 
+Para algunas comunicaciones donde se adjunta un alto volumen de información, como por ejemplo en las peticiones [WFST](https://es.wikipedia.org/wiki/Web_Feature_Service), no es viable el uso del proxy JSONP, debido a las limitaciones que establecen las peticiones GET. 
 
 Para esos casos ha de usarse el proxy **POST**. Debe estar desplegado en el mismo dominio que la aplicación, para que haya una comunicación entre ambos sin cross domain, y hay que configurar el API para que lo use.
 
