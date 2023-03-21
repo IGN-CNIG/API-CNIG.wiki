@@ -39,6 +39,7 @@ Plugin | Descripción
 [georefimage](../blob/master/api-ign-js/src/plugins/georefimage/README.md) | Plugin que permite la descarga de la imagen georeferenciada que se muestra en pantalla.
 [ignsearchlocator](../blob/master/api-ign-js/src/plugins/ignsearchlocator/README.md) | Plugin que permite la búsqueda de Direcciones postales y Topónimos.
 [infocatastro](../blob/master/api-ign-js/src/plugins/infocatastro/README.md) | Plugin que muestra la referencia catastral para un punto y provee de enlace a la información de la DGC.
+[incicarto](../blob/master/api-ign-js/src/plugins/incicarto/README.md) | Plugin que permite la identificación de incidencias sobre la cartografía.
 [infocoordinates](../blob/master/api-ign-js/src/plugins/infocoordinates/README.md) | Plugin que muestra las coordenadas de los puntos que se van señalando en el mapa.
 [information](../blob/master/api-ign-js/src/plugins/information/README.md) | Plugin que muestra información GetFeatureInfo mediante activación de plugin.
 [lyrcompare](../blob/master/api-ign-js/src/plugins/lyrcompare/README.md) | Plugin que permite comparar varias capas sobre una cartografía base.
