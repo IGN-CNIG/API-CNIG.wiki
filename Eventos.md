@@ -1,81 +1,309 @@
 Los eventos son disparadores que permiten al programador conocer cuándo ha ocurrido un suceso determinado, de manera que pueda actuar en consecuencia. Existen un conjunto de eventos disponibles para su uso, así como [mecanismos para gestionarlos.](../wiki/Gesti%C3%B3n-de-eventos)
 
-### Eventos asociados al mapa y a las capas
-
 Evento | Descripción
 ---|---
-M.evt.ADDED_LAYER | Se ha añadido una capa
-M.evt.ADDED_WFS | Se ha añadido una capa WFS
-M.evt.ADDED_WMT | Se ha añadido una capa WMTS
-M.evt.ADDED_KML | Se ha añadido una capa KML
-M.evt.LOAD | Sobre capa vectorial: Se han cargado los features de la capa
-M.evt.ADDED_WMS | Se ha añadido una capa WMS 	
-M.evt.COMPLETED  | Se ha completado la definición interna del mapa. Requiere capa base
-M.evt.CHANGE | Ha cambiado la proyección del mapa
-M.evt.CLICK | Se ha hecho click en el mapa (captura coordenadas)
-M.evt.CHANGE_STYLE | *Sobre capa vectorial: Ha cambiado el estilo de la capa/ *Sobre feature: Ha cambiado el estilo del feature
+**ADDED_TO_MAP** | Evento usado principalmente para saber cuando un elemento ha sido añadido al mapa.
 
-> :bulb: Para asociar un evento, se usa el método .on(evento,accion), y para desasociarlo, se usa .un(evento,accion)
-
-Ejemplo
- 
+**Ejemplo**
 ``` javascript
-// Declaramos directamente las acciones que realizar en el evento
-mapajs.on(M.evt.ADDED_LAYER, function() {
-  console.log('Evento M.evt.ADDED_LAYER: se ha añadido una capa al mapa');
+const capa = new M.layer.WMS({
+  url: 'http://www.ign.es/wms-inspire/unidades-administrativas?',
+  name: 'AU.AdministrativeBoundary',
+  legend: 'Límite administrativo',
 });
 
-// O mediante una funcion definida
-function mostrarMensajeEvento() {
-    M.dialog.info('el evento ha ocurrido');
-}
-mapajs.on(M.evt.ADDED_WFS, mostrarMensajeEvento);
-
-// El evento de carga de WFS es util cuando queremos procesar los features
-wfslayer.on(M.evt.LOAD, function(features) {
-  console.log("Evento M.evt.LOAD: se ha cargado la capa WFS en el mapa con los elementos:", features);
+capa.getImpl().on(M.evt.ADDED_TO_MAP, (impl) => {
+  M.dialog.info(impl.legend);
 });
-``` 
 
-### Eventos asociados a los paneles
-
-Evento | Descripción
----|---
-M.evt.ADDED_TO_MAP | El panel se ha añadido al mapa
-M.evt.SHOW | El panel se ha abierto
-M.evt.HIDE | El panel se ha ocultado
-
-Ejemplo
-
-``` javascript
-newControl.on(M.evt.ACTIVATED,function(){console.log('Control Activado');});
+mapjs.addLayers([capa]);
 ```
 
-### Asociados a la interacción con features
-
-Estos eventos devuelven siempre un Array con los features objeto del mismo, ya que es posible, según la ubicación de los features y el nivel de zoom, que la selección o el desplazamiento se realice en múltiples features simultáneamente.
 
 Evento | Descripción
 ---|---
-M.evt.SELECT_FEATURES | Se ha seleccionado un feature
-M.evt.UNSELECT_FEATURES | Un feature ha perdido la selección
-M.evt.HOVER_FEATURES | El cursor pasa por encima de un feature
-M.evt.LEAVE_FEATURES | El cursor abandona un feature
+**ADDED_TO_PANEL** | Evento usado principalmente para saber cuando un control ha sido añadido al panel.
 
-Ejemplo
-
+**Ejemplo**
 ``` javascript
-var capaKML = new M.layer.KML(
-"KML*Arboleda*http://mapea4-sigc.juntadeandalucia.es/files/kml/*arbda_sing_se.kml*true");
-// Los features sobre los que se pinche se devuelven en un Array
-capaKML.on(M.evt.SELECT_FEATURES, function(features) { 
-alert("Se han seleccionado los features: ", features); });
+const toc = new M.plugin.TOC({
+  postition: 'TL',
+  collapsible: true,
+  collapsed: true,
+});
+mapjs.addPlugin(toc);
+toc.control.on(M.evt.ADDED_TO_PANEL, (control) => {
+    M.dialog.info(control.name)
+});
 ```
-### Otros
+
 
 Evento | Descripción
 ---|---
-M.evt.DESTROY | Se ha lanzado el método Destroy del elemento
+**ADDED_LAYER** | Evento usado principalmente para saber cuando al mapa se le añaden capas.
+
+**Ejemplo**
+``` javascript
+const capa = new M.layer.WMS({
+  url: 'http://www.ign.es/wms-inspire/unidades-administrativas?',
+  name: 'AU.AdministrativeBoundary',
+  legend: 'Límite administrativo',
+});
+mapjs.on(M.evt.ADDED_LAYER, (capas) => {
+  M.dialog.info(capas[0].name);
+});
+mapjs.addLayers([capa]);
+```
+
+
+Evento | Descripción
+---|---
+**ADDED_KML** | Evento usado principalmente para saber cuando se le añaden capas KML al mapa.
+**ADDED_WMS** | Evento usado principalmente para saber cuando se le añaden capas WMS al mapa.
+**ADDED_WFS** | Evento usado principalmente para saber cuando se le añaden capas WFS al mapa.
+**ADDED_VECTOR_TILE** | Evento usado principalmente para saber cuando se le añaden capas MVT al mapa.
+**ADDED_MBTILES** | Evento usado principalmente para saber cuando se le añaden capas MBTiles al mapa.
+**ADDED_MBTILES_VECTOR** | Evento usado principalmente para saber cuando se le añaden capas MBTilesVector al mapa.
+**ADDED_XYZ** | Evento usado principalmente para saber cuando se le añaden capas XYZ al mapa.
+**ADDED_TMS** | Evento usado principalmente para saber cuando se le añaden capas TMS al mapa.
+**ADDED_WMTS** | Evento usado principalmente para saber cuando se le añaden capas WTMS al mapa.
+
+**Ejemplo**
+``` javascript
+const capa = new M.layer.WMS({
+  url: 'http://www.ign.es/wms-inspire/unidades-administrativas?',
+  name: 'AU.AdministrativeBoundary',
+  legend: 'Límite administrativo',
+});
+mapjs.on(M.evt.ADDED_WMS, (capas) => {
+  M.dialog.info(capas[0].name);
+});
+mapjs.addLayers([capa]);
+```
+
+
+Evento | Descripción
+---|---
+**M.evt.REMOVED_LAYER** | Evento usado principalmente para saber cuando se eliminan capas del mapa.
+
+**Ejemplo**
+``` javascript
+const capa = new M.layer.WMS({
+  url: 'http://www.ign.es/wms-inspire/unidades-administrativas?',
+  name: 'AU.AdministrativeBoundary',
+  legend: 'Límite administrativo',
+});
+mapjs.on(M.evt.REMOVED_LAYER, (capas) => {
+  M.dialog.info(capas[0].name);
+});
+mapjs.addLayers([capa]);
+mapjs.removeLayers([capa]);
+```
+
+
+Evento | Descripción
+---|---
+**M.evt.REMOVED_FROM_MAP** | Evento usado principalmente para saber cuando elemento se ha eliminado del mapa.
+
+**Ejemplo**
+``` javascript
+const mvt = new M.layer.MVT('MVT*https://ahocevar.com/geoserver/gwc/service/tms/1.0.0/ne:ne_10m_admin_0_countries@EPSG%3A900913@pbf/{z}/{x}/{-y}.pbf*vectortile');
+mapjs.addLayers([mvt]);
+mvt.on(M.evt.REMOVED_FROM_MAP, (capas) => {
+  M.dialog.info(capas[0].name);
+});
+mapjs.removeLayers([mvt]);
+```
+
+
+Evento | Descripción
+---|---
+**M.evt.ACTIVATED** | Evento usado principalmente para saber cuando un elemento se ha activado.
+**M.evt.DEACTIVATED** | Evento usado principalmente para saber cuando un elemento se ha activado.
+
+**Ejemplo**
+``` javascript
+const measurebar = new M.plugin.MeasureBar({
+  postition: 'TL',
+  collapsible: true,
+  collapsed: true,
+});
+mapjs.addPlugin(measurebar);
+measurebar.controls_[0].on(M.evt.ACTIVATED, () => {
+  M.dialog.info('Activado')  
+})
+```
+
+
+Evento | Descripción
+---|---
+**M.evt.SHOW** | Evento usado principalmente para saber cuando un elemento se ha mostrado.
+**M.evt.HIDE** | Evento usado principalmente para saber cuando un elemento se ha ocultado.
+
+**Ejemplo**
+``` javascript
+const measurebar = new M.plugin.MeasureBar({
+  postition: 'TL',
+  collapsible: true,
+  collapsed: true,
+});
+mapjs.addPlugin(measurebar);
+measurebar.panel_.on(M.evt.SHOW, () => {
+    M.dialog.info('Panel abierto');
+});
+measurebar.panel_.on(M.evt.HIDE, () => {
+    M.dialog.info('Panel cerrado');
+})
+```
+
+
+Evento | Descripción
+---|---
+**M.evt.DESTROY** | Evento usado principalmente para saber cuando un elemento es destruido.
+
+**Ejemplo**
+``` javascript
+const featureTabOpts = {
+  'icon': 'g-cartografia-pin',
+  'title': 'Título',
+  'content': 'Información'
+};
+popup = new M.Popup();
+popup.addTab(featureTabOpts);
+mapjs.addPopup(popup, [240829,4143088]);
+popup.on(M.evt.DESTROY, () => {
+  M.dialog.info('Popup eliminado');  
+})
+popup.destroy();
+```
+
+
+Evento | Descripción
+---|---
+**M.evt.SELECT_FEATURES** | Evento usado principalmente para saber cuando se ha seleccionado un feature.
+**M.evt.UNSELECT_FEATURES** | Evento usado principalmente para saber cuando se ha perdido la selección de un feature.
+**M.evt.HOVER_FEATURES** | Evento usado principalmente para saber cuando el cursor pasa por encima de un feature.
+**M.evt.LEAVE_FEATURES** | Evento usado principalmente para saber cuando el cursor abandona un feature.
+
+**Ejemplo**
+``` javascript
+const capaKML = new M.layer.KML("KML*Arboleda*http://mapea4-sigc.juntadeandalucia.es/files/kml/*arbda_sing_se.kml*true");
+capaKML.on(M.evt.SELECT_FEATURES, (features) => { 
+  console.log("Se han seleccionado los features: ", features); 
+});
+```
+
+
+Evento | Descripción
+---|---
+**M.evt.LOAD** | Evento usado principalmente para saber cuando se ha cargado un elemento.
+
+**Ejemplo**
+``` javascript
+capaWFS.on(M.evt.LOAD, (features) => {
+  console.log("se ha cargado la capa WFS en el mapa con los elementos:", features);
+});
+```
+
+
+Evento | Descripción
+---|---
+**M.evt.COMPLETED** | Evento usado principalmente para saber cuando se ha completado una acción.
+
+**Ejemplo**
+``` javascript
+mapjs.on(M.evt.COMPLETED, () => {
+    M.dialog.info('Mapa Cargado');
+});
+```
+
+
+
+Evento | Descripción
+---|---
+**M.evt.CHANGE** | Evento usado principalmente para saber cuando un elemento ha cambiado.
+
+**Ejemplo**
+``` javascript
+const estilo = new M.style.Point({
+  radius: 5,
+  fill: {  
+    color: 'red',
+  },
+});
+estilo.on(M.evt.CHANGE, () => {
+  M.dialog.info('Las propiedades del estilo han cambiado');
+});
+estilo.set('fill.color', 'blue')
+```
+
+
+
+Evento | Descripción
+---|---
+**M.evt.CHANGE_PROJ** | Evento usado principalmente para saber cuando se ha cambiado la proyección del mapa.
+
+**Ejemplo**
+``` javascript
+mapjs.on(M.evt.CHANGE_PROJ, () => {
+  M.dialog.info('La proyección ha cambiado');
+});
+mapjs.setProjection('EPSG:4326*d');
+```
+
+
+
+Evento | Descripción
+---|---
+**M.evt.CHANGE_STYLE** | Evento usado principalmente para saber cuando se ha cambiado el estilo a una capa o feature.
+
+**Ejemplo**
+``` javascript
+capa.on(M.evt.CHANGE_STYLE, () => {
+  M.dialog.info('Nuevo estilo aplicado');
+});
+capa.setStyle(nuevoEstilo);
+```
+
+
+
+Evento | Descripción
+---|---
+**M.evt.CHANGE_ZOOM** | Evento usado principalmente para saber cuando se ha cambiado el zoom al mapa.
+
+**Ejemplo**
+``` javascript
+mapjs.on(M.evt.CHANGE_ZOOM, (m) => {
+  M.dialog.info(`Zoom actual: ${m.getZoom()}`);
+});
+mapjs.setZoom(9);
+```
+
+
+
+Evento | Descripción
+---|---
+**M.evt.CLICK** | Evento usado principalmente para saber cuando se hace click en el mapa.
+
+**Ejemplo**
+``` javascript
+mapjs.on(M.evt.CLICK, (m) => {
+  M.dialog.info('Se ha pulsado en el mapa');
+})
+```
+
+
+
+Evento | Descripción
+---|---
+**M.evt.CLICK** | Evento usado principalmente para saber cuando se mueve el mapa.
+
+**Ejemplo**
+``` javascript
+mapjs.on(M.evt.MOVE, (m) => {
+  console.log('Mapa en movimiento');
+})
+```
 
 ### FeatureHandler
 
