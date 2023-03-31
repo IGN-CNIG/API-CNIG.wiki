@@ -10,6 +10,7 @@ Control que añade la herramienta de consulta de información sobre capas WMS y 
 ## Parámetros
 
 **activated**: Indica si está activado o desactivado. Por defecto, *true*.
+
 Este parámetro es recomendable dejarlo con valor true ya que al ser un control que no posee interfaz un usuario no tendría posibilidad de activarlo.
 
 
