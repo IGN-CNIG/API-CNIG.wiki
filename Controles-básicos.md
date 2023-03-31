@@ -26,10 +26,10 @@ Estos son los controles básicos que incluye el API:
 - **[panzoom](../wiki/M.control.Panzoom)**: Añade botones de '+' y '-' para acercarse y alejarse del mapa.
 - **[scale](../wiki/M.control.Scale)**: añade escala numérica.
 - **[scaleline](../wiki/M.control.Scaleline)**: añade escala gráfica.     
-- **[location](../wiki/M.control.Location)**: Añade un botón de centrado en la posición del usuario. Se le puede indicar si se desea posicionamiento continuo (_tracking_, por defecto a _true_) y alta precisión (_highAccuracy_, por defecto a false).
+- **[location](../wiki/M.control.Location)**: Añade un botón de centrado en la posición del usuario. Se le puede indicar si se desea posicionamiento continuo (_tracking_, por defecto a _verdadero_) y alta precisión (_highAccuracy_, por defecto a falso).
 - **[rotate](../wiki/M.control.Rotate)**: Añade la funcionalidad girar el mapa para que el Norte esté arriba.
 - **[backgroundlayers](../wiki/M.control.Backgroundlayers)**: Añade selector de capas base.
-- **[getfeatureinfo](../wiki/M.control.Getfeatureinfo)**: Añade la herramienta de consulta de información sobre capas WMS y WMTS a través de su servicio getFeatureInfo. Por defecto, espera Html como formato de respuesta. Otros formatos soportados son '_gml_' y '_plain_'. Admite también un buffer en píxeles opcional:
+- **[getfeatureinfo](../wiki/M.control.Getfeatureinfo)**: Añade la herramienta de consulta de información sobre capas WMS y WMTS a través de su servicio getFeatureInfo. Por defecto, espera _HTML_ como formato de respuesta. Otros formatos soportados son '_gml_' y '_plain_'. Admite también un área de influencia en píxeles de modo opcional:
 
 ```javascript
 mapajs.addControls(new M.control.GetFeatureInfo(
