@@ -100,7 +100,7 @@ Es importante tener en cuenta que, **si hemos asignado un estilo a una capa sin 
 > :bulb: Cuidado con las **referencias**. Si asignamos un mismo objeto estilo a una capa y a uno de sus features, y se cambia posteriormente un atributo del estilo en el feature, cambiará en toda la capa, ya que ambos comparten el mismo estilo. Podemos clonar estilos a través de su método _.clone()_.  
 
 Ejemplo clonando estilo:
-```
+```javascript
 // Estilo principal
 let estilo1 = new M.style.Point({
    radius: 5, 
