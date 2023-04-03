@@ -95,7 +95,7 @@ let line = new M.style.Line({
     // ALPHABETIC | HANGING | IDEOGRAPHIC
     smooth: true,
     textoverflow: 'hidden', // Desbordamiento de texto ellipsis|hidden|visible
-    minwidth: 60,
+    minwidth: 60, // Propiedad que define el ancho minimo de un elemento
     path: true, // Seguimiento de la geometría. IMPORTANTE: puede afectar seriamente al rendimiento si está activado
   } 
 });
