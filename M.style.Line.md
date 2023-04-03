@@ -49,7 +49,7 @@ let line = new M.style.Line({
       scale: 3, // Escalado del patrón
       // SOLO ICONO:
       // Si name = ICON
-      color: '#FF0000' || 'red, // Color del patrón.Hexadecimal, nominal
+      color: '#FF0000' || 'red', // Color del patrón.Hexadecimal, nominal
       rotation: 0, // Ángulo de rotación
       offset: 5, // Desplazamiento del patrón
       spacing: 2, // Espacio
