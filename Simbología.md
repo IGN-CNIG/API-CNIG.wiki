@@ -53,7 +53,7 @@ let estiloPoint = new M.style.Point({
     }
 ...
 ```  
-El estilo puede asignarse a una capa, o directamente a uno o varios features, con lo que solo aplicaría a esos elementos. Es decir, tanto un objeto _layer_ como uno _feature_, tienen un atributo 'estilo':  
+El estilo puede asignarse a una capa, o directamente a uno o varios o objetos geográficos _"features"_, con lo que solo aplicaría a esos elementos. Es decir, tanto un objeto _layer_ como uno _feature_, tienen un atributo 'estilo':  
 ```javascript
 let feature = capaPuntual.getFeatures()[0];
 let estiloFeature = new M.style.Point({
@@ -70,15 +70,15 @@ let estiloFeature = new M.style.Point({
 
 feature.setStyle(estiloFeature);
 ```  
-El estilo de una capa aplica a todos sus features por defecto, sin que estos tengan que tener ningún estilo asociado. Pero en caso de tenerlo, un estilo a nivel de feature tiene preferencia a la hora de dibujarse respecto al de la capa. 
+El estilo de una capa aplica a todos sus objetos geográficos _"features"_ por defecto, sin que estos tengan que tener ningún estilo asociado. Pero en caso de tenerlo, un estilo a nivel de feature tiene preferencia a la hora de dibujarse respecto al de la capa. 
 
-Existe la opción de **forzar la propagación del estilo de una capa a todos sus features**, de modo que dichos features obtengan su propio objeto estilo, incluso aunque sean similares. Esto puede ser importante a la hora de realizar cambios posteriores en la simbología, como se explica más adelante. Para ello, al asignar el estilo a la capa, basta con establecer el parámetro '_applyToFeature_' a true:  
+Existe la opción de **forzar la propagación del estilo de una capa a todos sus objetos geográficos _"features"_**, de modo que dichos objetos geográficos _"features"_ obtengan su propio objeto estilo, incluso aunque sean similares. Esto puede ser importante a la hora de realizar cambios posteriores en la simbología, como se explica más adelante. Para ello, al asignar el estilo a la capa, basta con establecer el parámetro '_applyToFeature_' a true:  
 
 ```javascript
-// Asignamos el estilo a la capa propagando a features
+// Asignamos el estilo a la capa propagando a objetos geográficos _"features"_
 capaPuntual.setStyle(estiloPoint, true);  
 ```  
-> :bulb: Los estilos temáticos siempre propagan a los features, es decir, cada uno de ellos tendrá un estilo propio resultado de la aplicación del temático.
+> :bulb: Los estilos temáticos siempre propagan a los objetos geográficos _"features"_, es decir, cada uno de ellos tendrá un estilo propio resultado de la aplicación del temático.
 
 ## Acceder y modificar estilos ya existentes  
 Podemos acceder al estilo de una capa o feature, y en caso de ser un estilo temático, tener acceso a través del mismo a sus propiedades, para consultarlas, modificarlas, etc.  
@@ -95,9 +95,9 @@ let colorAnterior = capaPuntual.getStyle().get("fill.color");
 // Modificamos el color de relleno de la capa.
 capaPuntual.getStyle().set("fill.color","blue");  
 ```  
-Es importante tener en cuenta que, **si hemos asignado un estilo a una capa sin propagación a los features, estos no tienen estilo propio**, por lo que el ejemplo anterior funcionaría a nivel de capa, pero no a nivel de feature.
+Es importante tener en cuenta que, **si hemos asignado un estilo a una capa sin propagación a los objetos geográficos _"features"_, estos no tienen estilo propio**, por lo que el ejemplo anterior funcionaría a nivel de capa, pero no a nivel de feature.
 
-> :bulb: Cuidado con las **referencias**. Si asignamos un mismo objeto estilo a una capa y a uno de sus features, y se cambia posteriormente un atributo del estilo en el feature, cambiará en toda la capa, ya que ambos comparten el mismo estilo. Podemos clonar estilos a través de su método _.clone()_.  
+> :bulb: Cuidado con las **referencias**. Si asignamos un mismo objeto estilo a una capa y a uno de sus objetos geográficos _"features"_, y se cambia posteriormente un atributo del estilo en el feature, cambiará en toda la capa, ya que ambos comparten el mismo estilo. Podemos clonar estilos a través de su método _.clone()_.  
 
 Ejemplo clonando estilo:
 ```javascript
