@@ -17,9 +17,9 @@ Parámetros disponibles:
 * **name**: nombre de la capa en la leyenda.   
 * **url**: url del fichero o servicio que genera el GeoJSON.   
 * **extract**: _opcional_, activa la consulta por click en el feature, por defecto false.
-  * Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo extract a false, para que no sólo se active nuestro manejador.
+  * Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los objetos geográficos, hay que establecer el atributo extract a _falso_, para que no sólo se active nuestro manejador.
 
-  * Las capas GeoJSON cuenta con métedos get y set para modificar el extract.
+  * Las capas GeoJSON cuenta con métedos _GET_y _SET_ para modificar el extract.
 
 Dependiendo la fuente del GeoJSON, para añadirlo al API-CNIG:
 > :bulb: <a> En el caso de las capas de tipo GeoJSON, se diferencia si el mismo es servido (_url_) o si por el contrario lo tenemos en local (_source_). </a>
