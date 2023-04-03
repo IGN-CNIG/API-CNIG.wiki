@@ -26,4 +26,5 @@ Control que añade un botón de centrado del mapa en la ubicación del usuario.
             controls: ['location*true*false'],
         });
 ```
-
+_Aclaración_. El orden de los parámetros son:
+```nombreControl*tracking*highAccuracy```
