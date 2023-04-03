@@ -4,8 +4,12 @@ Control que añade un botón de centrado del mapa en la ubicación del usuario.
 
 ## Dependencias
 
-- apiign-1.0.0.ol.min.js
-- apiign-1.0.0.ol.min.css
+```html
+ <link href="https://componentes.cnig.es/api-core/assets/css/apiign.ol.min.css" rel="stylesheet" />
+ <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/apiign.ol.min.js"></script>
+ <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/configuration.js"></script>
+```
+
 
 ## Parámetros
 
