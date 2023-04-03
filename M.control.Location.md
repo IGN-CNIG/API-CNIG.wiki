@@ -2,7 +2,7 @@
 
 Control que añade un botón de centrado del mapa en la ubicación del usuario.
 
-## Dependencias
+# Dependencias
 
 ```html
  <link href="https://componentes.cnig.es/api-core/assets/css/apiign.ol.min.css" rel="stylesheet" />
@@ -11,13 +11,14 @@ Control que añade un botón de centrado del mapa en la ubicación del usuario.
 ```
 
 
-## Parámetros
+# Parámetros
 
 **tracking**: Indica si se desea posicionamiento continuo. Por defecto, *true*.
 
 **highAccuracy**: Indica si se desea alta precisión. Por defecto, *false*.
 
-## Ejemplo de uso
+
+# Ejemplo de uso
 
 ```
         const map = M.map({
