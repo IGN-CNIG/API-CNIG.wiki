@@ -1,6 +1,6 @@
 # M.control.Location
 
-Control que añade un botón de centrado en la posición del usuario.
+Control que añade un botón de centrado del mapa en la ubicación del usuario.
 
 ## Dependencias
 
