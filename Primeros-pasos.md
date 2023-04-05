@@ -34,8 +34,8 @@ Para añadir un mapa básico a tu página web, realiza los siguientes pasos:
 
 <script type="text/javascript">
     mapajs = M.map({
-    container:"map"
-});
+        container: "map"
+    });
 </script>
 ```
 Como no hemos especificado qué datos o capas queremos ver, por defecto API-IGN muestra el **ign-base**, consulta otras secciones de esta wiki para ver cómo cambiarlo y mostrar la información geográfica que quieras. 
