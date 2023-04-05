@@ -80,10 +80,10 @@ Una alternativa al paso 4 sería llamar al API Rest, que generará el código ja
 Y en caso de que queramos manipular el objeto mapa después de que nos sea devuelto, podemos indicar como parámetro opcional una función de **[callback](https://developer.mozilla.org/en-US/docs/Glossary/Callback_function)**:  
 ```javascript  
 <script type="text/javascript">
-  function mifuncion(json) {
-    var mapajs = json;
-    mapajs.addControls(['scale', 'location']);
-  }
+    function mifuncion(json) {
+        var mapajs = json;
+        mapajs.addControls(['scale', 'location']);
+    }
 </script>
 <script src="https://componentes.cnig.es/api-core/api/js?container=map&callback=mifuncion">
 </script>
