@@ -33,8 +33,8 @@ Para añadir un mapa básico a tu página web, realiza los siguientes pasos:
 ```javascript 
 
 <script type="text/javascript">
-mapajs = M.map({
-   container:"map"
+    mapajs = M.map({
+    container:"map"
 });
 </script>
 ```
