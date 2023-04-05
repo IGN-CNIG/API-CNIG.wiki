@@ -1,6 +1,6 @@
 Para añadir un mapa básico a tu página web, realiza los siguientes pasos:
 
-1.- Importa los siguientes ficheros en tu html:
+1.- Importa las dependencias en el documento html  (ficheros css y js):
 ```html
 <!-- fichero estilos -->
 <link href="https://componentes.cnig.es/api-core/assets/css/apiign.ol.min.css" rel="stylesheet" />
