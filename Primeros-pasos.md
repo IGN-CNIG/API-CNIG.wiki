@@ -90,7 +90,7 @@ Y en caso de que queramos manipular el objeto mapa después de que nos sea devue
 ```
 
 Ejemplo completo mediante API Rest:
-```
+```html
 <!DOCTYPE html>
 <html>
 <head>
