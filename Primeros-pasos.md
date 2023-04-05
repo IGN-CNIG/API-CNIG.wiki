@@ -73,7 +73,7 @@ Ejemplo básico completo mediante JS:
 
 **JSONP**
 
-Además de programarlo directamente, otra alternativa al paso 4 sería llamar al API Rest, que generará el código javascript del visor por nosotros. Para este ejemplo básico, únicamente necesitaría conocer el _id_ del _div_ donde dibujar el mapa:
+Una alternativa al paso 4 sería llamar al API Rest, que generará el código javascript del visualizador por nosotros. Para este ejemplo básico, únicamente se necesitaría conocer el _id_ del _div_ donde mostrar el mapa:
 ```html  
 <script type="text/javascript" src="https://componentes.cnig.es/api-core/api/js?container=map"></script>
 ```
