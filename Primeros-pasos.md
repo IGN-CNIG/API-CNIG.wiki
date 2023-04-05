@@ -38,7 +38,7 @@ Para añadir un mapa básico a tu página web, realiza los siguientes pasos:
     });
 </script>
 ```
-Como no hemos especificado qué datos o capas queremos ver, por defecto API-IGN muestra el **[TMS del ign-base](https://tms-ign-base.idee.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg)**. Para más información de cómo personalizar el mapa. 
+Como no hemos especificado qué datos o capas queremos ver, por defecto API-IGN muestra el **[TMS del ign-base](https://tms-ign-base.idee.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg)**. Más información de cómo personalizar el mapa. 
 
 Ejemplo básico completo mediante JS:
 ```html
