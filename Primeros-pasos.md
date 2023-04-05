@@ -39,7 +39,7 @@ mapajs = M.map({
 Como no hemos especificado qué datos o capas queremos ver, por defecto API-IGN muestra el **ign-base**, consulta otras secciones de esta wiki para ver cómo cambiarlo y mostrar la información geográfica que quieras. 
 
 Ejemplo básico completo mediante JS:
-```
+```html
 <!DOCTYPE html>
 <html>
 <head>
