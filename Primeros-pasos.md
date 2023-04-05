@@ -10,7 +10,7 @@ Para añadir un mapa básico a tu página web, realiza los siguientes pasos:
 <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/configuration.js"></script>
 ```
 
-2.- Aplicar un estilo básico para mostrar el mapa. En este caso se desea que el mapa ocupe el 100% de la página:
+2.- Aplica un estilo básico para mostrar el mapa. En este caso se desea que el mapa ocupe el 100% de la página:
 ```
 html,
 body {
