@@ -296,7 +296,7 @@ mapjs.on(M.evt.CLICK, (m) => {
 
 Evento | Descripción
 ---|---
-**M.evt.Move** | Evento usado principalmente para saber cuando se mueve el mapa.
+**M.evt.MOVE** | Evento usado principalmente para saber cuando se mueve el mapa.
 
 **Ejemplo**
 ``` javascript
