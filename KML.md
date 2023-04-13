@@ -36,6 +36,26 @@ Los parametros indicados corresponden a:
   * Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo extract a false, para que no sólo se active nuestro manejador.
 
   * Las capas KML cuenta con métedos get y set para modificar el extract.
+* **options**: Parámetros que se pasarán a la implementación.
+  * label: Etiquetado.
+  * visibility: Define si la capa es visible o no.
+  * style: Define el estilo de la capa.
+  * minZoom. Zoom mínimo aplicable a la capa.
+  * maxZoom. Zoom máximo aplicable a la capa.
+  * displayInLayerSwitcher. Indica si la capa se muestra en el selector de capas.
+  * opacity. Opacidad de capa, por defecto 1.
+* **vendorOptions**: Opciones para la biblioteca base. Ejemplo vendorOptions:
+```javascript
+import OLSourceVector from 'ol/source/Vector';
+{
+ opacity: 0.1,
+ source: new OLSourceVector({
+   attributions: 'kml',
+   ...
+ })
+}
+```
+
 
 Los métodos de mapa _getKML(layer)_ y _removeKML(layer)_ permiten gestionar las capas KML existentes.  
 
