@@ -43,4 +43,27 @@ Donde:
 * **name**: Identifier de la Layer en el Capabilities del servicio.
 * **matrixSet**: La matriz seleccionada de las definidas en el Capabilities del servicio.
 * **legend**: Nombre que mostrará la capa en el árbol de contenido, si existe.
-* **format**: Opcionalmente, el formato en el que solicitar la imagen
+* **format**: Opcionalmente, el formato en el que solicitar la imagen.
+* **options**: Estas opciones se mandarán a la implementación de la capa.
+  * maxZoom: Zoom máximo aplicable a la capa.
+  * minZoom: Zoom mínimo aplicable a la capa.
+  * minScale: Escala mínima.
+  * maxScale: Escala máxima.
+  * minResolution: Resolucción mínima.
+  * maxResolution: Resolucción máxima.
+  * format: Formato.
+  * visibility: Define si la capa es visible o no. Verdadero por defecto.
+  * displayInLayerSwitcher: Indica si la capa se muestra en el selector de capas.
+  * opacity: Opacidad de capa, por defecto 1.
+* **vendorOptions**. Opciones para la biblioteca base. Ejemplo vendorOptions:
+```javascript
+import { default as OLSourceWMTS } from 'ol/source/WMTS';
+{
+ opacity: 0.1,
+ source: new OLSourceWMTS({
+   attributions: 'wmts',
+   ...
+ })
+}
+```
+
