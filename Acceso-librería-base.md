@@ -12,11 +12,14 @@ mapajs = M.map({
 });
 
 // Accedemos al OL
-var mapaOL = mapajs.getMapImpl();
+const mapaOL = mapajs.getMapImpl();
 
 // Puede hacerse lo mismo con los objetos de tipo Layer
 // En este caso, estamos usando la implementación de OL
-var layerOL = layer.getImpl().getOL3Layer();
+const layerOL = layer.getImpl().getOL3Layer();
 ```
+
+Para la manipulación del mapa de la librería base se tiene que acceder a `.getMapImpl()`, en el caso de las capas se accede a `.getImpl()` y se utilizan los métodos `.getOL3Layer()` y `.setOL3Layer()`.
+
 En el desarrollo de una página web que accede y manipula directamente los objetos de la librería de mapas base, se recomienda que el código que lo hace se encuentre claramente independizado del resto, aplicando un enfoque **fachada/implementación**, de manera que sea fácil identificarlo en el caso de que se tenga que tratar. Es por ejemplo lo que se hace en los plugins.  
 
