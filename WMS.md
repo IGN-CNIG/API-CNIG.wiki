@@ -66,6 +66,33 @@ Los parámetros **url** y **name** especifican la url del servicio y el nombre d
 * **transparent**: '_false_' si es una capa base, '_true_' en caso contrario.  
 * **tiled**: '_true_' si queremos dividir la capa en tiles, '_false_' en caso contrario.  
 * **visibility**: '_true_' si la capa es visible, '_false_' si queremos que no lo sea. En este caso la capa sería detectado por los plugins de tablas de contenidos y aparecería como no visible.
+* **options**: Estas opciones se mandarán a la implementación de la capa.
+  * visibility: Indica la visibilidad de la capa.
+  * singleTile: Indica si la tesela es única o no.
+  * numZoomLevels: Número de niveles de zoom.
+  * animated: Define si la capa está animada, el valor predeterminado es falso.
+  * format: Formato de la capa, por defecto image/png.
+  * styles: Estilos de la capa.
+  * sldBody: Parámetros "ol.source.ImageWMS".
+  * minZoom: Zoom mínimo aplicable a la capa.
+  * maxZoom: Zoom máximo aplicable a la capa.
+  * queryable: Indica si la capa es consultable.
+  * minScale: Escala mínima.
+  * maxScale: Escala máxima.
+  * minResolution: Resolución mínima.
+  * maxResolution: Resolución máxima.
+  * animated: Define si la capa está animada, el valor predeterminado es falso.
+* **vendorOptions**: Opciones para la biblioteca base. Ejemplo vendorOptions:
+```javascript
+import OLSourceTileWMS from 'ol/source/TileWMS';
+{
+ opacity: 0.1,
+ source: new OLSourceTileWMS({
+   attributions: 'wms',
+   ...
+ })
+}
+```
 
 Opcionalmente, pueden especificarse las **resoluciones mínima y máxima** de dibujado de las capas, con lo que se establecerían los niveles de zoom en los que sería visible. Esto se hace en un segundo array de opciones, mediante los parámetros 'maxResolution' y 'minResolution':  
 
