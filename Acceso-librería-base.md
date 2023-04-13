@@ -17,6 +17,8 @@ const mapaOL = mapajs.getMapImpl();
 // Puede hacerse lo mismo con los objetos de tipo Layer
 // En este caso, estamos usando la implementación de OL
 const layerOL = layer.getImpl().getOL3Layer();
+// Se puede incluir una capa de OL usando el método setOL3Layer
+const nuevalayerOL = layer.getImpl().setOL3Layer(layerOL);
 ```
 
 Para la manipulación del mapa de la librería base se tiene que acceder a `.getMapImpl()`, en el caso de las capas se accede a `.getImpl()` y se utilizan los métodos `.getOL3Layer()` y `.setOL3Layer()`.
