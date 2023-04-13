@@ -21,6 +21,27 @@ Parámetros disponibles:
 
   * Las capas GeoJSON cuenta con métedos _GET_y _SET_ para modificar el extract.
 
+* **options**: Estas opciones se mandarán a la implementación.
+  * hide: Atributos ocultos.
+  * show: Mostrar atributos.
+  * minZoom: Zoom mínimo aplicable a la capa.
+  * maxZoom: Zoom máximo aplicable a la capa.
+  * visibility: Define si la capa es visible o no. Verdadero por defecto.
+  * displayInLayerSwitcher: Indica si la capa se muestra en el selector de capas.
+  * opacity: Opacidad de capa, por defecto 1.
+  * style: Define el estilo de la capa.
+* **vendorOptions**: Opciones para la biblioteca base. Ejemplo vendorOptions:
+```javascript
+import OLSourceVector from 'ol/source/Vector';
+{
+ opacity: 0.1,
+ source: new OLSourceVector({
+   attributions: 'geojson',
+   ...
+ })
+}
+```
+
 Dependiendo la fuente del GeoJSON, para añadirlo al API-CNIG:
 > :bulb: <a> En el caso de las capas de tipo GeoJSON, se diferencia si el mismo es servido (_url_) o si por el contrario lo tenemos en local (_source_). </a>
 
