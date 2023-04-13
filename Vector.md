@@ -9,3 +9,23 @@ Para añadir los "features" a la capa, se tienen que crear con [M.Feature](https
 capaVectorial.addFeatures([features])
 ```
  ⚠️  Las capas vector son unas capas vectoriales básicas, **no tienen el parámetro extract**. El parámetro extract en las capas vectoriales activa la consulta por click en el feature.
+
+Parámetros options y vendorOptions:
+* **options**: Estas opciones se mandarán a la implementación de la capa.
+  * style. Define el estilo de la capa.
+  * minZoom. Zoom mínimo aplicable a la capa.
+  * maxZoom. Zoom máximo aplicable a la capa.
+  * visibility. Define si la capa es visible o no. Verdadero por defecto.
+  * displayInLayerSwitcher. Indica si la capa se muestra en el selector de capas.
+  * opacity. Opacidad de capa, por defecto 1.
+* **vendorOptions**: Opciones para la biblioteca base. Ejemplo vendorOptions:
+```javascript
+import OLSourceVector from 'ol/source/Vector';
+{
+ opacity: 0.1,
+ source: new OLSourceVector({
+   attributions: 'vector',
+   ...
+ })
+}
+```
