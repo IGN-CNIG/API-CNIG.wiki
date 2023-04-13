@@ -15,11 +15,16 @@ datasource.bds=*******
 datasource.usernames=*******
 datasource.passwords=*******
 
-
 #Comunes
 datasource.driverClassName=org.postgresql.Driver
 datasource.hibernate.dialect=org.hibernate.spatial.dialect.postgis.PostgisDialect
 datasource.maxPoolSize=3
+```
+
+### Creación del token
+Para la creación del token se tienen que usar los atributos "host", "port", "name" (nombre de la base de datos), "password" y "user" con su valor correspondiente separados por &. Esto se tiene que encriptar en base64, por ejemplo utilizando btoa.
+```
+btoa("host=localhost&port=8080&name=bdName&user=admin&password=admin")
 ```
 
 # Configuración de la conexión (smtp), envío de emails.
