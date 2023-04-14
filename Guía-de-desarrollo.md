@@ -6,6 +6,10 @@ Para crear el plugin base se tiene que ejecutar el comando `api-cnig-create-plug
 
 Usando el comando `npm install` y `npm start` para empezar el desarrollo.
 
+Para generar el plugin compilado se ejecutará el comando `npm run build`.
+
+Al ejecutar el comando `npm start` automáticamente se nos abrirá el test de desarrollo y si se quiere acceder al test de producción se tendrá que cambiar la URL en el navegador apuntando al fichero `prod.html` (es necesario que el plugin este compilado antes).
+
 Se tiene que tener en cuenta los requisitos de desarrollo sobre la fachada y la implementación.
 
 **Fachada e implementación**
