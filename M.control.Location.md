@@ -33,6 +33,6 @@ Para que el plugin funcione correctamente es necesario importar las siguientes d
         });
 ```
 _Aclaración_. 
-El orden de los parámetros son:
+El orden de los parámetros es:
 
 ```controls: ['location*tracking*highAccuracy']```
