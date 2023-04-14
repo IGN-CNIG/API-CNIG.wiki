@@ -36,3 +36,8 @@ También es posible desactivar el uso de proxys:
 ```javascript
 M.proxy(false);
 ``` 
+En caso del proxy este activado y se realicen peticiones con M.remote.get o M.remote.post pasarán por el proxy, por ejemplo:
+```
+https://componentes.cnig.es/api-core/api/proxy?url=https%3A%2F%2Fwww.idee.es%2FcommunicationsPoolServlet%2FSearchAssistant%3Fmaxresults%3D5%26name_equals%3DCALLE%2520SIERPES%25202%2520%2520Sevilla&callback=mapea_jsonphandler_07327580601619821
+```
+En caso de estar desactivado se realizará la petición directamente, teniendo en cuenta que puede dar problemas de CORS al estar realizando peticiones de un servidor a otro que son de distinto dominio. 
