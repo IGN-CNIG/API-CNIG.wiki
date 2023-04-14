@@ -14,3 +14,12 @@ Presentamos a continuación una lista con algunos de estos problemas que puede e
 ```html
    <select class="m-wmcselector-select" data-role="none">
 ```
+- Problema: Apache tomcat no admite "{}" en las peticiones de la api rest. Para solucionarlo incluir dentro del archivo server.xml (/usr/local/tomcat/conf/server.xml), la siguiente línea:
+
+ ```
+ <Connector port="8080" protocol="HTTP/1.1" connectionTimeout="20000" redirectPort="8443" URIEncoding="UTF-8" relaxedQueryChars="{,}" />
+```
+
+   
+
+ 
