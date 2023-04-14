@@ -1,7 +1,14 @@
 # Guía de desarrollo de plugins
-De manera inicial, partimos de un [ejemplo de estructura de los plugin](https://github.com/gdtel-cnig-develop/ejemplo-plugin) que dispone ya de los ficheros que se describen en esta guía y que simplifica en gran medida el trabajo del programador
 
-Fachada e implementación
+Existe una herramienta para crear la estructura base del plugin, se instala con el comando `npm install -g api-cnig-create-plugin@latest`. 
+
+Para crear el plugin base se tiene que ejecutar el comando `api-cnig-create-plugin` donde se nos requerirá un nombre para el mismo.
+
+Usando el comando `npm install` y `npm start` para empezar el desarrollo.
+
+Se tiene que tener en cuenta los requisitos de desarrollo sobre la fachada y la implementación.
+
+**Fachada e implementación**
 
 En el desarrollo son importantes los conceptos de fachada e implementación. Uno de los objetivos del API es independizar en medida de lo posible los desarrollos funcionales de las librerías de mapas en la que se apoyan (open layers, leaflet, etc.), de modo que adaptar un desarrollo a una nueva librería de mapas implique rehacer la menor parte posible.
 
