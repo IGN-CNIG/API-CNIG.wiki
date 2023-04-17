@@ -54,4 +54,6 @@ const map = M.map({
 ``` 
 ### Ejemplos
 **Configuración de visualizador**: https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/configuracionVisualizador01.html  
-**Configuración de idioma a través de una extensión personalizada**: https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/cambioIdioma01.html
+**Configuración de idioma a través de una extensión personalizada**:    
+https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/cambioIdioma01.html  
+**Extensión fuentes de datos**:   https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/attributions01.html
