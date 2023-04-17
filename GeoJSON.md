@@ -94,4 +94,6 @@ const layer = new M.layer.GeoJSON(
              url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=tematicos:Provincias&maxFeatures=50&outputFormat=application/json"});
 
 mapajs.addLayers(layer);
-```
+```  
+### Ejemplos
+**Fichero vectorial GeoJSON**: https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/GeoJSON01.html
