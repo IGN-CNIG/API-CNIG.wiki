@@ -4,8 +4,8 @@ Control que añade botones de '+' y '-' para acercarse y alejarse del mapa.
 
 ## Dependencias
 
-- apiign-1.0.0.ol.min.js
-- apiign-1.0.0.ol.min.css
+- https://componentes.cnig.es/api-core/js/apiign.ol.min.js
+- https://componentes.cnig.es/api-core/assets/css/apiign.ol.min.css
 
 ## Parámetros
 
