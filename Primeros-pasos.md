@@ -121,3 +121,6 @@ Ejemplo completo mediante API Rest:
 </body>
 </html>
 ```
+### Ejemplos
+**Visualizador de ejemplo**: https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/ejemploVisualizador01.html
+**Visualizador base**: https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/visualizadorBase01.html
