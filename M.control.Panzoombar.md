@@ -16,6 +16,6 @@ Este control no tiene parámetros.
 ```
         const map = M.map({
             container: 'mapjs',
-            controls: ['panzoom'],
+            controls: ['panzoombar'],
         });
 ```
