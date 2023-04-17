@@ -52,3 +52,6 @@ const map = M.map({
   bbox: [-3132050.401125163, 3036505.360983581, 983484.0466877755, 5563700.732843714],
 });
 ``` 
+### Ejemplos
+**configuración de visualizador**: https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/configuracionVisualizador01.html
+**Configuración de idioma a través de una extensión personalizada**: https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/cambioIdioma01.html
