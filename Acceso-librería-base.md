@@ -27,3 +27,10 @@ Otra forma de manipulación de la librería base es utilizando el parámetro **v
 
 En el desarrollo de una página web que accede y manipula directamente los objetos de la librería de mapas base, se recomienda que el código que lo hace se encuentre claramente independizado del resto, aplicando un enfoque **fachada/implementación**, de manera que sea fácil identificarlo en el caso de que se tenga que tratar. Es por ejemplo lo que se hace en los plugins.  
 
+### Ejemplos
+**Acceso a mapa OL**: https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/map_OL01.html  
+**Extensión escala gráfica OL**: https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/escalaGrafica01.html
+**Extensión de pantalla completa OL**: https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/PantallaCompleta01.html
+**Popup personalizado desde OL**: https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/popupPersonalizadoOL01.html
+
+
