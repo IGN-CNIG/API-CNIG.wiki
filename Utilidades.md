@@ -38,7 +38,7 @@ Ejemplo de uso:
   popup.addTab(featureTabOpts);
   // Finalmente se añade al mapa, especificando las Coordenadas
   mapajs.addPopup(popup, [240829,4143088]);
-});
+
 ```
 Un popup puede tener tantas pestañas como se desee.  
 
