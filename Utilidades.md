@@ -58,10 +58,6 @@ mapa.on(M.evt.CLICK, (e) => {
   	M.dialog.info(res.text);
   });
 });
-
-
-;
-});
 ```
 ***
 **Formateador WKT**
