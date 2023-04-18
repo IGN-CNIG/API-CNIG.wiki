@@ -24,6 +24,7 @@ const popup = mapajs.getPopup();
 mapajs.removePopup();
 ```
 Para construirlo, necesitamos una pestaña con el contenido, y unas coordenadas para añadirlo al mapa.
+
 Ejemplo de uso:
 ```javascript  
 // Creamos un objeto tab 
