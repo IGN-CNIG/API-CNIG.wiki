@@ -47,6 +47,7 @@ El visualizador de ejemplo que consta de:
 > * Plugin ShareMap: M.plugin.ShareMap({...});
 > * Mapa con las siguientes características: zoom 5, maxZoom 20, minZoom 4 Y center:[-467062.8225, 4683459.6216]
 * [Vectorial KML](https://componentes.cnig.es/api-core/visor.jsp)
+
 El visualizador de ejemplo que consta de:
 > * Varios plugins: ignsearch, attributions, sharemap...
 > * Varios controles: panzoom, scale, scaleline...
