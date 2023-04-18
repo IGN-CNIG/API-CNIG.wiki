@@ -28,6 +28,7 @@ El visualizador de ejemplo que consta de:
 
 
 * [Parametrización Visualizadores](https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68). 
+
 Es posible parametrizar los visualizadores desarrollados con la API-CNIG indicando mediante coordenadas una localización y nivel de zoom.
 [Más información](https://github.com/IGN-CNIG/API-CNIG/wiki/Parametrizaci%C3%B3n-Visualizadores). 
 
@@ -40,9 +41,14 @@ El visualizador que consta de:
 **API JavaScript**:
 
 * [Visualizador](https://componentes.cnig.es/api-core/backimglayer.jsp)
+
 El visualizador de ejemplo que consta de:
 > * Plugin BackImgLayer: new M.plugin.BackImgLayer({...});
 > * Plugin ShareMap: M.plugin.ShareMap({...});
 > * Mapa con las siguientes características: zoom 5, maxZoom 20, minZoom 4 Y center:[-467062.8225, 4683459.6216]
 * [Vectorial KML](https://componentes.cnig.es/api-core/visor.jsp)
+El visualizador de ejemplo que consta de:
+> * Varios plugins: ignsearch, attributions, sharemap...
+> * Varios controles: panzoom, scale, scaleline...
+> * Varias capas WMS, WMTS y KML
 * [Visualizador en Geográficas](https://componentes.cnig.es/api-core/WebSemantica.jsp)
