@@ -115,6 +115,6 @@ También puede usarse para listas de capas:
 - _removeWMS([layer1, layer2])_
 - _removeLayers([layer1, layer2])_ 
 
-### Ejemplos:
+### Ejemplos
 **Servicio WMS Ráster**: https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/WMSraster01.html  
 **Servicio WMS capa vectorial**: https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/WMSvector01.html
