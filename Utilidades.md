@@ -6,6 +6,13 @@ M.dialog.error('Mensaje de error'); // color rojo
 M.dialog.success('Mensaje de éxito'); // color verde
 ```
 Cada tipo de diálogo tiene asociado un color diferente, y se cierran cuando el usuario pincha el botón de aceptar.
+
+Ejemplo de uso:
+```javascript  
+mapa.on(M.evt.CLICK, (m) => {
+  M.dialog.info('Se ha pulsado en el mapa');
+})
+```
 ***
   
 **Popups**  
