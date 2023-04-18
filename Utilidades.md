@@ -48,21 +48,19 @@ Un popup puede tener tantas pestañas como se desee.
 El API incluye un mecanismo para realizar peticiones AJAX, haciendo uso de proxy si este está configurado, evitando de esta forma tener que escribir todo el código para hacer la petición o tener que hacer uso de más librerías que facilitan esta tarea.
 
 ```javascript
-//Creamos el mapa
-const mapajs = M.map({
-  container: "map",
-  wmcfiles: ["cdau"]
+mapa.on(M.evt.CLICK, (e) => {   
+   //Hacemos una peticón get con M.remote
+   M.remote.get("http://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR",
+     {'SRS':mapa.getProjection().code,
+      'Coordenada_X':e.coord[0],
+      'Coordenada_Y':e.coord[1]}
+   ).then(function(res){
+  	M.dialog.info(res.text);
+  });
 });
 
-mapajs.getMapImpl().on('click',function(e){
 
-//Hacemos una peticón get con M.remote
-  M.remote.get("http://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR",
-{'SRS':mapajs.getProjection().code,
-'Coordenada_X':e.coordinate[0],
-'Coordenada_Y':e.coordinate[1]}).then(function(res){
-  	alert(res.text);
-  });
+;
 });
 ```
 ***
