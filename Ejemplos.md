@@ -29,7 +29,7 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
     > - Plugin sharemap: sharemap=https://componentes.cnig.es/api-core/*BR
 
 
-* [Parametrización Visualizadores](https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68)
+* Ejemplo 3: [Parametrización Visualizadores](https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68)
 
     Es posible parametrizar los visualizadores desarrollados con la API-CNIG indicando mediante coordenadas una localización y nivel de zoom.
 [Más información](https://github.com/IGN-CNIG/API-CNIG/wiki/Parametrizaci%C3%B3n-Visualizadores). 
@@ -42,18 +42,18 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
 
 ### **API JavaScript**
 
-* [Visualizador con plugins, zoom, maxZoom y minZoom específicos](https://componentes.cnig.es/api-core/backimglayer.jsp)
+* Ejemplo 1: [Visualizador con plugins, zoom, maxZoom y minZoom específicos](https://componentes.cnig.es/api-core/backimglayer.jsp)
 
 El visualizador de ejemplo que consta de:
 > * Plugin BackImgLayer: new M.plugin.BackImgLayer({...});
 > * Plugin ShareMap: M.plugin.ShareMap({...});
 > * Mapa con las siguientes características: zoom 5, maxZoom 20, minZoom 4 Y center:[-467062.8225, 4683459.6216]
 
-* [Visualizador con capa KML, WMTS y WMS, controles y plugins](https://componentes.cnig.es/api-core/visor.jsp)
+* Ejemplo 2: [Visualizador con capa KML, WMTS y WMS, controles y plugins](https://componentes.cnig.es/api-core/visor.jsp)
 
 El visualizador de ejemplo que consta de:
 > * Varios plugins: ignsearch, attributions, sharemap...
 > * Varios controles: panzoom, scale, scaleline...
 > * Varias capas WMS, WMTS y KML
 
-* [Visualizador en Geográficas](https://componentes.cnig.es/api-core/WebSemantica.jsp): contiene controles, plugins, capas y características específicas del mapa.
+* Ejemplo3: [Visualizador en Geográficas](https://componentes.cnig.es/api-core/WebSemantica.jsp): contiene controles, plugins, capas y características específicas del mapa.
