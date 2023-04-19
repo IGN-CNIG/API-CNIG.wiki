@@ -7,7 +7,7 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
 
 **API REST**
 
-[Visualizador con controles, centrado, zoom y proyección específica](https://componentes.cnig.es/api-core/?controls=panzoom,scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers&center=-118114.81174504594,4397718.761898104&zoom=6&projection=EPSG:3857*m) 
+* Ejemplo 1: [Visualizador con controles, centrado, zoom y proyección específica](https://componentes.cnig.es/api-core/?controls=panzoom,scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers&center=-118114.81174504594,4397718.761898104&zoom=6&projection=EPSG:3857*m) 
 
 El visualizador de ejemplo que consta de:
 > * Lista de controles para añadir al mapa: panzoom,scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers
