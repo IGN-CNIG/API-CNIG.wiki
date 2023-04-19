@@ -40,7 +40,7 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
     > * Centro predefinido: center=-7.1,38.68
 
 
-**API JavaScript**:
+### **API JavaScript**
 
 * [Visualizador con plugins, zoom, maxZoom y minZoom específicos](https://componentes.cnig.es/api-core/backimglayer.jsp)
 
