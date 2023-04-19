@@ -53,4 +53,5 @@ El visualizador de ejemplo que consta de:
 > * Varios plugins: ignsearch, attributions, sharemap...
 > * Varios controles: panzoom, scale, scaleline...
 > * Varias capas WMS, WMTS y KML
-* [Visualizador en Geográficas](https://componentes.cnig.es/api-core/WebSemantica.jsp)
+
+* [Visualizador en Geográficas](https://componentes.cnig.es/api-core/WebSemantica.jsp): contiene controles, plugins, capas y características específicas del mapa.
