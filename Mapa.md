@@ -5,8 +5,8 @@ Más información: https://github.com/IGN-CNIG/API-CNIG/wiki/Personalizar-el-map
 
 ### Parámetros de invocación
 
-### Traducción 
-Permiten establecer un idioma concreto al mapa, controles y plugins. [Más información]
+### Traducción  
+Permiten establecer un idioma concreto al mapa, controles y plugins. [Más información](https://github.com/IGN-CNIG/API-CNIG/wiki/i18n).
 
 ### Controles
 https://github.com/IGN-CNIG/API-CNIG/wiki/Controles-b%C3%A1sicos
