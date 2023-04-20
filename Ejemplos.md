@@ -61,7 +61,7 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
     >      - plugin [IGNsearchLocator](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/ignsearchlocator/README.md): new M.plugin.IGNSearchLocator({...});
     >      - plugin [Attributions](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/attributions/README.md): new M.plugin.attributions({...});
     >      - plugin [ShareMap](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/sharemap/README.md): M.plugin.ShareMap({...});
-    > * Controles: [panzoom](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Panzoom),[scale](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scale), [scaleline](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scaleline)
+    > * [Controles](https://github.com/IGN-CNIG/API-CNIG/wiki/Controles-b%C3%A1sicos): [panzoom](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Panzoom),[scale](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scale), [scaleline](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scaleline)
     > * [Capas](https://github.com/IGN-CNIG/API-CNIG/wiki/Capas):
     >      - [WMS](https://github.com/IGN-CNIG/API-CNIG/wiki/WMS): new M.layer.WMS({...});
     >      - [WMTS](https://github.com/IGN-CNIG/API-CNIG/wiki/WMTS): new M.layer.WMTS({...});
