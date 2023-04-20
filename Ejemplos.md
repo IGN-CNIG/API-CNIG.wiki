@@ -14,9 +14,9 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
     Parámetros:
     > - [Controles](https://github.com/IGN-CNIG/API-CNIG/wiki/Controles-b%C3%A1sicos): [panzoom](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Panzoom),[scale](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scale),[scaleline](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scaleline),[panzoombar](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Panzoombar),[panzoom](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Panzoom),[location](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Location),[getfeatureinfo](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Getfeatureinfo),[rotate](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Rotate),[backgroundlayers](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Backgroundlayers)
     > - [Opciones](https://github.com/IGN-CNIG/API-CNIG/wiki/Opciones): 
-    >     + Centrado: center=-118114.81174504594,4397718.761898104
-    >     + Zoom de la vista: zoom=6
-    >     + Proyección del mapa: projection=EPSG:3857*m
+    >     + center=-118114.81174504594,4397718.761898104
+    >     + zoom=6
+    >     + projection=EPSG:3857*m
 
 
 
