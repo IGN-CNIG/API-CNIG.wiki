@@ -9,6 +9,5 @@ El API provee de un servicio rest que, mediante una url, permite construir un vi
 </iframe>
 ```
 
-Parámetros disponibles:
-Parametrización API REST
+**Parámetros disponibles:**
 https://github.com/IGN-CNIG/API-CNIG/wiki/Parametrizaci%C3%B3n-API-REST
