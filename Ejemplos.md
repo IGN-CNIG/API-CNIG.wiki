@@ -47,7 +47,7 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
 
 
     > * Plugins:
-    >      - plugin BackImgLayer: new M.plugin.BackImgLayer({...});
+    >      - plugin [BackImgLayer](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/backimglayer/README.md): new M.plugin.BackImgLayer({...});
     >      - plugin ShareMap: M.plugin.ShareMap({...});
     > * Zoom de la vista: 
     >      - zoom:5
