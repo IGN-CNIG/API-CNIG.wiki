@@ -49,7 +49,7 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
     > * [Plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/Plugins):
     >      - [BackImgLayer](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/backimglayer/README.md): new M.plugin.BackImgLayer({...});
     >      - [ShareMap](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/sharemap/README.md): M.plugin.ShareMap({...});
-    > * Zoom de la vista: 
+    > * [Opciones](https://github.com/IGN-CNIG/API-CNIG/wiki/Opciones): 
     >      - zoom:5
     >      - maxZoom:20
     >      - minZoom:4
