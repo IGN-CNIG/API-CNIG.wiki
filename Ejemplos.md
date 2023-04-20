@@ -56,4 +56,4 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
     > * Varios controles: panzoom, scale, scaleline...
     > * Varias capas WMS, WMTS y KML
 
-* Ejemplo3: [Visualizador en Geográficas](https://componentes.cnig.es/api-core/WebSemantica.jsp): contiene controles, plugins, capas y características específicas del mapa.
+* Ejemplo 3: [Visualizador en Geográficas](https://componentes.cnig.es/api-core/WebSemantica.jsp): contiene controles, plugins, capas y características específicas del mapa.
