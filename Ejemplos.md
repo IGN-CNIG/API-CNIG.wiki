@@ -57,7 +57,7 @@ A continuación se muestran algunos ejemplos construidos con la API REST:
 
 A continuación se muestran algunos ejemplos construidos con la API JavaScript:
 
-* Ejemplo 1: [Visualizador con plugins, zoom, maxZoom y minZoom específicos](https://componentes.cnig.es/api-core/backimglayer.jsp)
+* Ejemplo 1: [Visualizador básico con opciones y plugins](https://componentes.cnig.es/api-core/backimglayer.jsp)
 
 
     > * [Plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/Plugins):
