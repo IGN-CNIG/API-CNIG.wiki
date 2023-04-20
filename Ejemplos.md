@@ -9,6 +9,11 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
 
 * Ejemplo 1: [Visualizador con controles, centrado, zoom y proyección específica](https://componentes.cnig.es/api-core/?controls=panzoom,scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers&center=-118114.81174504594,4397718.761898104&zoom=6&projection=EPSG:3857*m) 
 
+``` javascript
+https://componentes.cnig.es/api-core/?controls=panzoom,scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers&center=-118114.81174504594,4397718.761898104&zoom=6&projection=EPSG:3857*m
+
+```
+
     Parámetros:
     > - [Controles](https://github.com/IGN-CNIG/API-CNIG/wiki/Controles-b%C3%A1sicos): [panzoom](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Panzoom),[scale](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scale),[scaleline](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scaleline),[panzoombar](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Panzoombar),[panzoom](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Panzoom),[location](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Location),[getfeatureinfo](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Getfeatureinfo),[rotate](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Rotate),[backgroundlayers](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Backgroundlayers)
     > - [Opciones](https://github.com/IGN-CNIG/API-CNIG/wiki/Opciones): 
