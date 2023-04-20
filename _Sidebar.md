@@ -34,7 +34,7 @@
 
 [**5. API REST**](API-REST)  
 &nbsp;[**5.1. Definición y ejemplos**](Definicion-y-ejemplos)  
-&nbsp;[**5.2. Parametrización**](Parametrizaci%C3%B3n-Visualizadores)  
+&nbsp;[**5.2. Parametrización**](Parametrización)  
 &nbsp;[**5.1. Base de Datos**](API-REST-base-de-datos)   
 
 [**6. SOLUCIÓN DE PROBLEMAS**](Solucion-de-problemas)  
