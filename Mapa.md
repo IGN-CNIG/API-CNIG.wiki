@@ -3,7 +3,7 @@ La personalización del mapa que queremos construir recae en las siguientes cate
 
 Más información: https://github.com/IGN-CNIG/API-CNIG/wiki/Personalizar-el-mapa
 
-### Parámetrps de invocación
+### Parámetros de invocación
 xx
 
 ### Traducción 
