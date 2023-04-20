@@ -47,7 +47,6 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
 
 
     > * Plugins:
-
           - plugin BackImgLayer: new M.plugin.BackImgLayer({...});
           - plugin ShareMap: M.plugin.ShareMap({...});
 
