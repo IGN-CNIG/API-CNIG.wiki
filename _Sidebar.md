@@ -7,7 +7,7 @@
 &nbsp; [**1.5. Primeros pasos**](1.5.-Primeros-pasos)  
 
 [**2. MAPA**](Mapa)  
-&nbsp;[**2.1. Controles básicos y opciones**](Controles-basicos-y-opciones)  
+&nbsp;[**2.1. Controles básicos y opciones**](2.1.-Controles-basicos-y-opciones)  
 &nbsp;[**2.2. Capas**](Capas)  
 &nbsp; [**> Fuente**](Fuente)  
 &nbsp; &#8226; [**Capas vectoriales**](Capas-vectoriales)    
