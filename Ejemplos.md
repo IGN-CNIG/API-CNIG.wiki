@@ -46,9 +46,14 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
 * Ejemplo 1: [Visualizador con plugins, zoom, maxZoom y minZoom específicos](https://componentes.cnig.es/api-core/backimglayer.jsp)
 
     Parámetros:
-    > * Plugin BackImgLayer: new M.plugin.BackImgLayer({...});
-    > * Plugin ShareMap: M.plugin.ShareMap({...});
-    > * Mapa con las siguientes características: zoom 5, maxZoom 20, minZoom 4 Y center:[-467062.8225, 4683459.6216]
+    > * Plugins:
+          - plugin BackImgLayer: new M.plugin.BackImgLayer({...});
+          - plugin ShareMap: M.plugin.ShareMap({...});
+    > * Zoom de la vista: 
+          - zoom:5
+          - maxZoom:20
+          - minZoom:4
+    > * Centrado: center:[-467062.8225, 4683459.6216]
 
 * Ejemplo 2: [Visualizador con capa KML, WMTS y WMS, controles y plugins](https://componentes.cnig.es/api-core/visor.jsp)
 
