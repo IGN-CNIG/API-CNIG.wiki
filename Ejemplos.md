@@ -11,8 +11,8 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
 
     Consta de:
     > - Controles: panzoom,scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers
-    > - Centrado en el mapa: center=-118114.81174504594,4397718.761898104
-    > - Zoom para aplicar a la vista del mapa: zoom=6
+    > - Centrado: center=-118114.81174504594,4397718.761898104
+    > - Zoom: zoom=6
     > - Proyección del mapa: projection=EPSG:3857*m
 
 
