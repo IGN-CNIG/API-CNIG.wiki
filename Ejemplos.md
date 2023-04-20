@@ -31,11 +31,6 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
     >     + center=-118114.81174504594,4397718.761898104
     >     + zoom=6
     >     + projection=EPSG:3857*m    
-
-
-> - Centrado: center=-118114.81174504594,4397718.761898104
-    > - Zoom de la vista: zoom=6
-    > - Proyección del mapa: projection=EPSG:3857*m
     > - Plugins: 
     >     + plugins=vectors,measurebar,overviewmap
     >     + sharemap=https://componentes.cnig.es/api-core/*BR
