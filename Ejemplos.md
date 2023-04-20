@@ -57,7 +57,7 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
 
 * Ejemplo 2: [Visualizador con capa KML, WMTS y WMS, controles y plugins](https://componentes.cnig.es/api-core/visor.jsp)
 
-    > * Plugins
+    > * Plugins:
     >      - plugin IGNsearchLocator: new M.plugin.IGNSearchLocator({...});
     >      - plugin Attributions: new M.plugin.attributions({...});
     >      - plugin ShareMap: M.plugin.ShareMap({...});
