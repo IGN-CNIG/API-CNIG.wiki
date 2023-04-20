@@ -48,7 +48,7 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
 
     > * Plugins:
     >      - plugin [BackImgLayer](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/backimglayer/README.md): new M.plugin.BackImgLayer({...});
-    >      - plugin ShareMap: M.plugin.ShareMap({...});
+    >      - plugin [ShareMap](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/sharemap/README.md): M.plugin.ShareMap({...});
     > * Zoom de la vista: 
     >      - zoom:5
     >      - maxZoom:20
@@ -58,9 +58,9 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
 * Ejemplo 2: [Visualizador con capa KML, WMTS y WMS, controles y plugins](https://componentes.cnig.es/api-core/visor.jsp)
 
     > * Plugins:
-    >      - plugin IGNsearchLocator: new M.plugin.IGNSearchLocator({...});
-    >      - plugin Attributions: new M.plugin.attributions({...});
-    >      - plugin ShareMap: M.plugin.ShareMap({...});
+    >      - plugin [IGNsearchLocator](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/ignsearchlocator/README.md): new M.plugin.IGNSearchLocator({...});
+    >      - plugin [Attributions](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/attributions/README.md): new M.plugin.attributions({...});
+    >      - plugin [ShareMap](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/sharemap/README.md): M.plugin.ShareMap({...});
     > * Controles: panzoom,scale,scaleline
     > * Capas:
     >      - WMS: new M.layer.WMS({...});
