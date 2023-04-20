@@ -61,10 +61,7 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
     >      - plugin IGNsearchLocator: new M.plugin.IGNSearchLocator({...});
     >      - plugin Attributions: new M.plugin.attributions({...});
     >      - plugin ShareMap: M.plugin.ShareMap({...});
-    > * Controles: 
-    >      - panzoom
-    >      - scale
-    >      - scaleline
+    > * Controles: panzoom,scale,scaleline
     > * Varias capas WMS, WMTS y KML
 
 * Ejemplo 3: [Visualizador en Geográficas](https://componentes.cnig.es/api-core/WebSemantica.jsp): contiene controles, plugins, capas y características específicas del mapa.
