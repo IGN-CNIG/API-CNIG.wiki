@@ -46,9 +46,9 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
 * Ejemplo 1: [Visualizador con plugins, zoom, maxZoom y minZoom específicos](https://componentes.cnig.es/api-core/backimglayer.jsp)
 
 
-    > * Plugins:
-    >      - plugin [BackImgLayer](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/backimglayer/README.md): new M.plugin.BackImgLayer({...});
-    >      - plugin [ShareMap](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/sharemap/README.md): M.plugin.ShareMap({...});
+    > * [Plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/Plugins):
+    >      - [BackImgLayer](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/backimglayer/README.md): new M.plugin.BackImgLayer({...});
+    >      - [ShareMap](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/sharemap/README.md): M.plugin.ShareMap({...});
     > * Zoom de la vista: 
     >      - zoom:5
     >      - maxZoom:20
