@@ -24,7 +24,8 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
     > - Centrado: center=-118114.81174504594,4397718.761898104
     > - Zoom de la vista: zoom=6
     > - Proyección del mapa: projection=EPSG:3857*m
-    > - Plugins: plugins=vectors,measurebar,overviewmap
+    > - Plugins: 
+    >     + plugins=vectors,measurebar,overviewmap
     > - Capas: layers=WMTS*http://wmts-mapa-lidar.idee.es/lidar*EL.GridCoverageDSM*GoogleMapsCompatible*Modelo%20Digital%20de%20Superficies%20LiDAR*true*image/png*true*true*true,WMTS*https://www.ign.es/wmts/ign-base?*IGNBaseTodo*GoogleMapsCompatible*IGNBaseTodo*false*image/png*true*true*true,WMS*Limite%20administrativo*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeBoundary*true*false**1.1.1*true*true*true,WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*true**1.3.0*true*true*true,KML*Delegaciones*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true
     > - Plugin sharemap: sharemap=https://componentes.cnig.es/api-core/*BR
 
