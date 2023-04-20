@@ -4,6 +4,7 @@ La personalización del mapa que queremos construir recae en las siguientes cate
 Más información: https://github.com/IGN-CNIG/API-CNIG/wiki/Personalizar-el-mapa
 
 ### Parámetros de invocación
+xxx
 
 ### Traducción  
 Permiten establecer un idioma concreto al mapa, controles y plugins. [Más información](https://github.com/IGN-CNIG/API-CNIG/wiki/i18n).
