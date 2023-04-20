@@ -119,7 +119,7 @@ mapjs.removeLayers([mvt]);
 Evento | Descripción
 ---|---
 **M.evt.ACTIVATED** | Evento usado principalmente para saber cuando un elemento se ha activado.
-**M.evt.DEACTIVATED** | Evento usado principalmente para saber cuando un elemento se ha activado.
+**M.evt.DEACTIVATED** | Evento usado principalmente para saber cuando un elemento se ha desactivado.
 
 **Ejemplo**
 ``` javascript
