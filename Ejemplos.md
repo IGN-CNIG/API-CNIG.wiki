@@ -11,7 +11,6 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
 
 ``` javascript
 https://componentes.cnig.es/api-core/?controls=panzoom,scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers&center=-118114.81174504594,4397718.761898104&zoom=6&projection=EPSG:3857*m
-
 ```
 
     Parámetros:
