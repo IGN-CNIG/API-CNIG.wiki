@@ -4,7 +4,7 @@
 &nbsp; [**1.3. Puntos de acceso**](1.3.-Puntos-de-acceso)  
 &nbsp; [**1.4 Otras documentaciones**](1.4.-Otras-documentaciones)  
 &nbsp; &nbsp; [**> JSDoc**](JSDoc)  
-&nbsp; [**1.5. Primeros pasos**](Primeros-pasos)  
+&nbsp; [**1.5. Primeros pasos**](1.5.-Primeros-pasos)  
 
 [**2. MAPA**](Mapa)  
 &nbsp;[**2.1. Controles básicos y opciones**](Controles-basicos-y-opciones)  
