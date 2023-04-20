@@ -42,7 +42,7 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
 
 * Ejemplo 3: [Parametrización Visualizadores](https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68)
 
-```https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68```
+    ```https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68```
 
     Es posible parametrizar los visualizadores desarrollados con la API-CNIG indicando mediante coordenadas una localización y nivel de zoom.
 [Más información](https://github.com/IGN-CNIG/API-CNIG/wiki/Parametrizaci%C3%B3n-Visualizadores). 
