@@ -69,7 +69,7 @@ A continuación se muestran algunos ejemplos construidos con la API JavaScript:
     >      - minZoom:4
     >      - center:[-467062.8225, 4683459.6216]
 
-* Ejemplo 2: [Visualizador con capa KML, WMTS y WMS, controles y plugins](https://componentes.cnig.es/api-core/visor.jsp)
+* Ejemplo 2: [Visualizador con controles, opciones, plugins y capas KML, WMTS y WMS](https://componentes.cnig.es/api-core/visor.jsp)
 
     > * [Plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/Plugins):
     >      - [IGNsearchLocator](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/ignsearchlocator/README.md): new M.plugin.IGNSearchLocator({...});
