@@ -22,7 +22,7 @@ datasource.maxPoolSize=3
 ```
 
 ### Creación del token
-Para la creación del token se tienen que usar los atributos "host", "port", "name" (nombre de la base de datos), "password" y "user" con su valor correspondiente separados por &. Esto se tiene que encriptar en base64, por ejemplo utilizando btoa.
+Para la creación del token se tienen que usar los atributos "host", "port", "name" (nombre de la base de datos), "password" y "user" con su valor correspondiente separados por &. Esto se tiene que encriptar en base64, por ejemplo utilizando btoa:
 ```
 btoa("host=localhost&port=8080&name=bdName&user=admin&password=admin")
 ```
