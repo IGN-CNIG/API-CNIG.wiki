@@ -12,7 +12,7 @@ Permiten establecer un idioma concreto al mapa, controles y plugins. [Más infor
 https://github.com/IGN-CNIG/API-CNIG/wiki/Controles-b%C3%A1sicos
 
 ### Opciones
-xxx
+Permiten establecer características concretas del mapa o del área a visualizar, como son el centrado en un punto, nivel de zool inicial, sistema de referencia, etc. [Consulta las Opciones existentes](../wiki/Opciones).
 
 ### Configuration.js
 Por defecto la API-CNIG proporciona unas configuraciones por defecto: [configuration.js](https://componentes.cnig.es/api-core/js/configuration.js)
