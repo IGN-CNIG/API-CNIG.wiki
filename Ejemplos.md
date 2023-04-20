@@ -62,9 +62,9 @@ A continuación se muestran algunos ejemplos construidos con la API REST y con l
     >      - plugin [Attributions](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/attributions/README.md): new M.plugin.attributions({...});
     >      - plugin [ShareMap](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/sharemap/README.md): M.plugin.ShareMap({...});
     > * Controles: [panzoom](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Panzoom),[scale](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scale), [scaleline](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scaleline)
-    > * Capas:
-    >      - WMS: new M.layer.WMS({...});
-    >      - WMTS: new M.layer.WMTS({...});
-    >      - KML: new M.layer.KML({...});
+    > * [Capas](https://github.com/IGN-CNIG/API-CNIG/wiki/Capas):
+    >      - [WMS](https://github.com/IGN-CNIG/API-CNIG/wiki/WMS): new M.layer.WMS({...});
+    >      - [WMTS](https://github.com/IGN-CNIG/API-CNIG/wiki/WMTS): new M.layer.WMTS({...});
+    >      - [KML](https://github.com/IGN-CNIG/API-CNIG/wiki/KML): new M.layer.KML({...});
 
 * Ejemplo 3: [Visualizador en Geográficas](https://componentes.cnig.es/api-core/WebSemantica.jsp): contiene controles, plugins, capas y características específicas del mapa.
