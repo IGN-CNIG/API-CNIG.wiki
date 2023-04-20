@@ -29,8 +29,8 @@ btoa("host=localhost&port=8080&name=bdName&user=admin&password=admin")
 
 # Configuración de la conexión (smtp), envío de emails.
 El servicio de correo se puede configurar en los properties según el entorno de despliegue (api-ign-parent/src/main/filters), las propiedades configurables son las siguientes:
--  smtp.host: host de la pasarela que usa el servicio de correo.
--  smtp.port: puerto de la pasarela que usa el servicio de correo.
--  smtp.user: usuario de la pasarela si requiere autenticación con usuario y contraseña.
--  smtp.password: contraseña de la pasarela si requiere autenticación con usuario y contraseña.
--  smtp.remitente: dirección de correo que aparecerá en el email como remitente.
+-  **smtp.host**: host de la pasarela que usa el servicio de correo.
+-  **smtp.port**: puerto de la pasarela que usa el servicio de correo.
+-  **smtp.user**: usuario de la pasarela si requiere autenticación con usuario y contraseña.
+-  **smtp.password**: contraseña de la pasarela si requiere autenticación con usuario y contraseña.
+-  **smtp.remitente**: dirección de correo que aparecerá en el email como remitente.
