@@ -1,4 +1,8 @@
-El API provee de un servicio REST que, mediante una URL, permite construir un visualizador sin conocimientos previos. El visualizador puede ser incrustada en cualquier web mediante un iframe.
+Una **API-REST (Application Programming Interface - Representational State Transfer)** es un conjunto de reglas y protocolos que permiten la comunicación entre diferentes aplicaciones a través de la red. Una API-REST es una implementación de la arquitectura REST, que es un estilo de arquitectura de software para sistemas distribuidos, diseñada para mejorar la escalabilidad y la flexibilidad de los sistemas.  
+
+El **servicio REST** es un tipo de servicio web que se basa en la arquitectura REST. Es decir, es un servicio que sigue los principios de REST, como el uso de URIs (Uniform Resource Identifiers) para identificar recursos, el uso de métodos HTTP (GET, POST, PUT, DELETE, etc.) para realizar operaciones sobre esos recursos, y el uso de formatos de datos estándar como JSON o XML para intercambiar información.  
+
+El **API-CNIG** provee de un **servicio REST** que, mediante una URL, permite construir un visualizador sin conocimientos previos. El visualizador puede ser incrustada en cualquier web mediante un iframe.
 
 **Ejemplo de como cargar una capa en un iframe**:
 ```html
