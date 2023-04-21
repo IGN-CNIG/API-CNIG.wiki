@@ -47,7 +47,7 @@ const map = M.map({
 ``` 
 
 ### Conexión entre visualizadores
-El [plugin ContactLink](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/contactlink/README.md) sirve como punto de conexión entre visualizadores. Esta extensión contiene los enlaces a "[descargas CNIG](https://centrodedescargas.cnig.es/CentroDescargas/index.jsp)", "[comparador PNOA](https://visualizadores.ign.es/comparador_pnoa/)", "[visualizador 3D](http://www.ign.es/3d-stereo/)" y "[Fototeca](https://fototeca.cnig.es/fototeca/)". 
+El [plugin ContactLink](https://github.com/IGN-CNIG/API-CNIG/blob/develop/api-ign-js/src/plugins/contactlink/README.md) sirve como punto de conexión entre visualizadores. Esta extensión contiene los enlaces a "[descargas CNIG](https://centrodedescargas.cnig.es/CentroDescargas/index.jsp)", "[comparador PNOA](https://visualizadores.ign.es/comparador_pnoa/)", "[visualizador 3D](http://www.ign.es/3d-stereo/)" y "[Fototeca](https://fototeca.cnig.es/fototeca/)". 
 
 ### Parámetros GET
 Los parámetros GET actuales que puede tener un visualizador son:
