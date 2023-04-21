@@ -30,8 +30,24 @@ El API presenta una fachada común a todas las implementaciones con la que el de
 
 Por tanto, a la hora de desarrollar un plugin es muy importante llevar a cabo todas las operaciones independientes de la librería de mapas base a la fachada del mismo, y dejar en la implementación las acciones que sí están ligadas a la librería base.
 
-Referencias
-
+**Estructura del proyecto/plugin**
+```any
+/
+├── src 📁                  # Código fuente.
+    ├── facade     # Fachada.
+    ├── impl       # Implementación.
+    ├── templates  # Plantilla handlebars.
+    ├── api.json   # Definición del plugin por API-REST
+    ├── index.json # Punto de entrada.
+├── task 🌈                 # Crea el punto de entrada, index.js
+├── test 📦                 # Código test.
+├── webpack-config 🏗️       # Configuración de Webpack.
+├── .eslintrc 👓            # Configuración del ESLint.
+├── .gitignore 💾           # Archivos ignorados por Git.
+├── LICENSE 📋              # Licencia.
+└── ...
+```
+**Referencias**  
 Por último destacar que, como complemento a esta guía, el desarrollador siempre tendrá de referencia el código fuente de los plugins ya desarrollados: ../wiki/Plugins
 
 # Guía de desarrollo de proyectos
