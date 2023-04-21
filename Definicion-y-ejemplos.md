@@ -10,5 +10,16 @@ El API provee de un servicio rest que, mediante una url, permite construir un vi
 </iframe>
 ```
 
+También se puede cargar controles:
+```html
+<iframe 
+  id="CapaRaster" 
+  title="CapaRaster" 
+  width="800" 
+  height="700"
+  src="https://componentes.cnig.es/api-core/?controls=scale,backgroundlayers">
+</iframe>
+```
+
 **Parámetros disponibles:**
 https://github.com/IGN-CNIG/API-CNIG/wiki/Parametrizaci%C3%B3n-API-REST
