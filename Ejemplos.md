@@ -98,4 +98,4 @@ A continuación se muestran algunos ejemplos construidos con la API JavaScript:
     >      - [MouseSRS](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/mousesrs/README.md): new M.plugin.attributions({...});
     > * [Control](https://github.com/IGN-CNIG/API-CNIG/wiki/Controles-b%C3%A1sicos): [scale](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scale)
     > * [Capas](https://github.com/IGN-CNIG/API-CNIG/wiki/Capas):
-    >      - [WMTS](https://github.com/IGN-CNIG/API-CNIG/wiki/WMTS): WMTS*https://www.ign.es/wmts/ign-base?*IGNBaseTodo*EPSG:4326*Callejero*false
+    >      - [WMTS](https://github.com/IGN-CNIG/API-CNIG/wiki/WMTS): <pre>WMTS*https://www.ign.es/wmts/ign-base?*IGNBaseTodo*EPSG:4326*Callejero*false</pre>
