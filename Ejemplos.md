@@ -86,7 +86,7 @@ A continuación se muestran algunos ejemplos construidos con la API JavaScript:
     >      - [ZoomExtent](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/zoomextent/README.md): M.plugin.ZoomExtent()
     >      - [MouseSRS](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/mousesrs/README.md): M.plugin.MouseSRS({...})
     >      - [TOC](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/toc/README.md): M.plugin.TOC({...})
-    > * [Controles](https://github.com/IGN-CNIG/API-CNIG/wiki/Controles-b%C3%A1sicos): [panzoom](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Panzoom),[scale](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scale), [scaleline](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scaleline)
+    > * [Controles](https://github.com/IGN-CNIG/API-CNIG/wiki/Controles-b%C3%A1sicos): [panzoom](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Panzoom),[scale](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scale), [scaleline](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scaleline), [rotate](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Rotate), [location](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Location), [backgroundlayers](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Backgroundlayers) y [getfeatureinfo](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Getfeatureinfo)
     > * [Capas](https://github.com/IGN-CNIG/API-CNIG/wiki/Capas):
     >      - [WMS](https://github.com/IGN-CNIG/API-CNIG/wiki/WMS): new M.layer.WMS({...});
     >      - [WMTS](https://github.com/IGN-CNIG/API-CNIG/wiki/WMTS): new M.layer.WMTS({...});
