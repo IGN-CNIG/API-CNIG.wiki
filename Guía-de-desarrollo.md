@@ -54,8 +54,68 @@ Por último destacar que, como complemento a esta guía, el desarrollador siempr
 La API-CNIG no obliga a utilizar ningún framework o librería para desarrollar proyectos, para su utilización se tendrá que importar los [CDN necesarios](https://github.com/IGN-CNIG/API-CNIG/wiki/1.5.-Primeros-pasos) para su utilización. 
 
 ## Desarrollo de proyectos con React
-Los visualizadores que realiza el CNIG con la API-CORE utilizan esta librería "[React](https://es.reactjs.org/)". Es una librería _open source_ para crear interfaces de usuarios. Para desarrollar con esta librería se tendrá que importar los CDN en el archivo index.html que se encuentra en la carpeta public. Con esto se podrá utilizar la API-CORE dentro de la carpeta src.
+Los visualizadores que realiza el CNIG con la API-CORE utilizan esta librería "[React](https://es.reactjs.org/)". Es una librería _open source_ para crear interfaces de usuarios. 
 
-Para el desarrollo en local se utilizará el comando `npm start` o `npm run start`, este comando levanta un servidor de desarrollo.
+Se recomienda utilizar un [Herramienta de construcción ("Build Tools") para generar el proyecto de React](https://react.dev/learn/add-react-to-an-existing-project#step-1-set-up-a-modular-javascript-environment). La documentación de React recomienda utilizar [Vite](https://vitejs.dev/).
+
+**Pasos para desarrollar una Aplicación de React de 0 con la API-CNIG y Vite**
+1.- Usando el comando `npm create vite@latest`, existen otras alternativas a npm, como yarm o pnpm.  
+2.- Posteriormente instalar Vite, `npm i vite`  
+3.- Incluir los CDN de la API-CNIG en el archivo index.html
+```HTML
+  <!-- fichero estilos -->
+   <link href="https://componentes.cnig.es/api-core/assets/css/apiign.ol.min.css" rel="stylesheet" />
+
+   <!-- ficheros javascript -->
+   <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/apiign.ol.min.js"></script>
+   <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/configuration.js"></script>
+```
+4.- Incluir los estilos básicos en el archivo index.html
+```HTML
+<!-- estilo básico -->
+        <style>
+            html,
+            body, #root {
+                margin: 0;
+                padding: 0;
+                height: 100%;
+                width: 100%;
+            }
+
+.map {
+    border: 0;
+    width: 100%;
+    transition: all .3s ease-in-out;
+    height: 100%;
+}
+        </style>
+```
+5.- Crear el mapa, en este ejemplo se creará en App.jsx  
+```jsx
+import { useEffect } from 'react'
+
+function App() {
+  useEffect(() => {
+    const mapajs = window.M.map({
+      container: "map"
+    });
+    console.log(mapajs)
+  }, [])
+
+  return (
+    <>
+      <div className='map' id='map'></div>
+    </>
+  )
+}
+
+export default App
+```
+
+En el caso de Vite para levantar el proyecto se utiliza `npm run dev`.
+
+Remarcar la necesidad de importar los CDN en el archivo index.html que se encuentra en la carpeta public. Con esto se podrá utilizar la API-CORE dentro de la carpeta src.
+
+**Para los visualizador creados con `npx create-next-app`**, para el desarrollo en local se utilizará el comando `npm start` o `npm run start`, este comando levanta un servidor de desarrollo.
 
 Para compilar el proyecto se utilizará `npm run build`, en el caso de utilizar Maven se usará `mvn clean package`. 
