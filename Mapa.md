@@ -47,7 +47,7 @@ const map = M.map({
 ``` 
 
 ### Conexión entre visualizadores
-xxx
+El plugin [ContactLink](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/contactlink/README.md) sirve como punto de conexión entre visualizadores. Esta extensión contiene los enlaces a "descargas CNIG", "comparador PNOA", "visualizador 3D" y "Fototeca". 
 
 ### Parámetros GET
 Los parámetros GET actuales que puede tener un visualizador son:
