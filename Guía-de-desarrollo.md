@@ -1,6 +1,6 @@
 # Guía de desarrollo de plugins
 
-Existe una herramienta para crear la estructura base del plugin, se instala con el comando `npm install -g api-cnig-create-plugin@latest`. 
+Existe una [herramienta para crear la estructura base del plugin](https://www.npmjs.com/package/api-cnig-create-plugin), se instala con el comando `npm install -g api-cnig-create-plugin@latest .` 
 
 Para crear el plugin base se tiene que ejecutar el comando `api-cnig-create-plugin` donde se nos requerirá un nombre para el mismo.
 
