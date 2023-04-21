@@ -42,7 +42,7 @@ A continuación se muestran algunos ejemplos construidos con la API REST:
     >     + KML*Delegaciones*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true
 
 
-* Ejemplo 3: [Parametrización Visualizadores](https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68)
+* Ejemplo 3: [Parametrización Visualizadores](https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68) (Visores externos que usan la API-CNIG para la construcción de sus mapas). 
 
     ```https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68```
 
