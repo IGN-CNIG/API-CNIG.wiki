@@ -8,13 +8,15 @@ El API implementa por defecto una serie de propiedades que permiten personalizar
 
 Parámetro | Descripción 
 --- | --- |
-**zoom** | nivel de zoom del mapa 
-**bbox** | encuadre de visualización del mapa 
-**maxExtent** | máxima extensión permitida; a diferencia del _bbox_, no se dibujará el mapa fuera de los límites establecidos
-**projection** | proyección de visualización del mapa
-**center** | punto central del mapa 
-**label** | popup con el texto indicado en una coordenada especificada o, en su defecto, en el centro (_center_) establecido del mapa
-**resolutions** | array con las resoluciones asociadas a cada nivel de zoom del mapa
+**zoom** | Nivel de zoom del mapa. 
+**maxZoom** |  Zoom máximo aplicable.  
+**minZoom** |  Zoom mínimo aplicable.  
+**bbox** | Encuadre de visualización del mapa. 
+**maxExtent** | Máxima extensión permitida; a diferencia del _bbox_, no se dibujará el mapa fuera de los límites establecidos.
+**projection** | Proyección de visualización del mapa.
+**center** | Punto central del mapa. 
+**label** | Popup con el texto indicado en una coordenada especificada o, en su defecto, en el centro (_center_) establecido del mapa.
+**resolutions** | Array con las resoluciones asociadas a cada nivel de zoom del mapa.  
 
 **Más información**: https://github.com/IGN-CNIG/API-CNIG/wiki/Opciones
 
