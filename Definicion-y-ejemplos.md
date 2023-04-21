@@ -21,7 +21,8 @@ El API provee de un servicio REST que, mediante una URL, permite construir un vi
   src="https://componentes.cnig.es/api-core/?controls=scale,backgroundlayers">
 </iframe>
 ```
-Por tanto, mediante parámetros en la URL, podremos configurar un mapa. **Parámetros disponibles:** https://github.com/IGN-CNIG/API-CNIG/wiki/Parametrizaci%C3%B3n-API-REST
+Por tanto, mediante parámetros en la URL, podremos configurar un mapa.  
+**Parámetros disponibles:** https://github.com/IGN-CNIG/API-CNIG/wiki/Parametrizaci%C3%B3n-API-REST
 
 ## Ejemplos:
 ### Ejemplos de Capas
