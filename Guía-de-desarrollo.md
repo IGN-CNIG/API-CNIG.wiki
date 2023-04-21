@@ -58,7 +58,7 @@ Los visualizadores que realiza el CNIG con la API-CORE utilizan esta librería "
 
 Se recomienda utilizar un [Herramienta de construcción ("Build Tools") para generar el proyecto de React](https://react.dev/learn/add-react-to-an-existing-project#step-1-set-up-a-modular-javascript-environment). La documentación de React recomienda utilizar [Vite](https://vitejs.dev/).
 
-**Pasos para desarrollar una Aplicación de React de 0 con la API-CNIG y Vite**
+**Pasos para desarrollar una Aplicación de React de 0 con la API-CNIG y Vite**  
 1.- Usando el comando `npm create vite@latest`, existen otras alternativas a npm, como yarm o pnpm.  
 2.- Posteriormente instalar Vite, `npm i vite`  
 3.- Incluir los CDN de la API-CNIG en el archivo index.html
