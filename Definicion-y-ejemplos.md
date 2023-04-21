@@ -1,6 +1,6 @@
 El API provee de un servicio REST que, mediante una URL, permite construir un visualizador sin conocimientos previos. El visualizador puede ser incrustada en cualquier web mediante un iframe.
 
-Ejemplo de como cargar una capa:
+**Ejemplo de como cargar una capa en un iframe**:
 ```html
 <iframe 
   id="CapaRaster" 
@@ -11,7 +11,7 @@ Ejemplo de como cargar una capa:
 </iframe>
 ```
 
-Ejemplo de como cargar controles:
+**Ejemplo de como cargar controles en un iframe**:
 ```html
 <iframe 
   id="CapaRaster" 
