@@ -52,3 +52,11 @@ deactivate() {
 **> destroy**  
 Este método será ejecutado cuando el control del plugin sea removido del mapa. Es decir, será en este método donde tendremos que deshacer los cambios que realizó en la parte de la implementación del control del plugin.
 Por ejemplo los eventos establecidos al mapa.
+
+```javascript 
+destroy() {
+   this.layer_ = null;
+   this.modifiedFeatures = [];
+   this.facadeMap_.getMapImpl().removeControl(this);
+}
+```
