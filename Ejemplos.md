@@ -92,4 +92,10 @@ A continuación se muestran algunos ejemplos construidos con la API JavaScript:
     >      - [WMTS](https://github.com/IGN-CNIG/API-CNIG/wiki/WMTS): new M.layer.WMTS({...});
     >      - [KML](https://github.com/IGN-CNIG/API-CNIG/wiki/KML): new M.layer.KML({...});
 
-* Ejemplo 3: [Visualizador en Geográficas](https://componentes.cnig.es/api-core/WebSemantica.jsp): contiene controles, plugins, capas y características específicas del mapa.
+* Ejemplo 3: [Visualizador en Geográficas - contiene un control, plugins y capas](https://componentes.cnig.es/api-core/WebSemantica.jsp)
+    > * [Plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/Plugins):
+    >      - [Attributions](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/attributions/README.md): new M.plugin.Attributions({...});
+    >      - [MouseSRS](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/mousesrs/README.md): new M.plugin.attributions({...});
+    > * [Control](https://github.com/IGN-CNIG/API-CNIG/wiki/Controles-b%C3%A1sicos): [scale](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scale)
+    > * [Capas](https://github.com/IGN-CNIG/API-CNIG/wiki/Capas):
+    >      - [WMTS](https://github.com/IGN-CNIG/API-CNIG/wiki/WMTS): WMTS*https://www.ign.es/wmts/ign-base?*IGNBaseTodo*EPSG:4326*Callejero*false
