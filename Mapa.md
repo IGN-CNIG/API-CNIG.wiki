@@ -16,6 +16,8 @@ Parámetro | Descripción
 **label** | popup con el texto indicado en una coordenada especificada o, en su defecto, en el centro (_center_) establecido del mapa
 **resolutions** | array con las resoluciones asociadas a cada nivel de zoom del mapa
 
+Más información: https://github.com/IGN-CNIG/API-CNIG/wiki/Opciones
+
 ### Traducción  
 Permiten establecer un idioma concreto al mapa, controles y plugins. [Más información](https://github.com/IGN-CNIG/API-CNIG/wiki/i18n).
 
