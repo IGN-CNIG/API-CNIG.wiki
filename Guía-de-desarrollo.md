@@ -1,8 +1,18 @@
-# Guía de desarrollo de plugins
+# Guía de desarrollo de plugins  
+
+**Requisitos e instalación de dependencias**: Node.js (version >=8.x.x)
 
 Existe una [herramienta para crear la estructura base del plugin](https://www.npmjs.com/package/api-cnig-create-plugin), se instala con el comando `npm install -g api-cnig-create-plugin@latest .` 
 
-Para crear el plugin base se tiene que ejecutar el comando `api-cnig-create-plugin` donde se nos requerirá un nombre para el mismo.
+Con el "flag" -g realizamos la instalación de forma global para disponer de la herramienta en cualquier parte de nuestro equipo. En el caso de no tener disponible npm a nivel global, se tendrá que hacer `npm init` dentro de la carpeta en la que queramos crear el plugin y posteriormente realizar el comando `npm install api-cnig-create-plugin@latest .`.
+
+Para crear el plugin base se tiene que ejecutar el comando `api-cnig-create-plugin`, solicitará el nombre del plugin, así como la versión de API-CORE sobre la que se desee trabajar. También nos preguntará si queremos que se instalen automáticamente las dependencias del plugin.
+
+👉 Para la guía de desarrollo, supondremos que hemos proporcionado el nombre de 'miPlugin'
+
+Creará la estructura de directorios y los ficheros necesarios para la construcción de un plugin dentro de una carpeta con el nombre 'miplugin' en el lugar donde se haya ejecutado la herramienta. Este plugin es autocontenido y ya contiene los scripts de pruebas y compilación, e incluye una funcionalidad básica de ejemplo 'Hola mundo'.
+
+En este punto, deberemos desarrollar la funcionalidad específica de nuestro plugin. 
 
 Usando el comando `npm install` y `npm start` para empezar el desarrollo.
 
