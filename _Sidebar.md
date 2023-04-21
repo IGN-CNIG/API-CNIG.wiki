@@ -2,7 +2,7 @@
 &nbsp; [**1.1. ¿Qué es API-CNIG?**](1.1-¿Qué-es-API-CNIG%3F)  
 &nbsp; [**1.2. Componentes de la API-CNIG**](1.2.-Componentes-de-la-API-CNIG)  
 &nbsp; [**1.3. Puntos de acceso**](1.3.-Puntos-de-acceso)  
-&nbsp; [**1.4 Otras documentaciones**](1.4.-Otras-documentaciones)  
+&nbsp; [**1.4. Otras documentaciones**](1.4.-Otras-documentaciones)  
 &nbsp; &nbsp; [**> JSDoc**](JSDoc)  
 &nbsp; [**1.5. Primeros pasos**](1.5.-Primeros-pasos)  
 
