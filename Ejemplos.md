@@ -3,6 +3,8 @@ La API se encuentra disponible en la URL:
 
 El núcleo o CORE de la API cuenta con una serie de [controles básicos](https://github.com/IGN-CNIG/API-CNIG/wiki/Controles-b%C3%A1sicos). Este núcleo se extiende mediante diferentes [plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/Plugins).
 
+Disponemos de una galería de ejemplos en: https://plataforma.idee.es/resources/GaleriaEjemplos_APICNIG/
+
 ###  **API REST**
 
 A continuación se muestran algunos ejemplos construidos con la API REST: 
