@@ -49,7 +49,8 @@ Podemos acceder, por ejemplo, al visor Iberpix sin especificar parámetros:
 
 Aunque si el usuario necesita especificar unos valores específicos sobre el nivel de zoom, SRS, centro o capas a mostrar en el mapa lo podrá hacer mediante la parametrización en visualizadores.
 Ejemplo:
-[https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68&layers=WMS*Limite*https://www.ign.es/wms-inspire/unidades-administrativas*AU.AdministrativeBoundary*true*false**1.3.0*true*true*true]
+
+[https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68&layers=WMS*Limite*https://www.ign.es/wms-inspire/unidades-administrativas*AU.AdministrativeBoundary*true*false**1.3.0*true*true*true](https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68&layers=WMS*Limite*https://www.ign.es/wms-inspire/unidades-administrativas*AU.AdministrativeBoundary*true*false**1.3.0*true*true*true)
 
 En caso de no indicar parámetros se tomará los valores por defecto definidos dentro del mismo visor.
 
