@@ -82,6 +82,10 @@ A continuación se muestran algunos ejemplos construidos con la API JavaScript:
     >      - [IGNsearchLocator](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/ignsearchlocator/README.md): new M.plugin.IGNSearchLocator({...});
     >      - [Attributions](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/attributions/README.md): new M.plugin.attributions({...});
     >      - [ShareMap](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/sharemap/README.md): M.plugin.ShareMap({...});
+    >      - [XYLocator](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/xylocator/README.md): M.plugin.XYLocator({...})
+    >      - [ZoomExtent](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/zoomextent/README.md): M.plugin.ZoomExtent()
+    >      - [MouseSRS](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/mousesrs/README.md): M.plugin.MouseSRS({...})
+    >      - [TOC](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/toc/README.md): M.plugin.TOC({...})
     > * [Controles](https://github.com/IGN-CNIG/API-CNIG/wiki/Controles-b%C3%A1sicos): [panzoom](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Panzoom),[scale](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scale), [scaleline](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scaleline)
     > * [Capas](https://github.com/IGN-CNIG/API-CNIG/wiki/Capas):
     >      - [WMS](https://github.com/IGN-CNIG/API-CNIG/wiki/WMS): new M.layer.WMS({...});
