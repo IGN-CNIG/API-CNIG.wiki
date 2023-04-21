@@ -43,6 +43,7 @@ A continuación se muestran algunos ejemplos construidos con la API REST:
 
 
 * Ejemplo 3: [Parametrización Visualizadores](https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68) (Visores externos que usan la API-CNIG para la construcción de sus mapas). 
+
 Podemos acceder, por ejemplo, al visor Iberpix sin especificar parámetros:
 ```https://www.ign.es/iberpix/visor```
 Aunque si el usuario necesita especificar unos valores específicos sobre el nivel de zoom,SRS, centro o capas a mostrar en el mapa lo podrá hacer mediante la parametrización en visualizadores.
