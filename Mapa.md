@@ -55,4 +55,4 @@ Los parámetros GET actuales que puede tener un visualizador son:
 **center**: Coordenadas del centro del visualizador en el SRS anterior.  
 **layers**: Lista de capas en formato string (APIREST) de API-CNIG.  
 
-Más información: https://github.com/IGN-CNIG/API-CNIG/wiki/Parametrizaci%C3%B3n-Visualizadores
+**Más información**: https://github.com/IGN-CNIG/API-CNIG/wiki/Parametrizaci%C3%B3n-Visualizadores
