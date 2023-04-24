@@ -125,10 +125,10 @@ Para compilar el proyecto se utilizará `npm run build`, en el caso de utilizar 
 
 ### Uso de Maven
 Si se quiere utilizar Maven, la configuración necesaria será la siguiente:  
-Archivos necesarios: [pom.xml](), [urlwrite.xml]() y [web.xml]()
-- pom.xml: 
-- urlwrite.xml:
-- web.xml:
+Archivos necesarios: [pom.xml](https://maven.apache.org/guides/introduction/introduction-to-the-pom.html), urlwrite.xml y web.xml
+- pom.xml: Configuración necesaria para que Maven pueda funcionar.
+- urlwrite.xml: Es utilizado por la librería URLRewriteFilter, que permite la reescritura de URLs en aplicaciones web Java.
+- web.xml: Contiene la configuración de la aplicación web. 
 
 Los visualizadores creados con Maven utilizan dos plugins para generar el .war del proyecto ([maven-war-plugin](https://maven.apache.org/plugins/maven-war-plugin/usage.html), [maven-resources-plugin](https://maven.apache.org/plugins/maven-resources-plugin/) y [frontend-maven-plugin](https://github.com/eirslett/frontend-maven-plugin)).
     
