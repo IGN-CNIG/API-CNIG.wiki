@@ -24,7 +24,7 @@ Se tiene que tener en cuenta los requisitos de desarrollo sobre la fachada y la 
 
 **Fachada e implementación**
 
-En el desarrollo son importantes los conceptos de fachada e implementación. Uno de los objetivos del API es independizar en medida de lo posible los desarrollos funcionales de las librerías de mapas en la que se apoyan ([OpenLayers](https://openlayers.org/), [leaflet](https://leafletjs.com/), etc.), de modo que adaptar un desarrollo a una nueva librería de mapas implique rehacer la menor parte posible.
+En el desarrollo son importantes los conceptos de fachada e implementación. Uno de los objetivos del API es independizar en la medida de lo posible los desarrollos funcionales de las librerías de mapas en la que se apoyan ([OpenLayers](https://openlayers.org/), [leaflet](https://leafletjs.com/), etc.), de modo que adaptar un desarrollo a una nueva librería de mapas implique rehacer la menor parte posible.
 
 El API presenta una fachada común a todas las implementaciones con la que el desarrollador podrá realizar la mayoría de acciones. Bajo esta fachada están las distintas implementaciones que realizan las acciones concretas con las librerías en las que se basan.
 
@@ -54,15 +54,17 @@ Por último destacar que, como complemento a esta guía, el desarrollador siempr
 La API-CNIG no obliga a utilizar ningún framework o librería para desarrollar proyectos, para su utilización se tendrá que importar los [CDN necesarios](https://github.com/IGN-CNIG/API-CNIG/wiki/1.5.-Primeros-pasos) para su utilización. 
 
 ## Desarrollo de proyectos con React
+**Requisitos e instalación de dependencias**: Node.js (version >=8.x.x)
+
 Los visualizadores que realiza el CNIG con la API-CORE utilizan esta librería "[React](https://es.reactjs.org/)". Es una librería _open source_ para crear interfaces de usuarios. 
 
-Se recomienda utilizar un [Herramienta de construcción ("Build Tools") para generar el proyecto de React](https://react.dev/learn/add-react-to-an-existing-project#step-1-set-up-a-modular-javascript-environment). La documentación de React recomienda utilizar [Vite](https://vitejs.dev/).
+Se recomienda utilizar una [herramienta de construcción ("Build Tools") para generar el proyecto de React](https://react.dev/learn/add-react-to-an-existing-project#step-1-set-up-a-modular-javascript-environment). La documentación de React recomienda utilizar [Vite](https://vitejs.dev/).
 
 **Pasos para desarrollar una Aplicación de React de 0 con la API-CNIG**   
-En este caso se utilizará Vite como "build tools", pero este ejemplo se extiende para cualquier otro tipo de "build tools".  
-1.- Usando el comando `npm create vite@latest`, existen otras alternativas a npm, como yarm o pnpm.  
-2.- Posteriormente instalar Vite, `npm i vite`  
-3.- Incluir los CDN de la API-CNIG en el archivo index.html
+En este caso se utilizará Vite como "build tools", pero este ejemplo se extiende para cualquier otro tipo de "build tools", por ejemplo npx (`npx create-next-app`).  
+1. Usando el comando `npm create vite@latest` (existen otras alternativas a npm, como yarm o pnpm).  
+2. Posteriormente instalar Vite, `npm i vite`.  
+3. Incluir los CDN de la API-CNIG en el archivo index.html.
 ```HTML
   <!-- fichero estilos -->
    <link href="https://componentes.cnig.es/api-core/assets/css/apiign.ol.min.css" rel="stylesheet" />
