@@ -123,6 +123,25 @@ Remarcar la necesidad de importar los CDN en el archivo index.html que se encuen
 
 Para compilar el proyecto se utilizará `npm run build`, en el caso de utilizar Maven se usará `mvn clean package`. 
 
+**Estructura del proyecto/plugin**
+```any
+/
+├── src 📁                  # Código fuente.
+    ├── components                 # Componentes.
+    ├── index.js                   # Archivo principal de src.
+    ├── languages                  # Traducciones.
+    ├── pages                      # Páginas de la aplicación.
+    ├── registerServiceWorker.js   # Proyectos de React que utilizan la herramienta Create React App (CRA).
+    ├── static                     # Archivos estáticos.
+    ├── utils                      # Funcionalidades.
+├── public 🌈               # Archivos públicos
+├── web.xml 📦              # Contiene la configuración de la aplicación web (Maven).
+├── pom.xml 🏗️              # Configuración de Maven.
+├── package.json 📋         # Configuración del package.
+├── urlwrite.xml 💾         # Utilizado por la librería URLRewriteFilter (Maven).
+└── ... 
+```
+
 ### Uso de Maven
 Si se quiere utilizar Maven, la configuración necesaria será la siguiente:  
 Archivos necesarios: [pom.xml](https://maven.apache.org/guides/introduction/introduction-to-the-pom.html), urlwrite.xml y web.xml
