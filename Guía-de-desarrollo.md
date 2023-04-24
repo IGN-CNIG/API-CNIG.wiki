@@ -63,7 +63,7 @@ Se recomienda utilizar una [herramienta de construcción ("Build Tools") para ge
 **Pasos para desarrollar una Aplicación de React de 0 con la API-CNIG**   
 En este caso se utilizará Vite como "build tools", pero este ejemplo se extiende para cualquier otro tipo de "build tools", por ejemplo npx (`npx create-next-app`).  
 1. Usando el comando `npm create vite@latest` (existen otras alternativas a npm, como yarm o pnpm).  
-2. Posteriormente instalar Vite, `npm i vite`.  
+2. Posteriormente instalar Vite, `npm i vite` o `npm install -g vite`.  
 3. Incluir los CDN de la API-CNIG en el archivo index.html.
 ```HTML
   <!-- fichero estilos -->
@@ -73,27 +73,27 @@ En este caso se utilizará Vite como "build tools", pero este ejemplo se extiend
    <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/apiign.ol.min.js"></script>
    <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/configuration.js"></script>
 ```
-4.- Incluir los estilos básicos en el archivo index.html
+4. Incluir los estilos básicos en el archivo index.html
 ```HTML
 <!-- estilo básico -->
-        <style>
-            html,
-            body, #root {
-                margin: 0;
-                padding: 0;
-                height: 100%;
-                width: 100%;
-            }
+<style>
+ html,
+ body, 
+ #root {
+     margin: 0;
+     padding: 0;
+     height: 100%;
+     width: 100%;
+  }
 
 .map {
     border: 0;
     width: 100%;
-    transition: all .3s ease-in-out;
     height: 100%;
 }
-        </style>
+</style>
 ```
-5.- Crear el mapa, en este ejemplo se creará en App.jsx  
+5. Crear el mapa, en este ejemplo se creará en App.jsx  
 ```jsx
 import { useEffect } from 'react'
 
@@ -115,10 +115,106 @@ function App() {
 export default App
 ```
 
-En el caso de Vite para levantar el proyecto se utiliza `npm run dev`.
+En el caso de Vite para levantar el proyecto se utiliza `npm run dev`, es lo mismo que hacer `npm start` o `npm run start`.
 
 Remarcar la necesidad de importar los CDN en el archivo index.html que se encuentra en la carpeta public. Con esto se podrá utilizar la API-CORE dentro de la carpeta src.
 
 **Para los visualizador creados con `npx create-next-app`**, para el desarrollo en local se utilizará el comando `npm start` o `npm run start`, este comando levanta un servidor de desarrollo.
 
 Para compilar el proyecto se utilizará `npm run build`, en el caso de utilizar Maven se usará `mvn clean package`. 
+
+### Uso de Maven
+Si se quiere utilizar Maven, la configuración necesaria será la siguiente:
+Archivos necesarios: 
+Los visualizadores creados con Maven utilizan dos plugins para generar el .war del proyecto ([maven-war-plugin](https://maven.apache.org/plugins/maven-war-plugin/usage.html), [maven-resources-plugin](https://maven.apache.org/plugins/maven-resources-plugin/) y [frontend-maven-plugin](https://github.com/eirslett/frontend-maven-plugin)).
+    
+**maven-war-plugin** configuración:  
+
+`${basedir}`  es una variable de entorno que representa el directorio base del proyecto. Es decir, la ruta absoluta al directorio que contiene el archivo pom.xml.
+
+
+- directory: Nombre de la carpeta tras realizar npm run build.
+- webXml: Especificar la ubicación del archivo web.xml que contiene la configuración de la aplicación web.
+
+```xml 
+        <configuration>
+          <webResources>
+            <resource>
+              <directory>dist</directory>
+            </resource>
+            <resource>
+              <directory>${basedir}</directory>
+              <targetPath>WEB-INF</targetPath>
+              <includes>
+                <include>urlrewrite.xml</include>
+              </includes>
+            </resource>
+          </webResources>
+          <webXml>${basedir}/web.xml</webXml>
+        </configuration>
+```
+**maven-resources-plugin** configuración: 
+Se utiliza para copiar recursos de la aplicación en el directorio de destino. En este caso, la configuración específica del plugin se establece para la fase "clean" y utiliza el goal "resources" para copiar los recursos.
+
+En concreto, se configura para copiar recursos filtrados a la carpeta "config". También se establece la propiedad "overwrite" en true, lo que significa que cualquier archivo existente en el directorio de destino se sobrescribirá si se encuentra una versión más reciente del mismo archivo en la carpeta de origen.
+```xml
+<executions>
+    <execution>
+	<id>npm resources filtering</id>
+	<goals>
+		<goal>resources</goal>
+	</goals>
+	<phase>clean</phase>
+	<configuration>
+	  <outputDirectory>config</outputDirectory>
+	  <overwrite>true</overwrite>
+	</configuration>
+    </execution>
+</executions>
+```
+
+**frontend-maven-plugin** configuración: 
+Este plugin se encarga de crear el "build" de la aplicación (archivos compilados). Instala Node y NPM y utiliza `npm install` y `npm run build`, esto tiene que estar configurado en el package.json.
+
+```xml
+<executions>
+<!-- INSTALL NODE AND NPM -->
+  <execution>
+    <id>install node and npm</id>
+	<goals>
+	  <goal>install-node-and-npm</goal>
+	</goals>
+   <phase>generate-resources</phase>
+	<configuration>
+	  <nodeVersion>v19.7.0</nodeVersion>
+	  <npmVersion>9.6.0</npmVersion>
+	</configuration>
+
+	</execution>
+	<!-- RUNNING NPM -->
+	  <execution>
+	    <id>run npm install</id>
+	      <goals>
+		<goal>npm</goal>
+		</goals>
+
+	 <phase>generate-resources</phase>
+		<configuration>
+		  <arguments>install</arguments>
+		</configuration>
+
+		</execution>
+		<!-- RUN BUILD -->
+		<execution>
+		<id>npm run build</id>
+		<goals>
+			<goal>npm</goal>
+		</goals>
+		<phase>generate-resources</phase>
+		<configuration>
+			<arguments>run build</arguments>
+		</configuration>
+  </execution>
+</executions>
+```
+
