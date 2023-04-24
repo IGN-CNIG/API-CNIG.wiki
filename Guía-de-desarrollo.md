@@ -124,8 +124,12 @@ Remarcar la necesidad de importar los CDN en el archivo index.html que se encuen
 Para compilar el proyecto se utilizará `npm run build`, en el caso de utilizar Maven se usará `mvn clean package`. 
 
 ### Uso de Maven
-Si se quiere utilizar Maven, la configuración necesaria será la siguiente:
-Archivos necesarios: 
+Si se quiere utilizar Maven, la configuración necesaria será la siguiente:  
+Archivos necesarios: [pom.xml](), [urlwrite.xml]() y [web.xml]()
+- pom.xml: 
+- urlwrite.xml:
+- web.xml:
+
 Los visualizadores creados con Maven utilizan dos plugins para generar el .war del proyecto ([maven-war-plugin](https://maven.apache.org/plugins/maven-war-plugin/usage.html), [maven-resources-plugin](https://maven.apache.org/plugins/maven-resources-plugin/) y [frontend-maven-plugin](https://github.com/eirslett/frontend-maven-plugin)).
     
 **maven-war-plugin** configuración:  
