@@ -261,7 +261,7 @@ Por ejemplo, si se creará un nuevo módulo llamado "api-ign-module" quedaría d
 </project>
 ```
 
-Dependiendo del módulo se tendrá que definir que definir que dependencias y que proceso de "build" se necesita seguir. Por ejemplo, si se quier cargar un módulo de JavaScript quedaría de la siguiente forma:
+Dependiendo del módulo se tendrá que definir que dependencias y que proceso de "build" se necesita seguir. Por ejemplo, si se quiere cargar un módulo de JavaScript quedaría de la siguiente forma:
 ```xml
    <build>
       <finalName>api-core</finalName>
@@ -336,7 +336,7 @@ Dependiendo del módulo se tendrá que definir que definir que dependencias y qu
    </build>
 ``` 
 
-Se define que versión de Node.js y de NPM se va a utilizar, se instala, genera el "build" con los archivos minificados, ... 
+Todo esto se realiza dentro de la etiqueta `<build>`, se usa los plugins necesarios para definir que versión de Node.js y de NPM se va a utilizar, genera el "build" con los archivos minificados, ... 
 
 2. Se tiene que configurar el archivo pom.xml que se encuentra dentro de la carpeta api-ign-parent. Se tiene que añadir a la etiqueta modules un nuevo módulo, por ejemplo "api-ign-module" que quedaría de la siguiente forma: 
 ```xml
