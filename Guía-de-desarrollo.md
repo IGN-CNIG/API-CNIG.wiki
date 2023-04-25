@@ -243,7 +243,22 @@ Este plugin se encarga de crear el "build" de la aplicación (archivos compilado
 # Guía de desarrollo de módulos  
 Para desarrollar módulos en la API-CNIG:  
 1. Crear una carpeta con el módulo, esta carpeta se recomienda que este en la raíz del proyecto.  
-Este archivo tiene que contener un archivo pom.xml , este archivo tiene que contener las dependencias necesarias para usar el módulo y la sección del parent, igual que tienen el resto de modulos.  
+Este archivo tiene que contener un archivo pom.xml , este archivo tiene que contener las dependencias necesarias para usar el módulo y la sección del "parent", igual que tienen el resto de modulos.   
+Por ejemplo, si se creará un nuevo módulo llamado "api-ign-module" quedaría de la siguiente forma (faltaría añadir las dependencias necesarias para que el módulo funcione):
+```xml
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+   <modelVersion>4.0.0</modelVersion>
+   <artifactId>api-ign-module</artifactId>
+   <packaging>pom</packaging>
+   <name>API IGN MODULE</name>
+   <parent>
+     <groupId>es.ign.api</groupId>
+      <artifactId>api-ign-parent</artifactId>
+      <version>4.4.0</version>
+      <relativePath>../api-ign-parent/pom.xml</relativePath>
+   </parent>
+</project>
+```
 
 2. Se tiene que configurar el archivo pom.xml que se encuentra dentro de la carpeta api-ign-parent. Se tiene que añadir a la etiqueta modules un nuevo módulo, por ejemplo "api-ign-module" que quedaría de la siguiente forma: 
 ```xml
