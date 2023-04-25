@@ -244,7 +244,8 @@ Este plugin se encarga de crear el "build" de la aplicación (archivos compilado
 Para desarrollar módulos en la API-CNIG:  
 1. Crear una carpeta con el módulo, esta carpeta se recomienda que este en la raíz del proyecto.  
 Este archivo tiene que contener un archivo pom.xml , este archivo tiene que contener las dependencias necesarias para usar el módulo y la sección del "parent", igual que tienen el resto de modulos.   
-Por ejemplo, si se creará un nuevo módulo llamado "api-ign-module" quedaría de la siguiente forma (faltaría añadir las dependencias necesarias para que el módulo funcione):
+
+Por ejemplo, si se creará un nuevo módulo llamado "api-ign-module" quedaría de la siguiente forma:
 ```xml
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
    <modelVersion>4.0.0</modelVersion>
@@ -259,6 +260,83 @@ Por ejemplo, si se creará un nuevo módulo llamado "api-ign-module" quedaría d
    </parent>
 </project>
 ```
+
+Dependiendo del módulo se tendrá que definir que definir que dependencias y que proceso de "build" se necesita seguir. Por ejemplo, si se quier cargar un módulo de JavaScript quedaría de la siguiente forma:
+```xml
+   <build>
+      <finalName>api-core</finalName>
+      <plugins>
+         <plugin>
+            <groupId>com.github.eirslett</groupId>
+            <artifactId>frontend-maven-plugin</artifactId>
+            <version>1.6</version>
+            <configuration>
+               <workingDirectory></workingDirectory>
+            </configuration>
+            <executions>
+               <!-- INSTALL NODE AND NPM -->
+               <execution>
+                  <id>install node and npm</id>
+                  <goals>
+                     <goal>install-node-and-npm</goal>
+                  </goals>
+                  <phase>generate-resources</phase>
+                  <configuration>
+                     <nodeVersion>v12.18.4</nodeVersion>
+                     <npmVersion>6.14.8</npmVersion>
+                     <!--<nodeDownloadRoot>http://nodejs.org/dist/</nodeDownloadRoot>
+                        <npmDownloadRoot>http://nodejs.org/dist/</npmDownloadRoot> -->
+                  </configuration>
+               </execution>
+               <!-- RUNNING NPM -->
+               <execution>
+                  <id>run npm install</id>
+                  <goals>
+                     <goal>npm</goal>
+                  </goals>
+                  <phase>generate-resources</phase>
+                  <configuration>
+                     <arguments>install</arguments>
+                  </configuration>
+               </execution>
+               <!-- RUNNING NPM BUILD -->
+               <execution>
+                  <id>run npm build</id>
+                  <goals>
+                     <goal>npm</goal>
+                  </goals>
+                  <phase>generate-resources</phase>
+                  <configuration>
+                     <arguments>run build</arguments>
+                  </configuration>
+               </execution>
+            </executions>
+         </plugin>
+         <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-assembly-plugin</artifactId>
+            <executions>
+               <execution>
+                  <id>packed build javascript</id>
+                  <goals>
+                     <goal>single</goal>
+                  </goals>
+                  <phase>package</phase>
+                  <configuration>
+                     <descriptors>
+                        <descriptor>assembly/dist-resources.xml</descriptor>
+                        <descriptor>assembly/doc-resources.xml</descriptor>
+                        <descriptor>assembly/templates-resources.xml</descriptor>
+                     </descriptors>
+                  </configuration>
+               </execution>
+            </executions>
+         </plugin>
+      </plugins>
+   </build>
+``` 
+
+Se define que versión de Node.js y de NPM se va a utilizar, se instala, genera el "build" con los archivos minificados, ... 
 
 2. Se tiene que configurar el archivo pom.xml que se encuentra dentro de la carpeta api-ign-parent. Se tiene que añadir a la etiqueta modules un nuevo módulo, por ejemplo "api-ign-module" que quedaría de la siguiente forma: 
 ```xml
