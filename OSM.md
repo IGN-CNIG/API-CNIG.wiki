@@ -18,18 +18,14 @@ const map = M.map({
 
 // Se crea la capa OSM para añadirla al mapa.
 const layer = new M.layer.OSM({
-  name: 'OSM',
-  legend: 'OSM',
-  tiled: true,
-  url: 'https://a.tile.openstreetmap.org/{z}/{x}/{y}.png',
-  matrixSet: 'EPSG:3857',
-  visible: true
+    name: 'OSM',
+    legend: 'OSM',
+    transparent: true,
+    url: 'https://a.tile.openstreetmap.org/{z}/{x}/{y}.png',
+    matrixSet: 'EPSG:3857',
 });
-
  
 mapjs.addLayers(layer);
-
-
 ```
 Parámetros options y vendorOptions:
 * **options**: Estas opciones se mandarán a la implementación de la capa.
