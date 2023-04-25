@@ -9,11 +9,27 @@ const map = M.map({
 Aunque se reproyecta automáticamente a cualquier otro, se recomienda usar el sistema de referencia espacial EPSG:3857, [usado por OSM](http://openstreetmapdata.com/info/projections).
 
 ```JavaScript
+// Se carga la capa en la creación del mapa.
 const map = M.map({
   container: 'mapjs',
   layers: ['OSM'],
   projection: "EPSG:3857*m"
 });
+
+// Se crea la capa OSM para añadirla al mapa.
+const layer = new M.layer.OSM({
+  name: 'OSM',
+  legend: 'OSM',
+  tiled: true,
+  url: 'https://a.tile.openstreetmap.org/{z}/{x}/{y}.png',
+  matrixSet: 'EPSG:3857',
+  visible: true
+});
+
+ 
+mapjs.addLayers(layer);
+
+
 ```
 Parámetros options y vendorOptions:
 * **options**: Estas opciones se mandarán a la implementación de la capa.
