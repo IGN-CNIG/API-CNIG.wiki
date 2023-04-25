@@ -243,7 +243,7 @@ Este plugin se encarga de crear el "build" de la aplicación (archivos compilado
 # Guía de desarrollo de módulos  
 Para desarrollar módulos en la API-CNIG:  
 1. Crear una carpeta con el módulo, esta carpeta se recomienda que este en la raíz del proyecto.  
-Este archivo tiene que contener un archivo pom.xml , este archivo tiene que contener las dependencias necesarias para usar el módulo y la sección del "parent", igual que tienen el resto de modulos.   
+Este directorio tiene que contener un archivo pom.xml , este archivo tiene que contener las dependencias necesarias para usar el módulo y la sección del "parent", igual que tienen el resto de modulos.   
 
 Por ejemplo, si se creará un nuevo módulo llamado "api-ign-module" quedaría de la siguiente forma:
 ```xml
