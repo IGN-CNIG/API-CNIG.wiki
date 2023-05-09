@@ -11,7 +11,7 @@ Para que el plugin funcione correctamente es necesario importar las siguientes d
 
 ```html
 <link href="https://componentes.cnig.es/api-core/assets/css/apiign.ol.min.css" rel="stylesheet" />
- <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/apiign.ol.min.js"></script>
+<script type="text/javascript" src="https://componentes.cnig.es/api-core/js/apiign.ol.min.js"></script>
 ```
 
 ## Parámetros
