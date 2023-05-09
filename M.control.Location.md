@@ -4,7 +4,7 @@ Control que añade un botón de centrado del mapa en la ubicación del usuario.
 
 # Dependencias
 
-Para que el plugin funcione correctamente es necesario importar las siguientes dependencias en el documento html:
+Para que el control funcione correctamente es necesario importar las siguientes dependencias en el documento html:
 
 - **configuration.js**
 - **apiign.ol.min.js**
