@@ -4,7 +4,7 @@ Control que añade una barra de desplazamiento para acercarse/alejarse del mapa.
 
 ## Dependencias
 
-Para que el plugin funcione correctamente es necesario importar las siguientes dependencias en el documento html:
+Para que el control funcione correctamente es necesario importar las siguientes dependencias en el documento html:
 
 - **apiign.ol.min.js**
 - **apiign.ol.min.css**
