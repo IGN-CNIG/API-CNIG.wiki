@@ -15,7 +15,7 @@ mapa.on(M.evt.CLICK, (m) => {
 ```
 ***
   
-**Popups**  
+### **Popups**  
 El mapa dispone de un objeto Popup que puede gestionarse de la siguiente manera:  
 ```javascript  
 // Acceso
@@ -43,7 +43,7 @@ Ejemplo de uso:
 Un popup puede tener tantas pestañas como se desee.  
 
 ***
-**Remote**
+### **Remote**
 
 El API incluye un mecanismo para realizar peticiones AJAX, haciendo uso de proxy si este está configurado, evitando de esta forma tener que escribir todo el código para hacer la petición o tener que hacer uso de más librerías que facilitan esta tarea.
 
