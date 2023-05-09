@@ -1,4 +1,4 @@
-***Diálogos***  
+**Diálogos**  
 Permite crear diálogos modales de tres tipos: informativos, de error o de éxito de operación:  
 ```javascript  
 M.dialog.info('Mensaje informativo'); // color azul
