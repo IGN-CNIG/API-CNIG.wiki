@@ -1,4 +1,4 @@
-![5](https://www.ign.es/resources/viewer/images/logoApiCnig0.5.png){ width="800" height="600" style="display: block; margin: 0 auto" }
+![5](https://www.ign.es/resources/viewer/images/logoApiCnig0.5.png){width="800" height="600" style="display: block; margin: 0 auto"}
 
 
 ### **¿Qué es la API-CNIG?**
