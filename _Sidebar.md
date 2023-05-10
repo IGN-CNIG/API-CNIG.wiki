@@ -1,4 +1,4 @@
-[**1. INICIO**](Home)  
+[**1. INICIO**](https://github.com/IGN-CNIG/API-CNIG/wiki/Bienvenido-a-la-Wiki-de-API-CNIG)  
 &nbsp; [**1.1. ¿Qué es API-CNIG?**](1.1-¿Qué-es-API-CNIG%3F)  
 &nbsp; [**1.2. Componentes de la API-CNIG**](1.2.-Componentes-de-la-API-CNIG)  
 &nbsp; [**1.3. Puntos de acceso**](1.3.-Puntos-de-acceso)  
