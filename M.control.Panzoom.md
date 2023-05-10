@@ -16,11 +16,11 @@ Para que el control funcione correctamente es necesario importar las siguientes 
 <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/configuration.js"></script>
 ```
 
-## Parámetros
+# Parámetros
 
 Este control no tiene parámetros.
 
-## Ejemplo de uso
+# Ejemplo de uso
 
 ```
         const map = M.map({
