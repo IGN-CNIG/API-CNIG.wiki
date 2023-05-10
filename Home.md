@@ -1,7 +1,6 @@
-![5](https://www.ign.es/resources/viewer/images/logoApiCnig0.5.png)
-
 # **Bienvenido a la Wiki de API CNIG**
 
+![5](https://www.ign.es/resources/viewer/images/logoApiCnig0.5.png)
 
 ### **¿Qué es la API-CNIG?**
 
