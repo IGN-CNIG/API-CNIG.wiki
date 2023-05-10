@@ -14,7 +14,7 @@ Para adaptarse a las necesidades de los usuarios y ser mucho más flexible, la A
 
 La API CNIG se presenta como una solución gratuita para la incorporación de clientes de mapas interactivos en nuestras páginas web muy fácilmente.
 
-A continuación mostramos un ejemplo base completo de la explotación de la API JavaScript. Este ejemplo puede verse funcionando en el siguiente [enlace](https://componentes.cnig.es/api-core/visor.jsp).
+A continuación se muestra un ejemplo base completo de la explotación de la API JavaScript. Puede verse funcionando en el siguiente [enlace](https://componentes.cnig.es/api-core/visor.jsp).
 
 ```html
 <!DOCTYPE html>
