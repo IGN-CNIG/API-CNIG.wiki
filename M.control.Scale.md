@@ -2,16 +2,25 @@
 
 Control que muestra escala numérica.
 
-## Dependencias
+# Dependencias
 
-- apiign-1.0.0.ol.min.js
-- apiign-1.0.0.ol.min.css
+Para que el control funcione correctamente es necesario importar las siguientes dependencias en el documento html:
 
-## Parámetros
+- **apiign.ol.min.css**
+- **apiign.ol.min.js**
+- **configuration.js**
+
+```html
+<link href="https://componentes.cnig.es/api-core/assets/css/apiign.ol.min.css" rel="stylesheet" />
+<script type="text/javascript" src="https://componentes.cnig.es/api-core/js/apiign.ol.min.js"></script>
+<script type="text/javascript" src="https://componentes.cnig.es/api-core/js/configuration.js"></script>
+```
+
+# Parámetros
 
 **exactScale**: Indica si se quiere obtener la escala exacta (*true*) o redondeada (*false*).
 
-## Ejemplo de uso
+# Ejemplo de uso
 
 ```
         const map = M.map({
