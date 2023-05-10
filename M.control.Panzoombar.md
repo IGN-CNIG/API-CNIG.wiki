@@ -12,6 +12,7 @@ Para que el control funcione correctamente es necesario importar las siguientes 
 ```html
 <link href="https://componentes.cnig.es/api-core/assets/css/apiign.ol.min.css" rel="stylesheet" />
 <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/apiign.ol.min.js"></script>
+<script type="text/javascript" src="https://componentes.cnig.es/api-core/js/configuration.js"></script>
 ```
 
 # Parámetros
