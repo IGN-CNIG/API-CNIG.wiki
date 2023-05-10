@@ -1,8 +1,8 @@
-**¡Bienvenido a la wiki de API CNIG!**
+**¡Bienvenido a la Wiki de API CNIG!**
 
 ![5](https://www.ign.es/resources/viewer/images/logoApiCnig0.5.png)
 
-El API CNIG es una herramienta que permite integrar de una forma muy sencilla un visualizador de mapas interactivo en cualquier página web y configurarlo consumiendo servicios WMS, servicios WFS, ficheros KML, etc. Además, provee la capacidad de añadir una gran cantidad de herramientas y controles.
+La API CNIG es una herramienta que permite integrar de una forma muy sencilla un visualizador de mapas interactivo en cualquier página web y configurarlo consumiendo servicios WMS, servicios WFS, ficheros KML, etc. Además, provee la capacidad de añadir una gran cantidad de herramientas y controles.
 
 Para adaptarse a las necesidades de los usuarios y ser mucho más flexible, el API CNIG cuenta con dos APIs. De esta manera, es el propio usuario el que selecciona la que más se adapta a las necesidades que necesite cubrir:
 
