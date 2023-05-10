@@ -6,8 +6,9 @@ Control que añade una barra de desplazamiento (zoom) para acercarse/alejarse de
 
 Para que el control funcione correctamente es necesario importar las siguientes dependencias en el documento html:
 
-- **apiign.ol.min.js**
 - **apiign.ol.min.css**
+- **apiign.ol.min.js**
+- **configuration.js**
 
 ```html
 <link href="https://componentes.cnig.es/api-core/assets/css/apiign.ol.min.css" rel="stylesheet" />
