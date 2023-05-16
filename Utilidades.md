@@ -62,7 +62,7 @@ mapa.on(M.evt.CLICK, (e) => {
 ***
 ### **Formateador WKT**
 
-El API incluye un formateador WKT para pasar de features a WKT y viceversa.
+La API incluye un formateador WKT para pasar de features a WKT y viceversa.
 
 Ejemplo para transformar Feature a WKT:
 ```javascript
