@@ -23,7 +23,7 @@ const popup = mapajs.getPopup();
 // Eliminación
 mapajs.removePopup();
 ```
-Para construirlo, necesitamos una pestaña con el contenido, y unas coordenadas para añadirlo al mapa.
+Para construirlo, necesitamos una pestaña con el contenido y unas coordenadas para añadirlo al mapa.
 
 Ejemplo de uso:
 ```javascript  
@@ -45,7 +45,7 @@ Un popup puede tener tantas pestañas como se desee.
 ***
 ### **Remote**
 
-El API incluye un mecanismo para realizar peticiones AJAX, haciendo uso de proxy si este está configurado, evitando de esta forma tener que escribir todo el código para hacer la petición o tener que hacer uso de más librerías que facilitan esta tarea.
+La API incluye un mecanismo para realizar peticiones AJAX, haciendo uso de proxy si este está configurado, evitando de esta forma tener que escribir todo el código para hacer la petición o tener que hacer uso de más librerías que facilitan esta tarea.
 
 ```javascript
 mapa.on(M.evt.CLICK, (e) => {   
