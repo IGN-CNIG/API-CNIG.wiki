@@ -14,7 +14,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
             <td colspan="2">indica el/las capas a cargar</td>
 </tr> 
 <tr>
-            <td>Parámetros WMS</td>
+            <td style="width:30%">Parámetros WMS</td>
             <td>- <u>tipoCapa</u>: WMS<br>- <u>nombreLeyenda</u>: nombre que aparecerá en la leyenda<br>- 
  <u>urlServicio</u>: url al servicio OGC<br>- 
  <u>nombreCapa</u>: nombre de la capa OGC<br>- 
