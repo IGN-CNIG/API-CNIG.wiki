@@ -22,3 +22,21 @@ Ejemplo:
       lineCap: 'butt',
 });
 ```
+
+Ejemplo de uso con función:
+```javascript
+ let scaleValue = 0.2
+ let style = new M.style.FlowLine({
+      color: 'blue',
+      color2: 'pink',
+      width: function (feature) {
+                return feature.getAttribute('inicio') * scaleValue;
+            },
+      width2: function (feature) {
+                return feature.getAttribute('final') * scaleValue;
+            },
+      arrow: -1,
+      arrowColor: 'grey',
+      lineCap: 'butt',
+});
+```
