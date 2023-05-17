@@ -11,7 +11,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
           </tr>
 <tr>
             <td rowspan="19"><b>layers</b></td>
-            <td colspan="2">indica el/las capas a cargar</td>
+            <td colspan="1">indica el/las capas a cargar</td>
 </tr> 
 <tr>
             <td>Parámetros WMS</td>
