@@ -3,7 +3,7 @@ El API provee de un servicio rest que, mediante una url, permite construir un vi
 Por tanto, mediante parámetros en la url, podremos configurar un mapa, los parámetros posibles a configurar son: 
 
 
-<table>
+<table style="width:100%>
              <tbody>
           <tr>
             <th scope="col"><b>Parámetro</b></th>
