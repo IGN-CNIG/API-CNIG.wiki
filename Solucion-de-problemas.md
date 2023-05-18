@@ -20,10 +20,12 @@ Presentamos a continuación una lista con algunos de estos problemas que puede e
  <Connector port="8080" protocol="HTTP/1.1" connectionTimeout="20000" redirectPort="8443" URIEncoding="UTF-8" relaxedQueryChars="{,}" />
 ```
 
-- Problema: Se ha encontrado un problema de estilo en ordenadores Mac :
+- Problema: Se ha encontrado un problema de estilo CSS en ordenadores Mac :
 
  ```
- Se soluciona abriendo la ventana de desarrollador, haciendo click en "adoptar el modo de diseño con capacidad de respuesta"
+ Se soluciona abriendo la ventana de desarrollador, haciendo click en:
+
+ "adoptar el modo de diseño con capacidad de respuesta"
 ```
 
 
