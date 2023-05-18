@@ -31,7 +31,7 @@ Por tanto, mediante parámetros en la URL, podremos configurar un mapa.
 ## Ejemplos:
 ### Ejemplos de Capas
 **Capa WMS**:  
-```https://componentes.cnig.es/api-core/?layers=WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*true**1.3.0*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5```  
+```https://componentes.cnig.es/api-core/?layers=WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*true**1.3.0*true*false*true&center=-1264453.9015709583,4323899.840546544&zoom=5```  
 
 **Capa WMTS**:  
 ```https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5```  
