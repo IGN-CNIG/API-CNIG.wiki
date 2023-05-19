@@ -49,3 +49,17 @@ Los paneles son contendores directos de [controles](https://github.com/sigcorpor
  ```javascript
     const controles = panel.getControls();
  ```
+
+Se pueden crear y añadir paneles al mapa utilizando el método `.addPanels` del mapa.
+```JavaScript
+const panelExtra = new M.ui.Panel('nombrePanel', {
+  "collapsible": true,
+  "className": 'nombreDeLaClase',
+  "collapsedButtonClass": 'claseDelBotón',
+  "position": M.ui.position.TL
+});
+
+mapjs.addPanels(panelExtra);
+```
+
+* [Ejemplo de uso.](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/cambioIdioma01.html)
