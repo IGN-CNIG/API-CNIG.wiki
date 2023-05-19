@@ -50,7 +50,7 @@ Los paneles son contendores directos de [controles](https://github.com/sigcorpor
     const controles = panel.getControls();
  ```
 
-Se pueden crear y añadir paneles al mapa utilizando el método `.addPanels` del mapa.
+Se pueden crear y añadir paneles al mapa utilizando el método `.addPanels` del mapa, con esto se puede  crear paneles con extensiones en cliente (sin compilar).
 ```JavaScript
 const panelExtra = new M.ui.Panel('nombrePanel', {
   "collapsible": true,
