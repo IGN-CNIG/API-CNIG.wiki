@@ -3,7 +3,7 @@
 &nbsp; [**1.2. Puntos de acceso y documentación**](1.2.-Puntos-de-acceso-y-documentación)  
 &nbsp; [**1.3. Otras documentaciones**](1.3.-Otras-documentaciones)  
 &nbsp; &nbsp; [**> JSDoc**](https://componentes.cnig.es/api-core/doc/)  
-&nbsp; [**1.4. Primeros pasos**](1.5.-Primeros-pasos)  
+&nbsp; [**1.4. Primeros pasos**](1.4.-Primeros-pasos)  
 
 [**2. MAPA**](Mapa)  
 &nbsp;[**2.1. Controles básicos y opciones**](2.1.-Controles-basicos-y-opciones)  
