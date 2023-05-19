@@ -1,6 +1,6 @@
 [**1. INICIO**](Home)   
 &nbsp; [**1.1. Componentes de la API-CNIG**](1.1.-Componentes-de-la-API-CNIG)  
-&nbsp; [**1.2. Puntos de acceso**](1.2.-Puntos-de-acceso-y-documentación)  
+&nbsp; [**1.2. Puntos de acceso**](1.2.-Puntos-de-acceso)  
 &nbsp; [**1.3. Otras documentaciones**](1.3.-Otras-documentaciones)  
 &nbsp; &nbsp; [**> JSDoc**](https://componentes.cnig.es/api-core/doc/)  
 &nbsp; [**1.4. Primeros pasos**](1.4.-Primeros-pasos)  
