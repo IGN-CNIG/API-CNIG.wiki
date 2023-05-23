@@ -57,6 +57,7 @@ Resultado: al tener más de 1 pestaña se mostrará tantas pestañas como tiene 
 
 La API incluye un mecanismo para realizar peticiones AJAX, haciendo uso de proxy si este está configurado, evitando de esta forma tener que escribir todo el código para hacer la petición o tener que hacer uso de más librerías que facilitan esta tarea.
 
+En el siguiente ejemplo se realiza una petición GET a catastro cuando se hace click en el mapa en las coordenadas devueltas por el evento click.
 ```javascript
 mapa.on(M.evt.CLICK, (e) => {   
    //Hacemos una peticón get con M.remote
