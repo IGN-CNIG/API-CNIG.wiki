@@ -30,9 +30,9 @@ Ejemplo de uso:
 ```javascript  
 // Creamos un objeto tab 
   const featureTabOpts = {
-    'icon': 'g-cartografia-pin',
-    'title': 'Título de la pestaña',
-    'content': 'Código html que se quiere mostrar en la pestaña'
+    'icon': 'g-cartografia-pin', // icono para mostrar en la pestaña
+    'title': 'Título de la pestaña', // título de la pestaña
+    'content': 'Código html que se quiere mostrar en la pestaña' // contenido para mostrar
   };
   // Creamos el Popup y le añadimos la pestaña
   popup = new M.Popup();
@@ -41,7 +41,16 @@ Ejemplo de uso:
   mapajs.addPopup(popup, [240829,4143088]);
 
 ```
-Un popup puede tener tantas pestañas como se desee.  
+Resultado: mostrará un popup en las coordenadas indicadas con el contenido indicado.
+Un popup puede tener tantas pestañas como se desee. Ejemplo añadiendo una pestaña más al popup anterior:
+```javascript 
+  popup.addTab({
+    'icon': 'g-cartografia-pin',
+    'title': 'Título de la pestaña 2',
+    'content': 'Código html que se quiere mostrar en la pestaña 2'
+  });
+``` 
+Resultado: al tener más de 1 pestaña se mostrará tantas pestañas como tiene el popup añadida con sus iconos corresponientes, así como cada contenido en cada una de ellas.
 
 ***
 ### **Remote**
