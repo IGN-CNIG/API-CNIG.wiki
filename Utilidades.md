@@ -113,6 +113,7 @@ const wkt1 = formatter.write(f1, { dataProjection: 'EPSG:3857', featureProjectio
 ```
 
 Ejemplo para transformar WKT a Feature:
+Una vez realizada la transformación se puede añadir el/los feature/s a una capa.
 
 ```javascript
 // constructor
