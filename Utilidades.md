@@ -13,6 +13,7 @@ mapa.on(M.evt.CLICK, (m) => {
   M.dialog.info('Se ha pulsado en el mapa');
 })
 ```
+Resultado: se mostrará un dialog de tipo info en la pantalla con el texto 'Se ha pulsado en el mapa'.
 ***
   
 ### **Popups**  
