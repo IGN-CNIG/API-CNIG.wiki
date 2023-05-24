@@ -96,7 +96,7 @@ const layer = new M.layer.GeoJSON(
 mapajs.addLayers(layer);
 ```  
 
-Además, existe la posibilidad de extraer de una Capa vectorial en formato GeoJSON, su fuente vectorial y pasarla a base64 para poder utilizarlo por APIREST:
+Además, existe la posibilidad de extraer de una Capa vectorial en formato GeoJSON, a través de su fuente vectorial y pasarla a base64 para poder utilizarla por APIREST:
 
 ``` javascript
 btoa( JSON.stringify( layer.toGeoJSON() ) )
