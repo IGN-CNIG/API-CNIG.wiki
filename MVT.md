@@ -20,9 +20,9 @@ Donde:
 * **visibility**: 'true' si la capa es visible, 'false' si queremos que no lo sea. En este caso la capa sería detectado por los plugins de tablas de contenidos y aparecería como no visible.
 * **mode**: Modo de renderizado de la capa. Valores posibles: 'renderizar' | 'característica'.
 * **extract**: _opcional_ Activa la consulta por click en el feature, por defecto false.
-  * Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo extract a false, para que no sólo se active nuestro manejador.
+  * Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo extract a _true_, para que no sólo se active nuestro manejador.
 
-  * Las capas MVT cuenta con métedos get y set para modificar el extract.
+  * Las capas MVT cuenta con métedos _GET_ y _SET_ para modificar el extract.
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * style: Define el estilo de la capa.
   * minZoom. Zoom mínimo aplicable a la capa.
