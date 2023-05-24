@@ -1,10 +1,10 @@
-**WFS** (**W**eb **F**eature **S**ervice) es un [estándar OGC](http://www.opengeospatial.org/standards/wfs) para la transferencia de información geográfica, donde los elementos geográficos o _features_ se transmiten en su totalidad al cliente.
+**WFS** (**W**eb **F**eature **S**ervice) es un [estándar OGC](http://www.opengeospatial.org/standards/wfs) para la descarga y transferencia de información geográfica, donde los elementos geográficos o _features_ se transmiten en su totalidad al cliente.
 
-Para visualizar capas WFS en el API, se pueden:
+Para visualizar capas WFS en la API, se pueden:
 
 1.- Añadir en el constructor del mapa, tanto en modo cadena como objeto:  
 ``` javascript
-// Ejemplo de caps WFS en modo cadena 
+// Ejemplo de capas WFS en modo cadena 
 const mapajs = M.map({
   container: "map",
   center: { x: -965497.2717184591, y: 4166095.580546307 },
@@ -61,7 +61,7 @@ import OLSourceVector from 'ol/source/Vector';
 ```
 
 **Formato de salida**  
-API pide las capas WFS al servidor OGC en formato geojson usando por defecto como outputFormat '_application/json_'. Sin embargo, en función del tipo de servidor OGC que esté atendiendo las peticiones (Geoserver, Mapserver, etc.), puede que tenga asignando un nombre diferente. En ese caso, se puede establecer el nombre del outputFormat para las peticiones getFeature y describeFeature, se usan las opciones de usuario '**getFeatureOutputFormat**' y '**describeFeatureTypeOutputFormat**':  
+La API pide las capas WFS al servidor OGC en formato geojson usando por defecto como outputFormat '_application/json_'. Sin embargo, en función del tipo de servidor OGC que esté atendiendo las peticiones (Geoserver, Mapserver, etc.), puede que tenga asignando un nombre diferente. En ese caso, se puede establecer el valor del outputFormat para las peticiones getFeature y describeFeature, usando las opciones de usuario '**getFeatureOutputFormat**' y '**describeFeatureTypeOutputFormat**':  
 
 ``` javascript
 lAguasSupRediam = new M.layer.WFS({
