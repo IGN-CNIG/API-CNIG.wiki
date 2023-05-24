@@ -2,7 +2,7 @@
 &nbsp; [**1.1. Componentes de la API-CNIG**](1.1.-Componentes-de-la-API-CNIG)  
 &nbsp; [**1.2. Documentación y Puntos de acceso**](1.2.-Documentación-y-Puntos-de-acceso)  
 &nbsp; &nbsp; [**> JSDoc**](https://componentes.cnig.es/api-core/doc/)  
-&nbsp; [**1.4. Primeros pasos**](1.4.-Primeros-pasos)  
+&nbsp; [**1.3. Primeros pasos**](1.3.-Primeros-pasos)  
 
 [**2. MAPA**](Mapa)  
 &nbsp;[**2.1. Controles básicos y opciones**](2.1.-Controles-basicos-y-opciones)  
