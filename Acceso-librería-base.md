@@ -1,6 +1,6 @@
-El API es una capa que se coloca sobre una librería de mapas base, como pueden ser Open Layers o Leaflet, con el fin, entre otros, de independizar el uso directo de las mismas. Esto facilita por ejemplo la migración o actualización de las librerías de mapas subyacientes de una manera transparente al usuario, que si usa únicamente el api de API CNIG, ve como actualizar su código a esas nuevas versiones se convierte en una tarea trivial, beneficiándose de las mejoras que ello conlleva.  
+La API es una capa que se coloca sobre una librería de mapas base, como pueden ser OpenLayers o Leaflet. Tiene diferentes finalidades, siendo la principal la de independizar el uso directo de las librerías. Facilitando por ejemplo, la migración o actualización de las librerías de mapas subyacentes de una manera más transparente para el usuario, que si usará únicamente la API CNIG. Por ende, la actualización del código a esas nuevas versiones se convierte en una tarea trivial, beneficiándose de las mejoras que ello conlleva.  
 
-Para ello, se ofrece en el API las operaciones de construcción y manipulación de mapas y orígenes de datos más comunes en los visualizadores web. Sin embargo, para que esto no suponga una limitación, el programador siempre podrá acceder a los objetos mapa y layer de la librería que use, y manipularlos directamente.  
+Para ello, se ofrecen en la API las operaciones de construcción y manipulación de mapas y fuentes de datos más comunes en los visualizadores web. Sin embargo, para que esto no suponga una limitación, el programador siempre podrá acceder a los objetos _mapa_ y _capa_ de la librería que use, y manipularlos directamente.  
 
 Esta práctica **no es recomendable** porque estará generando una dependencia directa de nuestro código con la librería base, pero en caso de ser necesario, puede hacerse tal como muestra el siguiente ejemplo:  
 
@@ -23,9 +23,9 @@ const nuevalayerOL = layer.getImpl().setOL3Layer(layerOL);
 
 Para la manipulación del mapa de la librería base se tiene que acceder a `.getMapImpl()`, en el caso de las capas se accede a `.getImpl()` y se utilizan los métodos `.getOL3Layer()` y `.setOL3Layer()`.
 
-Otra forma de manipulación de la librería base es utilizando el parámetro **vendorOptions**. Este parámetro recibe la instancia de la clase "source" de OL, dependiendo del tipo de capa se necesita utilizar un "source" determinado. Podrás encontrar más información en la wiki en las respectivas capas.
+Otra forma de manipulación de la librería base es utilizando el parámetro **vendorOptions**. Este parámetro recibe la instancia de la clase "source" de OL, dependiendo del tipo de capa se utilizará tipo diferente de "source". Podrás encontrar más información en la wiki en las diferentes capas.
 
-En el desarrollo de una página web que accede y manipula directamente los objetos de la librería de mapas base, se recomienda que el código que lo hace se encuentre claramente independizado del resto, aplicando un enfoque **fachada/implementación**, de manera que sea fácil identificarlo en el caso de que se tenga que tratar. Es por ejemplo lo que se hace en los plugins.  
+En el desarrollo de una página web que accede y manipula directamente los objetos de la librería de mapas base, es recomendable que ese tipo de código se independice del resto, aplicando un enfoque **fachada/implementación**, de manera que sea fácil identificarlo, en el caso de que se tenga que tratar. Es por ejemplo lo que se hace en los plugins.  
 
 ### Ejemplos
 **Acceso a mapa OL**: https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/map_OL01.html 
