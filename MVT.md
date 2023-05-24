@@ -15,7 +15,7 @@ mapajs.addLayers(mvt);
 Donde:
 * **url**: url del servicio que devuelve los tiles vectoriales.
 * **name**: nombre de la capa, debe ser único en el mapa.
-* **projection**: SRS usado por la capa.
+* **projection**: SRC usado por la capa.
 * **opacity**: opacidad de la capa (0-1), por defecto 1.
 * **visibility**: 'true' si la capa es visible, 'false' si queremos que no lo sea. En este caso la capa sería detectado por los plugins de tablas de contenidos y aparecería como no visible.
 * **mode**: Modo de renderizado de la capa. Valores posibles: 'renderizar' | 'característica'.
