@@ -1,4 +1,4 @@
-Las capas de tipo Vector es la base de todas las capas vectoriales, de esta capa heredan todas las capas vectoriales de la API-CNIG.
+Las capas de tipo Vector son la base de todas las capas vectoriales, de esta capa heredan todas las capas vectoriales de la API-CNIG.
 ```JavaScript
 const capaVectorial = new M.layer.Vector({ 
       name: 'capaVectorial'
@@ -8,7 +8,7 @@ Para añadir los "features" a la capa, se tienen que crear con [M.Feature](https
 ```JavaScript
 capaVectorial.addFeatures([features])
 ```
- ⚠️  Las capas vector son unas capas vectoriales básicas, **no tienen el parámetro extract**. El parámetro extract en las capas vectoriales activa la consulta por click en el feature.
+ ⚠️  Las capas Vector son unas capas vectoriales básicas, **no tienen el parámetro extract**. El parámetro extract en las capas vectoriales activa la consulta por click en el objeto geográfico.
 
 Parámetros options y vendorOptions:
 * **options**: Estas opciones se mandarán a la implementación de la capa.
