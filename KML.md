@@ -33,7 +33,7 @@ Los parametros indicados corresponden a:
 * **url**: url del fichero o servicio -> https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml
 * **name**: nombre de la capa que aparecerá en la leyenda -> Delegaciones IGN
 * **extract**: _opcional_ Activa la consulta por click en el feature, por defecto false.
-  * Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo extract a false, para que no sólo se active nuestro manejador.
+  * Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo extract a _true_, para que no sólo se active nuestro manejador.
 
   * Las capas KML cuenta con métedos get y set para modificar el extract.
 * **options**: Parámetros que se pasarán a la implementación.
