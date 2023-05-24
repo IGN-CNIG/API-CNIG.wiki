@@ -1,18 +1,20 @@
 
 ## ¿Qué es una capa vectorial?  
-A diferencia de las capas raster, donde el cliente recibe una imagen de la misma generada por el servidor de mapas, las capas vectoriales se descargan al cliente, y éste es el que las representa. El API soporta los siguientes tipos de capas vectoriales:  
+En un modelo de datos vectorial se recogen las características de los fenómenos de la realidad mediante entidades geométricas que definen sus límites. Según el fenómeno que se trate  se utilizarán puntos, líneas o polígonos para representarlos, codificandolos explícitamente mediante las coordenadas de los puntos o vértices que forman los segmentos de líneas y polígonos.
+
+A diferencia de las capas ráster, donde el cliente recibe una imagen o parte ella generada por el servidor de mapas, las capas vectoriales se descargan en el cliente, y éste es el que las representa. La API soporta los siguientes tipos de capas vectoriales:  
 
 [Vector](../wiki/Vector), [WFS](../wiki/WFS), [GeoJSON](../wiki/GeoJSON), [KML](../wiki/KML), [MVT](../wiki/MVT)   
 
 ##  ¿De qué se compone? 
-El cliente dispone de los elementos geográficos o **features** que forman la capa, y de cada uno de ellos posee a su vez todos sus atributos, tanto su geometría como los campos alfanuméricos.  
+El cliente dispone de los elementos geográficos o **features** que forman la capa, y de cada de los elementos que lo compoenen poseen los atributos, propiedades, geometría así cualquier otro campo alfanumérico.  
 
 ##  ¿Qué es un feature?
-Un feature o objeto geográfico es una entidad geográfica que se representa en un sistema de información geográfica (SIG) y que puede ser visualizada y analizada en un mapa. 
+Un _feature_ o objeto geográfico es una entidad geográfica que se representa en un sistema de información geográfica (SIG) y que puede ser visualizada y analizada en un mapa. 
 
-Cada feature está compuesto por un conjunto de atributos, que son las características que describen al objeto geográfico. Por ejemplo, un feature que representa un edificio puede tener atributos como su altura, su área, su uso, su fecha de construcción, etc.
+Cada _feature_ está compuesto por un conjunto de atributos, que son las características que describen al objeto geográfico. Por ejemplo, un _feature_ que representa un edificio puede tener atributos como su altura, su área, su uso, su fecha de construcción, etc.
 
-Los features son representados en un SIG por medio de geometrías, que describen su forma y posición en el mapa. Las geometrías pueden ser de diferentes tipos, como puntos, líneas o polígonos, y se utilizan para representar los diferentes objetos geográficos de manera precisa y detallada.
+Los _features_ son representados en un SIG por medio de geometrías, que describen su forma y posición en el mapa. Las geometrías pueden ser de diferentes tipos, como puntos, líneas o polígonos, y se utilizan para representar los diferentes objetos geográficos de manera precisa y detallada.
 
 Algunos métodos comunes a todas las capas vectoriales:  
 ``` javascript
