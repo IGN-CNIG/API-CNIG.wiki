@@ -17,7 +17,7 @@ Parámetros disponibles:
 * **name**: nombre de la capa en la leyenda.   
 * **url**: url del fichero o servicio que genera el GeoJSON.   
 * **extract**: _opcional_, activa la consulta por click en el objeto geográfico, por defecto _falso_.
-  * Si se desea personalizar un manejador propio para mostrar un "popup" o "label" al hacer click en alguno de los objetos geográficos, hay que establecer el atributo extract a _falso_, para que no sólo se active nuestro manejador.
+  * Si se desea personalizar un manejador propio para mostrar un "popup" o "label" al hacer click en alguno de los objetos geográficos, hay que establecer el atributo extract a _true_, para que no sólo se active nuestro manejador.
 
   * Las capas GeoJSON cuenta con métedos _GET_ y _SET_ para modificar el extract.
 
