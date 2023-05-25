@@ -9,7 +9,7 @@ https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg
 
 Se pueden construir de varias maneras.
 
-Añadiéndolas en el constructor del mapa:
+1.- Añadiéndolas en el constructor del mapa:
 
 ```javascript
 const mapa = M.map({
@@ -21,10 +21,11 @@ const mapa = M.map({
   center: [-491123.5838198825, 4868765.072772329],
 });
 ```
+
 Ejemplo de uso para cargar mediante API-REST:
-
-https://componentes.cnig.es/api-core/?layers=TMS*TMSBaseIGN*https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/%7Bz%7D%2F%7Bx%7D%2F%7B-y%7D.jpeg*true*false
-
+``` javascript
+https://componentes.cnig.es/api-core/?layers=TMS*TMSBaseIGN*https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg*true*false
+```  
 Parámetros:
 * **1 (TMS)**: Tipo de capa.
 * **2 (TMSBaseIGN)**: Identificador de la capa.
@@ -33,7 +34,7 @@ Parámetros:
 * **5 (false)**: Indica si la capa será transparente o no.
 
 
-Con el método correspondiente:
+2.- O añadiéndolas con el método correspondiente:
 
 ```javascript
 const tms = new M.layer.TMS({
