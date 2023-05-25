@@ -9,7 +9,11 @@
 &nbsp;[**2.2. Capas**](Capas)  
 &nbsp; [**> Fuente**](Fuente)  
 &nbsp; &#8226; [**Capas vectoriales**](Capas-vectoriales)    
-&nbsp;  &nbsp;  &nbsp;  [Vector](Vector), [WFS](WFS), [GeoJSON](GeoJSON), [KML](KML), [MVT](MVT)  
+&nbsp; &nbsp; &nbsp; [**> Vector**](Vector)  
+&nbsp; &nbsp; &nbsp; [**> WFS**](WFS)   
+&nbsp; &nbsp; &nbsp; [**> GeoJSON**](GeoJSON)     
+&nbsp; &nbsp; &nbsp; [**> KML**](KML)   
+&nbsp; &nbsp; &nbsp; [**> MVT**](MVT)    
 
 &nbsp; &#8226; [**Capas raster**](Capas-raster)  
 &nbsp;  &nbsp;  &nbsp;  [WMS](WMS), [WMTS](WMTS), [TMS](TMS), [XYZ](XYZ), [OSM](OSM) 
