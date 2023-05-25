@@ -1,8 +1,7 @@
-Se han rescatado todas las páginas de la WIKI de facade y controls:
-
-* [facade assets css miplugin.css](../wiki/facade-assets-css-miplugin.css).     
-* [facade-js-miplugin.js](../wiki/facade-js-miplugin.js).      
-* [facade-js-mipluginControl.js](../wiki/facade-js-mipluginControl.js)
+En este apartado se descatan algunos ficheros para la configuración de plugins:
+* [Fichero css](../wiki/facade-assets-css-miplugin.css).     
+* [Fichero js](../wiki/facade-js-miplugin.js).      
+* [Fichero js del Control](../wiki/facade-js-mipluginControl.js)
 * [i18n](../wiki/i18n)
 
 * [impl-js-mipluginControl.js](../wiki/impl-js-mipluginControl.js). 
