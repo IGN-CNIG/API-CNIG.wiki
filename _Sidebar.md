@@ -28,8 +28,8 @@
     
 &nbsp;  &nbsp;  &nbsp; &#8226; **Básica**      
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Puntos**](Puntos)      
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Líneas**](M.style.Line)      
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Polígonos**](M.style.Polygon)        
+&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Líneas**](Líneas)      
+&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Polígonos**](Polígonos)        
  
 &nbsp;  &nbsp;  &nbsp; &#8226; **Avanzada**      
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Coropletas**](Coropletas)       
