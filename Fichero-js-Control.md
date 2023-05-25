@@ -1,5 +1,7 @@
 ## mipluginControl.js  
 **> Constructor**  
+Fichero **facade/js/mipluginControl.js**.
+
 Al igual que hicimos con el plugin, definimos el módulo y gestionamos las dependencias de nuestro control con las directivas import/export, y definimos su constructor. En este constructor realizaremos normalmente los siguientes pasos:      
 ```javascript  
 /**
