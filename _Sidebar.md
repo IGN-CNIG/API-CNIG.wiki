@@ -13,7 +13,6 @@
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ GeoJSON**](GeoJSON)   
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ KML**](KML)    
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ MVT**](MVT)        
-
 &nbsp;  &nbsp;  &nbsp; &#8226; [**Capas raster**](Capas-raster)  
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ WMS**](WMS)    
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ WMTS**](WMTS)     
