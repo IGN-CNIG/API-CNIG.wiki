@@ -3,7 +3,12 @@ Las **capas XYZ** son servicios de información geográfica en forma de *tiles*.
 https://www.ign.es/web/catalogo-cartoteca/resources/webmaps/data/cresques/{z}/{x}/{y}.jpg
 ```
 
-En donde **{z}** especifica el nivel de zoom, **{x}** el número de columna e **{y}** el número de fila. Se pueden construir de varias maneras:
+En donde:
+* {z} especifica el nivel de zoom.
+* {x} el número de columna. 
+* {y} el número de fila. 
+
+Se pueden construir de varias maneras:
 
 1.- Añadiéndolas en el constructor del mapa:
 
