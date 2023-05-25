@@ -1,11 +1,11 @@
-Las capas están formadas por elementos o objetos geográficos _"features"_ que poseen información geométrica con la que representarlos en el mapa. El API asigna un estilo de representación por defecto a estas capas, pero el usuario puede definir y asignar sus propios estilos.
+Las capas están formadas por elementos o objetos geográficos _"features"_ que poseen información geométrica con la que representarlos en el mapa. La API asigna un estilo de representación por defecto a estas capas, pero el usuario puede definir y asignar sus propios estilos.
 
 Dichos estilos pueden ser:
 
 1. **Básicos** - el usuario define las características de la simbología que quiera establecer, según el tipo de geometría de la capa: colores de relleno, transparencias, etiquetado, etc.   
-* [Simbología para puntos](../wiki/M.style.Point).
-* [Simbología para líneas](../wiki/M.style.Line).
-* [Simbología para polígonos](../wiki/M.style.Polygon).
+    * [Simbología para puntos](../wiki/M.style.Point).     
+    * [Simbología para líneas](../wiki/M.style.Line).      
+    * [Simbología para polígonos](../wiki/M.style.Polygon).   
 
 Puede obtenerse más información de cada uno de estos tipos en sus secciones correspondientes de esta wiki.  
 
