@@ -4,8 +4,8 @@ Dichos estilos pueden ser:
 
 1. **Básicos** - el usuario define las características de la simbología que quiera establecer, según el tipo de geometría de la capa: colores de relleno, transparencias, etiquetado, etc.   
     * [Simbología para puntos](../wiki/Puntos).     
-    * [Simbología para líneas](../wiki/M.style.Line).      
-    * [Simbología para polígonos](../wiki/M.style.Polygon).   
+    * [Simbología para líneas](../wiki/Líneas).      
+    * [Simbología para polígonos](../wiki/Polígonos).   
 
 Puede obtenerse más información de cada uno de estos tipos en sus secciones correspondientes de esta wiki.  
 
