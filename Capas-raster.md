@@ -6,7 +6,10 @@ Son de tipo **raster** cuando consisten en imágenes, formadas a su vez por un c
 ## Formatos
 API CNIG soporta los siguientes tipos de capas raster:
   
-[WMS](../wiki/WMS), [WMTS](../wiki/WMTS), [TMS](../wiki/TMS), [XYZ](../wiki/XYZ)
+* [WMS](../wiki/WMS)
+* [WMTS](../wiki/WMTS)
+* [TMS](../wiki/TMS)
+* [XYZ](../wiki/XYZ)
 
 Existen varios métodos que permiten gestionar las capas de un mapa.  
 
