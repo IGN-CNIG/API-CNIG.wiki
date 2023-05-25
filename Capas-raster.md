@@ -1,5 +1,6 @@
 ## ¿Qué es una capa ráster? 
 El modelo ráster se basa en una división sistemática del espacio, caracterizándolo por medio de unidades elementales "celdas". está división se lleva a cabo por medio de un patrón, de modo que exista una relación entre las celdas, ya que son continuas, no se solapan y cubrirán todo el espacio. La unidad mínima más habitual es la forma cuadrada, aunque también pueden tomarse formas rectangulares, triangulares o hexagonales.
+
 Son de tipo **raster** cuando consisten en imágenes, formadas a su vez por un conjunto de pixeles, creadas generalmente por servidores de mapas externos al cliente en función de los parámetros que indiquemos. El cliente, por tanto, recibe una _representación_ de los datos geográficos, no los datos en sí. 
 
 ## Formatos
