@@ -3,7 +3,7 @@ Las capas están formadas por elementos o objetos geográficos _"features"_ que 
 Dichos estilos pueden ser:
 
 1. **Básicos** - el usuario define las características de la simbología que quiera establecer, según el tipo de geometría de la capa: colores de relleno, transparencias, etiquetado, etc.   
-    * [Simbología para puntos](../wiki/M.style.Point).     
+    * [Simbología para puntos](../wiki/Puntos).     
     * [Simbología para líneas](../wiki/M.style.Line).      
     * [Simbología para polígonos](../wiki/M.style.Polygon).   
 
