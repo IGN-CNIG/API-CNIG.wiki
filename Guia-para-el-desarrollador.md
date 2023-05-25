@@ -1,6 +1,6 @@
 En este apartado se descatan algunos ficheros para la configuración de plugins:
 * [Fichero css](../wiki/Fichero-css).     
-* [Fichero js](../wiki/Fichero js).      
+* [Fichero js](../wiki/Fichero-js).      
 * [Fichero js del Control](../wiki/facade-js-mipluginControl.js)
 * [i18n](../wiki/i18n)
 
