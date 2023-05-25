@@ -20,7 +20,7 @@
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ XYZ**](XYZ)         
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ OSM**](OSM)       
 
-&nbsp; &nbsp; [**>Simbolización**](Simbolog%C3%ADa)     
+&nbsp; &nbsp; [**> Simbolización**](Simbolog%C3%ADa)     
 &nbsp;  &nbsp;  &nbsp; &#8226; [**Genérica**](M.style.Generic)        
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Puntos**](M.style.Generic#point)   
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Líneas**](M.style.Generic#line)    
