@@ -15,7 +15,11 @@
 &nbsp; &nbsp; &nbsp; [**> MVT**](MVT)    
 
 &nbsp; &#8226; [**Capas raster**](Capas-raster)  
-&nbsp;  &nbsp;  &nbsp;  [WMS](WMS), [WMTS](WMTS), [TMS](TMS), [XYZ](XYZ), [OSM](OSM) 
+&nbsp; &nbsp; &nbsp; [**> WMS**](WMS)   
+&nbsp; &nbsp; &nbsp; [**> WMTS**](WMTS)   
+&nbsp; &nbsp; &nbsp; [**> TMS**](TMS)    
+&nbsp; &nbsp; &nbsp; [**> XYZ**](XYZ)   
+&nbsp; &nbsp; &nbsp; [**> OSM**](OSM)   
 
 &nbsp; [**> Simbolización**](Simbolog%C3%ADa)  
 &nbsp;&nbsp;&nbsp;&#8226; [Genérica](M.style.Generic) ([Puntos](M.style.Generic#point), [Líneas](M.style.Generic#line), [Polígonos](M.style.Generic#polygon))  
