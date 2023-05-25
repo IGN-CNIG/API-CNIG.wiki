@@ -6,7 +6,7 @@
 [**2. MAPA**](Mapa)  
 &nbsp;[**2.1. Controles básicos y opciones**](2.1.-Controles-basicos-y-opciones)  
 &nbsp;[**2.2. Capas**](Capas)  
-&nbsp; &nbsp; **> Fuentes** 
+&nbsp; &nbsp; **> Fuentes**          
 &nbsp;  &nbsp;  &nbsp; &#8226; [**Capas vectoriales**](Capas-vectoriales)       
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Vector**](Vector)    
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ WFS**](WFS)         
