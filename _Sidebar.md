@@ -27,7 +27,7 @@
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Polígonos**](M.style.Generic#polygon)  
     
 &nbsp;  &nbsp;  &nbsp; &#8226; **Básica**      
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Puntos**](M.style.Point)      
+&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Puntos**](Puntos)      
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Líneas**](M.style.Line)      
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Polígonos**](M.style.Polygon)        
  
