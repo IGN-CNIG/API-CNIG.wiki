@@ -1,5 +1,5 @@
-**WMS** (Web Map Service)  
-Definido por una url, el servicio puede ofrecer una o muchas capas, individuales o agrupadas, cada una con un nombre propio. Hay varias formas de añadir capas WMS:  
+**WMS** (**W**eb **M**ap **S**ervice)  
+WMS devuelve un mapa en formato imagen de un conjunto capas ráster o vectoriales. Permitiendo las personalización de las capas mediante estilos. Se trata de un mapa dínamico. Definido por una url, el servicio puede ofrecer una o muchas capas, individuales o agrupadas, cada una con un nombre propio. Hay varias formas de añadir capas WMS:  
 
 1.- En el constructor del mapa:
 ``` javascript 
