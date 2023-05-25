@@ -1,0 +1,3 @@
+El contenido de un mapa viene dado por sus datos, en los cuales vendrán reflejados los diferentes elementos a ser representados junto con sus relaciones y reglas. Los tipos de objetos a representar serán objetos o entidades, los cuales tienen unos atributos y una geometría que puede ser de tipo puntual, lineal o superficial. 
+
+Los diferentes modelos de datos son: vectorial, ráster o mixto. Según el tipo de modelo se utilizarán diferentes formatos, con un tipo de ficheros y con estructuras propias. Como fuentes de datos se pueden partir de fuentes estadísticas, descripciones cartográficas, mosaicos fotogramétricos, imágenes de teledetección, datos almacenados en bases de datos, etc.
