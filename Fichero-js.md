@@ -1,5 +1,6 @@
 ## miplugin.js  
-Fichero **facade/js/miplugin.js**
+Fichero **facade/js/miplugin.js**.
+
 El código comienza con la definición del módulo y la importación de las clases necesarias para el plugin, tras lo cual se comienza la construcción del mismo:  
 ```javascript  
 /**
