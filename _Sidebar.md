@@ -6,6 +6,7 @@
 [**2. MAPA**](Mapa)  
 <details>
 <summary><b><a href=2.1.-Controles-basicos-y-opciones>2.1. Controles básicos y opciones</b></summary>
+
 &nbsp; &nbsp; [**> Control Panzoombar**](Control-Panzoombar)  
 &nbsp; &nbsp; [**> Control Panzoom**](Control-Panzoom)   
 &nbsp; &nbsp; [**> Control Scale**](Control-Scale)    
