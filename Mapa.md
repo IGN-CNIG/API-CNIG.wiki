@@ -25,14 +25,6 @@ const map = M.map({
 https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/cambioIdioma01.html  
 **Extensión fuentes de datos**:   https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/attributions01.html
 
-### Traducción  
-Permiten establecer un idioma concreto al mapa, controles y plugins. [Más información](https://github.com/IGN-CNIG/API-CNIG/wiki/i18n).
-
-### Controles
-Son las herramientas que incluye el mapa y que permiten trabajar con él, tales como herramientas de medición, de coordenadas, etc. Se dividen en dos categorías: _básicos_ y _plugins_. [Más información sobre los Controles](../wiki/Controles-básicos). 
-
-### Opciones
-Permiten establecer características concretas del mapa o del área a visualizar, como son el centrado en un punto, nivel de zool inicial, sistema de referencia, etc. [Consulta las Opciones existentes](../wiki/Opciones).
 
 ### Configuration.js
 Por defecto la API-CNIG proporciona unas configuraciones por defecto: [configuration.js](https://componentes.cnig.es/api-core/js/configuration.js)
