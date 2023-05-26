@@ -1,4 +1,3 @@
-### Parámetros de personalización de mapa
 La personalización del mapa que queremos construir recae en las siguientes categorías: Capas, controles, opciones, internacionalización y configuration.
 
 **Más información**: https://github.com/IGN-CNIG/API-CNIG/wiki/Personalizar-el-mapa
