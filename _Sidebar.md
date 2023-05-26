@@ -88,6 +88,7 @@
 &nbsp;&nbsp; [**2.4. Paneles**](Paneles)  
 &nbsp;&nbsp; [**2.5. Eventos**](Eventos)  
 &nbsp;&nbsp; [**2.6. Internacionalización**](Internacionalización) 
+
 &nbsp;&nbsp; [**2.7. Configuración**](Configuración) 
 &nbsp;&nbsp; [**2.8. Acceso librerías base**](Acceso-librería-base)    
      
