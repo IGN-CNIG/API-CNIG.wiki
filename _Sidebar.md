@@ -1,11 +1,12 @@
-1. [**INICIO**](Home)   
-1.1.  [**Componentes de la API-CNIG**](1.1.-Componentes-de-la-API-CNIG)  
-1.2. [**Documentación y Puntos de acceso**](1.2.-Documentación-y-Puntos-de-acceso)  
-1.3. [**Primeros pasos**](1.3.-Primeros-pasos)  
+[**1.INICIO**](Home)   
+&nbsp;[**1.1.  Componentes de la API-CNIG**](1.1.-Componentes-de-la-API-CNIG)  
+&nbsp;[**1.2. Documentación y Puntos de acceso**](1.2.-Documentación-y-Puntos-de-acceso)  
+&nbsp;[**1.3. Primeros pasos**](1.3.-Primeros-pasos)  
 
 [**2. MAPA**](Mapa)  
-&nbsp;[**2.1. Controles básicos y opciones**](2.1.-Controles-basicos-y-opciones)     
-&nbsp; &nbsp; [**> Control Panzoombar**](Control-Panzoombar)     
+<details>
+<summary><b><a href=2.1.-Controles-basicos-y-opciones>2.1. Controles básicos y opciones</b></summary>
+&nbsp; &nbsp; [**> Control Panzoombar**](Control-Panzoombar)  
 &nbsp; &nbsp; [**> Control Panzoom**](Control-Panzoom)   
 &nbsp; &nbsp; [**> Control Scale**](Control-Scale)    
 &nbsp; &nbsp; [**> Control Scaleline**](Control-Scaleline)   
@@ -13,7 +14,8 @@
 &nbsp; &nbsp; [**> Control Rotate**](Control-Rotate)   
 &nbsp; &nbsp; [**> Control BackgroundLayers**](Control-BackgroundLayers)   
 &nbsp; &nbsp; [**> Control GetFeatureInfo**](Control-GetFeatureInfo)    
-  
+</details>   
+
 &nbsp;[**2.2. Capas**](Capas)  
 &nbsp; &nbsp; [**> Fuentes**](Fuentes)          
 &nbsp;  &nbsp;  &nbsp; &#8226; [**Capas vectoriales**](Capas-vectoriales)       
