@@ -4,7 +4,7 @@
 &nbsp; &nbsp;[**1.3. Primeros pasos**](1.3.-Primeros-pasos)  
 
 [**2. MAPA**](Mapa)
-<details open>
+<details>
 <summary><b><a href=Capas>2.1. Capas</b></summary>
 
 <details>
@@ -19,6 +19,7 @@
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ KML**](KML)    
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ MVT**](MVT)
 </details> 
+
 <details>
 <summary><b><a href=Capas-raster>&nbsp;&nbsp; 2.1.1.2. Capas raster</b></summary>       
 
@@ -83,18 +84,11 @@
 &nbsp; &nbsp; [**> Control GetFeatureInfo**](Control-GetFeatureInfo)    
 </details>   
 
-
-
- 
 &nbsp;&nbsp; [**2.3. Plugins**](Plugins)  
 &nbsp;&nbsp; [**2.4. Paneles**](Paneles)  
 &nbsp;&nbsp; [**2.5. Eventos**](Eventos)  
 &nbsp;&nbsp; [**2.6. Acceso librerías base**](Acceso-librería-base)    
- 
      
- 
-
-
 
 [**3. UTILIDADES**](Utilidades)  
 
