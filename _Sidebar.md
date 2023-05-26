@@ -3,7 +3,7 @@
 &nbsp;[**1.2. Documentación y Puntos de acceso**](1.2.-Documentación-y-Puntos-de-acceso)  
 &nbsp;[**1.3. Primeros pasos**](1.3.-Primeros-pasos)  
 
-[**2. MAPA**](Mapa)  
+[**2. MAPA**](Mapa)
 <details>
 <summary><b><a href=2.1.-Controles-basicos-y-opciones>2.1. Controles básicos y opciones</b></summary>
 
@@ -17,33 +17,56 @@
 &nbsp; &nbsp; [**> Control GetFeatureInfo**](Control-GetFeatureInfo)    
 </details>   
 
-&nbsp;[**2.2. Capas**](Capas)  
-&nbsp; &nbsp; [**> Fuentes**](Fuentes)          
-&nbsp;  &nbsp;  &nbsp; &#8226; [**Capas vectoriales**](Capas-vectoriales)       
+  
+<details>
+<summary><b><a href=Capas>2.2. Capas</b></summary>
+
+<details>
+<summary><b><a href=Fuentes>&nbsp; 2.2.1. Fuentes</b></summary>
+
+<details>
+<summary><b><a href=Capas-vectoriales>2.2.1.1. Capas vectoriales</b></summary>
+             
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Vector**](Vector)    
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ WFS**](WFS)         
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ GeoJSON**](GeoJSON)   
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ KML**](KML)    
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ MVT**](MVT)        
-&nbsp;  &nbsp;  &nbsp; &#8226; [**Capas raster**](Capas-raster)  
+&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ MVT**](MVT)
+</details> 
+<details>
+<summary><b><a href=Capas-raster>2.2.1.2. Capas raster</b></summary>       
+
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ WMS**](WMS)    
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ WMTS**](WMTS)     
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ TMS**](TMS)       
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ XYZ**](XYZ)         
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ OSM**](OSM)       
+</details> 
 
-&nbsp; &nbsp; [**> Simbolización**](Simbolog%C3%ADa)     
-&nbsp;  &nbsp;  &nbsp; &#8226; [**Genérica**](M.style.Generic)        
+</details> 
+
+<details>
+<summary><b><a href=Simbología>&nbsp; 2.2.2. Simbolización</b></summary>
+
+<details>
+<summary><b><a href=M.style.Generic>2.2.2.1. Genérica</b></summary>
+
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Puntos**](M.style.Generic#point)   
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Líneas**](M.style.Generic#line)    
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Polígonos**](M.style.Generic#polygon)  
-    
-&nbsp;  &nbsp;  &nbsp; &#8226; **Básica**      
+</details>  
+
+<details>
+<summary><b><a href="">2.2.2.2. Básica</b></summary>
+
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Puntos**](Puntos)      
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Líneas**](Líneas)      
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Polígonos**](Polígonos)        
- 
-&nbsp;  &nbsp;  &nbsp; &#8226; **Avanzada**      
+&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Polígonos**](Polígonos)  
+</details> 
+
+<details>
+<summary><b><a href="">2.2.2.3. Avanzada</b></summary>
+
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Coropletas**](Coropletas)       
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Proporcional**](Proporcional)         
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Categorías**](Categorías)         
@@ -51,14 +74,23 @@
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Mapas de Calor**](Heatmap)      
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Cluster**](Cluster)   
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Línea de flujo**](FlowLine)        
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Composición**](Composite)        
+&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Composición**](Composite)   
+</details> 
 
-&nbsp; &nbsp; [**> Filtros**](filtros)  
+</details> 
 
-&nbsp;[**2.3. Plugins**](Plugins)  
-&nbsp;[**2.4. Paneles**](Paneles)  
-&nbsp;[**2.5. Eventos**](Eventos)  
-&nbsp;[**2.5. Acceso librerías base**](Acceso-librería-base)  
+&nbsp;&nbsp;&nbsp;&nbsp; [**2.2.3. Filtros**](filtros)  
+
+</details>    
+
+  
+     
+ 
+
+&nbsp;&nbsp; [**2.3. Plugins**](Plugins)  
+&nbsp;&nbsp; [**2.4. Paneles**](Paneles)  
+&nbsp;&nbsp; [**2.5. Eventos**](Eventos)  
+&nbsp;&nbsp; [**2.6. Acceso librerías base**](Acceso-librería-base)  
 
 [**3. UTILIDADES**](Utilidades)  
 
