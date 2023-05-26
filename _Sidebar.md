@@ -17,7 +17,7 @@
 &nbsp; &nbsp; [**> Control GetFeatureInfo**](Control-GetFeatureInfo)    
 </details>   
 
-<details>
+<details open>
 <summary><b><a href=Capas>2.2. Capas</b></summary>
 
 <details>
