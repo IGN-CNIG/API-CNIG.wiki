@@ -3,28 +3,15 @@
 &nbsp; &nbsp;[**1.2. Documentación y Puntos de acceso**](1.2.-Documentación-y-Puntos-de-acceso)  
 &nbsp; &nbsp;[**1.3. Primeros pasos**](1.3.-Primeros-pasos)  
 
-[**2. MAPA**](Mapa) 
-<details>
-<summary><b><a href=2.1.-Controles-basicos-y-opciones>2.1. Controles básicos y opciones</b></summary>
-
-&nbsp; &nbsp; [**> Control Panzoombar**](Control-Panzoombar)  
-&nbsp; &nbsp; [**> Control Panzoom**](Control-Panzoom)   
-&nbsp; &nbsp; [**> Control Scale**](Control-Scale)    
-&nbsp; &nbsp; [**> Control Scaleline**](Control-Scaleline)   
-&nbsp; &nbsp; [**> Control Location**](Control-Location)   
-&nbsp; &nbsp; [**> Control Rotate**](Control-Rotate)   
-&nbsp; &nbsp; [**> Control BackgroundLayers**](Control-BackgroundLayers)   
-&nbsp; &nbsp; [**> Control GetFeatureInfo**](Control-GetFeatureInfo)    
-</details>   
-
+[**2. MAPA**](Mapa)
 <details open>
-<summary><b><a href=Capas>2.2. Capas</b></summary>
+<summary><b><a href=Capas>2.1. Capas</b></summary>
 
 <details>
-<summary><b><a href=Fuentes>&nbsp; 2.2.1. Fuentes</b></summary>
+<summary><b><a href=Fuentes>&nbsp; 2.1.1. Fuentes</b></summary>
 
 <details>
-<summary><b><a href=Capas-vectoriales>&nbsp;&nbsp; 2.2.1.1. Capas vectoriales</b></summary>
+<summary><b><a href=Capas-vectoriales>&nbsp;&nbsp; 2.1.1.1. Capas vectoriales</b></summary>
              
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Vector**](Vector)    
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ WFS**](WFS)         
@@ -33,7 +20,7 @@
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ MVT**](MVT)
 </details> 
 <details>
-<summary><b><a href=Capas-raster>&nbsp;&nbsp; 2.2.1.2. Capas raster</b></summary>       
+<summary><b><a href=Capas-raster>&nbsp;&nbsp; 2.1.1.2. Capas raster</b></summary>       
 
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ WMS**](WMS)    
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ WMTS**](WMTS)     
@@ -43,12 +30,11 @@
 </details> 
 
 </details> 
+<details>
+<summary><b><a href=Simbología>&nbsp; 2.1.2. Simbolización</b></summary>
 
 <details>
-<summary><b><a href=Simbología>&nbsp; 2.2.2. Simbolización</b></summary>
-
-<details>
-<summary><b><a href=M.style.Generic>&nbsp;&nbsp; 2.2.2.1. Genérica</b></summary>
+<summary><b><a href=M.style.Generic>&nbsp;&nbsp; 2.1.2.1. Genérica</b></summary>
 
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Puntos**](M.style.Generic#point)   
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Líneas**](M.style.Generic#line)    
@@ -56,7 +42,7 @@
 </details>
 
 <details>
-<summary><b><a href="">&nbsp;&nbsp; 2.2.2.2. Básica</b></summary>
+<summary><b><a href="">&nbsp;&nbsp; 2.1.2.2. Básica</b></summary>
 
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Puntos**](Puntos)      
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Líneas**](Líneas)      
@@ -64,7 +50,7 @@
 </details>
 
 <details>
-<summary><b><a href="">&nbsp;&nbsp; 2.2.2.3. Avanzada</b></summary>
+<summary><b><a href="">&nbsp;&nbsp; 2.1.2.3. Avanzada</b></summary>
 
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Coropletas**](Coropletas)       
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Proporcional**](Proporcional)         
@@ -79,9 +65,26 @@
 
 </details> 
 
-&nbsp;&nbsp;&nbsp;&nbsp; [**2.2.3. Filtros**](filtros)  
+&nbsp;&nbsp;&nbsp;&nbsp; [**2.1.3. Filtros**](filtros)  
 
 </details> 
+
+ 
+<details>
+<summary><b><a href=2.2.-Controles-basicos-y-opciones>2.2. Controles básicos y opciones</b></summary>
+
+&nbsp; &nbsp; [**> Control Panzoombar**](Control-Panzoombar)  
+&nbsp; &nbsp; [**> Control Panzoom**](Control-Panzoom)   
+&nbsp; &nbsp; [**> Control Scale**](Control-Scale)    
+&nbsp; &nbsp; [**> Control Scaleline**](Control-Scaleline)   
+&nbsp; &nbsp; [**> Control Location**](Control-Location)   
+&nbsp; &nbsp; [**> Control Rotate**](Control-Rotate)   
+&nbsp; &nbsp; [**> Control BackgroundLayers**](Control-BackgroundLayers)   
+&nbsp; &nbsp; [**> Control GetFeatureInfo**](Control-GetFeatureInfo)    
+</details>   
+
+
+
  
 &nbsp;&nbsp; [**2.3. Plugins**](Plugins)  
 &nbsp;&nbsp; [**2.4. Paneles**](Paneles)  
