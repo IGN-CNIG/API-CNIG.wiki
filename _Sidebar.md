@@ -1,10 +1,9 @@
 [**1.INICIO**](Home)   
-&nbsp; &nbsp;[**1.1.  Componentes de la API-CNIG**](1.1.-Componentes-de-la-API-CNIG)  
+&nbsp; &nbsp;[**1.1. Componentes de la API-CNIG**](1.1.-Componentes-de-la-API-CNIG)  
 &nbsp; &nbsp;[**1.2. Documentación y Puntos de acceso**](1.2.-Documentación-y-Puntos-de-acceso)  
 &nbsp; &nbsp;[**1.3. Primeros pasos**](1.3.-Primeros-pasos)  
 
 [**2. MAPA**](Mapa) 
-
 <details>
 <summary><b><a href=2.1.-Controles-basicos-y-opciones>2.1. Controles básicos y opciones</b></summary>
 
@@ -89,7 +88,6 @@
 &nbsp;&nbsp; [**2.5. Eventos**](Eventos)  
 &nbsp;&nbsp; [**2.6. Acceso librerías base**](Acceso-librería-base)    
  
-  
      
  
 
