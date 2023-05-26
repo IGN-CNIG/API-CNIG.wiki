@@ -2,40 +2,7 @@ La personalización del mapa que queremos construir recae en las siguientes cate
 * [**Capas**](https://github.com/IGN-CNIG/API-CNIG/wiki/Capas): Son los datos a mostrar y conforman el mapa que se representará. Actualmente, la API-CNIG acepta los principales orígenes de datos OGC.  
 * **Controles**: Son las herramientas que incluye el mapa y que permiten trabajar con él, tales como herramientas de medición, de coordenadas, etc. Se dividen en dos categorías: [controles básicos](https://github.com/IGN-CNIG/API-CNIG/wiki/2.1.-Controles-basicos-y-opciones) y [plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/Plugins).  
 * [**Opciones**](https://github.com/IGN-CNIG/API-CNIG/wiki/2.1.-Controles-basicos-y-opciones): Permiten establecer características concretas del mapa o del área a visualizar, como son el centrado en un punto, nivel de zool inicial, sistema de referencia, etc.
-* **Internacionalización**: Permiten establecer un idioma concreto al mapa, controles y plugins. [Más información](https://github.com/IGN-CNIG/API-CNIG/wiki/i18n).
-  * M.language.getTranslation([nombre_idioma]): Retorna un JSON con todas las traducciones.
-  * M.plugin.[nombre_plugin].getJSONTranslations([nombre_idioma]): Retorna un JSON con las traducciones de un plugin.
-  * M.language.addTranslation([nombre_idioma]): Permite establecer un idioma concretro al mapa, se tiene que declarar antes que M.map. 
-  * M.language.getLang(): Devuelve el idioma actual.
-  * M.language.setLang(): Modifica el idioma.
-
-```javascript
-M.language.addTranslation('ca', {
-    "scale": {
-        "title": "Escala",
-        "scale": "Escala",
-        "level": "Nivel"
-    },
-    "attributions": {
-        "exception": {
-            "impl": "La implementació no pot crear controls de Attribution.",
-            "mode": "L'opció 'mode' no s'ha establert correctament. Consell: {mode: 1 | 2 | 3}.",
-            "type": "L'opció 'type' no ha estat establerta. Quan l'opció 'url' és usada el plugin necessita l'opció 'type'. Valors = geojson | kml | topojson.",
-            "layer_name": "L'opció 'layerName' no s'ha establert. Quan l'opció 'url' s'utilitza el connector necessita l'opció 'layerName'."
-        },
-        "attribution": "atribució",
-        "tooltip": "Reconeixements"
-    }
-});
-
-M.language.setLang('ca');
-
-const mapa = new M.map({
-    container: 'map',
-    bbox: [-1715858.410945638, 4318997.846225591, 632287.0979749766, 4797187.895177655],
-    controls: ['scale*true'],
-});
-```
+* [**Internacionalización**](https://github.com/IGN-CNIG/API-CNIG/wiki/Internacionalizaci%C3%B3n): Permiten establecer un idioma concreto al mapa, controles y plugins. 
 
 * **Configuration**: Por defecto la API-CNIG proporciona unas configuraciones por defecto: [configuration.js](https://componentes.cnig.es/api-core/js/configuration.js)
 
