@@ -6,6 +6,36 @@ API-CORE da soporte a la internacionalización (i18n) a través de la clase M.la
 * M.language.getLang(): Devuelve el idioma actual.
 * M.language.setLang(): Modifica el idioma.
 
+
+```javascript
+M.language.addTranslation('ca', {
+    "scale": {
+        "title": "Escala",
+        "scale": "Escala",
+        "level": "Nivel"
+    },
+    "attributions": {
+        "exception": {
+            "impl": "La implementació no pot crear controls de Attribution.",
+            "mode": "L'opció 'mode' no s'ha establert correctament. Consell: {mode: 1 | 2 | 3}.",
+            "type": "L'opció 'type' no ha estat establerta. Quan l'opció 'url' és usada el plugin necessita l'opció 'type'. Valors = geojson | kml | topojson.",
+            "layer_name": "L'opció 'layerName' no s'ha establert. Quan l'opció 'url' s'utilitza el connector necessita l'opció 'layerName'."
+        },
+        "attribution": "atribució",
+        "tooltip": "Reconeixements"
+    }
+});
+
+M.language.setLang('ca');
+
+const mapa = new M.map({
+    container: 'map',
+    bbox: [-1715858.410945638, 4318997.846225591, 632287.0979749766, 4797187.895177655],
+    controls: ['scale*true'],
+});
+```
+
+
 Los lenguajes predefinidos en el core son "es" para los textos en español, activo por defecto, y "en" para los textos en inglés.
 
 Un lenguaje no es más que un objeto javascript donde se organizan los textos. Por ejemplo:
