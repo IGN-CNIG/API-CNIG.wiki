@@ -1,7 +1,7 @@
-1. [**INICIO**](Inicio)   
-> 1.1.  [**Componentes de la API-CNIG**](1.1.-Componentes-de-la-API-CNIG)  
-> 1.2. [**Documentación y Puntos de acceso**](1.2.-Documentación-y-Puntos-de-acceso)  
-> 1.3. [**Primeros pasos**](1.3.-Primeros-pasos)  
+1. [**INICIO**](Home)   
+1.1.  [**Componentes de la API-CNIG**](1.1.-Componentes-de-la-API-CNIG)  
+1.2. [**Documentación y Puntos de acceso**](1.2.-Documentación-y-Puntos-de-acceso)  
+1.3. [**Primeros pasos**](1.3.-Primeros-pasos)  
 
 [**2. MAPA**](Mapa)  
 &nbsp;[**2.1. Controles básicos y opciones**](2.1.-Controles-basicos-y-opciones)     
