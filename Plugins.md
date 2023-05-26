@@ -1,6 +1,6 @@
 Los [**plugins**](https://componentes.cnig.es/api-core/test.html) o componentes son funcionalidades que ofrecen utilidades específicas que, a diferencia de los [controles básicos](../wiki/Controles-b%C3%A1sicos), suelen usarse en escenarios concretos, por lo que se separan del _core_ o núcleo principal de la API para no penalizar con su descarga a quien no los necesite. Algunos ejemplos son el [plugin de búsquedas del IGN](../blob/master/api-ign-js/src/plugins/ignsearchlocator/README.md) o el [plugin de atribuciones](../blob/master/api-ign-js/src/plugins/attributions/README.md).
 
-Por esa razón, cada plugin tiene sus propios ficheros de recursos, que deben importarse junto a los del core, tal como se indica en la sección de [primeros pasos de esta wiki](../wiki/Primeros-pasos).
+Por esa razón, cada plugin tiene sus propios ficheros de recursos, que deben importarse junto a los del core, tal como se indica en la sección de [primeros pasos de esta wiki](../wiki/1.3.-Primeros-pasos).
 
 Ejemplo de ficheros a añadir para incluir el plugin [ignsearchlocator](../blob/master/api-ign-js/src/plugins/ignsearchlocator/README.md), que habilita las búsquedas de direcciones y topónimos sobre los servicios del IGN. Estas librerías se añaden a las del _core_ o núcleo principal de la API:
 
