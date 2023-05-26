@@ -1,4 +1,4 @@
-[**1. INICIO**](Home)   
+[**1. INICIO**](Inicio)   
 &nbsp; [**1.1. Componentes de la API-CNIG**](1.1.-Componentes-de-la-API-CNIG)  
 &nbsp; [**1.2. Documentación y Puntos de acceso**](1.2.-Documentación-y-Puntos-de-acceso)  
 &nbsp; [**1.3. Primeros pasos**](1.3.-Primeros-pasos)  
