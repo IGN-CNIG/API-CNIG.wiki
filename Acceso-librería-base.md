@@ -23,6 +23,8 @@ const nuevalayerOL = layer.getImpl().setOL3Layer(layerOL);
 
 Para la manipulación del mapa de la librería base se tiene que acceder a `.getMapImpl()`, en el caso de las capas se accede a `.getImpl()` y se utilizan los métodos `.getOL3Layer()` y `.setOL3Layer()`.
 
+Así pues, para clarificar `.getOL3Layer()` y `.setOL3Layer()` son métodos de la librería base de OpenLayers. En el caso de `.getOL3Layer()` que devuelve la capa asociada con el mapa y en el caso de `.setOL3Layer()` limpia la capa existente en el mapa y añade la capa de nuevo al mapa.
+
 Otra forma de manipulación de la librería base es utilizando el parámetro **vendorOptions**. Este parámetro recibe la instancia de la clase "source" de OL, dependiendo del tipo de capa se utilizará tipo diferente de "source". Podrás encontrar más información en la wiki en las diferentes capas.
 
 En el desarrollo de una página web que accede y manipula directamente los objetos de la librería de mapas base, es recomendable que ese tipo de código se independice del resto, aplicando un enfoque **fachada/implementación**, de manera que sea fácil identificarlo, en el caso de que se tenga que tratar. Es por ejemplo lo que se hace en los plugins.  
