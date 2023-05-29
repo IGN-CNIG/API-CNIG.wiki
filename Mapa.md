@@ -1,7 +1,7 @@
 La personalización del mapa que queremos construir recae en las siguientes categorías:  
 * [**Capas**](https://github.com/IGN-CNIG/API-CNIG/wiki/Capas): Son los datos a mostrar y conforman el mapa que se representará. Actualmente, la API-CNIG acepta los principales orígenes de datos OGC.  
 * [**Controles básicos**](https://github.com/IGN-CNIG/API-CNIG/wiki/2.2.-Controles-b%C3%A1sicos-y-opciones) **y** [**plugins**](https://github.com/IGN-CNIG/API-CNIG/wiki/Plugins): Son las herramientas que incluye el mapa y que permiten trabajar con él, tales como herramientas de medición, de coordenadas, etc.  
-* [**Opciones**](https://github.com/IGN-CNIG/API-CNIG/wiki/2.1.-Controles-basicos-y-opciones): Permiten establecer características concretas del mapa o del área a visualizar, como son el centrado en un punto, nivel de zool inicial, sistema de referencia, etc.
+* [**Opciones**](https://github.com/IGN-CNIG/API-CNIG/wiki/2.2.-Controles-b%C3%A1sicos-y-opciones): Permiten establecer características concretas del mapa o del área a visualizar, como son el centrado en un punto, nivel de zool inicial, sistema de referencia, etc.
 * [**Internacionalización**](https://github.com/IGN-CNIG/API-CNIG/wiki/Internacionalizaci%C3%B3n): Permiten establecer un idioma concreto al mapa, controles y plugins. 
 
 * **Configuration**: la API-CNIG proporciona unas configuraciones por defecto definidas en el fichero [configuration.js](https://componentes.cnig.es/api-core/js/configuration.js).
