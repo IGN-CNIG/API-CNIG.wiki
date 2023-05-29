@@ -7,7 +7,6 @@
 [**2. MAPA**](Mapa)
 <details>
 <summary><b><a href=Capas>2.1. Capas</b></summary>
-
 <details>
 <summary><b><a href=Fuentes>&nbsp; 2.1.1. Fuentes</b></summary>
 
