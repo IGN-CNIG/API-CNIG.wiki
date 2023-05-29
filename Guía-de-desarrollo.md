@@ -239,12 +239,12 @@ Este plugin se encarga de crear el "build" de la aplicación (archivos compilado
   </execution>
 </executions>
 ```
-# Guía de desarrollo de módulos  
-Para desarrollar módulos en la API-CNIG:  
-1. Crear una carpeta con el módulo, esta carpeta se recomienda que este en la raíz del proyecto.  
-Este directorio tiene que contener un archivo pom.xml , este archivo tiene que contener las dependencias necesarias para usar el módulo y la sección del "parent", igual que tienen el resto de modulos.   
+# Guía de desarrollo de componentes  
+Para desarrollar componentes en la API-CNIG:  
+1. Crear una carpeta con el componente, esta carpeta se recomienda que este en la raíz del proyecto.  
+Este directorio tiene que contener un archivo pom.xml , este archivo tiene que contener las dependencias necesarias para usar el componente y la sección del "parent", igual que tienen el resto de componentes.   
 
-Por ejemplo, si se creará un nuevo módulo llamado "api-ign-module" quedaría de la siguiente forma:
+Por ejemplo, si se creará un nuevo componente llamado "api-ign-module" quedaría de la siguiente forma:
 ```xml
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
    <modelVersion>4.0.0</modelVersion>
@@ -260,7 +260,7 @@ Por ejemplo, si se creará un nuevo módulo llamado "api-ign-module" quedaría d
 </project>
 ```
 
-Dependiendo del módulo se tendrá que definir que dependencias y que proceso de "build" se necesita seguir. Por ejemplo, si se quiere cargar un módulo de JavaScript quedaría de la siguiente forma:
+Dependiendo del componente se tendrá que definir que dependencias y que proceso de "build" se necesita seguir. Por ejemplo, si se quiere cargar un componente de JavaScript quedaría de la siguiente forma:
 ```xml
    <build>
       <finalName>api-core</finalName>
@@ -337,7 +337,7 @@ Dependiendo del módulo se tendrá que definir que dependencias y que proceso de
 
 Todo esto se realiza dentro de la etiqueta `<build>`, se usa los plugins necesarios para definir que versión de Node.js y de NPM se va a utilizar, genera el "build" con los archivos minificados, ... 
 
-2. Se tiene que configurar el archivo pom.xml que se encuentra dentro de la carpeta api-ign-parent. Se tiene que añadir a la etiqueta modules un nuevo módulo, por ejemplo "api-ign-module" que quedaría de la siguiente forma: 
+2. Se tiene que configurar el archivo pom.xml que se encuentra dentro de la carpeta api-ign-parent. Se tiene que añadir a la etiqueta modules un nuevo componente, por ejemplo "api-ign-module" que quedaría de la siguiente forma: 
 ```xml
    <modules>
       <module>../api-ign-js</module>
