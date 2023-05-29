@@ -100,9 +100,11 @@
 &nbsp;[**5.2. Parametrización**](Parametrizaci%C3%B3n-API-REST)  
 &nbsp;[**5.1. Base de Datos**](API-REST-base-de-datos)   
 
-[**6. SOLUCIÓN DE PROBLEMAS**](Solucion-de-problemas)  
+[**6. PARAMETRIZACIÓN VISUALIZADORES**](Parametrización-visualizadores) 
 
-[**7. GUÍA DE DESARROLLO**](Guía-de-desarrollo)  
+[**7. SOLUCIÓN DE PROBLEMAS**](Solucion-de-problemas)  
+
+[**8. GUÍA DE DESARROLLO**](Guía-de-desarrollo)  
 &nbsp;  [**> Guía de desarrollo de plugins**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-de-desarrollo#gu%C3%ADa-de-desarrollo-de-plugins)  
 &nbsp;  [**> Guía de desarrollo de visualizadores con React**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-de-desarrollo#gu%C3%ADa-de-desarrollo-de-visualizadores-con-react)   
 &nbsp;  [**> Guía de desarrollo de componentes**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-de-desarrollo#gu%C3%ADa-de-desarrollo-de-componentes)     
