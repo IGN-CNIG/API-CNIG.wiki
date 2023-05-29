@@ -5,7 +5,7 @@
 &nbsp; &nbsp;[**1.4. Diagrama API CNIG**](1.4-Diagrama-API-CNIG)  
 
 [**2. MAPA**](Mapa)
-<details>
+<details style="margin-bottom:0px;">
 <summary><b><a href=Capas>2.1. Capas</b></summary>
 
 <details>
