@@ -32,3 +32,6 @@ Openlayers es una librería de JavaScript que se utiliza para crear mapas intera
 Con Handlebars, los desarrolladores pueden crear plantillas HTML con marcadores de posición, llamados "tags", que luego se pueden llenar con datos dinámicos en tiempo de ejecución. Estos "tags" son reconocibles por las llaves dobles {{}} y pueden contener variables, expresiones y constructores de control, lo que brinda gran flexibilidad.
 
 * **[configuration.js](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/configuration.js)**: En este archivo encontrarás las configuraciones básicas por defecto de la librería, con el método `M.config()` podrás modificar estas configuraciones.
+
+## Desarrollo en la API CNIG
+Para desarrollar dentro de la API CNIG se tiene que ejecutar el comando `npm start -- --name=[Nombre del test]`, los test se encuentran en la carpeta [test/development](https://github.com/IGN-CNIG/API-CNIG/tree/master/api-ign-js/test/development).
