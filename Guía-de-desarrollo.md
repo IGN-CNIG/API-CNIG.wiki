@@ -50,10 +50,9 @@ Por tanto, a la hora de desarrollar un plugin es muy importante llevar a cabo to
 **Referencias**  
 Por último destacar que, como complemento a esta guía, el desarrollador siempre tendrá de referencia el código fuente de los plugins ya desarrollados: ../wiki/Plugins
 
-# Guía de desarrollo de proyectos
+# Guía de desarrollo de visualizadores con React
 La API-CNIG no obliga a utilizar ningún framework o librería para desarrollar proyectos, para su utilización se tendrá que importar los [CDN necesarios](https://github.com/IGN-CNIG/API-CNIG/wiki/1.5.-Primeros-pasos) para su utilización. 
 
-## Desarrollo de proyectos con React
 **Requisitos e instalación de dependencias**: Node.js (version 14.18+, 16+.)
 
 Los visualizadores que realiza el CNIG con la API-CORE utilizan esta librería "[React](https://es.reactjs.org/)". Es una librería _open source_ para crear interfaces de usuarios. 
