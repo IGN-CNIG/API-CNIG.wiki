@@ -6,7 +6,7 @@
 
 [**2. MAPA**](Mapa)
 <details style="margin-bottom:0px;">
-<summary style="margin-bottom:0px;"><b><a href=Capas>2.1. Capas</b></summary>
+<summary><b><a href=Capas>2.1. Capas</b></summary>
 
 <details>
 <summary><b><a href=Fuentes>&nbsp; 2.1.1. Fuentes</b></summary>
