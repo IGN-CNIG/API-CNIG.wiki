@@ -68,9 +68,7 @@
 </details> 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [**2.1.3. Filtros**](filtros)  
-
 </details> 
-
 
 <details>
 <summary><b><a href=2.2.-Controles-basicos-y-opciones>2.2. Controles básicos y opciones</b></summary>
