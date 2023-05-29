@@ -105,6 +105,6 @@
 
 [**7. GUÍA DE DESARROLLO**](Guía-de-desarrollo)  
 &nbsp;  [**> Guía de desarrollo de plugins**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-de-desarrollo#gu%C3%ADa-de-desarrollo-de-plugins)  
-&nbsp;  [**> Guía de desarrollo de proyectos**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-de-desarrollo#gu%C3%ADa-de-desarrollo-de-proyectos)   
+&nbsp;  [**> Guía de desarrollo de visualizadores con React**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-de-desarrollo#gu%C3%ADa-de-desarrollo-de-visualizadores-con-react)   
 &nbsp;  [**> Guía de desarrollo de módulos**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-de-desarrollo#gu%C3%ADa-de-desarrollo-de-m%C3%B3dulos)     
 &nbsp;  [**> Guía para el desarrollador**](Guia-para-el-desarrollador)
