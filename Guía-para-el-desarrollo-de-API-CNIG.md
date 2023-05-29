@@ -34,4 +34,4 @@ Con Handlebars, los desarrolladores pueden crear plantillas HTML con marcadores 
 * **[configuration.js](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/configuration.js)**: En este archivo encontrarás las configuraciones básicas por defecto de la librería, con el método `M.config()` podrás modificar estas configuraciones.
 
 ## Entorno de desarrollo
-Esto se hace gracias a [webpack](https://webpack.js.org/), compila la API CNIG y proporciona un entorno de desarrollo. Para desarrollar dentro de la API CNIG se tiene que ejecutar el comando `npm start -- --name=[Nombre del test]`, los test se encuentran en la carpeta [test/development](https://github.com/IGN-CNIG/API-CNIG/tree/master/api-ign-js/test/development). 
+Este entorno se genera mediante [webpack](https://webpack.js.org/), compila la API CNIG y proporciona un entorno de desarrollo. Para desarrollar dentro de la API CNIG se tiene que ejecutar el comando `npm start -- --name=[Nombre del test]`, los test se encuentran en la carpeta [test/development](https://github.com/IGN-CNIG/API-CNIG/tree/master/api-ign-js/test/development). 
