@@ -66,7 +66,7 @@
 
 </details> 
 
-&nbsp;&nbsp;&nbsp;&nbsp; [**2.1.3. Filtros**](filtros)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [**2.1.3. Filtros**](filtros)  
 
 </details> 
 
