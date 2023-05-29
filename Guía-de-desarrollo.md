@@ -47,6 +47,14 @@ Por tanto, a la hora de desarrollar un plugin es muy importante llevar a cabo to
 ├── LICENSE 📋              # Licencia.
 └── ...
 ```
+**Ficheros destacados para la configuración de plugins**
+* [Fichero css](../wiki/Fichero-css).     
+* [Fichero js](../wiki/Fichero-js).      
+* [Fichero js Control](../wiki/Fichero-js-Control)
+* [i18n](../wiki/i18n)
+
+* [impl-js-mipluginControl.js](../wiki/impl-js-mipluginControl.js). 
+
 **Referencias**  
 Por último destacar que, como complemento a esta guía, el desarrollador siempre tendrá de referencia el código fuente de los plugins ya desarrollados: ../wiki/Plugins
 
