@@ -5,10 +5,7 @@
 &nbsp; &nbsp;[**1.4. Diagrama API CNIG**](1.4-Diagrama-API-CNIG)  
 
 [**2. MAPA**](Mapa)
-<details .markdown-body p, .markdown-body blockquote, .markdown-body ul, .markdown-body ol, .markdown-body dl, .markdown-body table, .markdown-body pre, .markdown-body details {
-    margin-top: 0;
-    margin-bottom: 0px;
-}>
+<details>
 <summary><b><a href=Capas>2.1. Capas</b></summary>
 
 <details>
