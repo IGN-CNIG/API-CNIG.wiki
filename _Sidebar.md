@@ -64,11 +64,11 @@
 &nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Composición**](Composite)   
 </details> 
 
-
 </details> 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [**2.1.3. Filtros**](filtros)  
 </details> 
+</div>
 
 <details>
 <summary><b><a href=2.2.-Controles-basicos-y-opciones>2.2. Controles básicos y opciones</b></summary>
@@ -81,9 +81,8 @@
 &nbsp; &nbsp; [**> Control Rotate**](Control-Rotate)   
 &nbsp; &nbsp; [**> Control BackgroundLayers**](Control-BackgroundLayers)   
 &nbsp; &nbsp; [**> Control GetFeatureInfo**](Control-GetFeatureInfo)
-</details>
-</div>
-
+</details>    
+    
 &nbsp;&nbsp; [**2.3. Plugins**](Plugins)    
 &nbsp;&nbsp; [**2.4. Paneles**](Paneles)     
 &nbsp;&nbsp; [**2.5. Eventos**](Eventos)     
