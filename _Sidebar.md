@@ -7,7 +7,7 @@
 <b><a href=Mapa>2. MAPA</b>
 <details>
 <summary><b><a href=Capas>2.1. Capas</b></summary>
-</div>
+
 <details>
 <summary><b><a href=Fuentes>&nbsp; 2.1.1. Fuentes</b></summary>
 
@@ -71,7 +71,7 @@
 
 </details> 
 
- 
+
 <details>
 <summary><b><a href=2.2.-Controles-basicos-y-opciones>2.2. Controles básicos y opciones</b></summary>
 
@@ -82,10 +82,11 @@
 &nbsp; &nbsp; [**> Control Location**](Control-Location)   
 &nbsp; &nbsp; [**> Control Rotate**](Control-Rotate)   
 &nbsp; &nbsp; [**> Control BackgroundLayers**](Control-BackgroundLayers)   
-&nbsp; &nbsp; [**> Control GetFeatureInfo**](Control-GetFeatureInfo)    
-</details>   
+&nbsp; &nbsp; [**> Control GetFeatureInfo**](Control-GetFeatureInfo)
+</details>
+</div>
 
-&nbsp;&nbsp; [**2.3. Plugins**](Plugins)     
+&nbsp;&nbsp; [**2.3. Plugins**](Plugins)    
 &nbsp;&nbsp; [**2.4. Paneles**](Paneles)     
 &nbsp;&nbsp; [**2.5. Eventos**](Eventos)     
 &nbsp;&nbsp; [**2.6. Internacionalización**](Internacionalización)    
