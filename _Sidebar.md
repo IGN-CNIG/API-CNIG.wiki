@@ -3,10 +3,11 @@
 &nbsp; &nbsp;[**1.2. Documentación y Puntos de acceso**](1.2.-Documentación-y-Puntos-de-acceso)  
 &nbsp; &nbsp;[**1.3. Primeros pasos**](1.3.-Primeros-pasos)  
 &nbsp; &nbsp;[**1.4. Diagrama API CNIG**](1.4-Diagrama-API-CNIG)  
-
-[**2. MAPA**](Mapa)
+<div>
+<b><a href=Mapa>2. MAPA</b>
 <details>
 <summary><b><a href=Capas>2.1. Capas</b></summary>
+</div>
 <details>
 <summary><b><a href=Fuentes>&nbsp; 2.1.1. Fuentes</b></summary>
 
