@@ -1,4 +1,4 @@
-La API CNIGes una librería JavaScript que provee una API para facilitar la creación de visores de mapas. Para la construcción de este módulo se ha utilizado [OpenLayers](https://openlayers.org/). 
+La API CNIG proporciona una librería, creada con JavaScript, para facilitar la creación de visores de mapas. Esto se encuentra en el componente [api-ign-js](https://github.com/IGN-CNIG/API-CNIG/blob/develop/api-ign-js), para la construcción de este módulo se ha utilizado [OpenLayers](https://openlayers.org/) como librería base y una arquitectura de "facade" y "implementation".
 
 Openlayers es una librería de JavaScript que se utiliza para crear mapas interactivos en aplicaciones web. Es una herramienta poderosa para mostrar datos geográficos en aplicaciones web, ya sea para visualizar ubicaciones, rutas o cualquier otra información relacionada con mapas. Es gratuita y de código abierto.
 
