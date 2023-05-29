@@ -22,7 +22,7 @@ Openlayers es una librería de JavaScript que se utiliza para crear mapas intera
   * [Map.js](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/facade/js/Map.js): Contiene la clase "Map" (M.map), para la construcción del mapa. 
   * [layer](https://github.com/IGN-CNIG/API-CNIG/tree/master/api-ign-js/src/facade/js/layer): Contiene todos los tipos de capas.
   * [i18](https://github.com/IGN-CNIG/API-CNIG/tree/master/api-ign-js/src/facade/js/i18n): Traducciones. 
-  * [style](https://github.com/IGN-CNIG/API-CNIG/tree/master/api-ign-js/src/facade/js/style): Contiene los archivos necesarios para gestionar la simbología.
+  * [style](https://github.com/IGN-CNIG/API-CNIG/tree/master/api-ign-js/src/facade/js/style): Contiene los archivos necesarios para gestionar la [simbología](https://github.com/IGN-CNIG/API-CNIG/wiki/Simbolog%C3%ADa).
 
 * **[impl](https://github.com/IGN-CNIG/API-CNIG/tree/master/api-ign-js/src/impl)**: Contiene las implementaciones. Actualmente, en el caso de este componente se está utilizando únicamente OpenLayers [(ol)](https://github.com/IGN-CNIG/API-CNIG/tree/master/api-ign-js/src/impl/ol), pero se podría ampliar a otras librerías base.
 
