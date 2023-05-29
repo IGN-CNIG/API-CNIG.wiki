@@ -19,18 +19,4 @@ const map = M.map({
   bbox: [-3132050.401125163, 3036505.360983581, 983484.0466877755, 5563700.732843714],
 });
 ``` 
-### Ejemplos
-**Configuración de visualizador**: https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/configuracionVisualizador01.html  
-**Configuración de idioma a través de una extensión personalizada**:    
-https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/cambioIdioma01.html  
-**Extensión fuentes de datos**:   https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/attributions01.html
 
-### Parámetros GET
-Los parámetros GET actuales que puede tener un visualizador son:
-
-**zoom**: Nivel de zoom del visualizador al iniciarse.  
-**srs**: Sistema Geodésico de Referencia y Sistema Cartográfico de Representación en formato EPSG del visualizador.  
-**center**: Coordenadas del centro del visualizador en el SRS anterior.  
-**layers**: Lista de capas en formato string (APIREST) de API-CNIG.  
-
-**Más información**: https://github.com/IGN-CNIG/API-CNIG/wiki/Parametrizaci%C3%B3n-Visualizadores
