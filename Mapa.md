@@ -3,8 +3,8 @@ La personalización del mapa que queremos construir recae en las siguientes cate
 * [**Controles básicos**](https://github.com/IGN-CNIG/API-CNIG/wiki/2.2.-Controles-b%C3%A1sicos-y-opciones) **y** [**plugins**](https://github.com/IGN-CNIG/API-CNIG/wiki/Plugins): Son las herramientas que incluye el mapa y que permiten trabajar con él, tales como herramientas de medición, de coordenadas, etc.  
 * [**Paneles**](https://github.com/IGN-CNIG/API-CNIG/wiki/Paneles): La API proporciona una serie de paneles que facilitan la organización de plugins y controles sobre el mapa. 
 * [**Opciones**](https://github.com/IGN-CNIG/API-CNIG/wiki/2.2.-Controles-b%C3%A1sicos-y-opciones): Permiten establecer características concretas del mapa o del área a visualizar, como son el centrado en un punto, nivel de zool inicial, sistema de referencia, etc.
+* [**Eventos**](https://github.com/IGN-CNIG/API-CNIG/wiki/Eventos): Son disparadores que permiten al programador conocer cuándo ha ocurrido un suceso determinado, de manera que pueda actuar en consecuencia.
 * [**Internacionalización**](https://github.com/IGN-CNIG/API-CNIG/wiki/Internacionalizaci%C3%B3n): Permiten establecer un idioma concreto al mapa, controles y plugins. 
-
 * **Configuration**: la API-CNIG proporciona unas configuraciones por defecto definidas en el fichero [configuration.js](https://componentes.cnig.es/api-core/js/configuration.js).
 
     Cualquier modificación que se quiera hacer de las configuraciones establecidas por defecto, se debe hacer antes de crear el mapa "M.map". Ejemplo:
