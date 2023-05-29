@@ -6,7 +6,7 @@ La personalización del mapa que queremos construir recae en las siguientes cate
 
 * **Configuration**: la API-CNIG proporciona unas configuraciones por defecto definidas en el fichero [configuration.js](https://componentes.cnig.es/api-core/js/configuration.js).
 
-    Cualquier modificación que se quiera hacer de las establecidas por defecto, se debe hacer antes de crear el mapa "M.map". Ejemplo:
+    Cualquier modificación que se quiera hacer de las configuraciones establecidas por defecto, se debe hacer antes de crear el mapa "M.map". Ejemplo:
     ```JavaScript
     M.config('tms', {
       base: 'TMS*PNOA-MA*https://tms-pnoa-ma.idee.es/1.0.0/pnoa-ma/{z}/{x}/{-y}.jpeg*true*false*19',
