@@ -71,7 +71,7 @@
 </div>
 
 <details>
-<summary><b><a href=2.2.-Controles-basicos-y-opciones>2.2. Controles básicos y opciones</b></summary>
+<summary><b><a href=2.2.-Controles-básicos-y-opciones>2.2. Controles básicos y opciones</b></summary>
 
 &nbsp; &nbsp; [**> Control Panzoombar**](Control-Panzoombar)  
 &nbsp; &nbsp; [**> Control Panzoom**](Control-Panzoom)   
