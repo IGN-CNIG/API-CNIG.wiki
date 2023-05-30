@@ -23,9 +23,9 @@ Cualquier modificación que se quiera hacer de las configuraciones establecidas 
     });
 ``` 
 Las configuraciones posibles se pueden ver en dicho [archivo](https://componentes.cnig.es/api-core/js/configuration.js), se pueden destacar las siguientes:
-* DEFAULT_PROJ: Proyección por defecto,  EPSG:3857*m.
-* GEOPRINT_URL: Determina la URL del "geoprint", 'https://componentes.cnig.es/geoprint'
-* tms: Determina la capa base en formato TMS, `TMS*IGNBaseTodo*https://tms-ign-base.idee.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg*true*false*17`
+* **DEFAULT_PROJ**: Proyección por defecto,  EPSG:3857*m.
+* **GEOPRINT_URL**: Determina la URL del "geoprint", 'https://componentes.cnig.es/geoprint'
+* **tms**: Determina la capa base en formato TMS, `TMS*IGNBaseTodo*https://tms-ign-base.idee.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg*true*false*17`
 
 
 
