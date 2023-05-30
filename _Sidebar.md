@@ -62,10 +62,10 @@
 &nbsp; &#9632; [**Control GetFeatureInfo**](Control-GetFeatureInfo)
 </details>    
     
-
 &nbsp;&nbsp;&nbsp;   [**2.3. Plugins**](Plugins)    
  
 </div>
+
 
 <details>
 <summary><b><a href=Paneles>2.4. Paneles</b></summary> 
