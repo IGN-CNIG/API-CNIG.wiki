@@ -6,32 +6,24 @@
 <div>
 <b><a href=Mapa>2. MAPA</b>   
 <details style="margin-bottom: 0px">
-<summary><b><a href=Capas>2.1. Capas</b></summary>
+<summary><b><a href=Capas>2.1. Capas</b></summary>   
 
-<details-menu>
-<summary><b><a href=Fuentes>2.1.1. Fuentes</b></summary>
+<div>
+  <b><a href=Fuentes>&nbsp; &#x2022;  2.1.1. Fuentes</b>      
 
-<details>
-<summary><b><a href=Capas-vectoriales>&nbsp;&nbsp; 2.1.1.1. Capas vectoriales</b></summary>
-             
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Vector**](Vector)    
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ WFS**](WFS)         
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ GeoJSON**](GeoJSON)   
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ KML**](KML)    
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ MVT**](MVT)
-</details> 
-
-<details>
-<summary><b><a href=Capas-raster>&nbsp;&nbsp; 2.1.1.2. Capas raster</b></summary>       
-
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ WMS**](WMS)    
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ WMTS**](WMTS)     
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ TMS**](TMS)       
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ XYZ**](XYZ)         
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ OSM**](OSM)       
-</details> 
-
-</details> 
+  <b><a href=Capas-vectoriales>&nbsp;&nbsp;&nbsp;&nbsp;&bull; 2.1.1.1. Capas vectoriales</b>             
+          &nbsp;&nbsp; &nbsp;   [**+ Vector**](Vector)    
+          &nbsp;&nbsp; &nbsp;  [**+ WFS**](WFS)         
+          &nbsp;&nbsp; &nbsp;  [**+ GeoJSON**](GeoJSON)   
+          &nbsp;&nbsp; &nbsp; [**+ KML**](KML)    
+          &nbsp;&nbsp; &nbsp;  [**+ MVT**](MVT)      
+   <b><b><a href=Capas-raster>&nbsp;&nbsp;&nbsp;&nbsp;&bull; 2.1.1.2. Capas raster</b></summary>       
+          &nbsp;&nbsp; &nbsp;   [**+ WMS**](WMS)    
+          &nbsp;&nbsp; &nbsp;   [**+ WMTS**](WMTS)     
+          &nbsp;&nbsp; &nbsp;   [**+ TMS**](TMS)       
+          &nbsp;&nbsp; &nbsp;   [**+ XYZ**](XYZ)         
+          &nbsp;&nbsp; &nbsp;   [**+ OSM**](OSM)     
+ </div>  
 <details>
 <summary><b><a href=Simbología>&nbsp; 2.1.2. Simbolización</b></summary>
 
