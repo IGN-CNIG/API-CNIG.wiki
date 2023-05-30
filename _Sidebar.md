@@ -84,7 +84,13 @@
 </details>    
     
 &nbsp;&nbsp; [**2.3. Plugins**](Plugins)    
-&nbsp;&nbsp; [**2.4. Paneles**](Paneles)     
+&nbsp;&nbsp; [**2.4. Paneles**](Paneles)  
+<details>
+<summary><b><a href=Paneles>2.4. Paneles</b></summary> 
+
+&nbsp; &nbsp; [**> Crear Panel desde 0**](tutorial-Panel)  
+</details> 
+
 &nbsp;&nbsp; [**2.5. Eventos**](Eventos)     
 &nbsp;&nbsp; [**2.6. Internacionalización**](Internacionalización)    
 &nbsp;&nbsp; [**2.7. Configuración**](Configuración)   
