@@ -86,7 +86,7 @@ En esta página vamos a guiar paso por paso cómo crear un panel y añadir una f
     // contenedor
     var contenedorPadre = document.createElement('div');
     contenedorPadre.id = 'div-contenedorPadre'
-    contenedorPadre.className = 'm-panel-controls'
+    contenedorPadre.className = 'm-panel-contenedor'
 
     var contenedor = document.createElement('div');
     contenedor.id = 'div-contenedor'
@@ -103,7 +103,7 @@ En esta página vamos a guiar paso por paso cómo crear un panel y añadir una f
     tituloContenedor.className = 'title'
     tituloContenedor.id = "titleInfo"
     tituloContenedor.role = "heading"
-    tituloContenedor.innerHTML = "Esto es un título";'
+    tituloContenedor.innerHTML = "Esto es un título";
 ```
 
 5./ Creamos otro objeto < div > que almacenará las funcionalidades personalizadas:
