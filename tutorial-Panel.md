@@ -19,24 +19,24 @@ En esta página vamos a guiar paso por paso cómo crear un panel y añadir una f
       color: #71a7d3 !important;
       background-color: #fff !important;
     }
-    /* botón para cerrar la ventana */
+
     .m-areas>div.m-area>div.m-panel.opened {
       background-color: #ffffff00 !important;
     }
 
-    div.m-panel-controls {
-      box-shadow: 0 2px 4px rgba(0, 0, 0, .2), 0 -1px 0 rgba(0, 0, 0, .02);
+    div.m-panel-contenedor{
+      box-shadow: 0 2px 4px rgba(0, 0, 0, .2), 0 -1px 0 rgba(0, 0, 0, .02)!important;
     }
-
     div.m-control.m-container {
       position: inherit !important;
       overflow: hidden;
-      background-color: transparent;
+      background-color: white;
       border-radius: 0;
       padding: 0;
       box-shadow: none;
       display: table;
       width: 100%;
+      
     }
 
     .m-panel .title {
@@ -46,9 +46,6 @@ En esta página vamos a guiar paso por paso cómo crear un panel y añadir una f
       padding: 0px 18px;
     }
 
-    .m-panel-controls {
-      background-color: #fff;
-    }
 
     .divContenido {
       margin: 5px;
