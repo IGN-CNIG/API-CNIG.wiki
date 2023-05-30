@@ -8,7 +8,8 @@
 <details style="margin-bottom: 0px">
 <summary><b><a href=Capas>2.1. Capas</b></summary>
 
-<b><a href=Fuentes>2.1.1. Fuentes</b>   
+<details-menu>
+<summary><b><a href=Fuentes>2.1.1. Fuentes</b></summary>
 
 <details>
 <summary><b><a href=Capas-vectoriales>&nbsp;&nbsp; 2.1.1.1. Capas vectoriales</b></summary>
