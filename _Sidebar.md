@@ -62,7 +62,8 @@
 &nbsp; &#9632; [**Control GetFeatureInfo**](Control-GetFeatureInfo)
 </details>    
     
-&nbsp;&nbsp; [**2.3. Plugins**](Plugins)    
+
+&nbsp;&nbsp;&nbsp;   [**2.3. Plugins**](Plugins)    
  
 </div>
 
@@ -72,13 +73,13 @@
 &nbsp; &#9632; [**Crear Panel desde 0**](tutorial-Panel)  
 </details> 
 
-&nbsp;&nbsp; [**2.5. Eventos**](Eventos)     
+&nbsp;&nbsp;&nbsp;   [**2.5. Eventos**](Eventos)     
 
-&nbsp;&nbsp; [**2.6. Internacionalización**](Internacionalización)    
+&nbsp;&nbsp;&nbsp;   [**2.6. Internacionalización**](Internacionalización)    
 
-&nbsp;&nbsp; [**2.7. Configuración**](Configuración)   
+&nbsp;&nbsp;&nbsp;   [**2.7. Configuración**](Configuración)   
 
-&nbsp;&nbsp; [**2.8. Acceso librerías base**](Acceso-librería-base)  
+&nbsp;&nbsp;&nbsp;   [**2.8. Acceso librerías base**](Acceso-librería-base)  
      
      
 
