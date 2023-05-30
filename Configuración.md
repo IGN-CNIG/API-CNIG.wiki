@@ -1,7 +1,7 @@
 La API-CNIG proporciona unas configuraciones por defecto definidas en el fichero [configuration.js](https://componentes.cnig.es/api-core/js/configuration.js).
 
 
-Cualquier modificación que se quiera hacer de las configuraciones establecidas por defecto, se debe hacer antes de crear el mapa "M.map". Se utiliza el método `M.config([Parámetro], [NuevoValor])` Ejemplo:  
+Cualquier modificación que se quiera hacer de las configuraciones establecidas por defecto, se debe hacer antes de crear el mapa "M.map". Se utiliza el método `M.config([Parámetro], [NuevoValor])` Ejemplos:  
 
 ```JavaScript
     M.config('tms', {
@@ -44,6 +44,7 @@ Cualquier modificación que se quiera hacer de las configuraciones establecidas 
 Para ver los parámetros desde consola, se puede hacer `M.config.` y te listará todos los parámetros posibles.
 
 Las configuraciones posibles se pueden ver en dicho [archivo](https://componentes.cnig.es/api-core/js/configuration.js), se pueden destacar las siguientes:
+* **backgroundlayers**: Capas del control backgroundlayers.
 * **DEFAULT_PROJ**: Proyección por defecto,  EPSG:3857*m.
 * **GEOPRINT_URL**: Determina la URL del "geoprint", 'https://componentes.cnig.es/geoprint'
 * **tms**: Determina la capa base en formato TMS, `TMS*IGNBaseTodo*https://tms-ign-base.idee.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg*true*false*17`
