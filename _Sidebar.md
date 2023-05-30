@@ -9,84 +9,77 @@
 <summary><b><a href=Capas>2.1. Capas</b></summary>   
 
 <div>
-  <b><a href=Fuentes>&nbsp; &#x2022;  2.1.1. Fuentes</b>      
+&nbsp;&#9632; <b><a href=Fuentes> 2.1.1. Fuentes</b>      
 
-  <b><a href=Capas-vectoriales>&nbsp;&nbsp;&nbsp;&nbsp;&bull; 2.1.1.1. Capas vectoriales</b>             
+  <b><a href=Capas-vectoriales>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.1. Capas vectoriales</b>             
           &nbsp;&nbsp; &nbsp;   [**+ Vector**](Vector)    
-          &nbsp;&nbsp; &nbsp;  [**+ WFS**](WFS)         
-          &nbsp;&nbsp; &nbsp;  [**+ GeoJSON**](GeoJSON)   
-          &nbsp;&nbsp; &nbsp; [**+ KML**](KML)    
-          &nbsp;&nbsp; &nbsp;  [**+ MVT**](MVT)      
-   <b><b><a href=Capas-raster>&nbsp;&nbsp;&nbsp;&nbsp;&bull; 2.1.1.2. Capas raster</b></summary>       
+          &nbsp;&nbsp; &nbsp;   [**+ WFS**](WFS)         
+          &nbsp;&nbsp; &nbsp;   [**+ GeoJSON**](GeoJSON)   
+          &nbsp;&nbsp; &nbsp;   [**+ KML**](KML)    
+          &nbsp;&nbsp; &nbsp;   [**+ MVT**](MVT)      
+   <b><b><a href=Capas-raster>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.2. Capas raster</b>      
           &nbsp;&nbsp; &nbsp;   [**+ WMS**](WMS)    
           &nbsp;&nbsp; &nbsp;   [**+ WMTS**](WMTS)     
           &nbsp;&nbsp; &nbsp;   [**+ TMS**](TMS)       
           &nbsp;&nbsp; &nbsp;   [**+ XYZ**](XYZ)         
           &nbsp;&nbsp; &nbsp;   [**+ OSM**](OSM)     
- </div>  
-<details>
-<summary><b><a href=Simbología>&nbsp; 2.1.2. Simbolización</b></summary>
 
-<details>
-<summary><b><a href=M.style.Generic>&nbsp;&nbsp; 2.1.2.1. Genérica</b></summary>
-
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Puntos**](M.style.Generic#point)   
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Líneas**](M.style.Generic#line)    
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Polígonos**](M.style.Generic#polygon)   
-</details>
-
-<details>
-<summary><b><a href="">&nbsp;&nbsp; 2.1.2.2. Básica</b></summary>
-
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Puntos**](Puntos)      
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Líneas**](Líneas)      
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Polígonos**](Polígonos)  
-</details>
-
-<details>
-<summary><b><a href="">&nbsp;&nbsp; 2.1.2.3. Avanzada</b></summary>
-
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Coropletas**](Coropletas)       
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Proporcional**](Proporcional)         
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Categorías**](Categorías)         
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Estadísticos**](Estadísticos)     
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Mapas de Calor**](Heatmap)      
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Cluster**](Cluster)   
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Línea de flujo**](FlowLine)        
-&nbsp;  &nbsp;  &nbsp;  &nbsp; [**+ Composición**](Composite)   
-</details> 
-
-</details> 
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  [**2.1.3. Filtros**](filtros)  
+&nbsp;&#9632; <b><a href=Simbología> 2.1.2. Simbolización</b>     
+  <b><a href=M.style.Generic>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.1. Genérica</b>      
+          &nbsp;&nbsp; &nbsp;   [**+ Puntos**](M.style.Generic#point)   
+          &nbsp;&nbsp; &nbsp;   [**+ Líneas**](M.style.Generic#line)    
+          &nbsp;&nbsp; &nbsp;   [**+ Polígonos**](M.style.Generic#polygon)   
+  <b><a href="">&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.2. Básica</b>    
+          &nbsp;&nbsp; &nbsp;   [**+ Puntos**](Puntos)      
+          &nbsp;&nbsp; &nbsp;   [**+ Líneas**](Líneas)      
+          &nbsp;&nbsp; &nbsp;   [**+ Polígonos**](Polígonos)  
+  <b><a href="">&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.3. Avanzada</b>    
+          &nbsp;&nbsp; &nbsp;   [**+ Coropletas**](Coropletas)       
+          &nbsp;&nbsp; &nbsp;   [**+ Proporcional**](Proporcional)         
+          &nbsp;&nbsp; &nbsp;   [**+ Categorías**](Categorías)         
+          &nbsp;&nbsp; &nbsp;   [**+ Estadísticos**](Estadísticos)     
+          &nbsp;&nbsp; &nbsp;   [**+ Mapas de Calor**](Heatmap)      
+          &nbsp;&nbsp; &nbsp;   [**+ Cluster**](Cluster)   
+          &nbsp;&nbsp; &nbsp;   [**+ Línea de flujo**](FlowLine)        
+          &nbsp;&nbsp; &nbsp;   [**+ Composición**](Composite)  
+ 
+&nbsp;&#9632; <b><a href=filtros> 2.1.3. Filtros</b> 
+ </div> 
 </details> 
 </div>
 
+<div>
 <details>
 <summary><b><a href=2.2.-Controles-básicos-y-opciones>2.2. Controles básicos y opciones</b></summary>
 
-&nbsp; &nbsp; [**> Control Panzoombar**](Control-Panzoombar)  
-&nbsp; &nbsp; [**> Control Panzoom**](Control-Panzoom)   
-&nbsp; &nbsp; [**> Control Scale**](Control-Scale)    
-&nbsp; &nbsp; [**> Control Scaleline**](Control-Scaleline)   
-&nbsp; &nbsp; [**> Control Location**](Control-Location)   
-&nbsp; &nbsp; [**> Control Rotate**](Control-Rotate)   
-&nbsp; &nbsp; [**> Control BackgroundLayers**](Control-BackgroundLayers)   
-&nbsp; &nbsp; [**> Control GetFeatureInfo**](Control-GetFeatureInfo)
+&nbsp; &#9632; [**Control Panzoombar**](Control-Panzoombar)  
+&nbsp; &#9632; [**Control Panzoom**](Control-Panzoom)   
+&nbsp; &#9632; [**Control Scale**](Control-Scale)    
+&nbsp; &#9632; [**Control Scaleline**](Control-Scaleline)   
+&nbsp; &#9632; [**Control Location**](Control-Location)   
+&nbsp; &#9632; [**Control Rotate**](Control-Rotate)   
+&nbsp; &#9632; [**Control BackgroundLayers**](Control-BackgroundLayers)   
+&nbsp; &#9632; [**Control GetFeatureInfo**](Control-GetFeatureInfo)
 </details>    
     
 &nbsp;&nbsp; [**2.3. Plugins**](Plugins)    
-&nbsp;&nbsp; [**2.4. Paneles**](Paneles)  
+ 
+</div>
+
 <details>
 <summary><b><a href=Paneles>2.4. Paneles</b></summary> 
 
-&nbsp; &nbsp; [**> Crear Panel desde 0**](tutorial-Panel)  
+&nbsp; &#9632; [**Crear Panel desde 0**](tutorial-Panel)  
 </details> 
 
 &nbsp;&nbsp; [**2.5. Eventos**](Eventos)     
+
 &nbsp;&nbsp; [**2.6. Internacionalización**](Internacionalización)    
+
 &nbsp;&nbsp; [**2.7. Configuración**](Configuración)   
-&nbsp;&nbsp; [**2.8. Acceso librerías base**](Acceso-librería-base)       
+
+&nbsp;&nbsp; [**2.8. Acceso librerías base**](Acceso-librería-base)  
+     
      
 
 [**3. UTILIDADES**](Utilidades)  
