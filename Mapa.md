@@ -21,7 +21,7 @@ Cualquier modificación que se quiera hacer de las configuraciones establecidas 
       zoom: 6,
       bbox: [-3132050.401125163, 3036505.360983581, 983484.0466877755, 5563700.732843714],
     });
-    ``` 
+``` 
 Las configuraciones posibles se pueden ver en dicho [archivo](https://componentes.cnig.es/api-core/js/configuration.js), se pueden destacar las siguientes:
 * DEFAULT_PROJ: Proyección por defecto,  EPSG:3857*m.
 * GEOPRINT_URL: Determina la URL del "geoprint", 'https://componentes.cnig.es/geoprint'
