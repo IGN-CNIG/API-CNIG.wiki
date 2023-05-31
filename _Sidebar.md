@@ -59,7 +59,7 @@
 &nbsp; &#9632; [**Control Location**](Control-Location)   
 &nbsp; &#9632; [**Control Rotate**](Control-Rotate)   
 &nbsp; &#9632; [**Control BackgroundLayers**](Control-BackgroundLayers)   
-&nbsp; &#9632; [**Control GetFeatureInfo**](Control-GetFeatureInfo)
+&nbsp; &#9632; [**Control GetFeatureInfo**](Control-GetFeatureInfo)    
 &nbsp; &#9632; [**Cómo crear un control**](Crear-Control-Personalizado)
 </details>    
     
@@ -72,6 +72,7 @@
 <summary><b><a href=Paneles>2.4. Paneles</b></summary> 
 
 &nbsp; &#9632; [**Crear Panel desde 0**](tutorial-Panel)  
+&nbsp; &#9632; [**Crear Panel desde un control**](tutorial-Panel-Control)  
 </details> 
 
 &nbsp;&nbsp;&nbsp;   [**2.5. Eventos**](Eventos)     
