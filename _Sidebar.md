@@ -60,6 +60,7 @@
 &nbsp; &#9632; [**Control Rotate**](Control-Rotate)   
 &nbsp; &#9632; [**Control BackgroundLayers**](Control-BackgroundLayers)   
 &nbsp; &#9632; [**Control GetFeatureInfo**](Control-GetFeatureInfo)
+&nbsp; &#9632; [**Cómo crear un control**](Crear-Control)
 </details>    
     
 &nbsp;&nbsp;&nbsp;   [**2.3. Plugins**](Plugins)    
