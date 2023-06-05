@@ -98,7 +98,6 @@ El ejemplo anterior crearía peticiones getFeatures que incluirían los parámet
 http://...?request=getFeature&....&parametro1=valor1&parametro2=valor2
 ```  
 ### Ejemplos
-**Servicio vectorial WFS**:  
-https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/WFS01.html  
-**Estilo aleatorio a capa vectorial WFS**:  
-https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloAleatorio01.html
+[**Servicio vectorial WFS**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/WFS01.html)  
+[**Estilo aleatorio a capa vectorial WFS**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloAleatorio01.html)  
+
