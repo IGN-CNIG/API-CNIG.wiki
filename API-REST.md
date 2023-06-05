@@ -1,11 +1,10 @@
-La API-REST permite incluir un visualizador interactivo en cualquier página web sin necesidad de disponer de conocimientos específicos en programación ni de SIG (Sistemas de Información Geográfico).
+Una **API-REST (Application Programming Interface - Representational State Transfer)** es un conjunto de reglas y protocolos que permiten la comunicación entre diferentes aplicaciones a través de la red. Una API-REST es una implementación de la arquitectura REST, que es un estilo de arquitectura de software para sistemas distribuidos, diseñada para mejorar la escalabilidad y la flexibilidad de los sistemas.  
 
-## Definicion y ejemplos
-Para utilizar la API-REST de API-CNIG, es necesario realizar peticiones HTTP a la URL de la API correspondiente a cada servicio geoespacial que se desee utilizar.Con esto permite construir un visualizador sin conocimientos previos.  
+El **servicio REST** es un tipo de servicio web que se basa en la arquitectura REST. Es decir, es un servicio que sigue los principios de REST, como el uso de URIs (Uniform Resource Identifiers) para identificar recursos, el uso de métodos HTTP (GET, POST, PUT, DELETE, etc.) para realizar operaciones sobre esos recursos, y el uso de formatos de datos estándar como JSON o XML para intercambiar información.  
 
-Por ejemplo: https://componentes.cnig.es/api-core/?layers=GeoJSON*provincias*https://github.com/codeforgermany/click_that_hood/raw/main/public/data/spain-provinces.geojson*true*
+El **API-CNIG** provee de un **servicio REST** que, mediante una URL, permite construir un visualizador sin conocimientos previos. El visualizador puede ser incrustada en cualquier web mediante un iframe.
 
-El visualizador puede ser incrustada en cualquier web mediante un iframe, por ejemplo:
+**Ejemplo de como cargar una capa en un iframe**:
 ```html
 <iframe 
   id="CapaRaster" 
@@ -15,10 +14,55 @@ El visualizador puede ser incrustada en cualquier web mediante un iframe, por ej
   src="https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/mapa-raster?*MTN*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5">
 </iframe>
 ```
-Más información y ejemplos: https://github.com/IGN-CNIG/API-CNIG/wiki/Definicion-y-ejemplos
 
-## Parametrización API REST
-Mediante parámetros en la URL, podremos configurar un mapa, los parámetros posibles a configurar son: https://github.com/IGN-CNIG/API-CNIG/wiki/Parametrizaci%C3%B3n-API-REST
+**Ejemplo de como cargar controles en un iframe**:
+```html
+<iframe 
+  id="CapaRaster" 
+  title="CapaRaster" 
+  width="800" 
+  height="700"
+  src="https://componentes.cnig.es/api-core/?controls=scale,backgroundlayers">
+</iframe>
+```
+Para utilizar la API-REST de API-CNIG, es necesario realizar peticiones HTTP a la URL de la API correspondiente a cada servicio geoespacial que se desee utilizar.Con esto permite construir un visualizador sin conocimientos previos.
 
-## API REST Base de datos
-https://github.com/IGN-CNIG/API-CNIG/wiki/API-REST-base-de-datos
+### Ejemplos de Capas
+**Capa WMS**:  
+```https://componentes.cnig.es/api-core/?layers=WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*false**1.3.0*true*false*true&center=-1264453.9015709583,4323899.840546544&zoom=5```  
+
+**Capa WMTS**:  
+```https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5```  
+
+**Capa GeoJSON**:  
+```https://componentes.cnig.es/api-core/?layers=GeoJSON*provincias*https://github.com/codeforgermany/click_that_hood/raw/main/public/data/spain-provinces.geojson*true*```   
+
+### Ejemplos de Opciones
+**Zoom**:  
+```https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&zoom=5```   
+
+**Center**:  
+```https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544*true&zoom=5```   
+
+### Ejemplos de Controles
+**Control Location**:  
+```https://componentes.cnig.es/api-core/?controls=location```  
+
+**Control Backgroundlayers**:  
+```https://componentes.cnig.es/api-core/?controls=backgroundlayers```  
+
+**Parámetros disponibles:** https://github.com/IGN-CNIG/API-CNIG/wiki/Parametrizaci%C3%B3n-API-REST
+
+## API REST base de datos
+La API CNIG proporciona una serie de funcionalidades en relación con la base de datos que se configure en [config-databases.properties](https://github.com/IGN-CNIG/API-CNIG/blob/develop/api-ign-database/src/main/resources/properties/config-databases.properties). 
+
+Entre las opciones disponibles encontramos: 
+- [Conexiones y seguridad](https://github.com/IGN-CNIG/API-CNIG/wiki/Conexiones)
+- [Obtención de las bases de datos disponibles](https://github.com/IGN-CNIG/API-CNIG/wiki/API-REST-base-de-datos#obtenci%C3%B3n-de-las-bases-de-datos-disponibles)
+- [Obtención de los campos de una tabla](https://github.com/IGN-CNIG/API-CNIG/wiki/API-REST-base-de-datos#obtenci%C3%B3n-de-los-campos-de-una-tabla)
+- [Obtención de los datos filtrados de una tabla](https://github.com/IGN-CNIG/API-CNIG/wiki/API-REST-base-de-datos#obtenci%C3%B3n-de-los-datos-filtrados-de-una-tabla)
+- [Obtención de los datos de una tabla (SQL – Consulta personalizada)](https://github.com/IGN-CNIG/API-CNIG/wiki/API-REST-base-de-datos#obtenci%C3%B3n-de-los-datos-de-una-tabla-sql--consulta-personalizada)
+- [Obtención de datos de una base de datos (SQL – Consulta nativa)](https://github.com/IGN-CNIG/API-CNIG/wiki/API-REST-base-de-datos#obtenci%C3%B3n-de-datos-de-una-base-de-datos-sql--consulta-nativa)
+- [Obtención de datos sobre una capa](https://github.com/IGN-CNIG/API-CNIG/wiki/API-REST-base-de-datos#obtenci%C3%B3n-de-datos-sobre-una-capa)
+
+ 
