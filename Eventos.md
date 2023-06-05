@@ -18,7 +18,6 @@ capa.getImpl().on(M.evt.ADDED_TO_MAP, (impl) => {
 
 mapjs.addLayers([capa]);
 ```
-[**Ejemplo funcional**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/eventoA%C3%B1adiraMapa01.html)
 
 Evento | Descripción
 ---|---
@@ -133,8 +132,6 @@ measurebar.controls_[0].on(M.evt.ACTIVATED, () => {
   M.dialog.info('Activado')  
 })
 ```
-
-[**Ejemplo funcional**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/eventoActivar01.html)
 
 Evento | Descripción
 ---|---
