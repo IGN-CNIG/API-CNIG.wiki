@@ -4,7 +4,7 @@ El **servicio REST** es un tipo de servicio web que se basa en la arquitectura R
 
 El **API-CNIG** provee de un **servicio REST** que, mediante una URL, permite construir un visualizador sin conocimientos previos. El visualizador puede ser incrustado en cualquier web mediante un iframe o directamente usar la URL para referenciarlo en un link.
 
-**Ejemplo de como cargar una visualizador en un iframe**:
+**Ejemplo de como cargar un visualizador en un iframe**:
 
 Este visualizador añade al mapa una capa WMTS y realiza un centrado en el mapa con un zoom.
 ```html
@@ -17,7 +17,7 @@ Este visualizador añade al mapa una capa WMTS y realiza un centrado en el mapa 
 </iframe>
 ```
 
-**Ejemplo de como cargar controles en un iframe**:
+**Ejemplo de como crear un visualizador en el que se carga controles en un iframe**:
 ```html
 <iframe 
   id="CapaRaster" 
