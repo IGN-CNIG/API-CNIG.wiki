@@ -57,15 +57,15 @@ mapjs.addLayers([capa]);
 
 Evento | Descripción
 ---|---
-**ADDED_KML** | Evento usado principalmente para saber cuando se le añaden capas KML al mapa.
-**ADDED_WMS** | Evento usado principalmente para saber cuando se le añaden capas WMS al mapa.
-**ADDED_WFS** | Evento usado principalmente para saber cuando se le añaden capas WFS al mapa.
-**ADDED_VECTOR_TILE** | Evento usado principalmente para saber cuando se le añaden capas MVT al mapa.
-**ADDED_MBTILES** | Evento usado principalmente para saber cuando se le añaden capas MBTiles al mapa.
-**ADDED_MBTILES_VECTOR** | Evento usado principalmente para saber cuando se le añaden capas MBTilesVector al mapa.
-**ADDED_XYZ** | Evento usado principalmente para saber cuando se le añaden capas XYZ al mapa.
-**ADDED_TMS** | Evento usado principalmente para saber cuando se le añaden capas TMS al mapa.
-**ADDED_WMTS** | Evento usado principalmente para saber cuando se le añaden capas WTMS al mapa.
+**ADDED_KML** | Evento usado principalmente para saber cuando se le añaden capas en formato KML al mapa.
+**ADDED_WMS** | Evento usado principalmente para saber cuando se le añaden capas en formato WMS al mapa.
+**ADDED_WFS** | Evento usado principalmente para saber cuando se le añaden capas en formato WFS al mapa.
+**ADDED_VECTOR_TILE** | Evento usado principalmente para saber cuando se le añaden capas en formato MVT al mapa.
+**ADDED_MBTILES** | Evento usado principalmente para saber cuando se le añaden capas en formato MBTiles al mapa.
+**ADDED_MBTILES_VECTOR** | Evento usado principalmente para saber cuando se le añaden capas en formato MBTilesVector al mapa.
+**ADDED_XYZ** | Evento usado principalmente para saber cuando se le añaden capas en formato XYZ al mapa.
+**ADDED_TMS** | Evento usado principalmente para saber cuando se le añaden capas en formato TMS al mapa.
+**ADDED_WMTS** | Evento usado principalmente para saber cuando se le añaden capas en formato WTMS al mapa.
 
 **Ejemplo**
 ``` javascript
@@ -178,16 +178,16 @@ popup.destroy();
 
 Evento | Descripción
 ---|---
-**M.evt.SELECT_FEATURES** | Evento usado principalmente para saber cuando se ha seleccionado un feature.
-**M.evt.UNSELECT_FEATURES** | Evento usado principalmente para saber cuando se ha perdido la selección de un feature.
-**M.evt.HOVER_FEATURES** | Evento usado principalmente para saber cuando el cursor pasa por encima de un feature.
-**M.evt.LEAVE_FEATURES** | Evento usado principalmente para saber cuando el cursor abandona un feature.
+**M.evt.SELECT_FEATURES** | Evento usado principalmente para saber cuando se ha seleccionado un objeto geográfico.
+**M.evt.UNSELECT_FEATURES** | Evento usado principalmente para saber cuando se ha perdido la selección de un objeto geográfico.
+**M.evt.HOVER_FEATURES** | Evento usado principalmente para saber cuando el cursor pasa por encima de un objeto geográfico.
+**M.evt.LEAVE_FEATURES** | Evento usado principalmente para saber cuando el cursor abandona un objeto geográfico.
 
 **Ejemplo**
 ``` javascript
 const capaKML = new M.layer.KML("KML*Arboleda*http://mapea4-sigc.juntadeandalucia.es/files/kml/*arbda_sing_se.kml*true");
 capaKML.on(M.evt.SELECT_FEATURES, (features) => { 
-  console.log("Se han seleccionado los features: ", features); 
+  console.log("Se han seleccionado los objetos geográficos: ", features); 
 });
 ```
 
@@ -199,7 +199,7 @@ Evento | Descripción
 **Ejemplo**
 ``` javascript
 capaWFS.on(M.evt.LOAD, (features) => {
-  console.log("se ha cargado la capa WFS en el mapa con los elementos:", features);
+  console.log("se ha cargado la capa WFS en el mapa con los objetos geográficos:", features);
 });
 ```
 
@@ -253,7 +253,7 @@ mapjs.setProjection('EPSG:4326*d');
 
 Evento | Descripción
 ---|---
-**M.evt.CHANGE_STYLE** | Evento usado principalmente para saber cuando se ha cambiado el estilo a una capa o feature.
+**M.evt.CHANGE_STYLE** | Evento usado principalmente para saber cuando se ha cambiado el estilo a una capa u objeto geográfico..
 
 **Ejemplo**
 ``` javascript
@@ -305,16 +305,16 @@ mapjs.on(M.evt.MOVE, (m) => {
 
 ### FeatureHandler
 
-El objeto mapa posee un gestor de eventos llamado FeatureHandler desde el que se puede activar y desactivar la selección de features específicos, así como añadir o eliminar una capa vectorial de la gestión de eventos vectoriales:
+El objeto mapa posee un gestor de eventos llamado FeatureHandler desde el que se puede activar y desactivar la selección de objetos geográficos específicos, así como añadir o eliminar una capa vectorial de la gestión de eventos vectoriales:
 
 ``` javascript
-// Array de features a seleccionar, capa que los contiene y evt opcional
+// Array de objetos geográficos a seleccionar, capa que los contiene y evt opcional
 mapajs.getFeatureHandler().selectFeatures([feature],layer,{});
-// Array de features a deseleccionar, capa que los contiene y evt opcional
+// Array de objetos geográficos a deseleccionar, capa que los contiene y evt opcional
 mapajs.getFeatureHandler().unselectFeatures([feature],layer,{});
 // Eliminar una capa del gestor implica no poder usar los metodos
-// anteriores sobre sus features
+// anteriores sobre sus objetos geográficos
 mapajs.getFeatureHandler().removeLayer(layer);
 ``` 
 
-Esto simplemente marca los features como seleccionados/deseleccionados, por lo que cualquier comportamiento adicional asociado a la selección que se desee, tales como cambio de estilo, apertura de bocadillo, etc. deben ser gestionados adicionalmente.
+Esto simplemente marca los objetos geográficos como seleccionados/deseleccionados, por lo que cualquier comportamiento adicional asociado a la selección que se desee, tales como cambio de estilo, apertura de bocadillo, etc. deben ser gestionados adicionalmente.
