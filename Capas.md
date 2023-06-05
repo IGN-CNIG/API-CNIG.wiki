@@ -1,4 +1,4 @@
-Las **capas** son para API CNIG los proveedores de información espacial que mostrar en el mapa. Existen diversos formatos bajo los que ofrecer esas capas, y estos son los que acepta API CNIG:
+Las **capas** en API-CNIG son los proveedores de información espacial que mostrarán en el mapa. Existen diversos formatos bajo los que ofrecer esas capas, y estos son los que acepta API-CNIG:
 
 * **[Capas Raster](../wiki/Capas-raster)**
 
