@@ -69,13 +69,16 @@ A continuación se muestra un ejemplo base completo de la explotación de la API
         // Configuración del mapa
         const mapjs = M.map({
             container: 'mapjs', //id del contenedor del mapa
+            // Controles para añadir al mapa
             controls: ['panzoom', 'scale*true', 'scaleline', 'rotate', 'location', 'backgroundlayers', 'getfeatureinfo'],
+            // Gestión de zoom (zoom, maxZoom y minZoom)
             zoom: 5,
             maxZoom: 20,
             minZoom: 4,
+            // Realiza un centrado en el mapa
             center: [-467062.8225, 4683459.6216],
         });
-        // Configuración de las capas
+        // Configuración de las capas para añadir al mapa
         const layerinicial = new M.layer.WMS({
             url: 'https://www.ign.es/wms-inspire/unidades-administrativas?',
             name: 'AU.AdministrativeBoundary',
@@ -100,9 +103,10 @@ A continuación se muestra un ejemplo base completo de la explotación de la API
 
         const kml = new M.layer.KML('KML*Delegaciones IGN*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true');
 
+        // Se añaden las capas al mapa
         mapjs.addLayers([ocupacionSuelo, layerinicial, layerUA, kml]);
         
-        // Configuración de los plugins
+        // Configuración de los plugins para añadir al mapa
         const mp = new M.plugin.IGNSearch({
             servicesToSearch: 'gn',
             maxResults: 10,
