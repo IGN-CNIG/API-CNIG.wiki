@@ -25,10 +25,8 @@ El **API-CNIG** provee de un **servicio REST** que, mediante una URL, permite co
   src="https://componentes.cnig.es/api-core/?controls=scale,backgroundlayers">
 </iframe>
 ```
-Por tanto, mediante parámetros en la URL, podremos configurar un mapa.  
-**Parámetros disponibles:** https://github.com/IGN-CNIG/API-CNIG/wiki/Parametrizaci%C3%B3n-API-REST
+Para utilizar la API-REST de API-CNIG, es necesario realizar peticiones HTTP a la URL de la API correspondiente a cada servicio geoespacial que se desee utilizar.Con esto permite construir un visualizador sin conocimientos previos.
 
-## Ejemplos:
 ### Ejemplos de Capas
 **Capa WMS**:  
 ```https://componentes.cnig.es/api-core/?layers=WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*false**1.3.0*true*false*true&center=-1264453.9015709583,4323899.840546544&zoom=5```  
@@ -52,4 +50,19 @@ Por tanto, mediante parámetros en la URL, podremos configurar un mapa.
 
 **Control Backgroundlayers**:  
 ```https://componentes.cnig.es/api-core/?controls=backgroundlayers```  
+
+**Parámetros disponibles:** https://github.com/IGN-CNIG/API-CNIG/wiki/Parametrizaci%C3%B3n-API-REST
+
+## API REST base de datos
+La API CNIG proporciona una serie de funcionalidades en relación con la base de datos que se configure en [config-databases.properties](https://github.com/IGN-CNIG/API-CNIG/blob/develop/api-ign-database/src/main/resources/properties/config-databases.properties). 
+
+Entre las opciones disponibles encontramos: 
+- [Conexiones y seguridad](https://github.com/IGN-CNIG/API-CNIG/wiki/Conexiones)
+- [Obtención de las bases de datos disponibles](https://github.com/IGN-CNIG/API-CNIG/wiki/API-REST-base-de-datos#obtenci%C3%B3n-de-las-bases-de-datos-disponibles)
+- [Obtención de los campos de una tabla](https://github.com/IGN-CNIG/API-CNIG/wiki/API-REST-base-de-datos#obtenci%C3%B3n-de-los-campos-de-una-tabla)
+- [Obtención de los datos filtrados de una tabla](https://github.com/IGN-CNIG/API-CNIG/wiki/API-REST-base-de-datos#obtenci%C3%B3n-de-los-datos-filtrados-de-una-tabla)
+- [Obtención de los datos de una tabla (SQL – Consulta personalizada)](https://github.com/IGN-CNIG/API-CNIG/wiki/API-REST-base-de-datos#obtenci%C3%B3n-de-los-datos-de-una-tabla-sql--consulta-personalizada)
+- [Obtención de datos de una base de datos (SQL – Consulta nativa)](https://github.com/IGN-CNIG/API-CNIG/wiki/API-REST-base-de-datos#obtenci%C3%B3n-de-datos-de-una-base-de-datos-sql--consulta-nativa)
+- [Obtención de datos sobre una capa](https://github.com/IGN-CNIG/API-CNIG/wiki/API-REST-base-de-datos#obtenci%C3%B3n-de-datos-sobre-una-capa)
+
  
