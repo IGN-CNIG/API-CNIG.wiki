@@ -76,7 +76,7 @@
 </details> 
 
 <details>
-<summary><b><a href=Paneles>2.5. Eventos</b></summary> 
+<summary><b><a href=Eventos>2.5. Eventos</b></summary> 
 
 &nbsp; &#9632; [**Gestión de eventos**](Gestión-de-eventos)  
 </details>     
