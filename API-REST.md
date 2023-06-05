@@ -27,7 +27,7 @@ Este visualizador añade al mapa una capa WMTS y realiza un centrado en el mapa 
   src="https://componentes.cnig.es/api-core/?controls=scale,backgroundlayers">
 </iframe>
 ```
-Para utilizar la API-REST de API-CNIG, es necesario realizar peticiones HTTP a la URL de la API correspondiente a cada servicio geoespacial que se desee utilizar.Con esto permite construir un visualizador sin conocimientos previos.
+Para utilizar la API-REST de API-CNIG, es necesario realizar peticiones HTTP a la URL de la API correspondiente a cada servicio geoespacial que se desee utilizar. Con esto permite construir un visualizador sin conocimientos previos.
 
 ### Ejemplos de Capas
 **Capa WMS**:  
