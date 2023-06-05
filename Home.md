@@ -139,7 +139,8 @@ A continuación se muestra un ejemplo base completo de la explotación de la API
         const mp8 = new M.plugin.TOC({
             collapsed: false,
         });
-
+        
+        // Se añaden los plugins al mapa
         mapjs.addPlugin(mp);
         mapjs.addPlugin(mp2);
         mapjs.addPlugin(mp3);
