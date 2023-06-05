@@ -75,7 +75,11 @@
 &nbsp; &#9632; [**Crear Panel desde un control**](tutorial-Panel-Control)  
 </details> 
 
-&nbsp;&nbsp;&nbsp;   [**2.5. Eventos**](Eventos)     
+<details>
+<summary><b><a href=Paneles>2.5. Eventos</b></summary> 
+
+&nbsp; &#9632; [**Gestión de eventos**](Gestión-de-eventos)  
+</details>     
 
 &nbsp;&nbsp;&nbsp;   [**2.6. Internacionalización**](Internacionalización)    
 
