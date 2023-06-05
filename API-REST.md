@@ -17,7 +17,7 @@ Este visualizador añade al mapa una capa WMTS y realiza un centrado en el mapa 
 </iframe>
 ```
 
-**Ejemplo de como crear un visualizador en el que se carga controles en un iframe**:
+**Ejemplo de como crear un visualizador en el que se carga controles y mostrarlo en un iframe**:
 ```html
 <iframe 
   id="CapaRaster" 
