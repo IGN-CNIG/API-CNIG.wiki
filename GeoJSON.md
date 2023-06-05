@@ -104,7 +104,5 @@ btoa( JSON.stringify( layer.toGeoJSON() ) )
 
 
 ### Ejemplos
-**Fichero vectorial GeoJSON**:  
-https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/GeoJSON01.html   
-**Personalizar popup**:  
-https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/popupPersonalizado01.html
+[**Fichero vectorial GeoJSON**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/GeoJSON01.html)  
+[**Personalizar popup**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/popupPersonalizado01.html)  
