@@ -81,4 +81,4 @@ Ejemplo de estilo que reduce a la mitad el tamaño del icono, y elimina el etiqu
 </Style>
 ```
 ### Ejemplos
-[**Fichero vectorial KML:**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/KML01.html)  
+[**Fichero vectorial KML**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/KML01.html)  
