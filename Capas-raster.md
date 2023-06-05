@@ -27,13 +27,8 @@ const capasBase = mapajs.getBaseLayers(); // capas WMS o WMTS que sean base
 
 ```
 ## Ejemplos
-**Servicio WMS Ráster**:  
-https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/WMSraster01.html  
-**Servicio WMS capa vectorial**:  
-https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/WMSvector01.html  
-**Servicio WMTS ráster**:  
-https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/WMTSraster01.html    
-**Servicio de teselas ráster**:  
-https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/TMSraster01.html   
-**Servicios ráster TMS y XYZ**:  
-https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/TMSraster02.html 
+[**Servicio WMS Ráster**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/WMSraster01.html)   
+[**Servicio WMS capa vectorial**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/WMSvector01.html)  
+[**Servicio WMTS ráster**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/WMTSraster01.html)  
+[**Servicio de teselas ráster**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/TMSraster01.html)  
+[**Servicios ráster TMS y XYZ**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/TMSraster02.html)  
