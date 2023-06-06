@@ -65,7 +65,7 @@ mapa.on(M.evt.CLICK, (m) => {
 ***
   
 ### **Popups**  
-El mapa dispone de un objeto *Popup* que representa un bocadillo, asociado a unas coordenadas, ofreciendo información al usuario. Este objeto puede gestionarse de la siguiente manera:  
+Los *popups* representan bocadillos, asociados a unas coordenadas, que ofrecen información al usuario, por ejemplo cuando se pincha en un punto del mapa donde existe información vectorial. Este objeto puede gestionarse de la siguiente manera:  
 
 ```javascript  
 // Obtenemos objeto Popup añadido al mapa
