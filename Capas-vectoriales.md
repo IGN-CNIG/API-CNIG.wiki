@@ -9,6 +9,7 @@ A diferencia de las capas ráster, donde el cliente recibe una imagen o parte el
 * [GeoJSON](../wiki/GeoJSON).
 * [KML](../wiki/KML).
 * [MVT](../wiki/MVT).  
+* [OGCAPIFeatures](../wiki/OGCAPIFeatures). 
 
 ##  ¿De qué se compone? 
 El cliente dispone de los elementos geográficos o **features** que forman la capa, y de cada de los elementos que lo compoenen poseen los atributos, propiedades, geometría así cualquier otro campo alfanumérico.  
