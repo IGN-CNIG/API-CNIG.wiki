@@ -1,7 +1,7 @@
 ### **Diálogos**  
 API-CNIG permite crear cuadros de diálogo modales que aparecen superpuestos a toda la página actual y que se cierran cuando el usuario pincha en el botón de aceptar. Existen tres tipos de diálogos: **informativos**, de **error** o de **éxito** de operación.
 
-Cada diálogo tiene asociado un color diferente, y permite utilizar los siguientes parámetros: 
+Cada diálogo tiene asociado un color diferente (info: azul, error: rojo, success: verde), y permite utilizar los siguientes parámetros: 
 
 * **message:** Mensaje que se mostrará en el diálogo.
 * **title:** Título del diálogo. Por defecto, su valor será INFORMACIÓN/ERROR/ÉXITO dependiendo del tipo del diálogo.
