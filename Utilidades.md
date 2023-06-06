@@ -5,7 +5,7 @@ Cada diálogo tiene asociado un color diferente, y permite utilizar los siguient
 
 * **message:** Mensaje que se mostrará en el diálogo.
 * **title:** Título del diálogo. Por defecto, su valor será INFORMACIÓN/ERROR/ÉXITO dependiendo del tipo del diálogo.
-* **order:** Indica el orden para la accesibilidad del diálogo creado.
+* **order:** Indica el orden de accesibilidad del diálogo creado.
  
 ```javascript  
 // Diálogo de tipo info de color azul con el mensaje "Mensaje informativo".
