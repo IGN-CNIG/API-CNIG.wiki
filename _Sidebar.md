@@ -62,7 +62,7 @@
 </details>    
     
 &nbsp;&nbsp;&nbsp;   [**2.3. Plugins**](Plugins)    
- 
+<br> 
 </div>
 
 
