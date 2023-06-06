@@ -1,90 +1,167 @@
 ### **Diálogos**  
-Permite crear diálogos modales de tres tipos: informativos, de error o de éxito de operación:  
+API-CNIG permite crear cuadros de diálogo modales que aparecen superpuestos a toda la página actual y que se cierran cuando el usuario pincha en el botón de aceptar. Existen tres tipos de diálogos: **informativos**, de **error** o de **éxito** de operación.
+
+Cada diálogo tiene asociado un color diferente, y permite utilizar los siguientes parámetros: 
+
+* **message:** Mensaje que se mostrará en el diálogo.
+* **title:** Título del diálogo. Por defecto, su valor será INFORMACIÓN/ERROR/ÉXITO dependiendo del tipo del diálogo.
+* **order:** Indica el orden para la accesibilidad del diálogo creado.
+ 
 ```javascript  
-M.dialog.info('Mensaje informativo'); // color azul
-M.dialog.error('Mensaje de error'); // color rojo
-M.dialog.success('Mensaje de éxito'); // color verde
+// Diálogo de tipo info de color azul con el mensaje "Mensaje informativo".
+M.dialog.info('Mensaje informativo'); 
+// Diálogo de tipo error de color rojo con el mensaje "Mensaje de error".
+M.dialog.error('Mensaje de error');
+// Diálogo de tipo success de color verde con el mensaje "Mensaje de éxito".
+M.dialog.success('Mensaje de éxito');
+// Diálogo de tipo info con el mensaje "Mensaje informativo" y título "Diálogo informativo".
+M.dialog.info('Mensaje informativo', 'Diálogo informativo');
+// Diálogo de tipo error con el mensaje "Mensaje de error", título "Diálogo de error" y orden 1.
+M.dialog.info('Mensaje de error', 'Diálogo de error', 1);
 ```
-Cada tipo de diálogo tiene asociado un color diferente, y se cierran cuando el usuario pincha el botón de aceptar.
 
 Ejemplo de uso:
 ```javascript  
+// Al hacer click sobre el mapa se mostrará un diálogo de tipo info 
+// con el mensaje 'Se ha pulsado en el mapa'.
 mapa.on(M.evt.CLICK, (m) => {
   M.dialog.info('Se ha pulsado en el mapa');
-})
+});
 ```
-Resultado: se mostrará un dialog de tipo info en la pantalla con el texto 'Se ha pulsado en el mapa'.
+***
+
+### **Toasts**
+API-CNIG también permite crear notificaciones que solo se muestran durante un determinado tiempo cuando se realiza una operación. También pueden cerrarse cuando el usuario pulsa en el botón de cerrar. Existen cuatro tipos de *toasts*: **informativos**, de **error**, de **éxito** o de **precaución** de operación.
+
+Cada *toast* tiene asociado un color y un icono diferente, y permite utilizar los siguientes parámetros:
+
+* **message:** Mensaje que se mostrará en el *toast*.
+* **order:** Indica el orden para la accesibilidad del *toast* creado. Por defecto, 300.
+* **time:** Tiempo de aparición del *toast*. Por defecto, 4000 (4 segundos).
+
+```javascript  
+// Toast de tipo info de color azul con el mensaje "Notificación informativa".
+M.toast.info('Notificación informativa'); 
+// Toast de tipo error de color rojo con el mensaje "Notificación de error".
+M.toast.error('Notificación de error');
+// Toast de tipo warning de color amarillo con el mensaje "Notificación de precaución".
+M.toast.warning('Notificación de precaución');
+// Toast de tipo success de color verde con el mensaje "Notificación de éxito".
+M.toast.success('Notificación de éxito');
+// Toast de tipo info con el mensaje "Notificación informativa", orden 1 y duración de 6 segundos.
+M.toast.info('Notificación informativa', 1, 6000); 
+// Toast de tipo error con el mensaje "Notificación de error" y duración de 8 segundos.
+M.toast.error('Notificación de error', null, 8000);
+```
+
+Ejemplo de uso:
+```javascript  
+// Al hacer click sobre el mapa se mostrará una notificación durante 4 segundos de tipo info 
+// con el mensaje 'Se ha pulsado en el mapa'.
+mapa.on(M.evt.CLICK, (m) => {
+  M.toast.info('Se ha pulsado en el mapa');
+});
+```
 ***
   
 ### **Popups**  
-El mapa dispone de un objeto Popup que puede gestionarse de la siguiente manera:  
+El mapa dispone de un objeto *Popup* que representa un bocadillo, asociado a unas coordenadas, ofreciendo información al usuario. Este objeto puede gestionarse de la siguiente manera:  
+
 ```javascript  
-// Acceso
-const popup = mapajs.getPopup();
-// Eliminación
-mapajs.removePopup();
+// Obtenemos objeto Popup añadido al mapa
+const popup = mapa.getPopup();
+// Eliminamos popup del mapa
+mapa.removePopup();
 ```
-Para construirlo, necesitamos una pestaña con el contenido y unas coordenadas para añadirlo al mapa.
+Para construir un *popup*, necesitamos una pestaña con el contenido y unas coordenadas para añadirlo al mapa.
+
+```javascript  
+// Creamos un objeto Tab (pestaña)
+const featureTabOpts = {
+  'icon': 'g-cartografia-pin', // icono para mostrar en la pestaña
+  'title': 'Título de la pestaña', // título de la pestaña
+  'content': 'Código html que se quiere mostrar en la pestaña' // contenido para mostrar
+};
+// Creamos el Popup
+popup = new M.Popup();
+// Añadimos la pestaña al popup
+popup.addTab(featureTabOpts);
+// Finalmente se añade al mapa, especificando las coordenadas
+mapa.addPopup(popup, [240829,4143088]);
+```
+El anterior ejemplo, mostrará un *popup* en las coordenadas indicadas con el contenido indicado.
+
+Un *popup* puede tener tantas pestañas como se desee. En el siguiente ejemplo, vamos a añadir una pestaña más al *popup* anterior:
+```javascript 
+// Creamos una nueva pestaña
+const featureTabOpts2 = {
+  'icon': 'g-cartografia-pin', // icono para mostrar en la pestaña
+  'title': 'Título de la pestaña 2', // título de la pestaña
+  'content': 'Código html que se quiere mostrar en la pestaña 2' // contenido para mostrar
+};
+// Añadimos la nueva pestaña al popup anterior
+popup.addTab(featureTabOpts2);
+``` 
+Al tener más de una pestaña se muestran tantas como tenga el *popup* añadiéndolas con sus iconos, títulos y contenidos correspondientes en cada una de ellas.
 
 Ejemplo de uso:
-```javascript  
-// Creamos un objeto tab 
+```javascript
+// Al hacer click sobre el mapa se mostrará un popup con el
+// contenido 'Se ha hecho click en las coordenadas...' indicando
+// las coordenadas devueltas por el evento click.
+mapa.on(M.evt.CLICK, (m) => {
+  // Creamos la pestaña
   const featureTabOpts = {
     'icon': 'g-cartografia-pin', // icono para mostrar en la pestaña
     'title': 'Título de la pestaña', // título de la pestaña
-    'content': 'Código html que se quiere mostrar en la pestaña' // contenido para mostrar
+    'content': `Se ha hecho click en las coordenadas ${m.coord}` // contenido para mostrar
   };
-  // Creamos el Popup y le añadimos la pestaña
+  // Creamos el popup
   popup = new M.Popup();
+  // Añadimos la pestaña al popup
   popup.addTab(featureTabOpts);
-  // Finalmente se añade al mapa, especificando las Coordenadas
-  mapajs.addPopup(popup, [240829,4143088]);
-
+  // Añadimos el popup en las coordenadas devueltas por el evento click
+  mapa.addPopup(popup, m.coord);
+});
 ```
-Resultado: mostrará un popup en las coordenadas indicadas con el contenido indicado.
-Un popup puede tener tantas pestañas como se desee. Ejemplo añadiendo una pestaña más al popup anterior:
-```javascript 
-  popup.addTab({
-    'icon': 'g-cartografia-pin',
-    'title': 'Título de la pestaña 2',
-    'content': 'Código html que se quiere mostrar en la pestaña 2'
-  });
-``` 
-Resultado: al tener más de 1 pestaña se mostrará tantas pestañas como tiene el popup añadida con sus iconos corresponientes, así como cada contenido en cada una de ellas.
 
 ***
 ### **Remote**
 
-La API incluye un mecanismo para realizar peticiones AJAX, haciendo uso de proxy si este está configurado, evitando de esta forma tener que escribir todo el código para hacer la petición o tener que hacer uso de más librerías que facilitan esta tarea.
+API-CNIG incluye un mecanismo para realizar peticiones AJAX, haciendo uso de un proxy si este está configurado, evitando de esta forma tener que escribir todo el código para hacer la petición o tener que hacer uso de más librerías que faciliten esta tarea.
 
-En el siguiente ejemplo se realiza una petición GET a catastro cuando se hace click en el mapa en las coordenadas devueltas por el evento click.
+En el siguiente ejemplo se mostrará un diálogo de tipo informativo al realizar una petición GET a catastro cuando se hace click en el mapa en las coordenadas devueltas por el evento click.
 ```javascript
-mapa.on(M.evt.CLICK, (e) => {   
-   //Hacemos una peticón get con M.remote
-   M.remote.get("http://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR",
-     {'SRS':mapa.getProjection().code,
-      'Coordenada_X':e.coord[0],
-      'Coordenada_Y':e.coord[1]}
-   ).then(function(res){
-  	M.dialog.info(res.text);
+mapa.on(M.evt.CLICK, (e) => {
+  // Hacemos una petición get con M.remote indicando la URL de catastro y los parámetros a enviar
+  M.remote.get("http://ovc.catastro.meh.es/ovcservweb/OVCSWLocalizacionRC/OVCCoordenadas.asmx/Consulta_RCCOOR",
+    {
+      'SRS': mapa.getProjection().code,
+      'Coordenada_X': e.coord[0],
+      'Coordenada_Y': e.coord[1]
+    }
+  ).then(function (res) {
+    // Muestra un diálogo informativo con el resultado de la petición get
+    M.dialog.info(res.text);
   });
 });
 ```
 ***
 ### **Formateador WKT**
 
-La API incluye un formateador WKT para pasar de features a WKT y viceversa.
+La API incluye un formateador WKT para pasar de features a WKT y viceversa. WKT se trata de un formato definido por el OGC que fue creado para el almacenamiento de objetos geométricos espaciales en formato vectorial.
 
-Ejemplo para transformar Feature a WKT:
+Para transformar un objeto geográfico (*Feature*) a WKT utilizamos el método *write* que cuenta con los siguientes parámetros:
+* **feature:** Objeto geográfico a transformar en formato WKT.
+* **options:** Opciones de la transformación (opcional). Realizar la reproyección no es obligatorio, es decir, si no se le pasa el objeto de opciones el WKT será devuelto en la proyección original.
+  - **dataProjection:** Proyección de destino. 
+  - **featureProjection:** Proyección de origen.
+
 ```javascript
-// constructor
+// Creamos el constructor del formateador
 const formatter = new M.format.WKT();
 
-
-/**
- * Feature para servir de ejemplo de uso
- *
- */
+// Creamos el Feature (objeto geográfico) a transformar
 const f1 = new M.Feature('id1', {
   "type": "Feature",
   "properties": {},
@@ -97,98 +174,92 @@ const f1 = new M.Feature('id1', {
   }
 });
 
-/**
- * Metodo write: Pasar de M.Feature a WKT
- * Parametros: (M.feature, options)
- * options:
- *  - dataProjection: Es la proyección destino
- *  - featureProjection: Es la proyeccion de origen
- * Realizar la reproyección no es algo obligatorio, si no se le pasa el
- * objeto de opciones el WKT sera devuelto en la proyeccion original.
- * Pero en caso de querer reproyectar tanto dataProjection como featureProjection 
- * son obligatorios.
- * 
- */ 
+// Pasamos de M.Feature a WKT
+// Si queremos realizar la reproyección tanto dataProjection como featureProjection son obligatorios
 const wkt1 = formatter.write(f1, { dataProjection: 'EPSG:3857', featureProjection: 'EPSG:4326' });
 ```
 
-Ejemplo para transformar WKT a Feature:
+Para realizar la transformación de WKT a un objeto geográfico (*Feature*) se utiliza el método *read*. Incluye los siguientes parámetros:
+* **wkt:** WKT a transformar en objeto geográfico.
+* **options:** Opciones de la transformación (opcional). Si no se pasa como parámetro el objeto de opciones, el feature será devuelto en la proyección original, por lo tanto no se realizará la reproyección.
+  - **dataProjection:** Proyección de destino.
+  - **featureProjection:** Proyección de origen.
+
 Una vez realizada la transformación se puede añadir el/los feature/s a una capa.
 
 ```javascript
-// constructor
+// Creamos el constructor
 const formatter = new M.format.WKT();
 
-/**
- * WKT de ejemplo 
- */
+// WKT de ejemplo
 const wktEj = "POLYGON ((35 10, 45 45, 15 40, 10 20, 35 10),(20 30, 35 35, 30 20, 20 30))";
 
-/**
- * Metodo read: Pasar de WKT a M.Feature
- *  Parametros: (wkt, options)
- * options:
- *  - dataProjection: Es la proyección destino
- *  - featureProjection: Es la proyeccion de origen
- * Realizar la reproyección no es algo obligatorio, si no se le pasa el
- * objeto de opciones el WKT sera devuelto en la proyeccion original.
- * Pero en caso de querer reproyectar tanto dataProjection como featureProjection 
- * son obligatorios.
- */
+// Pasamos de WKT a Feature
+// En caso de querer reproyectar tanto dataProjection como featureProjection son obligatorios.
 const feature = formatter.read(wktEj, { dataProjection: 'EPSG:3857', featureProjection: 'EPSG:4326' });
-
 ```
 
-Ejemplo para pasar una lista de Features a WKTCollection:
+En caso de querer pasar una lista de Features (objetos geográficos) a WKTCollection utilizamos el método *writeCollection* con los siguientes parámetros:
+* **Array<M.Feature>:** Lista de objetos geográficos a transformar.
+* **options:** Opciones de la transformación (opcional). Al igual que en los métodos anteriores si no se le pasa el objeto de opciones el WKTCollection será devuelto en la proyección original.
+  - **dataProjection:** Proyección destino.
+  - **featureProjection:** Proyección de origen.
 
 ```javascript
-// constructor
+// Creamos el constructor
 const formatter = new M.format.WKT();
-/**
- * Metodo writeCollection: Version de método write para una lista de M.Feature
- * Parametros: (array<M.feature>, options)
- * options:
- *  - dataProjection: Es la proyección destino
- *  - featureProjection: Es la proyeccion de origen
- * Realizar la reproyección no es algo obligatorio, si no se le pasa el
- * objeto de opciones el WKT sera devuelto en la proyeccion original.
- * Pero en caso de querer reproyectar tanto dataProjection como featureProjection 
- * son obligatorios.
- */
+
+// Creamos primer feature (objeto geográfico) a transformar
+const feature1 = new M.Feature('id1', {
+  "type": "Feature",
+  "properties": {},
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -4.5703125,
+      37.16031654673677
+    ]
+  }
+});
+
+// Creamos segundo feature (objeto geográfico) a transformar
+const feature2 = new M.Feature('id2', {
+  "type": "Feature",
+  "properties": {},
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -2.3421134,
+      40.33453245521455
+    ]
+  }
+});
+
+// Pasamos una lista de features a WKTCollection
+// En caso de querer reproyectar tanto dataProjection como featureProjection son obligatorios
 const wktCollection = formatter.writeCollection([feature1, feature2], { 
   dataProjection: 'EPSG:3857', 
   featureProjection: 'EPSG:4326' 
 });
 ```
 
-Ejemplo para pasar de WKTCollection a M.Feature:
-
+Para pasar de WKTCollection a M.Feature se utiliza el método *readCollection* con los siguientes parámetros:
+* **WKTCollection:** WKTCollection a transformar.
+* **options:** Opciones de la transformación (opcional). Si no se le pasa el objeto de opciones el Array<M.Feature> será devuelto en la proyección original.
+  - **dataProjection:** Proyección de destino.
+  - **featureProjection:** Proyección de origen.
 
 ```javascript
-// constructor
-
+// Creamos el constructor
 const formatter = new M.format.WKT();
 
-/**
- * WKT de ejemplo 
- */
-const wktEj2 = "GEOMETRYCOLLECTION (POINT (40 10),LINESTRING(10 10, 20 20, 10 40),
-POLYGON((40 40, 20 45, 45 30, 40 40)))";
+// WKTCollection de ejemplo
+const wktEj2 = "GEOMETRYCOLLECTION (POINT (40 10),LINESTRING(10 10, 20 20, 10 40),POLYGON((40 40, 20 45, 45 30, 40 40)))";
 
-/**
- * Metodo readColec: Pasar de WKTCollection a M.Feature
- *  Parametros: (wktCollection, options)
- * options:
- *  - dataProjection: Es la proyección destino
- *  - featureProjection: Es la proyeccion de origen
- * Realizar la reproyección no es algo obligatorio, si no se le pasa el
- * objeto de opciones el WKT sera devuelto en la proyeccion original.
- * Pero en caso de querer reproyectar tanto dataProjection como featureProjection 
- * son obligatorios.
- */
+// Pasamos de WKTCollection a M.Feature
+// En caso de querer reproyectar tanto dataProjection como featureProjection son obligatorios
 const feature = formatter.readCollection(wktEj2, { 
   dataProjection: 'EPSG:3857', 
   featureProjection: 'EPSG:4326' 
 });
-
 ```
