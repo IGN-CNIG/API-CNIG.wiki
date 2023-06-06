@@ -15,7 +15,8 @@
           &nbsp;&nbsp; &nbsp;   [**+ WFS**](WFS)         
           &nbsp;&nbsp; &nbsp;   [**+ GeoJSON**](GeoJSON)   
           &nbsp;&nbsp; &nbsp;   [**+ KML**](KML)    
-          &nbsp;&nbsp; &nbsp;   [**+ MVT**](MVT)      
+          &nbsp;&nbsp; &nbsp;   [**+ MVT**](MVT)    
+          &nbsp;&nbsp; &nbsp;   [**+ OGCAPIFeatures**](OGCAPIFeatures)      
    <b><b><a href=Capas-raster>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.2. Capas raster</b>      
           &nbsp;&nbsp; &nbsp;   [**+ WMS**](WMS)    
           &nbsp;&nbsp; &nbsp;   [**+ WMTS**](WMTS)     
