@@ -8,7 +8,6 @@
 <details style="margin-bottom: 0px">
 <summary><b><a href=Capas>2.1. Capas</b></summary>   
 
-<div>
 &nbsp;&#9632; <b><a href=Fuentes> 2.1.1. Fuentes</b>      
 
   <b><a href=Capas-vectoriales>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.1. Capas vectoriales</b>             
@@ -44,10 +43,9 @@
           &nbsp;&nbsp; &nbsp;   [**+ Composición**](Composite)  
  
 &nbsp;&#9632; <b><a href=filtros> 2.1.3. Filtros</b> 
- </div> 
+
 </details> 
 </div>
-
 <div>
 <details>
 <summary><b><a href=2.2.-Controles-básicos-y-opciones>2.2. Controles básicos y opciones</b></summary>
