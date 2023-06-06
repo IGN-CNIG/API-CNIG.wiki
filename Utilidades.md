@@ -31,12 +31,12 @@ mapa.on(M.evt.CLICK, (m) => {
 ***
 
 ### **Toasts**
-API-CNIG también permite crear notificaciones que solo se muestran durante un determinado tiempo cuando se realiza una operación. También pueden cerrarse cuando el usuario pulsa en el botón de cerrar. Existen cuatro tipos de *toasts*: **informativos**, de **error**, de **éxito** o de **precaución** de operación.
+API-CNIG también permite crear notificaciones que solo se muestran durante un determinado tiempo cuando se realiza una operación. También pueden cerrarse cuando el usuario pulsa en el botón de cerrar. Existen cuatro tipos de *toasts*: **informativos**, de **error**, de **éxito** o de **aviso** de operación.
 
-Cada *toast* tiene asociado un color y un icono diferente, y permite utilizar los siguientes parámetros:
+Cada *toast* tiene asociado un color y un icono diferente (info: azul, error: rojo, success: verde, warning: amarillo), y permite utilizar los siguientes parámetros:
 
 * **message:** Mensaje que se mostrará en el *toast*.
-* **order:** Indica el orden para la accesibilidad del *toast* creado. Por defecto, 300.
+* **order:** Indica el orden de accesibilidad del *toast* creado. Por defecto, 300.
 * **time:** Tiempo de aparición del *toast*. Por defecto, 4000 (4 segundos).
 
 ```javascript  
@@ -44,8 +44,8 @@ Cada *toast* tiene asociado un color y un icono diferente, y permite utilizar lo
 M.toast.info('Notificación informativa'); 
 // Toast de tipo error de color rojo con el mensaje "Notificación de error".
 M.toast.error('Notificación de error');
-// Toast de tipo warning de color amarillo con el mensaje "Notificación de precaución".
-M.toast.warning('Notificación de precaución');
+// Toast de tipo warning de color amarillo con el mensaje "Notificación de aviso".
+M.toast.warning('Notificación de aviso');
 // Toast de tipo success de color verde con el mensaje "Notificación de éxito".
 M.toast.success('Notificación de éxito');
 // Toast de tipo info con el mensaje "Notificación informativa", orden 1 y duración de 6 segundos.
