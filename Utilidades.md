@@ -149,7 +149,7 @@ mapa.on(M.evt.CLICK, (e) => {
 ***
 ### **Formateador WKT**
 
-La API incluye un formateador WKT para pasar de features a WKT y viceversa. WKT se trata de un formato definido por el OGC que fue creado para el almacenamiento de objetos geométricos espaciales en formato vectorial.
+La API incluye un formateador WKT para pasar de features a WKT y viceversa.
 
 Para transformar un objeto geográfico (*Feature*) a WKT utilizamos el método *write* que cuenta con los siguientes parámetros:
 * **feature:** Objeto geográfico a transformar en formato WKT.
