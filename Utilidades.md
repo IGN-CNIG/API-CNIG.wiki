@@ -200,9 +200,9 @@ const feature = formatter.read(wktEj, { dataProjection: 'EPSG:3857', featureProj
 ```
 
 En caso de querer pasar una lista de Features (objetos geográficos) a WKTCollection utilizamos el método *writeCollection* con los siguientes parámetros:
-* **Array<M.Feature>:** Lista de objetos geográficos a transformar.
+* **Array<M.Feature>:** Lista de objetos geográficos a transformar en WKTCollection.
 * **options:** Opciones de la transformación (opcional). Al igual que en los métodos anteriores si no se le pasa el objeto de opciones el WKTCollection será devuelto en la proyección original.
-  - **dataProjection:** Proyección destino.
+  - **dataProjection:** Proyección de destino.
   - **featureProjection:** Proyección de origen.
 
 ```javascript
@@ -243,8 +243,8 @@ const wktCollection = formatter.writeCollection([feature1, feature2], {
 });
 ```
 
-Para pasar de WKTCollection a M.Feature se utiliza el método *readCollection* con los siguientes parámetros:
-* **WKTCollection:** WKTCollection a transformar.
+Para pasar de WKTCollection a una lista de features se utiliza el método *readCollection* con los siguientes parámetros:
+* **WKTCollection:** WKTCollection a transformar en una lista de objetos geográficos.
 * **options:** Opciones de la transformación (opcional). Si no se le pasa el objeto de opciones el Array<M.Feature> será devuelto en la proyección original.
   - **dataProjection:** Proyección de destino.
   - **featureProjection:** Proyección de origen.
