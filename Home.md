@@ -30,12 +30,11 @@ A continuación se muestra un ejemplo base completo de la explotación de la API
     <!-- Estilo de la API -->
     <link type="text/css" rel="stylesheet" href="https://componentes.cnig.es/api-core/assets/css/apiign.ol.min.css">
     <!-- Estilos de los plugins añadidos -->
-    <link href="https://componentes.cnig.es/api-core/plugins/ignsearch/ignsearch.ol.min.css" rel="stylesheet" />
+    <link href="https://componentes.cnig.es/api-core/plugins/locator/locator.ol.min.css" rel="stylesheet" />
     <link href="https://componentes.cnig.es/api-core/plugins/attributions/attributions.ol.min.css" rel="stylesheet" />
-    <link href="https://componentes.cnig.es/api-core/plugins/xylocator/xylocator.ol.min.css" rel="stylesheet" />
     <link href="https://componentes.cnig.es/api-core/plugins/sharemap/sharemap.ol.min.css" rel="stylesheet" />
     <link href="https://componentes.cnig.es/api-core/plugins/mousesrs/mousesrs.ol.min.css" rel="stylesheet" />
-    <link href="https://componentes.cnig.es/api-core/plugins/zoomextent/zoomextent.ol.min.css" rel="stylesheet" />
+    <link href="https://componentes.cnig.es/api-core/plugins/viewmanagement/viewmanagement.ol.min.css" rel="stylesheet" />
     <link href="https://componentes.cnig.es/api-core/plugins/toc/toc.ol.min.css" rel="stylesheet" />
     <style type="text/css">
         html,
@@ -57,17 +56,16 @@ A continuación se muestra un ejemplo base completo de la explotación de la API
     <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/apiign.ol.min.js"></script>
     <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/configuration.js"></script>
     <!-- Ficheros  javascript de los plugins añadidos-->
-    <script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/ignsearch/ignsearch.ol.min.js"></script>
+    <script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/locator/locator.ol.min.js"></script>
     <script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/attributions/attributions.ol.min.js"></script>
-    <script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/xylocator/xylocator.ol.min.js"></script>
     <script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/sharemap/sharemap.ol.min.js"></script>
-    <script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/zoomextent/zoomextent.ol.min.js"></script>
+    <script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/viewmanagement/viewmanagement.ol.min.js"></script>
     <script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/mousesrs/mousesrs.ol.min.js"></script>
     <script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/toc/toc.ol.min.js"></script>
 
     <script type="text/javascript">
         // Configuración del mapa
-        const mapjs = M.map({
+        const map = M.map({
             container: 'mapjs', //id del contenedor del mapa
             // Controles para añadir al mapa
             controls: ['panzoom', 'scale*true', 'scaleline', 'rotate', 'location', 'backgroundlayers', 'getfeatureinfo'],
@@ -79,7 +77,7 @@ A continuación se muestra un ejemplo base completo de la explotación de la API
             center: [-467062.8225, 4683459.6216],
         });
         // Configuración de las capas para añadir al mapa
-        const layerinicial = new M.layer.WMS({
+       const layerinicial = new M.layer.WMS({
             url: 'https://www.ign.es/wms-inspire/unidades-administrativas?',
             name: 'AU.AdministrativeBoundary',
             legend: 'Limite administrativo',
@@ -101,34 +99,38 @@ A continuación se muestra un ejemplo base completo de la explotación de la API
             visibility: false,
         }, {});
 
-        const kml = new M.layer.KML('KML*Delegaciones IGN*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true');
+
+        const kml = new M.layer.KML({
+          url: 'https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml',
+          name:  'delegacionesIGN',
+          extract: false,
+          legend: 'Delegaciones IGN',
+          transparent: true,
+        });
 
         // Se añaden las capas al mapa
-        mapjs.addLayers([ocupacionSuelo, layerinicial, layerUA, kml]);
+        map.addLayers([ocupacionSuelo, layerinicial, layerUA, kml]);
         
         // Configuración de los plugins para añadir al mapa
-        const mp = new M.plugin.IGNSearch({
-            servicesToSearch: 'gn',
-            maxResults: 10,
-            isCollapsed: false,
-            noProcess: 'municipio,poblacion',
-            countryCode: 'es',
-            reverse: true,
+        const pluginLocator = new M.plugin.Locator({
+            position: 'TL',
+        	collapsed: true,
+            collapsible: true,
         });
-        const mp2 = new M.plugin.Attributions({
+
+        const pluginAttributions = new M.plugin.Attributions({
             mode: 1,
             scale: 10000,
         });
 
-        const mp3 = new M.plugin.ShareMap({
-            baseUrl: 'https://componentes.cnig.es/api-core/',
+        const pluginShareMap = new M.plugin.ShareMap({
+            baseUrl: 'https://componentes.ign.es/api-core/',
             position: 'BR',
         });
-        const mp4 = new M.plugin.XYLocator({
-            position: 'TL',
-        });
-        const mp6 = new M.plugin.ZoomExtent();
-        const mp7 = new M.plugin.MouseSRS({
+
+        const pluginViewManagement = new M.plugin.ViewManagement();
+
+        const pluginMouseSRS = new M.plugin.MouseSRS({
             srs: 'EPSG:4326',
             label: 'WGS84',
             precision: 6,
@@ -136,18 +138,18 @@ A continuación se muestra un ejemplo base completo de la explotación de la API
             utmDecimalDigits: 2,
         });
 
-        const mp8 = new M.plugin.TOC({
-            collapsed: false,
+        const pluginTOC = new M.plugin.TOC({
+            collapsible: true,
+            collapsed: true,
         });
         
         // Se añaden los plugins al mapa
-        mapjs.addPlugin(mp);
-        mapjs.addPlugin(mp2);
-        mapjs.addPlugin(mp3);
-        mapjs.addPlugin(mp4);
-        mapjs.addPlugin(mp6);
-        mapjs.addPlugin(mp7);
-        mapjs.addPlugin(mp8);
+        map.addPlugin(pluginLocator);
+        map.addPlugin(pluginAttributions);
+        map.addPlugin(pluginShareMap);
+        map.addPlugin(pluginViewManagement);
+        map.addPlugin(pluginMouseSRS);
+        map.addPlugin(pluginTOC);
     </script>
 </body>
 
