@@ -22,7 +22,7 @@ MBTiles*legend*url*name*transparent*visibility*opacity*maxZoomLevel*maxExtent*ti
 // Crear una capa MBTiles a partir de una url
 const mbtile = new M.layer.MBTiles({
   name: 'mbtiles',
-  legend: 'Cabrera',
+  legend: '',
   url: '',
 });
 mapa.addLayers(mbtile);
