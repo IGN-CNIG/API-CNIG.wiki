@@ -47,7 +47,8 @@ Dependiendo la fuente del GeoJSON, para añadirlo al API-CNIG:
 
 1.- GeoJSON local:  
 ``` javascript
-mapajs.addLayers(new M.layer.GeoJSON({
+// creamos la capa
+const capa = new M.layer.GeoJSON({
     name: "capaJson",
     source: {
     "type": "FeatureCollection",
@@ -73,16 +74,18 @@ mapajs.addLayers(new M.layer.GeoJSON({
         },
         "type": "name"
     }
-}));
+})
+
+// y la añadimos al mapa
+mapajs.addLayers(capa);
 
 // También es posible crear una capa vacía
 const layer = new M.layer.GeoJSON({
   name: "Catastro",
   crs: "25830"
 });
-// Y añadirle posteriormente features
-...
-layer.addFeatures(f);
+// Y añadirle posteriormente los objetos geográficos previamente creados
+layer.addFeatures([feature1, feature2, feature3]);
 ```
 > :warning: <a> Hay que tener en cuenta que, en el caso de no establecer el crs, se tomará el establecido por defecto en el estándar: EPSG:4326 </a>
 
