@@ -23,7 +23,7 @@ const controlLocation = mapajs.getControls({name:'location'})[0];
 Estos son los controles básicos que incluye el API:
 [http://componentes.cnig.es/api-core/api/actions/controls](http://componentes.cnig.es/api-core/api/actions/controls)
 
-- **[panzoombar](../wiki/M.control.Panzoombar)**: Añade una barra de desplazamiento para acercarse/alejarse del mapa.
+- **[panzoombar](../wiki/Control-Panzoombar)**: Añade una barra de desplazamiento para acercarse/alejarse del mapa.
 - **[panzoom](../wiki/M.control.Panzoom)**: Añade botones de '+' y '-' para acercarse y alejarse del mapa.
 - **[scale](../wiki/M.control.Scale)**: añade escala numérica.
 - **[scaleline](../wiki/M.control.Scaleline)**: añade escala gráfica.     
