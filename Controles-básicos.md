@@ -24,7 +24,7 @@ Estos son los controles básicos que incluye el API:
 [http://componentes.cnig.es/api-core/api/actions/controls](http://componentes.cnig.es/api-core/api/actions/controls)
 
 - **[panzoombar](../wiki/Control-Panzoombar)**: Añade una barra de desplazamiento para acercarse/alejarse del mapa.
-- **[panzoom](../wiki/Control-Panzoom)**: Añade botones de '+' y '-' para acercarse y alejarse del mapa.
+- **[panzoom](../wiki/M.control.Panzoom)**: Añade botones de '+' y '-' para acercarse y alejarse del mapa.
 - **[scale](../wiki/Control-Scale)**: añade escala numérica.
 - **[scaleline](../wiki/Control-Scaleline)**: añade escala gráfica.     
 - **[location](../wiki/Control-Location)**: Añade un botón de centrado en la posición del usuario. Se le puede indicar si se desea posicionamiento continuo (_tracking_, por defecto a _verdadero_) y alta precisión (_highAccuracy_, por defecto a _falso_).
