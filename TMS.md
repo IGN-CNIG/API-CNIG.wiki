@@ -9,7 +9,7 @@ https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg
 
 Se pueden construir de varias maneras.
 
-1.- Añadiéndolas en el constructor del mapa:
+1.- Añadiéndolas en el constructor del mapa. Modo cadena:
 
 ```javascript
 const mapa = M.map({
@@ -23,15 +23,7 @@ const mapa = M.map({
 ```
 
 
-Parámetros:
-* **1 (TMS)**: Tipo de capa.
-* **2 (TMSBaseIGN)**: Identificador de la capa.
-* **3 (https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/%7Bz%7D%2F%7Bx%7D%2F%7B-y%7D.jpeg)**: Url del servicio TMS (aquí habrá que codificar  los carácteres "{" y "}" para poder usar por url.
-* **4 (true)**: Indica si la capa estará por defecto visible o no.
-* **5 (false)**: Indica si la capa será transparente o no.
-
-
-2.- O añadiéndolas con el método correspondiente:
+2.- O añadiéndolas con el método correspondiente (addTMS/addLayers). Ejemplo en modo objeto:
 
 ```javascript
 const tms = new M.layer.TMS({
