@@ -1,7 +1,5 @@
 ## miplugin.js  
-Fichero **facade/js/miplugin.js**.
-
-El código comienza con la definición del módulo y la importación de las clases necesarias para el plugin, tras lo cual se comienza la construcción del mismo:  
+En el fichero **facade/js/miplugin.js** el código comienza con la definición del módulo y la importación de las clases necesarias para el plugin, tras lo cual se comienza la construcción del mismo:  
 ```javascript  
 /**
  * @module M/plugin/Miplugin
@@ -41,35 +39,37 @@ constructor() {
 Será llamado una vez que se añada al mapa. Este es el método principal de un plugin ya que recibe como parámetro la instancia del mapa sobre el cual funcionará. Las acciones que podemos realizar en este método incluyen:  
 * Asignación del objeto mapa.
 * Inicialización de posibles controles internos.
-* Inicialización del posible panel contendor.  
+* Inicialización del posible panel contenedor.  
 
-Por ejemplo, si nuestro plugin contendrá un control, en este método será donde lo creemos y lo añadamos al mapa:  
+Por ejemplo, si nuestro plugin contiene un control, en este método será donde lo creemos y lo añadamos al mapa:  
 ```javascript  
 addTo(map) {
-   // Inicializamos controles;
+   // Inicializamos controles
    this.controls_.push(new M.control.miPluginControl());
    // Guardamos referencia al mapa contenedor
    this.map_ = map;
+   // Añadimos los controles al mapa
    this.map_.addControls(this.controls_);
 };
 ```  
-Si el plugin dispone de un Panel, al añadir el control al mismo, este lo añadrirá a su vez al mapa, por lo que no tendremos que hacerlo explícitamente:
+Si el plugin dispone de un Panel, al añadir el control al mismo, este lo añadirá a su vez al mapa, por lo que no tendremos que hacerlo explícitamente:
 
 ```javascript  
-  this.panel_ = new M.ui.Panel('mipanel', {
-                "collapsible": false,
-                "className": "m-map-info",
-                "position": M.ui.position.TR
-        });
-    }
-  // esto asigna a su vez el panel al control
-  this.panel_.addControls(this.controls_);
-  this.map_.addPanels(this.panel_);
+// Inicializamos panel contenedor
+this.panel_ = new M.ui.Panel('mipanel', {
+  "collapsible": false,
+  "className": "m-map-info",
+  "position": M.ui.position.TR
+});
+// Esto asigna a su vez el panel al control
+this.panel_.addControls(this.controls_);
+// Añadimos el panel que ya contiene los controles al mapa
+this.map_.addPanels(this.panel_);
 ```  
 Es recomendable que después de añadir el plugin al mapa, se lance el evento **M.evt.ADDED_TO_MAP**. Cada plugin, en función de su lógica interna, deberá hacer unas u otras comprobaciones previas (¿están inicializados los controles internos? etc.). 
 
 **> destroy**  
-Este método será ejecutado cuando el plugin sea removido del mapa. Es decir, será en este método donde tendremos que deshacer los cambios que realizó dicho plugin. Por ejemplo, para el caso anterior, tendremos que eliminar el control personalizado del mapa:  
+Este método será ejecutado cuando el plugin sea eliminado del mapa. Es decir, será en este método donde tendremos que deshacer los cambios que realizó dicho plugin. Por ejemplo, para el caso anterior, tendremos que eliminar el control personalizado del mapa:  
 ```javascript  
 destroy(map) {
    this.map_.removeControls(this.controls_);
