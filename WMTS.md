@@ -65,5 +65,6 @@ import { default as OLSourceWMTS } from 'ol/source/WMTS';
  })
 }
 ```
-### Ejemplo
-[**Servicio WMTS ráster**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/WMTSraster01.html)  
+**Ejemplo funcional**
+[Servicio WMTS Ráster](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/WMTSraster01.html)
+
