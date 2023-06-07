@@ -44,5 +44,6 @@ import OLSourceVector from 'ol/source/Vector';
  })
 }
 ```  
-### Ejemplo
-[**Servicio teselado vectorial**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/MVT01.html)
+
+**Ejemplo funcional**
+* [Servicio Teselado Vectorial](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/MVT01.html)
