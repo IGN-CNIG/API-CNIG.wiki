@@ -13,7 +13,7 @@ const mapajs = M.map({
   layers: ["OGCAPIFeatures*Capa*http://ignsolarguadaltel.desarrollo.guadaltel.es/collections/*rutas*30"]
 });
 ```
-2.- O añadiéndolas con el método correspondiente:
+2.- O añadiéndolas con el método correspondiente (addOGCAPIFeatures o addLayers):
 ``` javascript
 // Ejemplo de capas WFS en modo objeto
 const layer = new M.layer.OGCAPIFeatures({
