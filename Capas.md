@@ -11,14 +11,19 @@ Las **capas** en API-CNIG son los proveedores de información espacial que mostr
 Existen varios métodos que permiten gestionar las capas de un mapa.  
 
 ``` javascript
-// Acceder y eliminar las capas del mapa
-var capas = mapajs.getLayers();
-mapajs.removeLayers(layer1); // eliminar una o varias capas
+// Acceder a las capas añadidas al mapa
+const capas = mapajs.getLayers();
+// Eliminar una capa
+mapajs.removeLayers(capas[0]);
+// Eliminar todas las capas
+mapajs.removeLayers(capas);
 
-// Capas específicas por tipo/filtro: WMS, WFS, KML, WMTS
-var layersWMS = mapajs.getWMS({name:'batimetría'}); // capas WMS que cumplen el filtro
-var layersWFS = mapajs.getWFS(); // todas las capas WFS
+// Capas específicas por tipo/filtro
+// Ejemplo para obtener la capa de tipo WMS con nombre batimetría
+const layersWMS = mapajs.getWMS({name:'batimetría'});
+// Ejemplo para obtener las capas de tipo WFS
+const layersWFS = mapajs.getWFS();
 
 // Buscar las capas base, si hay alguna
-var capasBase = mapajs.getBaseLayers(); // capas WMS o WMTS que sean base
+const capasBase = mapajs.getBaseLayers(); 
 ```   
