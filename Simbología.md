@@ -1,4 +1,4 @@
-Las capas están formadas por elementos o objetos geográficos _"features"_ que poseen información geométrica con la que representarlos en el mapa. La API asigna un estilo de representación por defecto a estas capas, pero el usuario puede definir y asignar sus propios estilos.
+Las capas están formadas por objetos geográficos o elementos _"features"_ que poseen información geométrica con la que representarlos en el mapa. La API asigna un estilo de representación por defecto a estas capas, pero el usuario puede definir y asignar sus propios estilos.
 
 Dichos estilos pueden ser:
 
