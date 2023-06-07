@@ -22,6 +22,7 @@ const feature = new M.Feature("feature1", {
 capaVectorial.addFeatures([feature])
 ```
  ⚠️  Las capas Vector son unas capas vectoriales básicas, **no tienen el parámetro extract**. El parámetro extract en las capas vectoriales activa la consulta por click en el objeto geográfico.
+ ⚠️  Las capas Vector deben de estar previamente cargadas en el mapa antes de añadir los objetos geográficos.
 
 Parámetros options y vendorOptions:
 * **options**: Estas opciones se mandarán a la implementación de la capa.
