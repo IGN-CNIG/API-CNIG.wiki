@@ -4,7 +4,7 @@ Para visualizar capas OGCAPIFeatures, se pueden:
 
 1.- Añadir en el constructor del mapa, tanto en modo cadena como objeto:  
 ``` javascript
-// Ejemplo de capas WFS en modo cadena 
+// Ejemplo de capas OGCAPIFeatures en modo cadena 
 const mapajs = M.map({
   container: "map",
   center: { x: -965497.2717184591, y: 4166095.580546307 },
@@ -15,6 +15,7 @@ const mapajs = M.map({
 ```
 2.- O añadiéndolas con el método correspondiente:
 ``` javascript
+// Ejemplo de capas WFS en modo objeto
 const layer = new M.layer.OGCAPIFeatures({
   url: 'http://ignsolarguadaltel.desarrollo.guadaltel.es/collections/',
   name: 'rutas',
