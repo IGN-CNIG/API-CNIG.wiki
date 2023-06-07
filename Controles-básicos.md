@@ -17,7 +17,7 @@ mapajs.addControls([
 // Obtener array de controles del mapa
 const controles = mapajs.getControls();
 // Filtrar controles por nombre
-const controlTOC = mapajs.getControls({name:'layerswitcher'})[0];
+const controlTOC = mapajs.getControls({name:'location'})[0];
 ``` 
 Estos son los controles básicos que incluye el API:
 [http://componentes.cnig.es/api-core/api/actions/controls](http://componentes.cnig.es/api-core/api/actions/controls)
