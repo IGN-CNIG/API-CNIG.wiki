@@ -17,12 +17,12 @@ Siendo el formato de la cadena:
 MBTiles*legend*url*name*transparent*visibility*opacity*maxZoomLevel*maxExtent*tileSize
 ```
 
-2.- O añadiéndolas con el método correspondiente:
+2.- O añadiéndolas con el método correspondiente (addLayers/addMBTiles):
 ```javascript
 // Crear una capa MBTiles a partir de una url
 const mbtile = new M.layer.MBTiles({
   name: 'mbtiles',
-  legend: '',
+  legend: 'Capa',
   url: '',
 });
 mapa.addLayers(mbtile);
