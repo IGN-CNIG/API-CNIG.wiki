@@ -17,9 +17,9 @@ const mapajs = M.map({
 ``` javascript
 // Ejemplo de capas WFS en modo objeto
 const layer = new M.layer.OGCAPIFeatures({
-  url: 'http://ignsolarguadaltel.desarrollo.guadaltel.es/collections/',
-  name: 'rutas',
-  legend: ‘Capa de rutas’,
+  url: 'https://api-features.idee.es/collections/',
+  name: 'hidrografia/Falls',
+  legend: ‘Capa OGCAPIFeatures’,
   limit: 20  
 });
 
