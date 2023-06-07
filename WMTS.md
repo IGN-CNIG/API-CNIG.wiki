@@ -1,6 +1,6 @@
 **WMTS** (**W**eb **M**ap **T**ile **S**ervice) es un [estándar OGC](http://www.opengeospatial.org/standards/wmts) para servir información geográfica en forma de tiles pregenerados a unas resoluciones específicas. El API permite visualizar este tipo de capas. 
 
-1.- Añadiéndolas en el constructor del mapa  
+1.- Añadiéndolas en el constructor del mapa. Ejemplo en modo cadena:
 ``` javascript
 const mapajs = M.map({
     container: "map",
@@ -12,7 +12,7 @@ const mapajs = M.map({
   });
 ```
 
-2.- Con el método correspondiente:  
+2.- Con el método correspondiente (addWMTS/addLayers). Ejemplo en modo objeto:  
 ``` javascript
 const layer = new M.layer.WMTS({
     url: "http://www.ign.es/wmts/pnoa-ma",
