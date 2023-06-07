@@ -114,6 +114,6 @@ De manera más general, análogamente puede hacerse _getLayers()_ y _removeLayer
 - _removeWMS([layer1, layer2])_
 - _removeLayers([layer1, layer2])_ 
 
-### Ejemplos
-[**Servicio WMS fuente Ráster**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/WMSraster01.html)  
-[**Servicio WMS fuente Vectorial**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/WMSvector01.html)  
+**Ejemplos funcionales**
+* [Servicio WMS fuente Ráster](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/WMSraster01.html)
+* [Servicio WMS fuente Vectorial](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/WMSvector01.html) 
