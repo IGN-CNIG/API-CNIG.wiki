@@ -6,7 +6,20 @@ const capaVectorial = new M.layer.Vector({
 ```
 Para añadir los objetos geográficos (features) a la capa, se tienen que crear con [M.Feature](https://github.com/IGN-CNIG/API-CNIG/wiki/features) e incluirlo a la capa utilizando el método ```addFeatures()```. 
 ```JavaScript
-capaVectorial.addFeatures([features])
+// creamos feature
+const feature = new Feature("feature1", {
+  "type": "Feature",
+  "properties": {},
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -5.5810546875,
+      36.19995805932895
+    ]
+  }
+});
+// lo añadimos a la capa
+capaVectorial.addFeatures([feature])
 ```
  ⚠️  Las capas Vector son unas capas vectoriales básicas, **no tienen el parámetro extract**. El parámetro extract en las capas vectoriales activa la consulta por click en el objeto geográfico.
 
