@@ -10,7 +10,7 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
             <th colspan="2" scope="col"><b>Descripción</b></th>
           </tr>
 <tr>
-            <td rowspan="19"><b>layers</b></td>
+            <td rowspan="25"><b>layers</b></td>
             <td colspan="2">indica el/las capas a cargar</td>
 </tr> 
 <tr>
@@ -121,6 +121,30 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
         https://componentes.cnig.es/api-core/?layers=GeoJSON*provincias*https://github.com/codeforgermany/click_that_hood/raw/main/public/data/spain-provinces.geojson*true*eyJwYXJhbWV0ZXJzIjpbeyJmaWxsIjp7ImNvbG9yIjoicmdiYSgyNTUsIDI1NSwgMjU1LCAwLjQpIiwib3BhY2l0eSI6MC40fSwic3Ryb2tlIjp7ImNvbG9yIjoiI0ZGRDczMyIsIndpZHRoIjoxLjV9LCJyYWRpdXMiOjV9XSwiZGVzZXJpYWxpemVkTWV0aG9kIjoiKChzZXJpYWxpemVkUGFyYW1ldGVycykgPT4gTS5zdHlsZS5TaW1wbGUuZGVzZXJpYWxpemUoc2VyaWFsaXplZFBhcmFtZXRlcnMsICdNLnN0eWxlLlBvbHlnb24nKSkifQ==</a>
 </td>
           </tr>
+<tr>
+            <td>Parámetros OGCAPIFeatures</td>
+            <td>- <u>tipoCapa</u>: OGCAPIFeatures<br> 
+</tr>
+<tr>
+<td colspan="2"><u>Ejemplo:</u></td>
+</tr>
+</tr>
+<tr>
+            <td>Parámetros MBTiles</td>
+            <td>- <u>tipoCapa</u>: MBTiles<br> 
+</tr>
+<tr>
+<td colspan="2"><u>Ejemplo:</u></td>
+</tr>
+</tr>
+<tr>
+            <td>Parámetros MBTilesVector</td>
+            <td>- <u>tipoCapa</u>: MBTilesVector<br> 
+</tr>
+<tr>
+<td colspan="2"><u>Ejemplo:</u></td>
+</tr>
+</tr>
            <tr>
             <td rowspan="3"><b>zoom</b></td>
             <td colspan="2">nivel de zoom aplicado</td>
