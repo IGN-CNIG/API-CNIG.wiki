@@ -43,4 +43,11 @@ Donde:
   * visibility: Define si la capa es visible o no. Verdadero por defecto. 
 * **vendorOpts**: Opciones para la biblioteca base. Ejemplo vendorOptions:
   * cql: filtro CQL (disponible para servicios PostgreSQL).
+
+Ejemplo vendorOptions:
+```javascript
+  {
+      cql: 'id IN (3,5)',
+  }
+```
   
