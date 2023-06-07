@@ -20,15 +20,15 @@ Para generar el plugin compilado se ejecutará el comando `npm run build`.
 
 Al ejecutar el comando `npm start` automáticamente se nos abrirá el test de desarrollo y si se quiere acceder al test de producción se tendrá que cambiar la URL en el navegador apuntando al fichero `prod.html` (es necesario que el plugin este compilado antes).
 
-Se tiene que tener en cuenta los requisitos de desarrollo sobre la fachada y la implementación.
+Se tienen que tener en cuenta los requisitos de desarrollo sobre la fachada y la implementación.
 
 **Fachada e implementación**
 
-En el desarrollo son importantes los conceptos de fachada e implementación. Uno de los objetivos del API es independizar en la medida de lo posible los desarrollos funcionales de las librerías de mapas en la que se apoyan ([OpenLayers](https://openlayers.org/), [leaflet](https://leafletjs.com/), etc.), de modo que adaptar un desarrollo a una nueva librería de mapas implique rehacer la menor parte posible.
+En el desarrollo son importantes los conceptos de fachada e implementación. Uno de los objetivos de la API es independizar en la medida de lo posible los desarrollos funcionales de las librerías de mapas en la que se apoyan ([OpenLayers](https://openlayers.org/), [leaflet](https://leafletjs.com/), etc.), de modo que adaptar un desarrollo a una nueva librería de mapas implique rehacer la menor parte posible.
 
-El API presenta una fachada común a todas las implementaciones con la que el desarrollador podrá realizar la mayoría de acciones. Bajo esta fachada están las distintas implementaciones que realizan las acciones concretas con las librerías en las que se basan.
+La API presenta una fachada común a todas las implementaciones con la que el desarrollador podrá realizar la mayoría de acciones. Bajo esta fachada están las distintas implementaciones que realizan las acciones concretas con las librerías en las que se basan.
 
-Por tanto, a la hora de desarrollar un plugin es muy importante llevar a cabo todas las operaciones independientes de la librería de mapas base a la fachada del mismo, y dejar en la implementación las acciones que sí están ligadas a la librería base.
+Por tanto, a la hora de desarrollar un plugin es muy importante llevar a cabo en la fachada del mismo todas las operaciones independientes de la librería de mapas base, y dejar en la implementación las acciones que sí están ligadas a la librería base.
 
 **Estructura del proyecto/plugin**
 ```any
@@ -56,7 +56,7 @@ Por tanto, a la hora de desarrollar un plugin es muy importante llevar a cabo to
 * [impl-js-mipluginControl.js](../wiki/impl-js-mipluginControl.js). 
 
 **Referencias**  
-Por último destacar que, como complemento a esta guía, el desarrollador siempre tendrá de referencia el código fuente de los plugins ya desarrollados: ../wiki/Plugins
+Por último destacar que, como complemento a esta guía, el desarrollador siempre tendrá de referencia el código fuente de los [plugins](../wiki/Plugins) ya desarrollados. 
 
 # Guía de desarrollo de visualizadores con React
 La API-CNIG no obliga a utilizar ningún framework o librería para desarrollar proyectos, para su utilización se tendrá que importar los [CDN necesarios](https://github.com/IGN-CNIG/API-CNIG/wiki/1.5.-Primeros-pasos) para su utilización. 
