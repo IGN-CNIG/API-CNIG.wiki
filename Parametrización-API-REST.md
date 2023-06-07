@@ -21,7 +21,7 @@ Por tanto, mediante parámetros en la url podremos configurar un mapa, siendo lo
  <u>Transparente</u>: 'false' si es una capa base, 'true' en caso contrario<br>- 
  <u>tiled</u>: 'true' si queremos dividir la capa en tiles, 'false' en caso contrario<br>- 
  <u>userMaxExtent</u>: Extensión máxima dada por el usuario<br>- 
- <u>version</u>:versión de la capa<br>- 
+ <u>version</u>: versión de la capa<br>- 
 <u>Mostrarse en el TOC</u>: true/false<br>- 
 <u>Consultable</u>: true/false<br>- 
 <u>Visible</u>: true/false</td>
@@ -31,8 +31,8 @@ Por tanto, mediante parámetros en la url podremos configurar un mapa, siendo lo
 </tr>
 <tr>
             <td>Parámetros WMTS</td>
-            <td>- <u>tipoCapa</u>: WMTS<br>- <u>urlServicio</u>: url al servicio OGC<br>-
- <u>Identificador de la capa</u>: nombre de la capa OGC<br>- <u>Identificador del MatrixSet</u>: Sistema de referencia<br>- <u>Descripción de la capa</u>: nombre en TOC<br>- <u>transparencia</u>: 'false' si es una capa base, 'true' en caso contrario<br>- <u>Formato de imagen a consumir</u>: image/jpeg<br>- <u>Mostrarse en el TOC</u>: true/false<br>-  <u>Consultable</u>: true/false<br>-  <u>Visible</u>: true/false</td>
+            <td>- <u>tipoCapa</u>: WMTS<br>- <u>urlServicio</u>: url del servicio<br>-
+ <u>Identificador de la capa</u>: Identificador de la capa en el servicio Capabilities<br>- <u>Identificador del MatrixSet</u>: Sistema de referencia<br>- <u>Descripción de la capa</u>: nombre en TOC<br>- <u>Transparente</u>: 'false' si es una capa base, 'true' en caso contrario<br>- <u>Formato de imagen a consumir</u>: image/jpeg<br>- <u>Mostrarse en el TOC</u>: true/false<br>-  <u>Consultable</u>: true/false<br>-  <u>Visible</u>: true/false</td>
 </tr>
 <tr>
             <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5">https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5</a></td>
