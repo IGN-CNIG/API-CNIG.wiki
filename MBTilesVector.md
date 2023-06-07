@@ -18,7 +18,7 @@ Siendo el formato de la cadena:
 MBTilesVector*legend*url*name*visibility*tileSize*style
 ```
 
-2.- O añadiéndolas con el método correspondiente:
+2.- O añadiéndolas con el método correspondiente (addLayers o addMBTilesVector):
 ```javascript
 /* 
   Crear una capa MBTilesVector cambiando el estilo de los puntos
