@@ -62,6 +62,28 @@ mapa.on(M.evt.CLICK, (m) => {
   M.toast.info('Se ha pulsado en el mapa');
 });
 ```
+
+***
+
+### **Desplazamiento plugins**
+API-CNIG incluye el método *draggabillyPlugin* del módulo M.utils que utiliza la librería de javascript [Draggabilly](https://draggabilly.desandro.com/) para el desplazamiento sobre el mapa de los plugins. Este método cuenta con los siguientes parámetros:
+* **panel**: Panel del plugin.
+* **handleEl**: Elemento o selector en el que comienza la interacción del arrastre.
+
+El siguiente ejemplo, permitirá que el plugin se desplace al arrastrarlo por el título del panel.
+```javascript
+// Creamos el plugin
+const infocoord = new M.plugin.Infocoordinates();
+// Añadimos el plugin al mapa
+map.addPlugin(infocoord);
+// Activamos el desplazamiento del plugin 
+M.utils.draggabillyPlugin(infocoord.panel_, '#titleInfo');
+```
+Si el plugin es colapsable, al cerrarlo volverá a su posición inicial automáticamente, en caso contrario, es el usuario el que tendrá que mover el plugin.
+
+Se recomienda utilizar como elemento o selector de arrastre (_handleEl_) el título del panel ya que el propio plugin pueden contener botones e interferir en su funcionamiento.
+
+
 ***
   
 ### **Popups**  
