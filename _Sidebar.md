@@ -16,13 +16,15 @@
           &nbsp;&nbsp; &nbsp;   [**+ GeoJSON**](GeoJSON)   
           &nbsp;&nbsp; &nbsp;   [**+ KML**](KML)    
           &nbsp;&nbsp; &nbsp;   [**+ MVT**](MVT)    
-          &nbsp;&nbsp; &nbsp;   [**+ OGCAPIFeatures**](OGCAPIFeatures)      
+          &nbsp;&nbsp; &nbsp;   [**+ OGCAPIFeatures**](OGCAPIFeatures)  
+          &nbsp;&nbsp; &nbsp;   [**+ MBTilesVector**](MBTilesVector)      
    <b><b><a href=Capas-raster>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.2. Capas raster</b>      
           &nbsp;&nbsp; &nbsp;   [**+ WMS**](WMS)    
           &nbsp;&nbsp; &nbsp;   [**+ WMTS**](WMTS)     
           &nbsp;&nbsp; &nbsp;   [**+ TMS**](TMS)       
           &nbsp;&nbsp; &nbsp;   [**+ XYZ**](XYZ)         
           &nbsp;&nbsp; &nbsp;   [**+ OSM**](OSM)     
+          &nbsp;&nbsp; &nbsp;   [**+ MBTiles**](MBTiles) 
 
 &nbsp;&#9632; <b><a href=Simbología> 2.1.2. Simbolización</b>     
   <b><a href=M.style.Generic>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.1. Genérica</b>      
