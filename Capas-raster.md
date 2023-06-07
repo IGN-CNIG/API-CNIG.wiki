@@ -15,16 +15,17 @@ API CNIG soporta los siguientes tipos de capas raster:
 Existen varios métodos que permiten gestionar las capas de un mapa.  
 
 ``` javascript
-// Acceder y eliminar las capas del mapa
+// Acceder a las capas del mapa
 const capas = mapajs.getLayers();
+// Eliminar una o varias capas del mapa
 mapajs.removeLayers(layer1); // eliminar una capa 
 mapajs.removeLayers([layer1, layer2, layer3]); // o varias capas
 
-// Capas específicas por atributo: WMS, WFS, KML, WMTS
+// Capas específicas por atributo
 const layersWMS = mapajs.getWMS({name:'batimetría'}); // capas WMS que cumplen la condicion
 
 // Buscar las capas base, si hay alguna
-const capasBase = mapajs.getBaseLayers(); // capas WMS o WMTS que sean base
+const capasBase = mapajs.getBaseLayers(); // devuelve las capas que sean base
 
 ```
 ## Ejemplos
