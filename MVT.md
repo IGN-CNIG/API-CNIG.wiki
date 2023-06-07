@@ -11,6 +11,9 @@ const mvt = new M.layer.MVT({
 });
 // La añadimos al mapa
 mapajs.addLayers(mvt);
+
+También podemos añadir una capa MVT como cadena
+mapajs.addLayers('MVT*https://ahocevar.com/geoserver/gwc/service/tms/1.0.0/ne:ne_10m_admin_0_countries@EPSG%3A900913@pbf/{z}/{x}/{-y}.pbf*vectortile');
 ```
 Donde:
 * **url**: url del servicio que devuelve los tiles vectoriales.
