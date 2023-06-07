@@ -55,5 +55,5 @@ En la sección [features](../wiki/features) puede obtener más información rela
 [**Servicio vectorial WFS**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/WFS01.html)  
 [**Estilo aleatorio a capa vectorial WFS**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloAleatorio01.html)  
 [**Fichero vectorial GeoJSON**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/GeoJSON01.html)  
-[**Personalizar popup**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/popupPersonalizado01.html)  
+[**Personalizar popup al consultar capa**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/popupPersonalizado01.html)  
 [**Servicio teselado vectorial**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/MVT01.html)  
