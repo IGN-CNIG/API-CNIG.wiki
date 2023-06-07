@@ -2,10 +2,7 @@ Las capas están formadas por objetos geográficos o elementos _"features"_ que 
 
 Dichos estilos pueden ser:
 
-1. **Básicos** - el usuario define las características de la simbología que quiera establecer, según el tipo de geometría de la capa: colores de relleno, transparencias, etiquetado, etc.   
-    * [Simbología para puntos](../wiki/Puntos).     
-    * [Simbología para líneas](../wiki/Líneas).      
-    * [Simbología para polígonos](../wiki/Polígonos).   
+1. **[Básicos](https://github.com/IGN-CNIG/API-CNIG/wiki/Simbolog%C3%ADa)** - el usuario define las características de la simbología que quiera establecer, según el tipo de geometría de la capa: colores de relleno, transparencias, etiquetado, etc.   .   
 
 Puede obtenerse más información de cada uno de estos tipos en sus secciones correspondientes de esta wiki.  
 
