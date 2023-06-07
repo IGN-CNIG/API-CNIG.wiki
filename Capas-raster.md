@@ -10,6 +10,7 @@ API CNIG soporta los siguientes tipos de capas raster:
 * [WMTS](../wiki/WMTS)
 * [TMS](../wiki/TMS)
 * [XYZ](../wiki/XYZ)
+* [MBTiles](../wiki/MBTiles)
 
 Existen varios métodos que permiten gestionar las capas de un mapa.  
 
