@@ -18,7 +18,7 @@ Donde:
 * **projection**: SRC usado por la capa.
 * **opacity**: opacidad de la capa (0-1), por defecto 1.
 * **visibility**: 'true' si la capa es visible, 'false' si queremos que no lo sea. En este caso la capa sería detectado por los plugins de tablas de contenidos y aparecería como no visible.
-* **mode**: Modo de renderizado de la capa. Valores posibles: 'renderizar' | 'característica'.
+* **mode**: Modo de renderizado de la capa. Valores posibles: 'render' | 'feature'.
 * **extract**: _opcional_ Activa la consulta por click en el feature, por defecto false.
   * Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo extract a _true_, para que no sólo se active nuestro manejador.
 
