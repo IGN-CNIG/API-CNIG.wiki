@@ -285,6 +285,7 @@ Por tanto, mediante parámetros en la url podremos configurar un mapa, siendo lo
 - <u>transparency</u>: Plugin que permite aplicar un efecto de transparencia a la capa seleccionada.<br>
 - <u>vectors</u>: Plugin que permite el dibujo y edición de geometrías sobre un mapa, así como su descarga.<br>
 - <u>viewhistory</u>: Plugin que permite navegar entre las vistas visitadas del mapa (anterior y posterior).<br>
+- <u>viewmanagement</u>: Plugin que permite utilizar diferentes herramientas de zoom.<br>
 - <u>xylocator</u>: Herramienta para localizar unas coordenadas sobre el mapa, dadas en un sistema de referencia determinado.<br>
 - <u>zoomextent</u>: Plugin que permite realizar zoom con una caja sobre el mapa.<br>
 - <u>zoompanel</u>: Plugin que ofrece diferentes herramientas de zoom.<br>
