@@ -2,11 +2,11 @@ Las **capas** en API-CNIG son los proveedores de información espacial que mostr
 
 * **[Capas Raster](../wiki/Capas-raster)**
 
-[WMS](../wiki/WMS), [WMTS](../wiki/WMTS), [TMS](../wiki/TMS), [XYZ](../wiki/XYZ) y [OSM](../wiki/OSM).
+[WMS](../wiki/WMS), [WMTS](../wiki/WMTS), [TMS](../wiki/TMS), [XYZ](../wiki/XYZ), [OSM](../wiki/OSM) y [MBTiles](../wiki/MBTiles).
 
 * **[Capas Vectoriales](../wiki/Capas-vectoriales)**
 
-[WFS](../wiki/WFS), [KML](../wiki/KML), [GeoJSON](../wiki/GeoJSON), [MVT](../wiki/MVT), [Vector](../wiki/Vector), [XYZ](../wiki/XYZ) y [OGCAPIFeatures](../wiki/OGCAPIFeatures).
+[WFS](../wiki/WFS), [KML](../wiki/KML), [GeoJSON](../wiki/GeoJSON), [MVT](../wiki/MVT), [Vector](../wiki/Vector), [XYZ](../wiki/XYZ), [OGCAPIFeatures](../wiki/OGCAPIFeatures) y [MBTilesVector](../wiki/MBTilesVector).
 
 Existen varios métodos que permiten gestionar las capas de un mapa.  
 
