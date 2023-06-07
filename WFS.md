@@ -15,6 +15,7 @@ const mapajs = M.map({
 ```
 2.- O añadiéndolas con el método correspondiente:
 ``` javascript
+//modo objeto
 const layer = new M.layer.WFS({
   url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?",
   namespace: "tematicos",
@@ -23,8 +24,10 @@ const layer = new M.layer.WFS({
   geometry: 'MPOLYGON',
   ids:"3,4"
 });
-
 mapajs.addWFS(layer);
+
+//modo cadena
+mapajs.addWFS('WFST*Campamentos*http://geostematicos-sigc.juntadeandalucia.es/geoserver/sepim/ows?*sepim:campamentos*MPOINT');
 ```
 Donde:
 * **url**: url del servicio WFS.   
