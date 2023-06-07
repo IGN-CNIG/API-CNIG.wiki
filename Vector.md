@@ -4,7 +4,7 @@ const capaVectorial = new M.layer.Vector({
       name: 'capaVectorial'
 });
 ```
-Para añadir los "features" a la capa, se tienen que crear con [M.Feature](https://github.com/IGN-CNIG/API-CNIG/wiki/features) e incluirlo a la capa utilizando el método ```addFeatures()```. 
+Para añadir los objetos geográficos (features) a la capa, se tienen que crear con [M.Feature](https://github.com/IGN-CNIG/API-CNIG/wiki/features) e incluirlo a la capa utilizando el método ```addFeatures()```. 
 ```JavaScript
 capaVectorial.addFeatures([features])
 ```
