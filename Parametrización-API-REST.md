@@ -20,7 +20,7 @@ Por tanto, mediante parámetros en la url podremos configurar un mapa, siendo lo
  <u>nombreCapa</u>: nombre de la capa<br>- 
  <u>Transparente</u>: 'false' si es una capa base, 'true' en caso contrario<br>- 
  <u>tiled</u>: 'true' si queremos dividir la capa en tiles, 'false' en caso contrario<br>- 
- <u>userMaxExtent</u>: Extensión máxima dada por el usuario<br>- 
+ <u>userMaxExtent</u>: extensión máxima dada por el usuario<br>- 
  <u>version</u>: versión de la capa<br>- 
 <u>Mostrarse en el TOC</u>: true/false<br>- 
 <u>Consultable</u>: true/false<br>- 
@@ -32,17 +32,17 @@ Por tanto, mediante parámetros en la url podremos configurar un mapa, siendo lo
 <tr>
             <td>Parámetros WMTS</td>
             <td>- <u>tipoCapa</u>: WMTS<br>- <u>urlServicio</u>: url del servicio<br>-
- <u>Identificador de la capa</u>: Identificador de la capa en el servicio Capabilities<br>- <u>Identificador del MatrixSet</u>: Sistema de referencia<br>- <u>Descripción de la capa</u>: nombre en TOC<br>- <u>Transparente</u>: 'false' si es una capa base, 'true' en caso contrario<br>- <u>Formato de imagen a consumir</u>: image/jpeg<br>- <u>Mostrarse en el TOC</u>: true/false<br>-  <u>Consultable</u>: true/false<br>-  <u>Visible</u>: true/false</td>
+ <u>nombreCapa</u>: identificador de la capa en el servicio Capabilities<br>- <u>Identificador del MatrixSet</u>: sistema de referencia<br>- <u>Descripción de la capa</u>: nombre en TOC<br>- <u>Transparente</u>: 'false' si es una capa base, 'true' en caso contrario<br>- <u>Formato de imagen a consumir</u>: image/jpeg<br>- <u>Mostrarse en el TOC</u>: true/false<br>-  <u>Consultable</u>: true/false<br>-  <u>Visible</u>: true/false</td>
 </tr>
 <tr>
             <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5">https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5</a></td>
 </tr>
 	  <tr>
             <td>Parámetros KML</td>
-            <td>- <u>tipoCapa</u>: kml<br>-  
-            <u>Identificador de la capa</u>: nombre del kml<br>- 
-            <u>url</u>: url de la capa<br>-
-            <u>extract</u>: control de solicitud de info al kml. true (info desactivada), false (info habilitada)<br>-
+            <td>- <u>tipoCapa</u>: KML<br>-  
+            <u>nombreCapa</u>: nombre del KML<br>- 
+            <u>urlServicio</u>: url de la capa<br>-
+            <u>extract</u>: control de solicitud de info al kml. 'false' (info desactivada), 'true' (info habilitada)<br>-
             <u>Etiquetas</u>: true/false<br>- 
             <u>Visible</u>: true/false</td>
           </tr>
@@ -52,11 +52,11 @@ Por tanto, mediante parámetros en la url podremos configurar un mapa, siendo lo
            <tr>
             <td>Parámetros TMS</td>
             <td>- <u>tipoCapa</u>: TMS<br>-  
-            <u>Identificador de la capa</u>: Nombre de la capa<br>- 
-            <u>url</u>: url del servicio<br>-
+            <u>nombreCapa</u>: identificador de la capa<br>- 
+            <u>urlServicio</u>: url del servicio<br>-
             <u>Visible</u>: true/false<br>- 
             <u>Transparente</u>: true/false<br>- 
-            <u>tileGridMaxZoom</u>: Indica el valor máximo de zoom a poder visualizar (los zooms superiores se generan aumentando el último).</td>
+            <u>tileGridMaxZoom</u>: indica el valor máximo de zoom a poder visualizar (los zooms superiores se generan aumentando el último).</td>
           </tr>
            <tr>
             <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=TMS*TMSBaseIGN*https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg*true*false*17">https://componentes.cnig.es/api-core/?layers=TMS*TMSBaseIGN*https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg*true*false*17</a></td>
@@ -64,8 +64,8 @@ Por tanto, mediante parámetros en la url podremos configurar un mapa, siendo lo
            <tr>
             <td>Parámetros XYZ</td>
             <td>- <u>tipoCapa</u>: XYZ<br>-  
-            <u>Identificador de la capa</u>: Nombre de la capa<br>- 
-            <u>url</u>: url del servicio<br>-
+            <u>NombreCapa</u>: identificador de la capa<br>- 
+            <u>urlServicio</u>: url del servicio<br>-
             <u>Visible</u>: true/false<br>- 
             <u>Transparente</u>: true/false</td>
           </tr>
@@ -75,12 +75,12 @@ Por tanto, mediante parámetros en la url podremos configurar un mapa, siendo lo
           <tr>
             <td>Parámetros WFS</td>
             <td>- <u>tipoCapa</u>:  WFS / WFST<br>-  
-            <u>Identificador de la capa</u>: Leyenda de la capa<br>- 
+            <u>nombreLeyenda</u>: nombre que aparecerá en la leyenda<br>- 
             <u>url</u>: url del servicio<br>-
             <u>namespace:name</u>: nombre de la capa con namespace<br>-
-            <u>geometry</u>: tipo de geometría, MPOIN, MLINE o MPOLYGON<br>- 
+            <u>geometry</u>: tipo de geometría, MPOINT, MLINE o MPOLYGON<br>- 
             <u>ids</u>: identificadores por los que queremos filtrar los features<br>-
-            <u>cql</u>: Sentencia CQL para filtrar los features<br>-
+            <u>cql</u>: sentencia CQL para filtrar los features<br>-
             <u>style</u>: base64 del estilo a aplicar (se crea el estilo en JavaScript y se llama al método serialize)</td>
           </tr>
            <tr>
@@ -97,8 +97,8 @@ Por tanto, mediante parámetros en la url podremos configurar un mapa, siendo lo
 <tr>
             <td>Parámetros MVT</td>
            <td>- <u>tipoCapa</u>: MVT<br>
-		    - <u>url</u>: url de la capa<br> 
-            - <u>Nombre de la capa</u>: nombre del mvt<br>
+		    - <u>urlServicio</u>: url de la capa<br> 
+            - <u>nombreCapa</u>: nombre del MVT<br>
             - <u>Proyección</u>: SRS usado por la capa<br></td>
           </tr>
            <tr>
@@ -108,9 +108,9 @@ Por tanto, mediante parámetros en la url podremos configurar un mapa, siendo lo
 <tr>
             <td>Parámetros GeoJSON</td>
             <td>- <u>tipoCapa</u>: GeoJSON<br>-  
-            <u>Nombre de la capa</u>: nombre del geojson<br>- 
-            <u>url</u>: url de la capa<br>-
-            <u>extract</u>: control de solicitud de info al geojson. false (info desactivada), true (info habilitada)<br>-
+            <u>nombreCapa</u>: nombre del GeoJSON<br>- 
+            <u>urlServicio</u>: url de la capa<br>-
+            <u>extract</u>: control de solicitud de info al GeoJSON. 'false' (info desactivada), 'true' (info habilitada)<br>-
             <u>style</u>: base64 del estilo a aplicar (se crea el estilo en JavaScript y se llama al método serialize)</td>
           </tr>
            <tr>
@@ -143,23 +143,30 @@ Por tanto, mediante parámetros en la url podremos configurar un mapa, siendo lo
             <td>- <u>tipoCapa</u>: MBTiles<br> - <u>nombreLeyenda</u>: nombre que aparecerá en la leyenda<br>- 
   <u>urlServicio</u>: url al servicio MBTiles<br>- 
  <u>nombreCapa</u>: nombre de la capa MBTiles<br>- 
- <u>transparencia</u>: verdadero para hacerla capa base<br>- 
- <u>visibilidad</u>: filtro para mostrar los resultados de un bbox específico<br>- 
- <u>opacidad</u>: filtro por ID para un feature<br>- 
- <u>nivelMáximoZoom</u>: determina desde que número comenzará a leer los features<br>- 
-<u>extensión</u>: formato de respuesta de los objetos geográficos<br>- 
-<u>tamañoTesela</u>: estilo en Base64 para aplicar a la capa<br></td>
+ <u>Transparente</u>: 'false' si es una capa base, 'true' en caso contrario<br>- 
+ <u>Visible</u>: true/false<br>- 
+ <u>opacidad</u>: opacidad de la capa<br>- 
+ <u>maxZoomLevel</u>: zoom máximo aplicable a la capa<br>- 
+<u>maxExtent</u>: máxima extensión de la capa<br>- 
+<u>tileSize</u>: tamaño de la tesela<br></td>
 </tr>
 <tr>
-<td colspan="2"><u>Ejemplo:</u></td>
+<td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=MBTiles*LEGEND*URL*NAME*TRANSPARENT*VISIBILITY*OPACITY*MAXZOOMLEVEL*MAXEXTENT*TILESIZE">https://componentes.cnig.es/api-core/?layers=MBTiles*LEGEND*URL*NAME*TRANSPARENT*VISIBILITY*OPACITY*MAXZOOMLEVEL*MAXEXTENT*TILESIZE</a>
+<br></td>
 </tr>
 </tr>
 <tr>
             <td>Parámetros MBTilesVector</td>
-            <td>- <u>tipoCapa</u>: MBTilesVector<br> 
+            <td>- <u>tipoCapa</u>: MBTilesVector<br> - <u>nombreLeyenda</u>: nombre que aparecerá en la leyenda<br>- 
+  <u>urlServicio</u>: url al servicio MBTilesVector<br>- 
+ <u>nombreCapa</u>: nombre de la capa MBTilesVector<br>- 
+ <u>Visible</u>: true/false<br>- 
+ <u>tileSize</u>: tamaño de la tesela<br>- 
+ <u>style</u>: base64 del estilo a aplicar (se crea el estilo en JavaScript y se llama al método serialize)<br></td>
 </tr>
 <tr>
-<td colspan="2"><u>Ejemplo:</u></td>
+<td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=MBTilesVector*LEGEND*URL*NAME*VISIBILITY*TILESIZE*STYLE">https://componentes.cnig.es/api-core/?layers=MBTilesVector*LEGEND*URL*NAME*VISIBILITY*TILESIZE*STYLE</a>
+<br></td>
 </tr>
 </tr>
            <tr>
@@ -180,7 +187,7 @@ Por tanto, mediante parámetros en la url podremos configurar un mapa, siendo lo
           </tr>
           <tr>
             <td>Parámetros</td>
-            <td>- <u>coordX</u>: coordenada X<br>- <u>coordY</u>: coordY<br>-
+            <td>- <u>coordX</u>: coordenada X<br>- <u>coordY</u>: coordenada Y<br>-
  <u>dibujar chincheta</u>: 'false' para solo centrar y 'true' para dibujar una chincheta</td>
           </tr>
           <tr>
@@ -192,7 +199,7 @@ Por tanto, mediante parámetros en la url podremos configurar un mapa, siendo lo
           </tr>
           <tr>
             <td>Parámetros</td>
-            <td>- <u>texto</u>: texto a mostrar. soporta código html
+            <td>- <u>texto</u>: texto a mostrar (soporta código html)
           </tr>
           <tr>
             <td colspan="2"><u>Ejemplo:</u> <a href="https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5&label=Centro">https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5<b>&label=Centro</b></a></td>
@@ -232,7 +239,7 @@ Por tanto, mediante parámetros en la url podremos configurar un mapa, siendo lo
 - <u>panzoombar</u>: control de zoom con barra de nivel<br>
 - <u>getfeatureinfo</u>: consulta de información sobre capas<br>
 - <u>rotate</u>: rotación del mapa<br>
-- <u>backgroundlayers</u>: selector de capa basea<br>
+- <u>backgroundlayers</u>: selector de capa base<br>
 - <u>location</u>: centrado en la posición del usuario<br>
   :bulb: Más información en <a href='../wiki/Controles-b%C3%A1sicos'>Controles básicos</a>
           </tr>
@@ -246,12 +253,12 @@ Por tanto, mediante parámetros en la url podremos configurar un mapa, siendo lo
           <tr>
             <td>Parámetros</td>
             <td>Pueden añadirse las siguientes utilidades:<br>
-- <u>attributions</u>: Habilita la visualización de atribuciones de las capas del mapa<br>
-- <u>backimglayer</u>: Plugin que permite la elección de capas de fondo mediante imágenes o thumbnails<br>
+- <u>attributions</u>: Habilita la visualización de atribuciones de las capas del mapa.<br>
+- <u>backimglayer</u>: Plugin que permite la elección de capas de fondo mediante imágenes o thumbnails.<br>
 - <u>beautytoc</u>: Plugin que permite consultar la cobertura de vuelo sobre la vista.<br>
 - <u>buffer</u>: Plugin que permite el cálculo de áreas de influencia sobre geometrías que se van dibujando sobre la vista.<br>
-- <u>comparepanel</u>: Plugin recopila los comparadores.<br>
-- <u>contactlink</u>: Plugin que provee de enlaces a sitios, redes sociales y correo institucionales.<br>
+- <u>comparepanel</u>: Recopila los comparadores.<br>
+- <u>contactlink</u>: Plugin que provee de enlaces a sitios, redes sociales y correos institucionales.<br>
 - <u>fulltoc</u>: Plugin que permite gestionar y cargar wms y wmts y configurar opacidad, estilos, visibilidad y consulta de metadatos.<br>
 - <u>geometrydraw</u>: Plugin que permite el dibujo y edición de geometrías sobre un mapa, así como su descarga.<br>
 - <u>georefimage</u>: Plugin que permite la descarga de la imagen georeferenciada que se muestra en pantalla.<br>
@@ -259,27 +266,27 @@ Por tanto, mediante parámetros en la url podremos configurar un mapa, siendo lo
 - <u>ignsearchlocator</u>: Plugin que permite la búsqueda de Direcciones postales y Topónimos.<br>
 - <u>infocatastro</u>: Plugin que muestra la referencia catastral para un punto y provee de enlace a la información de la DGC.<br>
 - <u>infocoordinates</u>: Plugin que muestra las coordenadas de los puntos que se van señalando en el mapa.<br>
-- <u>information</u>: Plugin que muestra información GetFeatureInfo mediante activación de plugin<br>
+- <u>information</u>: Plugin que muestra información GetFeatureInfo mediante activación de plugin.<br>
 - <u>lyrcompare</u>: Plugin que permite comparar varias capas sobre una cartografía base.<br>
 - <u>measurebar</u>: Herramienta de medición de áreas y distancias.<br>
 - <u>mirrorpanel</u>: Plugin que permite comparar varias capas dividiendo la pantalla en varias partes.<br>
-- <u>mousesrs</u>: Muestra las coordenadas del ratón sobre el mapa y sistema de referencia<br>
+- <u>mousesrs</u>: Muestra las coordenadas del ratón sobre el mapa y sistema de referencia.<br>
 - <u>overviewmap</u>: Mapa de localización sobre la vista.<br>
 - <u>popup</u>: Plugin que muestra información sobre el visor y acceso al manual de uso.<br>
-- <u>predefinedzoom</u>: Plugin que permite centrar la vista en ún área predefinida<br>
-- <u>printermap</u>: Plugin que permite imprimir el mapa mostrado<br>
-- <u>rescale</u>: Utilidad que permite hacer zoom a partir de valores introducidos por el usuario<br>
-- <u>selectiondraw</u>: Plugin que permite dibujar geometrías y obtenerlas al terminar para ser mostradas o para lanzar filtros espaciales<br>
-- <u>selectionzoom</u>: Plugin que permite la elección de cada de fondo mediante previsualización de las posibles capas.<br>
+- <u>predefinedzoom</u>: Plugin que permite centrar la vista en un área predefinida.<br>
+- <u>printermap</u>: Plugin que permite imprimir el mapa mostrado.<br>
+- <u>rescale</u>: Utilidad que permite hacer zoom a partir de valores introducidos por el usuario.<br>
+- <u>selectiondraw</u>: Plugin que permite dibujar geometrías y obtenerlas al terminar para ser mostradas o para lanzar filtros espaciales.<br>
+- <u>selectionzoom</u>: Plugin que permite la elección de una capa de fondo mediante previsualización de las posibles capas.<br>
 - <u>sharemap</u>: Habilita la compartición de la visión actual del mapa.<br>
 - <u>timeline</u>: Plugin de línea del tiempo.<br>
 - <u>toc</u>: Tabla de contenidos simple para la activación/desactivación de la visualización de capas.<br>
 - <u>topographicprofile</u>: Muestra la topografía de una zona marcada por el usuario.<br>
 - <u>transparency</u>: Plugin que permite aplicar un efecto de transparencia a la capa seleccionada.<br>
 - <u>vectors</u>: Plugin que permite el dibujo y edición de geometrías sobre un mapa, así como su descarga.<br>
-- <u>viewhistory</u>: Plugin que permite navegar entre las vistas visitadas del mapa (anterior y posterior)<br>
-- <u>xylocator</u>: Herramienta para localizar unas coordenadas sobre el mapa, dadas en un sisema de referencia determinado<br>
-- <u>zoomextent</u>: Plugin que permite realizar zoom con una caja sobre el mapa<br>
+- <u>viewhistory</u>: Plugin que permite navegar entre las vistas visitadas del mapa (anterior y posterior).<br>
+- <u>xylocator</u>: Herramienta para localizar unas coordenadas sobre el mapa, dadas en un sistema de referencia determinado.<br>
+- <u>zoomextent</u>: Plugin que permite realizar zoom con una caja sobre el mapa.<br>
 - <u>zoompanel</u>: Plugin que ofrece diferentes herramientas de zoom.<br>
   :bulb: Más información en <a href='../wiki/Plugins'>Plugins</a>
           </tr>
@@ -292,8 +299,8 @@ Por tanto, mediante parámetros en la url podremos configurar un mapa, siendo lo
 
 ## API iframe
 
-El API puede ser integrado en paǵinas web mediante el uso de iframes.
-A través del API REST se puede incluir un visualizador interactivo en cualquier página web sin necesidad de disponer de conocimientos específicos en programación ni en el ámbito de los SIG. Para ello únicamente es necesario que el usuario configure el mapa a visualizar a través de una URL:
+La API puede ser integrada en páginas web mediante el uso de iframes.
+A través de la API REST se puede incluir un visualizador interactivo en cualquier página web sin necesidad de disponer de conocimientos específicos en programación ni en el ámbito de los SIG. Para ello únicamente es necesario que el usuario configure el mapa a visualizar a través de una URL:
 
 ```
 http://componentes.cnig.es/api-core/visor.jsp
