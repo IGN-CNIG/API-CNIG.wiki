@@ -41,19 +41,19 @@ Y en el método **createView** del control, que es cuando se procesa el template
 
 ```javascript 
 // facade/js/mipluginControl.js
-createView(map) 
-{
-    let this_ = this;    
-    let promise = new Promise(function(success, fail) 
-   {
-        M.template.compile('miplugin.html', {
-               'vars': {'escalas':this_.escalas_}
-            }).then(function(html) {
-                   this_.addEvents(html);
-                   success(html);
-                });   
-    });
-    return promise;
+createView(map) {
+  let this_ = this;    
+  let promise = new Promise((success, fail) => {
+    M.template.compile('miplugin.html', {
+      'vars': {
+        'escalas': this_.escalas_
+      }
+    }).then(function(html) {
+      this_.addEvents(html);
+      success(html);
+    });   
+  });
+  return promise;
 }
 ```  
 > :bulb: <a> Estamos lanzando la compilación de la plantilla como **_Promise_** ya que queremos [asociar eventos](../wiki/Gesti%C3%B3n-de-eventos) a la misma, y para ello debemos esperar a que esté compilada. </a>  
@@ -62,13 +62,13 @@ De esta manera, en la propia plantilla podremos acceder al parámetro tratándol
 ```html
 <!--template/miplugin.html-->
 <div class="m-scaleSelector-container" id="miplugin-container">
-	<div>Escala = 1 :
-		<select id="SelectEscala" class="m-scaleSelector-select">
-            {{#each escalas}}
-            <option value="{{valor}}">{{numero}}</option>
-            {{/each}}
-         </select>
-	</div>   
+  <div>Escala = 1 :
+    <select id="SelectEscala" class="m-scaleSelector-select">
+      {{#each escalas}}
+      <option value="{{valor}}">{{numero}}</option>
+      {{/each}}
+    </select>
+  </div>   
 </div>
 ```
 En la plantilla podemos usar semántica [handlebars](http://handlebarsjs.com/).
