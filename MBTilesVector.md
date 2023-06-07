@@ -27,8 +27,8 @@ MBTilesVector*legend*url*name*visibility*tileSize*style
 const mbtilevector = new M.layer.MBTilesVector(
   {
     name: 'mbtilesvector',
-    legend: '',
-    url: '',
+    legend: 'Capa',
+    url: '<url de la capa>',
   },
   {
     style: {
