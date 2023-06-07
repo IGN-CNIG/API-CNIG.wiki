@@ -1,7 +1,8 @@
 La API dispone de una serie de **controles básicos**, que se especifican mediante el parámetro '_controls_' en el constructor del mapa, o llamando al método _.addControls_ del mismo. En ambos casos pueden especificarse como cadenas o como objetos:  
 
 ```javascript
-mapajs = M.map({
+// Crear controles en el constructor del mapa como cadenas
+mapajs = new M.map({
      container:"map",
      controls:['scale','location','backgroundlayers']
 });
@@ -17,7 +18,7 @@ mapajs.addControls([
 // Obtener array de controles del mapa
 const controles = mapajs.getControls();
 // Filtrar controles por nombre
-const controlTOC = mapajs.getControls({name:'location'})[0];
+const controlLocation = mapajs.getControls({name:'location'})[0];
 ``` 
 Estos son los controles básicos que incluye el API:
 [http://componentes.cnig.es/api-core/api/actions/controls](http://componentes.cnig.es/api-core/api/actions/controls)
