@@ -1,9 +1,9 @@
 Los parámetros GET actuales que puede tener un visualizador son:
 
-* zoom -> nivel de zoom del visualizador al iniciarse
-* srs -> Sistema Geodésico de Referencia y Sistema Cartográfico de Representación en formato EPSG del visualizador
-* center -> coordenadas del centro del visualizador en el SRS anterior
-* layers -> lista de capas en formato string (APIREST) de API-CNIG
+* **zoom**: Nivel de zoom del visualizador al iniciarse.
+* **srs**: Sistema Geodésico de Referencia y Sistema Cartográfico de Representación en formato EPSG del visualizador.
+* **center**: Coordenadas del centro del visualizador en el SRS anterior.
+* **layers**: Lista de capas en formato string (API REST) de API-CNIG
 
 Un ejemplo de parametrización sería:
 
@@ -14,11 +14,11 @@ Donde:
 
 >_'?'_ separa la URL de los parámetros.
 >
->_'zoom=14'_ Indica el nivel de zoom 14.
+>_'zoom=14'_ indica el nivel de zoom 14.
 >
 >_'&'_ concatena parámetros.
 >
->_'srs=EPSG:4326'_ Indica el sistema de referencia según el código EPSG.
+>_'srs=EPSG:4326'_ indica el sistema de referencia según el código EPSG.
 >
 >_'center=-7.1,38.68'_ indica las coordenadas donde se centra el visualizador en notación decimal para sistemas de coordenadas geográficos y en metros para proyectados.
 >
@@ -27,7 +27,8 @@ Donde:
 >Ejemplo: ```&layers=WMS*Límite%20administrativo*https://www.ign.es/wms-inspire/unidades-administrativas*AU.AdministrativeBoundary*true*false**1.3.0*true*true*true```
 
 El mismo ejemplo para el visualizador de fototeca sería:
-* **http://fototeca.cnig.es/fototeca/?zoom=14&srs=EPSG:4326&center=-7.1,38.68**
+
+**http://fototeca.cnig.es/fototeca/?zoom=14&srs=EPSG:4326&center=-7.1,38.68**
 
 Con esta parametrización cualquier visor podrá usar la extensión (plugin) **sharemap** para compartir una URL apuntando a sí mismo arrastrando estos parámetros. De igual forma que pasaría con la extensión  **contactlink** con los visualizadores Fototeca y Comparador PNOA.
 
