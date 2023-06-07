@@ -6,7 +6,7 @@ En los properties de api-ign (api-ign-parent/src/main/filters) se encuentran tre
 
 Esto se tendrá que modificar dentro del .war generado tras la compilación.
 
-Por otro lado, se tiene que configurar el nombre de la base de datos, contraseña,... Eso se encuentra en el archivo [config-databases.properties](https://github.com/IGN-CNIG/API-CNIG/blob/develop/api-ign-database/src/main/resources/properties/config-databases.properties)
+Por otro lado, en el archivo [config-databases.properties](https://github.com/IGN-CNIG/API-CNIG/blob/develop/api-ign-database/src/main/resources/properties/config-databases.properties) se tienen que configurar otras propiedades como el nombre de la base de datos, contraseña, etc. 
 ```
 datasource.names=nomenclator
 datasource.hosts=*******
@@ -28,7 +28,9 @@ btoa("host=localhost&port=8080&name=bdName&user=admin&password=admin")
 ```
 
 # Configuración de la conexión (smtp), envío de emails.
-El servicio de correo se puede configurar en los properties según el entorno de despliegue (api-ign-parent/src/main/filters), las propiedades configurables son las siguientes:
+El servicio de correo se puede configurar en los properties según el entorno de despliegue (api-ign-parent/src/main/filters). 
+
+Las propiedades configurables son las siguientes:
 -  **smtp.host**: host de la pasarela que usa el servicio de correo.
 -  **smtp.port**: puerto de la pasarela que usa el servicio de correo.
 -  **smtp.user**: usuario de la pasarela si requiere autenticación con usuario y contraseña.
