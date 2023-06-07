@@ -61,7 +61,8 @@ Plugin | Descripción
 [transparency](../blob/master/api-ign-js/src/plugins/transparency/README.md) | Plugin que permite aplicar un efecto de transparencia a la capa seleccionada.
 [vectors](../blob/master/api-ign-js/src/plugins/vectors/README.md) | Plugin que permite el dibujo y edición de geometrías sobre un mapa, así como su descarga.
 [viewhistory](../blob/master/api-ign-js/src/plugins/viewhistory/README.md) | Plugin que permite navegar entre las vistas visitadas del mapa (anterior y posterior).
-[xylocator](../blob/master/api-ign-js/src/plugins/xylocator/README.md) | Herramienta para localizar unas coordenadas sobre el mapa, dadas en un sisema de referencia determinado.
+[viewmanagement](../blob/master/api-ign-js/src/plugins/viewmanagement/README.md) | Plugin que permite utilizar diferentes herramientas de zoom: centrar el mapa en las vistas indicadas, zoom con una caja, navegar entre las vistas visitadas y acercar o alejar a una vista del mapa. 
+[xylocator](../blob/master/api-ign-js/src/plugins/xylocator/README.md) | Herramienta para localizar unas coordenadas sobre el mapa, dadas en un sistema de referencia determinado.
 [zoomextent](../blob/master/api-ign-js/src/plugins/zoomextent/README.md) | Plugin que permite realizar zoom con una caja sobre el mapa.
 [zoompanel](../blob/master/api-ign-js/src/plugins/zoompanel/README.md) | Plugin que ofrece diferentes herramientas de zoom.
 
