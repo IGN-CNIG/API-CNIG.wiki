@@ -3,13 +3,13 @@ Las capas de tipo Vector Tile ofrecen determinadas ventajas en algunos escenario
 Para visualizar una capa MVT servida en formato pbf:
 
 ```JavaScript
-// Capa MVT
-let mvt = new M.layer.MVT({
+// Creamos capa MVT
+const mvt = new M.layer.MVT({
   url: 'https://{$URL_SERVICIO}@pbf/{z}/{x}/{-y}.pbf',
   name: 'Capa MVT',
   projection: 'EPSG:3857',
 });
-
+// La añadimos al mapa
 mapajs.addLayers(mvt);
 ```
 Donde:
