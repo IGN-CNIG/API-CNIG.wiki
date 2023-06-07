@@ -7,7 +7,7 @@ Los parámetros GET actuales que puede tener un visualizador son:
 
 Un ejemplo de parametrización sería:
 
-* **https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68&layers=WMS*Limite*https://www.ign.es/wms-inspire/unidades-administrativas*AU.AdministrativeBoundary*true*false**1.3.0*true*true*true**
+**https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68&layers=WMS*Limite*https://www.ign.es/wms-inspire/unidades-administrativas*AU.AdministrativeBoundary*true*false**1.3.0*true*true*true**
 
 Donde:
 'https://www.ign.es/iberpix/' es la URL del visualizador Iberpix.
