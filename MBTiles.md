@@ -12,10 +12,6 @@ const mapa = M.map({
   layers: ["MBTiles*Capa*url*Capa*false*true*1"]
 });
 ```
-Siendo el formato de la cadena:
-```javascript
-MBTiles*legend*url*name*transparent*visibility*opacity*maxZoomLevel*maxExtent*tileSize
-```
 
 2.- O añadiéndolas con el método correspondiente (addLayers/addMBTiles):
 ```javascript
