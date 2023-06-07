@@ -19,7 +19,7 @@ const mapajs = M.map({
 const layer = new M.layer.OGCAPIFeatures({
   url: 'https://api-features.idee.es/collections/',
   name: 'hidrografia/Falls',
-  legend: ‘Capa OGCAPIFeatures’,
+  legend: 'Capa OGCAPIFeatures',
   limit: 20  
 });
 
