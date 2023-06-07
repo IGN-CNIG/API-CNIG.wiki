@@ -2,12 +2,13 @@ Una **API-REST (Application Programming Interface - Representational State Trans
 
 El **servicio REST** es un tipo de servicio web que se basa en la arquitectura REST. Es decir, es un servicio que sigue los principios de REST, como el uso de URIs (Uniform Resource Identifiers) para identificar recursos, el uso de métodos HTTP (GET, POST, PUT, DELETE, etc.) para realizar operaciones sobre esos recursos, y el uso de formatos de datos estándar como JSON o XML para intercambiar información.  
 
-El **API-CNIG** provee de un **servicio REST** que, mediante una URL, permite construir un visualizador sin conocimientos previos. El visualizador puede ser incrustado en cualquier web mediante un iframe o directamente usar la URL para referenciarlo en un link.
+**API-CNIG** provee de un **servicio REST** que, mediante una URL, permite construir un visualizador sin conocimientos previos. El visualizador puede ser incrustado en cualquier web mediante un iframe o directamente usar la URL para referenciarlo en un link.
 
 **Ejemplo de como cargar un visualizador en un iframe**:
 
 Este visualizador añade al mapa una capa WMTS y realiza un centrado en el mapa con un zoom.
 ```html
+<!-- El visualizador crea la capa y realiza el centrado usando la URL del parámetro src del iframe -->
 <iframe 
   id="CapaRaster" 
   title="CapaRaster" 
@@ -17,8 +18,11 @@ Este visualizador añade al mapa una capa WMTS y realiza un centrado en el mapa 
 </iframe>
 ```
 
-**Ejemplo de como crear un visualizador en el que se carga controles y mostrarlo en un iframe**:
+**Ejemplo de como crear un visualizador con controles en un iframe**:
+
+Este visualizador añade al mapa la escala numérica (_scale_) y tantos botones como capas base haya, permitiendo cambiar la capa base (_backgroundlayers_).
 ```html
+<!-- El visualizador añade los controles scale y backgroundlayers al mapa usando la URL del parámetro src del iframe -->
 <iframe 
   id="CapaRaster" 
   title="CapaRaster" 
@@ -30,33 +34,54 @@ Este visualizador añade al mapa una capa WMTS y realiza un centrado en el mapa 
 Para utilizar la API-REST de API-CNIG, es necesario realizar peticiones HTTP a la URL de la API correspondiente a cada servicio geoespacial que se desee utilizar. Con esto permite construir un visualizador sin conocimientos previos.
 
 ### Ejemplos de Capas
-**Capa WMS**:  
+**Capa WMS**: 
+
+El visualizador crea una _capa WMS_ al mapa y realiza un centrado en el mapa con un zoom.
+ 
 ```https://componentes.cnig.es/api-core/?layers=WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*false**1.3.0*true*false*true&center=-1264453.9015709583,4323899.840546544&zoom=5```  
 
 **Capa WMTS**:  
+
+El visualizador crea una _capa WMTS_ al mapa y realiza un centrado en el mapa con un zoom.
+
 ```https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5```  
 
 **Capa GeoJSON**:  
-```https://componentes.cnig.es/api-core/?layers=GeoJSON*provincias*https://github.com/codeforgermany/click_that_hood/raw/main/public/data/spain-provinces.geojson*true*```   
+
+El visualizador crea una _capa GeoJSON_ al mapa.
+
+```https://componentes.cnig.es/api-core/?layers=GeoJSON*provincias*https://github.com/codeforgermany/click_that_hood/raw/main/public/data/spain-provinces.geojson*true```   
 
 ### Ejemplos de Opciones
 **Zoom**:  
+
+El visualizador crea una capa WMTS y establece el nivel de zoom del mapa.
+
 ```https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&zoom=5```   
 
-**Center**:  
+**Center**: 
+
+El visualizador crea una capa WMTS y establece el punto central y el nivel de zoom del mapa.
+
 ```https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544*true&zoom=5```   
 
 ### Ejemplos de Controles
-**Control Location**:  
+**Control Location**: 
+
+El visualizador añade un botón de centrado en la posición del usuario (_location_).
+
 ```https://componentes.cnig.es/api-core/?controls=location```  
 
-**Control Backgroundlayers**:  
+**Control Backgroundlayers**:
+
+El visualizador añade tantos botones como capas base haya, permitiendo cambiar la capa base (_backgroundlayers_).
+  
 ```https://componentes.cnig.es/api-core/?controls=backgroundlayers```  
 
 **Parámetros disponibles:** https://github.com/IGN-CNIG/API-CNIG/wiki/Parametrizaci%C3%B3n-API-REST
 
 ## API REST base de datos
-La API CNIG proporciona una serie de funcionalidades en relación con la base de datos que se configure en [config-databases.properties](https://github.com/IGN-CNIG/API-CNIG/blob/develop/api-ign-database/src/main/resources/properties/config-databases.properties). 
+API-CNIG proporciona una serie de funcionalidades en relación con la base de datos que se configuran en [config-databases.properties](https://github.com/IGN-CNIG/API-CNIG/blob/develop/api-ign-database/src/main/resources/properties/config-databases.properties). 
 
 Entre las opciones disponibles encontramos: 
 - [Conexiones y seguridad](https://github.com/IGN-CNIG/API-CNIG/wiki/Conexiones)
