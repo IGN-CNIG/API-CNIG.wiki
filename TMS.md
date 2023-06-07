@@ -22,13 +22,6 @@ const mapa = M.map({
 });
 ```
 
-Ejemplos de uso para cargar mediante API-REST:
-``` html 
-https://componentes.cnig.es/api-core/?layers=TMS*Mapa%20r%C3%A1ster*https://tms-mapa-raster.ign.es/1.0.0/mapa-raster/{z}/{x}/{-y}.jpeg*true*false
-```
-``` html
-https://componentes.cnig.es/api-core/?layers=TMS*TMSBaseIGN*[https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg](https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/%7Bz%7D%2F%7Bx%7D%2F%7B-y%7D.jpeg)*true*false
-```
 
 Parámetros:
 * **1 (TMS)**: Tipo de capa.
