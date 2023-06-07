@@ -123,10 +123,19 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
           </tr>
 <tr>
             <td>Parámetros OGCAPIFeatures</td>
-            <td>- <u>tipoCapa</u>: OGCAPIFeatures<br> 
+                        <td>- <u>tipoCapa</u>: OGCAPIFeatures<br>- <u>nombreLeyenda</u>: nombre que aparecerá en la leyenda<br>- 
+  <u>urlServicio</u>: url al servicio OGCAPIFeatures<br>- 
+ <u>nombreCapa</u>: nombre de la capa OGCAPIFeatures<br>- 
+ <u>límite</u>: límite de features a mostrar en la capa<br>- 
+ <u>bbox</u>: filtro para mostrar los resultados de un bbox específico<br>- 
+ <u>id</u>: filtro por ID para un feature<br>- 
+ <u>offset</u>: determina desde que número comenzará a leer los features<br>- 
+<u>formato</u>: formato de respuesta de los objetos geográficos<br>- 
+<u>estilo</u>: estilo en Base64 para aplicar a la capa<br>- 
+<u>filtrosCondicionales</u>: filtro de condiciones literales</td>
 </tr>
 <tr>
-<td colspan="2"><u>Ejemplo:</u></td>
+<td colspan="2"><u>Ejemplo: https://componentes.cnig.es/api-core/?layers=OSM,OGCAPIFeatures*Capa*https://api-features.idee.es/collections/*hidrografia/Falls*30***10*json*eyJwYXJhbWV0ZXJzIjpbeyJyYWRpdXMiOjUsImZpbGwiOnsiY29sb3IiOiJvcmFuZ2UiLCJvcGFjaXR5IjoiMC44In0sInN0cm9rZSI6eyJjb2xvciI6InJlZCIsIndpZHRoIjoxfX1dLCJkZXNlcmlhbGl6ZWRNZXRob2QiOiIoKHNlcmlhbGl6ZWRQYXJhbWV0ZXJzKSA9PiBNLnN0eWxlLlNpbXBsZS5kZXNlcmlhbGl6ZShzZXJpYWxpemVkUGFyYW1ldGVycywgJ00uc3R5bGUuUG9pbnQnKSkifQ==</u></td>
 </tr>
 </tr>
 <tr>
