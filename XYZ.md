@@ -10,7 +10,7 @@ En donde:
 
 Se pueden construir de varias maneras:
 
-1.- Añadiéndolas en el constructor del mapa:
+1.- Añadiéndolas en el constructor del mapa. Modo cadena:
 
 ```javascript
 const mapa = M.map({
@@ -23,7 +23,7 @@ const mapa = M.map({
 });
 ```
 
-2.- Con el método correspondiente:
+2.- Con el método correspondiente (addXYZ/addLayers). Modo objeto:
 
 ```javascript
 const xyz = new M.layer.XYZ({
@@ -59,5 +59,6 @@ import XYZSource from 'ol/source/XYZ';
  })
 }
 ```
-### Ejemplos
-[**Servicios ráster TMS y XYZ**](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/TMSraster02.html)
+**Ejemplo funcional**
+[Servicios ráster TMS y XYZ](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/TMSraster02.html)
+
