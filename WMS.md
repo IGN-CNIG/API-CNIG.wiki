@@ -111,7 +111,6 @@ Opcionalmente, pueden especificarse las **resoluciones mínima y máxima** de di
 ```   
 Los métodos de mapa _getWMS()_ y _removeWMS(layer)_ permiten gestionar las capas WMS existentes.
 De manera más general, análogamente puede hacerse _getLayers()_ y _removeLayers(layer)_.
-También puede usarse para listas de capas: 
 - _removeWMS([layer1, layer2])_
 - _removeLayers([layer1, layer2])_ 
 
