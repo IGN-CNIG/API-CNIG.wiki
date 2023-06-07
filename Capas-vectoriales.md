@@ -25,7 +25,7 @@ Los _features_ son representados en un SIG por medio de geometrías, que describ
 Algunos métodos comunes a todas las capas vectoriales:  
 ``` javascript
 // Creamos feature
-const f1 = new Feature("feature1", {
+const feature = new Feature("feature1", {
   "type": "Feature",
   "properties": {},
   "geometry": {
@@ -38,9 +38,9 @@ const f1 = new Feature("feature1", {
 });
 
 // Añadir features
-capaVectorial.addFeatures([f1]);
+capaVectorial.addFeatures([feature]);
 // Eliminar features
-capaVectorial.removeFeatures([f1]);
+capaVectorial.removeFeatures([feature]);
 // Obtener los features de una capa
 const elementos = capaVectorial.getFeatures();
 // Obtener la extension de los features de una capa
