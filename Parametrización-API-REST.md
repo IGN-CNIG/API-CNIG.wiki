@@ -1,6 +1,6 @@
-El API provee de un servicio rest que, mediante una url, permite construir un visualizador sin conocimientos previos. El visualizador puede ser incrustada en cualquier web mediante un iframe.
+La API provee de un servicio rest que, mediante una url, permite construir un visualizador sin conocimientos previos. El visualizador puede ser incrustado en cualquier web mediante un iframe.
 
-Por tanto, mediante parámetros en la url, podremos configurar un mapa, los parámetros posibles a configurar son: 
+Por tanto, mediante parámetros en la url podremos configurar un mapa, siendo los parámetros posibles a configurar: 
 
 
 <table>
@@ -11,17 +11,17 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
           </tr>
 <tr>
             <td rowspan="25"><b>layers</b></td>
-            <td colspan="2">indica el/las capas a cargar</td>
+            <td colspan="2">indica la(s) capa(s) a cargar</td>
 </tr> 
 <tr>
             <td>Parámetros WMS</td>
             <td>- <u>tipoCapa</u>: WMS<br>- <u>nombreLeyenda</u>: nombre que aparecerá en la leyenda<br>- 
- <u>urlServicio</u>: url al servicio OGC<br>- 
- <u>nombreCapa</u>: nombre de la capa OGC<br>- 
- <u>transparent</u>: 'false' si es una capa base, 'true' en caso contrario<br>- 
+ <u>urlServicio</u>: url del servicio<br>- 
+ <u>nombreCapa</u>: nombre de la capa<br>- 
+ <u>Transparente</u>: 'false' si es una capa base, 'true' en caso contrario<br>- 
  <u>tiled</u>: 'true' si queremos dividir la capa en tiles, 'false' en caso contrario<br>- 
  <u>userMaxExtent</u>: Extensión máxima dada por el usuario<br>- 
- <u>version</u>:version de la capa<br>- 
+ <u>version</u>:versión de la capa<br>- 
 <u>Mostrarse en el TOC</u>: true/false<br>- 
 <u>Consultable</u>: true/false<br>- 
 <u>Visible</u>: true/false</td>
@@ -140,7 +140,15 @@ Por tanto, mediante parámetros en la url, podremos configurar un mapa, los par�
 </tr>
 <tr>
             <td>Parámetros MBTiles</td>
-            <td>- <u>tipoCapa</u>: MBTiles<br> 
+            <td>- <u>tipoCapa</u>: MBTiles<br> - <u>nombreLeyenda</u>: nombre que aparecerá en la leyenda<br>- 
+  <u>urlServicio</u>: url al servicio MBTiles<br>- 
+ <u>nombreCapa</u>: nombre de la capa MBTiles<br>- 
+ <u>transparencia</u>: verdadero para hacerla capa base<br>- 
+ <u>visibilidad</u>: filtro para mostrar los resultados de un bbox específico<br>- 
+ <u>opacidad</u>: filtro por ID para un feature<br>- 
+ <u>nivelMáximoZoom</u>: determina desde que número comenzará a leer los features<br>- 
+<u>extensión</u>: formato de respuesta de los objetos geográficos<br>- 
+<u>tamañoTesela</u>: estilo en Base64 para aplicar a la capa<br></td>
 </tr>
 <tr>
 <td colspan="2"><u>Ejemplo:</u></td>
