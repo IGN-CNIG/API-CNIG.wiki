@@ -33,7 +33,7 @@ Donde:
 * **url**: URL del fichero o servicio que genera la capa.
 * **type**: tipo de capa.
 * **maxZoomLevel**: zoom máximo aplicable a la capa.
-* **transparent**: true para hacerla capa base.
+* **transparent**: falso si es una capa base, verdadero en caso contrario.
 * **maxExtent**: restringe la visualización a una región específica.
 * **legend**: indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.
 * **tileLoadFunction**: función de carga de la tesela.
