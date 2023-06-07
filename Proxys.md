@@ -3,7 +3,7 @@ La [**política del mismo origen**](https://en.wikipedia.org/wiki/Same-origin_po
 
 La lógica del visualizador está implementada en javascript, por lo que está supeditada a dicha política del mismo origen. Eso significa que peticiones _getMap_ o _getLegendGraphic_ del estándar WMS pueden realizarse sin problemas ya que están solicitando imágenes, pero no ocurre lo mismo con peticiones como _getCapabilities_, _getFeatures_, _getFeatureInfo_, o cualquiera que devuelva contenido de otro tipo (GML/XML en estos casos).
 
-Existen en la actualidad diversos enfoques que permiten a una aplicación realizar esas peticiones, y en el API se llevan a cabo haciendo uso de **proxys**.
+Existen en la actualidad diversos enfoques que permiten a una aplicación realizar esas peticiones, y en la API se llevan a cabo haciendo uso de **proxys**.
 
 ## ¿Qué es?
 Un **proxy** es una lógica o servicio que se encarga de realizar las peticiones de recursos que le solicita un tercero, en este caso el visualizador, ya que no está supeditado a la política del mismo origen generalmente al no estar implementado con scripts. 
@@ -15,25 +15,27 @@ El visualizador solicita el recurso a un proxy que esté en su mismo dominio, é
 
 Este proxy devuelve el recurso solicitado en formato [JSONP](https://en.wikipedia.org/wiki/JSONP). Esto permite ejecutarlo directamente desde un script, en su atributo "_src_", mediante la función de callback definida en el cliente, sin que afecte así la política del mismo origen. Es por eso que _este proxy no necesita estar desplegado en el mismo dominio que la aplicación web que lo llama_. 
 
-El programador _no necesita hacer uso explícito de este proxy_, el api se hace cargo de llamarlo cuando sea necesario.
+El programador _no necesita hacer uso explícito de este proxy_, la api se hace cargo de llamarlo cuando sea necesario.
 
 **Proxy POST**  
 
 Para algunas comunicaciones donde se adjunta un alto volumen de información, como por ejemplo en las peticiones [WFS-T](https://es.wikipedia.org/wiki/Web_Feature_Service), no es viable el uso del proxy JSONP, debido a las limitaciones que establecen las peticiones GET. 
 
-Para esos casos ha de usarse el proxy **POST**. Debe estar desplegado en el mismo dominio que la aplicación, para que haya una comunicación entre ambos sin cross domain, y hay que configurar el API para que lo use.
+Para esos casos ha de usarse el proxy **POST**. Debe estar _desplegado en el mismo dominio que la aplicación_, para que haya una comunicación entre ambos sin cross domain, y hay que configurar la API para que lo use.
 
 
 **Visibilidad**  
 
-Como el acceso final al recurso que pide el visualizador lo realiza el proxy, **éste debe tener visibilidad de dicho recurso**. Es decir, si se solicita por ejemplo un fichero wmc, dicho fichero deberá estar en una url accesible por el proxy. Esto hay que tenerlo en cuenta especialmente cuando se trabaja en entornos de Prueba y de Desarrollo, donde por lo general los recursos que se usan no son públicos. En esos casos suelen usarse proxys locales durante la etapa de desarrollo, configurando el API para que use esos proxys.
+Como el acceso final al recurso que pide el visualizador lo realiza el proxy, **éste debe tener visibilidad de dicho recurso**. Es decir, si se solicita por ejemplo un fichero wmc, dicho fichero deberá estar en una url accesible por el proxy. Esto hay que tenerlo en cuenta especialmente cuando se trabaja en entornos de Prueba y de Desarrollo, donde por lo general los recursos que se usan no son públicos. En esos casos suelen usarse proxys locales durante la etapa de desarrollo, configurando la API para que use esos proxys.
 
 **Configuración de los proxys**  
 
 La configuración de los proxys se lleva a cabo en el fichero _configuration.js_. Para cambiar las urls de los mismos y usar otros proxys, después de haber importado dicho fichero, y antes de comenzar con la creación de los mapas, hay que indicar las nuevas urls mediante las siguientes instrucciones:
 
 ```javascript
+// Proxy POST
 M.config('PROXY_POST_URL', '$URL_PROXY_POST');
+// Proxy JSONP
 M.config('PROXY_URL', '$URL_PROXY_JSONP');
 ```
 También es posible desactivar el uso de proxys:
@@ -41,7 +43,7 @@ También es posible desactivar el uso de proxys:
 ```javascript
 M.proxy(false);
 ``` 
-En caso del proxy este activado y se realicen peticiones con M.remote.get o M.remote.post pasarán por el proxy, por ejemplo:
+En caso de que el proxy esté activado y se realicen peticiones con M.remote.get o M.remote.post, estas pasarán por el proxy, por ejemplo:
 ```
 https://componentes.cnig.es/api-core/api/proxy?url=https%3A%2F%2Fwww.idee.es%2FcommunicationsPoolServlet%2FSearchAssistant%3Fmaxresults%3D5%26name_equals%3DCALLE%2520SIERPES%25202%2520%2520Sevilla&callback=mapea_jsonphandler_07327580601619821
 ```
