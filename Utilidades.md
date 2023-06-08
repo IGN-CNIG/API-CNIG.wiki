@@ -66,23 +66,50 @@ mapa.on(M.evt.CLICK, (m) => {
 ***
 
 ### **Desplazamiento plugins**
-API-CNIG incluye el método *draggabillyPlugin* del módulo M.utils que utiliza la librería de javascript [Draggabilly](https://draggabilly.desandro.com/) para el desplazamiento sobre el mapa de los plugins. Este método cuenta con los siguientes parámetros:
+API-CNIG incluye en el módulo M/utils el método *draggabillyPlugin* para el desplazamiento de cualquier plugin sobre el mapa. Este método utiliza la librería de javascript [Draggabilly](https://draggabilly.desandro.com/) que añade la clase '_.is-pointer-down_' cuando el usuario presiona el cursor sobre el elemento y '_.is-dragging_' cuando el elemento empieza a arrastrarse.
+
+*draggabillyPlugin* consta de los siguientes parámetros:
 * **panel**: Panel del plugin.
 * **handleEl**: Elemento o selector en el que comienza la interacción del arrastre.
 
-El siguiente ejemplo, permitirá que el plugin se desplace al arrastrarlo por el título del panel.
+> :bulb: <a> Se recomienda utilizar el título del panel como elemento o selector de arrastre puesto que el plugin puede contener botones y eventos e interferir en su funcionamiento. </a>
+
+En el siguiente ejemplo, creamos un plugin cerrado de entrada y llamamos al método *draggabillyPlugin*, pero el desplazamiento del plugin no se activará hasta que se abra.
 ```javascript
 // Creamos el plugin
-const infocoord = new M.plugin.Infocoordinates();
+const infocoord = new M.plugin.Infocoordinates({
+  collapsed: true
+});
 // Añadimos el plugin al mapa
 map.addPlugin(infocoord);
 // Activamos el desplazamiento del plugin 
 M.utils.draggabillyPlugin(infocoord.panel_, '#titleInfo');
 ```
-Si el plugin es colapsable, al cerrarlo volverá a su posición inicial automáticamente, en caso contrario, es el usuario el que tendrá que mover el plugin.
 
-Se recomienda utilizar como elemento o selector de arrastre (_handleEl_) el título del panel ya que el propio plugin pueden contener botones e interferir en su funcionamiento.
+En este caso, al estar abierto de entrada podemos arrastrar directamente el plugin.   
+```javascript
+// Creamos el plugin
+const infocoord = new M.plugin.Infocoordinates({
+  collapsed: false
+});
+// Añadimos el plugin al mapa
+map.addPlugin(infocoord);
+// Activamos el desplazamiento del plugin 
+M.utils.draggabillyPlugin(infocoord.panel_, '#titleInfo');
+```
+En los ejemplos anteriores, el plugin es colapsable por lo que al cerrarlo volverá a su posición inicial. 
 
+En este ejemplo, creamos un plugin no colapsable y llamamos a *draggabillyPlugin* pudiendo mover el plugin directamente, pero este no volverá a su posición inicial automáticamente.
+```javascript
+// Creamos el plugin
+const infocoord = new M.plugin.Infocoordinates({
+  collapsible: false
+});
+// Añadimos el plugin al mapa
+map.addPlugin(infocoord);
+// Activamos el desplazamiento del plugin 
+M.utils.draggabillyPlugin(infocoord.panel_, '#titleInfo');
+```
 
 ***
   
