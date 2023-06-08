@@ -69,7 +69,7 @@ Se recomienda utilizar una [herramienta de construcción ("Build Tools") para ge
 
 **Pasos para desarrollar una Aplicación de React de 0 con la API-CNIG**   
 En este caso se utilizará Vite como "build tools", pero este ejemplo se extiende para cualquier otro tipo de "build tools", por ejemplo npx (`npx create-next-app`).  
-1. Usando el comando `npm create vite@latest` (existen otras alternativas a npm, como yarm o pnpm).  
+1. Usar el comando `npm create vite@latest` (existen otras alternativas a npm, como yarm o pnpm).  
 2. Posteriormente instalar Vite, `npm i vite` o `npm install -g vite`.  
 3. Incluir los CDN de la API-CNIG en el archivo index.html.
 ```HTML
@@ -124,9 +124,9 @@ export default App
 
 En el caso de Vite para levantar el proyecto se utiliza `npm run dev`, es lo mismo que hacer `npm start` o `npm run start`.
 
-Remarcar la necesidad de importar los CDN en el archivo index.html que se encuentra en la carpeta public. Con esto se podrá utilizar la API-CORE dentro de la carpeta src.
+Remarcar la necesidad de importar los CDN en el archivo index.html que se encuentra en la carpeta public para poder utilizar la API-CORE dentro de la carpeta src.
 
-**Para los visualizador creados con `npx create-next-app`**, para el desarrollo en local se utilizará el comando `npm start` o `npm run start`, este comando levanta un servidor de desarrollo.
+**Para los visualizadores creados con `npx create-next-app`**, para el desarrollo en local se utilizará el comando `npm start` o `npm run start`, este comando levanta un servidor de desarrollo.
 
 Para compilar el proyecto se utilizará `npm run build`, en el caso de utilizar Maven se usará `mvn clean package`. 
 
@@ -150,9 +150,9 @@ Para compilar el proyecto se utilizará `npm run build`, en el caso de utilizar 
 ```
 
 ### Uso de Maven
-Si se quiere utilizar Maven, la configuración necesaria será la siguiente:  
-Archivos necesarios: [pom.xml](https://maven.apache.org/guides/introduction/introduction-to-the-pom.html), urlwrite.xml y web.xml
-- pom.xml: Configuración necesaria para que Maven pueda funcionar.
+Si se quiere utilizar Maven, se necesitan estos archivos con la siguiente configuración:
+
+- [pom.xml](https://maven.apache.org/guides/introduction/introduction-to-the-pom.html): Archivo XML que contiene información sobre el proyecto y los detalles de configuración utilizados para construir el proyecto.
 - urlwrite.xml: Es utilizado por la librería URLRewriteFilter, que permite la reescritura de URLs en aplicaciones web Java.
 - web.xml: Contiene la configuración de la aplicación web. 
 
@@ -184,6 +184,7 @@ Los visualizadores creados con Maven utilizan dos plugins para generar el .war d
         </configuration>
 ```
 **maven-resources-plugin** configuración: 
+
 Se utiliza para copiar recursos de la aplicación en el directorio de destino. En este caso, la configuración específica del plugin se establece para la fase "clean" y utiliza el goal "resources" para copiar los recursos.
 
 En concreto, se configura para copiar recursos filtrados a la carpeta "config". También se establece la propiedad "overwrite" en true, lo que significa que cualquier archivo existente en el directorio de destino se sobrescribirá si se encuentra una versión más reciente del mismo archivo en la carpeta de origen.
@@ -203,8 +204,9 @@ En concreto, se configura para copiar recursos filtrados a la carpeta "config". 
 </executions>
 ```
 
-**frontend-maven-plugin** configuración: 
-Este plugin se encarga de crear el "build" de la aplicación (archivos compilados). Instala Node y NPM y utiliza `npm install` y `npm run build`, esto tiene que estar configurado en el package.json.
+**frontend-maven-plugin** configuración:
+ 
+Este plugin se encarga de crear el "build" de la aplicación (archivos compilados) instalando Node y NPM. Utiliza `npm install` y `npm run build`, que tiene que estar configurado en el package.json.
 
 ```xml
 <executions>
