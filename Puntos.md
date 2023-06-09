@@ -31,6 +31,9 @@ let estilo3 = new M.style.Point({
   }
 });
 
+// Asignamos uno de los estilos a la capa
+capaVector.setStyle(estilo1);
+
 ```
 A continuación se describen todos los parámetros posibles, siempre teniendo en cuenta lo anteriormente comentado respecto a la obligatoriedad de los mismos:
 
