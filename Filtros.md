@@ -27,8 +27,8 @@ Mediante los filtros M.filter.AND y M.filter.OR podemos encadenar tantos filtros
 ```javascript
 const mapajs = M.map({
   container: "mapjs",
-   projection: 'EPSG:25830*m',
-   layers: ['OSM']
+  center: [-543161.8393964204, 4622910.232880487],
+  zoom: 6
  });
 
 const lyProvincias = new M.layer.WFS({
@@ -41,18 +41,17 @@ const lyProvincias = new M.layer.WFS({
 
 // esperamos que la capa esté cargada para aplicar el filtro
 lyProvincias.on(M.evt.LOAD, () => {
-
    //Filtro por atributo nombre
    let filter = M.filter.OR(
                      [M.filter.EQUAL("nombre", "Sevilla"),
                       M.filter.EQUAL("nombre", "Málaga")]);
 
-   // Si quiero aplicar el filtro a la capa sobre el mapa:
+   // Aplicar filtro a capa
    lyProvincias.setFilter(filter); 
 
-   // Si solo quiero obtener los features que cumplen el filtro,
+   // Si solo se quiere obtener los features que cumplen el filtro,
    // Sin afectar a la capa:
-   let featuresFiltrados = filter.execute(layer.getFeatures());
+   let featuresFiltrados = filter.execute(lyProvincias.getFeatures());
 
    //lyProvincias.removeFilter(); eliminar el filtro
 
