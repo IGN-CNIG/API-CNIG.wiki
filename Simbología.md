@@ -62,7 +62,6 @@ let estiloPoint = new M.style.Point({
   }
 });
 
-...
 // 3: mediante una funcion
 let estiloPoint = new M.style.Point({
   radius: 5,
