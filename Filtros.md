@@ -26,7 +26,9 @@ Mediante los filtros M.filter.AND y M.filter.OR podemos encadenar tantos filtros
 
 ```javascript
 let mapajs = M.map({
-   container: "map",
+  container: "mapjs",
+   projection: 'EPSG:25830*m',
+   layers: ['OSM']
  });
 
 let lyProvincias = new M.layer.WFS({
