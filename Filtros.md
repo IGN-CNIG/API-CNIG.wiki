@@ -25,13 +25,13 @@ M.filter.GTE | Condición MAYOR O IGUAL QUE
 Mediante los filtros M.filter.AND y M.filter.OR podemos encadenar tantos filtros como queramos
 
 ```javascript
-let mapajs = M.map({
+const mapajs = M.map({
   container: "mapjs",
    projection: 'EPSG:25830*m',
    layers: ['OSM']
  });
 
-let lyProvincias = new M.layer.WFS({
+const lyProvincias = new M.layer.WFS({
    url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?",
    namespace: "tematicos",
    name: "Provincias",
@@ -39,8 +39,7 @@ let lyProvincias = new M.layer.WFS({
    geometry: 'MPOLYGON'
  });
 
-mapajs.addLayers(lyProvincias);
-
+// esperamos que la capa esté cargada para aplicar el filtro
 lyProvincias.on(M.evt.LOAD, () => {
 
    //Filtro por atributo nombre
@@ -58,6 +57,9 @@ lyProvincias.on(M.evt.LOAD, () => {
    //lyProvincias.removeFilter(); eliminar el filtro
 
 });
+
+// añadimos la capa
+mapajs.addLayers(lyProvincias);
 ```
 
 **Filtros espaciales**
