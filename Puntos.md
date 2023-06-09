@@ -39,90 +39,146 @@ A continuación se describen todos los parámetros posibles, siempre teniendo en
 
 ```javascript  
 M.style.Point({
-  radius: 8, // Radio del punto. Numérico
+  // Radio del punto. Numérico
+  radius: 8,
   // Relleno
   fill: {
-    color: '#F54700' || 'red', // Color de relleno. Hexadecimal, nominal
-    opacity: 0.5, // Transparencia. 0(transparente)|1(opaco)
+    // Color de relleno. Hexadecimal, nominal
+    color: '#F54700' || 'red',
+    // Transparencia. 0(transparente)|1(opaco)
+    opacity: 0.5,
   },
   // Borde exterior
   stroke: {
-    color: '#C8FE2E' || 'green', // Color del borde. Hexadecimal, nominal
-    width: 2, // Grosor en pixeles
-    linedash: [5, 5, 20], // Patrón de distancias
-    linedashoffset: 1, // Offset de fase
-    linecap: 'square', // Estilo de final de línea. round (borde redondeado)|square(borde cuadrado ligeramente alargado)|butt(borde cuadrado afilado)
-    linejoin: 'miter', // Estilo de conexión de segmentos. miter(inglete)|round(redondo)|bevel(bisel)
-    miterlimit: 15, // Tamaño máximo segmento de conexión
+    // Color del borde. Hexadecimal, nominal
+    color: '#C8FE2E' || 'green',
+    // Grosor en pixeles
+    width: 2,
+    // Patrón de distancias
+    linedash: [5, 5, 20],
+    // Offset de fase
+    linedashoffset: 1,
+    // Estilo de final de línea. round (borde redondeado)|square(borde cuadrado ligeramente alargado)|butt(borde cuadrado afilado)
+    linecap: 'square',
+    // Estilo de conexión de segmentos. miter(inglete)|round(redondo)|bevel(bisel)
+    linejoin: 'miter',
+    // Tamaño máximo segmento de conexión
+    miterlimit: 15,
+    // Opacidad
     opacity: 1,
   },
   // Etiquetado
   label: {
-    text: 'Etiqueta', // Texto a escribir
-    font: 'bold 19px Comic Sans MS', // Fuente y características
-    color: '#FF0000' || 'red', // Color de la fuente. Hexadecimal, nominal
-    rotate: false, // Debe o no rotar con la pantalla
-    scale: 0.9, // Factor de escala de la fuente
+    // Texto a escribir
+    text: 'Etiqueta',
+    // Fuente y características
+    font: 'bold 19px Comic Sans MS',
+    // Color de la fuente. Hexadecimal, nominal
+    color: '#FF0000' || 'red',
+    // Debe o no rotar con la pantalla
+    rotate: false,
+    // Factor de escala de la fuente
+    scale: 0.9,
+    // Desplazamiento en pixeles
     offset: [10, 20],
     // Halo de la fuente
     stroke: {
-      color: 'yellow' || '#FFF000', // Color de relleno del halo. Hexadecimal, nominal
-      width: 2, // Grosor en píxeles del halo
-      linedash: [5, 5, 20], // Patrón de distancias de la línea
-      linedashoffset: 1, // Offset de fase
-      linecap: 'square', // Estilo de final de línea. round (borde redondeado)|square(borde cuadrado ligeramente alargado)|butt(borde cuadrado afilado)
-      linejoin: 'miter', // Estilo de conexión de segmentos. miter(inglete)|round(redondo)|bevel(bisel)
-      miterlimit: 15, // Tamaño máximo segmento de conexión
+      // Color de relleno del halo. Hexadecimal, nominal
+      color: 'yellow' || '#FFF000',
+      // Grosor en píxeles del halo
+      width: 2,
+      // Patrón de distancias de la línea
+      linedash: [5, 5, 20],
+      // Offset de fase
+      linedashoffset: 1,
+      // Estilo de final de línea. round (borde redondeado)|square(borde cuadrado ligeramente alargado)|butt(borde cuadrado afilado)
+      linecap: 'square',
+      // Estilo de conexión de segmentos. miter(inglete)|round(redondo)|bevel(bisel)
+      linejoin: 'miter',
+      // Tamaño máximo segmento de conexión
+      miterlimit: 15,
     },
-    rotation: 0.5, // Rotación de la etiqueta
-    align: M.style.align.RIGHT, // Alineación. RIGHT|LEFT|CENTER
-    baseline: M.style.baseline.TOP, // Altura de la etiqueta. TOP|BOTTOM|MIDDLE|
+    // Rotación de la etiqueta
+    rotation: 0.5,
+    // Alineación. RIGHT|LEFT|CENTER
+    align: M.style.align.RIGHT,
+    // Altura de la etiqueta. TOP|BOTTOM|MIDDLE|
     // ALPHABETIC|HANGING|IDEOGRAPHIC
+    baseline: M.style.baseline.TOP,
   },
   // Icono tipo imagen
   icon: {
-    src: 'http://url_imagen', // Url de la imagen
-    rotation: 0.5, // Rotación de la imagen
-    scale: 0.5, // Factor de escala
-    opacity: 0.8, // Transparencia del icono. 0(transparente)|1(opaco)
-    anchor: [0.5, 1.9], // Desplazamiento respecto al punto
-    anchororigin: 'top-left', // Ubicación inicial de la coordenada respecto al icono
-    anchorxunits: 'fraction', // Unidades de desplazamiento de anchor. fraction | pixel
+    // Url de la imagen
+    src: 'http://url_imagen',
+    // Rotación de la imagen
+    rotation: 0.5,
+    // Factor de escala
+    scale: 0.5,
+    // Transparencia del icono. 0(transparente)|1(opaco)
+    opacity: 0.8,
+    // Desplazamiento respecto al punto
+    anchor: [0.5, 1.9],
+    // Ubicación inicial de la coordenada respecto al icono
+    anchororigin: 'top-left',
+    // Unidades de desplazamiento de anchor. fraction | pixel
+    anchorxunits: 'fraction',
     anchoryunits: 'fraction',
-    rotate: false, // Rotación con dispositivo
+    // Rotación con dispositivo
+    rotate: false,
     // Offset permite recortar la imagen
-    offsetorigin: 'top-left', // Punto de referencia para el corte. bottom-left/right|top-left/right
-    offset: [10, 0], // Píxeles a mover el punto de referencia en cada eje
-    size: [5, 15], // Píxeles a recortar desde el offset en cada eje
-    crossorigin: null, // null||'Anonymous'(permite la descarga no autenticada de la imagen de origen cruzado)
-    snaptopixel: true, // Renderizado. true(nítido)|false(desenfoque)
+    // Punto de referencia para el corte. bottom-left/right|top-left/right
+    offsetorigin: 'top-left',
+    // Píxeles a mover el punto de referencia en cada eje
+    offset: [10, 0],
+    // Píxeles a recortar desde el offset en cada eje
+    size: [5, 15],
+    // null||'Anonymous'(permite la descarga no autenticada de la imagen de origen cruzado)
+    crossorigin: null,
+    // Renderizado. true(nítido)|false(desenfoque)
+    snaptopixel: true,
     // Relleno del SVG
     fill: {
-      color: '#FF0000' || 'red', // Color de relleno. Hexadecimal, nominal
-      opacity: 0.5, // Transparencia. 0(transparente)|1(opaco)
+      // Color de relleno. Hexadecimal, nominal
+      color: '#FF0000' || 'red',
+      // Transparencia. 0(transparente)|1(opaco)
+      opacity: 0.5,
     },
     // Halo del SVG
     stroke: {
-      color: '#006CFF' || 'blue', // Hexadecimal, nominal
+      // Hexadecimal, nominal
+      color: '#006CFF' || 'blue',
+      // Tamaño
       width: 1,
     },
   },
   // Icono tipo FontSymbol
   icon: {
-    form: M.style.form.LOZENGE, // Forma del fontsymbol.
+    // Forma del fontsymbol.
     // BAN(cículo)|BLAZON(diálogo cuadrado)|BUBBLE(diálogo redondo)|CIRCLE(círculo)|LOZENGE(diamante)|MARKER(diálogo redondeado)
     // NONE(ninguno)|SHIELD(escudo)|SIGN(triángulo)|SQUARE(cuadrado)|TRIANGLE(triángulo invertido)
+    form: M.style.form.LOZENGE,
+    // Clase fuente
     class: 'g-cartografia-alerta',
+    // Tamaño de la fuente
     fontsize: 0.5,
-    radius: 8, // Tamaño
-    rotation: 0, // Giro del icono en radianes
-    rotate: false, // Activar rotación con dispositivo
-    offset: [0, 0], // Desplazamiento en píxeles en los ejes x,y
-    color: '006CFF' || 'blue', // Hexadecimal, nominal
-    fill: '#8A0829' || 'red', // Color de relleno. Hexadecimal, nominal
-    gradientcolor: '#088A85' || 'blue', // Color del borde. Hexadecimal, nominal
-    gradient: true, // Degradado entre color de borde e interior
-    opacity: 0.5, // Transparencia. 0(transparente)|1(opaco)
+    // Tamaño
+    radius: 8,
+    // Giro del icono en radianes
+    rotation: 0,
+    // Activar rotación con dispositivo
+    rotate: false,
+    // Desplazamiento en píxeles en los ejes x,y
+    offset: [0, 0],
+    // Hexadecimal, nominal
+    color: '006CFF' || 'blue',
+    // Color de relleno. Hexadecimal, nominal
+    fill: '#8A0829' || 'red',
+    // Color del borde. Hexadecimal, nominal
+    gradientcolor: '#088A85' || 'blue',
+    // Degradado entre color de borde e interior
+    gradient: true,
+    // Transparencia. 0(transparente)|1(opaco)
+    opacity: 0.5,
   },
 });
 ``` 
