@@ -34,7 +34,7 @@ let estilo1 = new M.style.Generic({
   }
 });
 
-// Punto de tamaño 5 con relleno verde semitransparente y borde rojo
+// Punto de radio 5 con relleno verde semitransparente y borde rojo
 let estilo2 = new M.style.Generic({
   point: {
     radius: 5, 
@@ -48,7 +48,7 @@ let estilo2 = new M.style.Generic({
   }
 });
 
-// Punto con icono y etiqueta con su nombre
+// Punto con icono y etiqueta con que lee el valor del atributo nombre del objeto geográfico
 let estilo3 = new M.style.Generic({
   point: {
     icon: {
