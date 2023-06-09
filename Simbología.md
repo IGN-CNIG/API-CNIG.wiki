@@ -13,7 +13,7 @@ Puede obtenerse más información de cada uno de estos tipos en sus secciones co
 Independientemente de la definición y particularidad de cada tipo de estilo, el funcionamiento en general es el siguiente:  
 ```javascript
 // Creamos un estilo, en este caso para una capa puntual 
-// con relleno de color rojo y borde amarillo
+// con relleno de color rojo, borde amarillo y radio 8
 let estiloPoint = new M.style.Point({
   fill: {
     color: 'red',
