@@ -185,4 +185,4 @@ M.style.Point({
 > :bulb: Para las capas puntuales, el API aplica el estilo por defecto _M.style.Point.DEFAULT_. Para cambiarlo, basta con redefinir dicha constante.  
 
 **Ejemplo funcional**
-[Estilo aleatorio a capa vectorial WFS](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloAleatorio01.html)
+* [Estilo aleatorio a capa vectorial WFS](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloAleatorio01.html)
