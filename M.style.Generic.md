@@ -12,6 +12,9 @@ let estilo1 = new M.style.Generic({
     // Definición atributos para líneas
   }
 });
+
+// Asignamos el estilo a la capa
+capaVectorial.setStyle(estilo1);
 ```
 Solo son necesarias las definiciones que apliquen a la capa. Es decir, si la capa contiene únicamente elementos de tipo punto, bastaría con incluir la definición 'point'. Si la capa contiene elementos de tipo punto y poligonal, bastaría con incluir las definiciones 'point' y 'polygon'. El estilo definido para un tipo de geometría que no exista en la capa se ignora. 
 
