@@ -28,31 +28,60 @@ let estiloPoint = new M.style.Point({
 // Asignamos el estilo a la capa
 capaPuntual.setStyle(estiloPoint);  
 ```  
-A los atributos se les pueden asignar valores de tres formas diferentes, como muestra el siguiente ejemplo con el atributo 'label.text':  
+A los atributos se les pueden asignar valores de tres formas diferentes:  
 ```javascript
-// 1: directamente
+// 1: Asignándole un valor fijo
 let estiloPoint = new M.style.Point({
+  radius: 5,
+  fill: {
+    color: 'orange',
+    opacity: '0.8'
+  },
+  stroke: {
+     color: 'red',
+     width: 1,
+  },
   label: {
-    text: 'etiqueta fija'
-...
+    text: 'Texto' // VALOR FIJO
+  }
+});
+
 // 2: el valor de un atributo del feature
-// mediante notacion '{{nombre_atributo}}'
 let estiloPoint = new M.style.Point({
+  radius: 5,
+  fill: {
+    color: 'orange',
+    opacity: '0.8'
+  },
+  stroke: {
+     color: 'red',
+     width: 1,
+  },
   label: {
-    text: '{{nombre}}'
+    text: '{{nombre}}' // Asignará como texto el valor del atributo nombre del objeto espacial
+  }
+});
+
 ...
 // 3: mediante una funcion
-// recibe como parametro el propio feature
-// y en la v5.0.0+, también el objeto mapa,
-// con acceso a su escala, etc.
 let estiloPoint = new M.style.Point({
+  radius: 5,
+  fill: {
+    color: 'orange',
+    opacity: '0.8'
+  },
+  stroke: {
+     color: 'red',
+     width: 1,
+  },
   label: {
     text: function(feature,map) {
-      return feature.getAttribute('nombre').trim();
+      return feature.getAttribute('nombre').trim(); // Asigna el valor mediante una función que lee la propiedad nombre de un objeto espacial
     }
-...
+  }
+});
 ```  
-El estilo puede asignarse a una capa, o directamente a uno o varios o objetos geográficos _"features"_, con lo que solo aplicaría a esos elementos. Es decir, tanto un objeto _layer_ como uno _feature_, tienen un atributo 'estilo':  
+El estilo puede asignarse a una capa, o directamente a uno o varios objetos geográficos _"features"_, con lo que solo aplicaría a esos elementos. Es decir, tanto un objeto _layer_ como uno _feature_, tienen un atributo 'estilo':  
 ```javascript
 let feature = capaPuntual.getFeatures()[0];
 let estiloFeature = new M.style.Point({
