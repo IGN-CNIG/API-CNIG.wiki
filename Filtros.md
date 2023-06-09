@@ -77,62 +77,62 @@ Para los filtros espaciales, se ha implementado la librería [jsts](http://bjorn
 
 
 ```javascript
-let mapajs = M.map({
-  container: "map",
+const mapajs = M.map({
+	container: "mapjs",
+	layers: ['OSM'],
+	projection: 'EPSG:25830*m'
 });
 
-var lyProvincias = new M.layer.WFS({
-  url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?",
-  namespace: "tematicos",
-  name: "Provincias",
-  legend: "Provincias",
-  geometry: 'MPOLYGON'
+const lyProvincias = new M.layer.WFS({
+	url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?",
+	namespace: "tematicos",
+	name: "Provincias",
+	legend: "Provincias",
+	geometry: 'MPOLYGON'
 });
 
-mapajs.addLayers(lyProvincias);
 lyProvincias.on(M.evt.LOAD, () => {
+	// Si queremos usar un feature
+	let miFeature = new M.Feature("featurePrueba002", {
+		"type": "Feature",
+		"id": "prueba_pol_wfst.1985",
+		"geometry": {
+			"type": "Polygon",
+			"coordinates": [
+				[
+					[263770.72265536943, 4085361.4590256726],
+					[230910.00600234355, 4031901.3328427672],
+					[288293.77947248437, 4017678.0840030923],
+					[263770.72265536943, 4085361.4590256726]
+				]
+			]
+		},
+		"properties": {
+			"nombre": "feature2"
+		}
+	});
 
-  // Si queremos usar un feature
-  let miFeature = new M.Feature("featurePrueba002", {
-    "type": "Feature",
-    "id": "prueba_pol_wfst.1985",
-    "geometry": {
-      "type": "Polygon",
-      "coordinates": [
-        [
-          [263770.72265536943, 4085361.4590256726],
-          [230910.00600234355, 4031901.3328427672],
-          [288293.77947248437, 4017678.0840030923],
-          [263770.72265536943, 4085361.4590256726]
-        ]
-      ]
-    },
-    "properties": {
-      "nombre": "feature2"
-    }
-  });
-  
-  // Si queremos una geometría:
-  let miGeometria = {
-    'type': 'Polygon',
-    'coordinates': [
-      [
-        [251853, 4200334],
-        [326894, 4200334],
-        [326894, 4129217],
-        [251853, 4129217],
-        [251853, 4200334]
-      ]
-    ]
-  };
+	// Si queremos usar una geometría:
+	let miGeometria = {
+		'type': 'Polygon',
+		'coordinates': [
+			[
+				[251853, 4200334],
+				[326894, 4200334],
+				[326894, 4129217],
+				[251853, 4129217],
+				[251853, 4200334]
+			]
+		]
+	};
 
-  //Filtro los features de la capa que intersecten con miFeature
-  let filter = M.filter.spatial.INTERSECT(miFeature);
-  // Si queremos usar GeoJSON
-  //let filter = M.filter.spatial.INTERSECT(miGeometria);
-  lyProvincias.setFilter(filter);
-
+	//Filtro los features de la capa que intersecten con miFeature
+	let filter = M.filter.spatial.INTERSECT(miFeature);
+	// Si queremos usar GeoJSON
+	//let filter = M.filter.spatial.INTERSECT(miGeometria);
+	lyProvincias.setFilter(filter);
 });
+mapajs.addLayers(lyProvincias);
 ```
 
 También se ofrece la posibilidad de transformar cualquier de estos filtros al estándar CQL, por si se quiere hacer uso de filtrado desde el servidor.
