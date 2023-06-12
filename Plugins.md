@@ -46,7 +46,6 @@ Plugin | Descripción
 [mousesrs](../blob/master/api-ign-js/src/plugins/mousesrs/README.md) | Muestra las coordenadas del ratón sobre el mapa y sistema de referencia.
 [overviewmap](../blob/master/api-ign-js/src/plugins/overviewmap/README.md) | Mapa de localización sobre la vista.
 [popup](../blob/master/api-ign-js/src/plugins/popup/README.md) | Plugin que muestra información sobre el visor y acceso al manual de uso.
-[predefinedzoom](../blob/master/api-ign-js/src/plugins/predefinedzoom/README.md) | Plugin que permite centrar la vista en ún área predefinida.
 [printermap](../blob/master/api-ign-js/src/plugins/printermap/README.md) | Plugin que permite imprimir el mapa mostrado.
 [queryattributes](../blob/master/api-ign-js/src/plugins/queryattributes/README.md) | Plugin aplicar filtros sobre las capas de un mapa y visualizar de forma gráfica las features que cumplen los filtros. Permite guardar consultas, combinarlas y exportar los resultados de estas.
 [rescale](../blob/master/api-ign-js/src/plugins/rescale/README.md) | Utilidad que permite hacer zoom a partir de valores introducidos por el usuario.
@@ -59,11 +58,8 @@ Plugin | Descripción
 [topographicprofile](../blob/master/api-ign-js/src/plugins/topographicprofile/README.md) | Muestra la topografía de una zona marcada por el usuario.
 [transparency](../blob/master/api-ign-js/src/plugins/transparency/README.md) | Plugin que permite aplicar un efecto de transparencia a la capa seleccionada.
 [vectors](../blob/master/api-ign-js/src/plugins/vectors/README.md) | Plugin que permite el dibujo y edición de geometrías sobre un mapa, así como su descarga.
-[viewhistory](../blob/master/api-ign-js/src/plugins/viewhistory/README.md) | Plugin que permite navegar entre las vistas visitadas del mapa (anterior y posterior).
 [viewmanagement](../blob/master/api-ign-js/src/plugins/viewmanagement/README.md) | Plugin que permite utilizar diferentes herramientas de zoom: centrar el mapa en las vistas indicadas, zoom con una caja, navegar entre las vistas visitadas y acercar o alejar a una vista del mapa. 
 [xylocator](../blob/master/api-ign-js/src/plugins/xylocator/README.md) | Herramienta para localizar unas coordenadas sobre el mapa, dadas en un sistema de referencia determinado.
-[zoomextent](../blob/master/api-ign-js/src/plugins/zoomextent/README.md) | Plugin que permite realizar zoom con una caja sobre el mapa.
-[zoompanel](../blob/master/api-ign-js/src/plugins/zoompanel/README.md) | Plugin que ofrece diferentes herramientas de zoom.
 
 En la carpeta principal de cada uno existe un fichero README.md que lo documenta: _descripción_, _ficheros de recursos_ y _ejemplos_.  
 
