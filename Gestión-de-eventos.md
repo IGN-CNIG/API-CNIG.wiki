@@ -1,6 +1,6 @@
 ### Eventos de interacción con la interfaz y del API
 
-La gestión de los eventos en los plugins (extensiones) se suele iniciar en la fachada del control, después de haber compilado el template en el método createView, ya que necesitamos tener acceso a los elementos html de la interfaz del plugin:
+La gestión de los eventos en los plugins (extensiones) se suelen iniciar en la fachada del control, después de haber compilado la plantilla en el método createView, ya que necesitamos tener acceso a los elementos html de la interfaz del plugin:
 
 ```javascript  
 M.control.scaleSelectorControl.prototype.createView = function(map) 
