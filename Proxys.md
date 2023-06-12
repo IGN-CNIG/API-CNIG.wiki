@@ -76,93 +76,9 @@ M.remote.get('https://www.ign.es/wmts/ign-base?request=GetCapabilities&service=W
 Ejemplo uso M.remote.post
 ```javascript
 const data = {
-    "layout": "A3 Horizontal",
-    "outputFormat": "pdf",
-    "attributes": {
-        "title": "prueba",
-        "description": "prueba",
-        "attributionInfo": "",
-        "refsrs": "EPSG:3857 (WGS84)",
-        "printDate": "12/6/2023",
-        "map": {
-            "dpi": 120,
-            "projection": "EPSG:3857",
-            "useAdjustBounds": true,
-            "layers": [
-                {
-                    "type": "Vector",
-                    "style": {
-                        "*": {
-                            "symbolizers": []
-                        },
-                        "version": "2"
-                    },
-                    "geoJson": {
-                        "type": "FeatureCollection",
-                        "features": []
-                    },
-                    "name": "__draw__",
-                    "opacity": 1
-                },
-                {
-                    "opacity": 1,
-                    "baseURL": "http://tile.openstreetmap.org/",
-                    "maxExtent": [
-                        -20037508.342789244,
-                        -20037508.342789244,
-                        20037508.342789244,
-                        20037508.342789244
-                    ],
-                    "tileSize": [
-                        256,
-                        256
-                    ],
-                    "resolutions": [
-                        156543.03392804097,
-                        78271.51696402048,
-                        39135.75848201024,
-                        19567.87924100512,
-                        9783.93962050256,
-                        4891.96981025128,
-                        2445.98490512564,
-                        1222.99245256282,
-                        611.49622628141,
-                        305.748113140705,
-                        152.8740565703525,
-                        76.43702828517625,
-                        38.21851414258813,
-                        19.109257071294063,
-                        9.554628535647032,
-                        4.777314267823516,
-                        2.388657133911758,
-                        1.194328566955879,
-                        0.5971642834779395,
-                        0.29858214173896974
-                    ],
-                    "type": "osm"
-                }
-            ],
-            "bbox": [
-                -1589370.9765324034,
-                4565569.315998836,
-                758774.5323882112,
-                5101240.010221352
-            ]
-        },
-        "xCoordTopLeft": "41º 35' 59'' ",
-        "yCoordTopLeft": "-14º 16' 39'' ",
-        "xCoordTopRight": "41º 35' 59'' ",
-        "yCoordTopRight": "6º 48' 58'' ",
-        "xCoordBotRight": "37º 54' 6'' ",
-        "yCoordBotRight": "6º 48' 58'' ",
-        "xCoordBotLeft": "37º 54' 6'' ",
-        "yCoordBotLeft": "-14º 16' 39'' ",
-        "logo": "",
-        "headerLegend": ""
-    },
-    "outputFilename": "prueba${yyyyMMddhhmmss}"
+...propiedades...   
 };
-M.remote.post('https://componentes.cnig.es/geoprint/print/CNIG/report.pdf?mapeaop=geoprint', data).then((response) => {
+M.remote.post('URL', data).then((response) => {
     console.log(response.text);    
 })
 ``` 
