@@ -11,7 +11,7 @@ mapajs = M.map({
      controls:['scale','location','backgroundlayers']
 });
 
-// Accedemos al OL
+// Accedemos al mapa de OpenLayers
 const mapaOL = mapajs.getMapImpl();
 
 // Puede hacerse lo mismo con los objetos de tipo Layer
