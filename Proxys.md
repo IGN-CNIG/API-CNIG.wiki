@@ -75,7 +75,7 @@ M.remote.get('https://www.ign.es/wmts/ign-base?request=GetCapabilities&service=W
 
 Ejemplo uso M.remote.post
 ```javascript
-const data = const obj = {
+const data = {
     "layout": "A3 Horizontal",
     "outputFormat": "pdf",
     "attributes": {
