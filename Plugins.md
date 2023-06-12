@@ -1,23 +1,23 @@
 Los [**plugins**](https://componentes.cnig.es/api-core/test.html) o componentes son funcionalidades que ofrecen utilidades específicas que, a diferencia de los [controles básicos](../wiki/Controles-b%C3%A1sicos), suelen usarse en escenarios concretos, por lo que se separan del _core_ o núcleo principal de la API para no penalizar con su descarga a quien no los necesite.
 Por esa razón, cada plugin tiene sus propios ficheros de recursos, que deben importarse junto a los del core, tal como se indica en la sección de [primeros pasos de esta wiki](../wiki/1.3.-Primeros-pasos).
 
-Ejemplo de ficheros a añadir para incluir el plugin [ignsearchlocator](../blob/master/api-ign-js/src/plugins/ignsearchlocator/README.md), que habilita las búsquedas de direcciones y topónimos sobre los servicios del IGN. Estas librerías se añaden a las del _core_ o núcleo principal de la API:
+Ejemplo de ficheros a añadir para incluir el plugin [information](../blob/master/api-ign-js/src/plugins/information/README.md), que permite hacer la petición GetFeatureInfo sobre las capas que lo permitan. Estas librerías se añaden a las del _core_ o núcleo principal de la API:
 
 ```html
-<!-- Estilo -->
+<!-- Estilo principal de la API-CORE -->
 <link type="text/css" rel="stylesheet" href="https://componentes.cnig.es/api-core/assets/css/apiign.ol.min.css">
 
-<!-- Estilo para ignsearchlocator-->
-<link href="https://componentes.cnig.es/api-core/plugins/ignsearchlocator/ignsearchlocator.ol.min.css" rel="stylesheet" />
+<!-- Estilo para el plugin information-->
+<link href="https://componentes.cnig.es/api-core/plugins/information/information.ol.min.css" rel="stylesheet" />
 
 ...
 
-<!-- Javascript -->
+<!-- Javascript API-CORE -->
 <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/apiign.ol.min.js"></script>
 <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/configuration.js"></script>
 
-<!-- Javascript ignsearchlocator-->
-<script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/ignsearchlocator/ignsearchlocator.ol.min.js"></script>
+<!-- Javascript plugin information-->
+<script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/information/information.ol.min.js"></script>
 ```
 
 
