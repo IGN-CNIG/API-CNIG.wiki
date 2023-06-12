@@ -22,7 +22,7 @@ Ejemplo de ficheros a añadir para incluir el plugin [information](../blob/maste
 ...
 
 // Una vez importado los ficheros necesarios podemos crear el plugin y añadirlo al mapa:
-const plugin = new M.plugin.Information();
+const plugin = new M.plugin.Information({});
 mapajs.addPlugin(p);
 
 // Podemos obtener todos los plugins añadidos al mapa con el método getPlugins()
