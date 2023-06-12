@@ -8,6 +8,7 @@ API-CORE da soporte a la internacionalización (i18n) a través de la clase M.la
 
 
 ```javascript
+// Ejemplo ampliando idiomas, en este caso añadiendo el Catalán:
 M.language.addTranslation('ca', {
     "scale": {
         "title": "Escala",
