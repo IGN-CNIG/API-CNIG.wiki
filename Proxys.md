@@ -17,6 +17,18 @@ Este proxy devuelve el recurso solicitado en formato [JSONP](https://en.wikipedi
 
 El programador _no necesita hacer uso explícito de este proxy_, la api se hace cargo de llamarlo cuando sea necesario.
 
+Ejemplo:
+```javascript
+<script>
+  function consoleresponse(response) {
+  console.log(response);
+}
+</script>
+
+<script src="https://componentes.cnig.es/api-core/api/proxy?url=https://www.ign.es/wmts/ign-base?request=GetCapabilities&service=WMTSl&callback=consoleresponse"></script>
+
+```
+
 **Proxy POST**  
 
 Para algunas comunicaciones donde se adjunta un alto volumen de información, como por ejemplo en las peticiones [WFS-T](https://es.wikipedia.org/wiki/Web_Feature_Service), no es viable el uso del proxy JSONP, debido a las limitaciones que establecen las peticiones GET. 
