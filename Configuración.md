@@ -17,6 +17,7 @@ Cualquier modificación que se quiera hacer de las configuraciones establecidas 
     });
 ``` 
 ```JavaScript
+   // Cambiando el valor por defecto de M.config.backgroundlayers
    M.config('backgroundlayers', [
     {
         "id": "mapa",
