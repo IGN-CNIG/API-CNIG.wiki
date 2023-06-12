@@ -33,10 +33,14 @@ Como el acceso final al recurso que pide el visualizador lo realiza el proxy, **
 La configuración de los proxys se lleva a cabo en el fichero _configuration.js_. Para cambiar las urls de los mismos y usar otros proxys, después de haber importado dicho fichero, y antes de comenzar con la creación de los mapas, hay que indicar las nuevas urls mediante las siguientes instrucciones:
 
 ```javascript
-// Proxy POST
-M.config('PROXY_POST_URL', '$URL_PROXY_POST');
+//Obtenemos los valores de la configuración del Proxy
+M.config.PROXY_POST_URL // 'https://componentes.cnig.es/api-core/proxyPost'
+M.config.PROXY_URL // 'https://componentes.cnig.es/api-core/api/proxy'
+
+// Cambiar valor a la configuración de Proxy POST
+M.config('PROXY_POST_URL', 'URL_PROXY_POST');
 // Proxy JSONP
-M.config('PROXY_URL', '$URL_PROXY_JSONP');
+M.config('PROXY_URL', 'URL_PROXY_JSONP');
 ```
 También es posible desactivar el uso de proxys:
 
