@@ -4,6 +4,7 @@ La API-CNIG proporciona unas configuraciones por defecto definidas en el fichero
 Cualquier modificación que se quiera hacer de las configuraciones establecidas por defecto, se debe hacer antes de crear el mapa "M.map". Se utiliza el método `M.config([Parámetro], [NuevoValor])` Ejemplos:  
 
 ```JavaScript
+    // Ejemplo cambiando el valor por defecto de M.config.tms
     M.config('tms', {
       base: 'TMS*PNOA-MA*https://tms-pnoa-ma.idee.es/1.0.0/pnoa-ma/{z}/{x}/{-y}.jpeg*true*false*19',
     });
