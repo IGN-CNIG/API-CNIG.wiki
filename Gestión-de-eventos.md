@@ -83,11 +83,12 @@ En la fachada podemos desvincular los eventos, y llamar si es necesario a la des
 ```javascript  
 M.control.scaleselectorControl.prototype.unregisterEvents = function() {
      // desvinculamos eventos de Mapea
-      this.map_.un(M.evt.xxx...
+      this.map_.un(M.evt.NOMBRE_EVENTO);
      // desvinculamos eventos de implementacion
       this.getImpl().unregisterEvents();
    };
 ```
+Ejemplo:
 ```javascript  
 M.impl.control.scaleselectorControl.prototype.unregisterEvents = function() {
    if (!M.utils.isNullOrEmpty(this.facadeMap_)) {
