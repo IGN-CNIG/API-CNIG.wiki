@@ -303,6 +303,17 @@ mapjs.on(M.evt.MOVE, (m) => {
 })
 ```
 
+Evento | Descripción
+---|---
+**M.evt.MOVE_MOUSE** | Evento usado principalmente para saber cuando se mueve el ratón.
+
+**Ejemplo**
+```javascript
+mapjs.on(M.evt.MOVE_MOUSE, (m) => {
+  console.log('Ratón en movimiento');
+});
+```
+
 ### FeatureHandler
 
 El objeto mapa posee un gestor de eventos llamado FeatureHandler desde el que se puede activar y desactivar la selección de objetos geográficos específicos, así como añadir o eliminar una capa vectorial de la gestión de eventos vectoriales:
