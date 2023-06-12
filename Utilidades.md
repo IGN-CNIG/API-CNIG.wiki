@@ -36,7 +36,7 @@ API-CNIG también permite crear notificaciones que solo se muestran durante un d
 Cada *toast* tiene asociado un color y un icono diferente (info: azul, error: rojo, success: verde, warning: amarillo), y permite utilizar los siguientes parámetros:
 
 * **message:** Mensaje que se mostrará en el *toast*.
-* **order:** Indica el orden de accesibilidad del *toast* creado. Por defecto, 300.
+* **order:** Indica el orden (para acceder mediante la tabulación) de accesibilidad del *toast* creado. Por defecto, 300.
 * **time:** Tiempo de aparición del *toast*. Por defecto, 4000 (4 segundos).
 
 ```javascript  
