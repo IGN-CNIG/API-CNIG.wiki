@@ -70,7 +70,7 @@ API-CNIG incluye en el módulo M/utils el método *draggabillyPlugin* para el de
 
 *draggabillyPlugin* consta de los siguientes parámetros:
 * **panel**: Panel del plugin.
-* **handleEl**: Elemento o selector en el que comienza la interacción del arrastre.
+* **handleEl**: Elemento o selector en el que comienza la interacción del arrastre (Identificador).
 
 > :bulb: <a> Se recomienda utilizar el título del panel como elemento o selector de arrastre puesto que el plugin puede contener botones y eventos e interferir en su funcionamiento. </a>
 
