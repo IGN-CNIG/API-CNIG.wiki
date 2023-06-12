@@ -7,9 +7,11 @@ M.control.scaleSelectorControl.prototype.createView = function(map)
 {
   var this_ = this;    
   var promise = new Promise(function(success, fail) {
+// Compilamos la plantilla
     M.template.compile('apicore/plugins/scaleSelector/templates/scaleSelector.html', {
            'vars': {'scales':this_.scales_}
      }).then(function(html) {
+// Una vez tengamos la plantilla compilada tenemos acceso al HTML
           this_.addEvents(html);
           success(html);
      });   
