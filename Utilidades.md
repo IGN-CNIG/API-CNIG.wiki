@@ -177,7 +177,7 @@ mapa.on(M.evt.CLICK, (m) => {
 ***
 ### **Remote**
 
-API-CNIG incluye un mecanismo para realizar peticiones AJAX, haciendo uso de un proxy si este está configurado, evitando de esta forma tener que escribir todo el código para hacer la petición o tener que hacer uso de más librerías que faciliten esta tarea.
+API-CNIG incluye un mecanismo para realizar peticiones AJAX tanto GET como POST, haciendo uso de un proxy si este está configurado, evitando de esta forma tener que escribir todo el código para hacer la petición o tener que hacer uso de más librerías que faciliten esta tarea.
 
 En el siguiente ejemplo se mostrará un diálogo de tipo informativo al realizar una petición GET a catastro cuando se hace click en el mapa en las coordenadas devueltas por el evento click.
 ```javascript
