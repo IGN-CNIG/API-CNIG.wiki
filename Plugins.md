@@ -18,6 +18,18 @@ Ejemplo de ficheros a añadir para incluir el plugin [information](../blob/maste
 
 <!-- Javascript plugin information-->
 <script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/information/information.ol.min.js"></script>
+
+...
+
+// Una vez importado los ficheros necesarios podemos crear el plugin y añadirlo al mapa:
+const plugin = new M.plugin.Information();
+mapajs.addPlugin(p);
+
+// Podemos obtener todos los plugins añadidos al mapa con el método getPlugins()
+mapajs.getPlugins()
+
+// Y podemos eliminar todos/algunos plugins del mapa con el método removePlugins()
+mapajs.removePlugins(mapajs.getPlugins());
 ```
 
 
@@ -62,20 +74,3 @@ Plugin | Descripción
 [xylocator](../blob/master/api-ign-js/src/plugins/xylocator/README.md) | Herramienta para localizar unas coordenadas sobre el mapa, dadas en un sistema de referencia determinado.
 
 En la carpeta principal de cada uno existe un fichero README.md que lo documenta: _descripción_, _ficheros de recursos_ y _ejemplos_.  
-
-**Estructura interna**
-
-Existen unas normas y pautas establecidas para el desarrollo de plugins, que garantizan homogeneidad en su estructura interna, y facilitan el desarrollo de nuevos componentes.
-
-El mapa gestiona los plugins a través de los siguientes métodos:  
-```javascript
-// Añadir plugin al mapa
-var p = new M.plugin.NombrePlugin();
-mapajs.addPlugin(p);
-
-// Obtener plugins del mapa
-var arrayPlugins = mapajs.getPlugins();
-
-// Eliminar plugin del mapa
-mapajs.removePlugins(p);
-```
