@@ -3,6 +3,7 @@ La API provee de un servicio rest que, mediante una url, permite construir un vi
 Por tanto, mediante parámetros en la url podremos configurar un mapa, siendo los parámetros posibles a configurar: 
 
 # **Parámetro layers**
+Indica la(s) capa(s) a cargar.
 
 **Capa WMS**
 - tipoCapa: WMS
@@ -139,6 +140,57 @@ Ejemplo: <a href="https://componentes.cnig.es/api-core/?layers=MBTiles*LEGEND*UR
 - style: base64 del estilo a aplicar (se crea el estilo en JavaScript y se llama al método serialize)
 
 Ejemplo: <a href="https://componentes.cnig.es/api-core/?layers=MBTilesVector*LEGEND*URL*NAME*VISIBILITY*TILESIZE*STYLE">https://componentes.cnig.es/api-core/?layers=MBTilesVector*LEGEND*URL*NAME*VISIBILITY*TILESIZE*STYLE</a>
+
+# **Parámetro zoom**
+Nivel de zoom aplicado.
+- nivelZoom: número entero que indica el nivel de zoom a aplicar
+
+Ejemplo: <a href="https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5">https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5</a>
+
+# **Parámetro center**
+Coordenadas de centrado del mapa. 
+- coordX: coordenada X
+- coordY: coordenada Y
+- dibujar chincheta: 'false' para solo centrar y 'true' para dibujar una chincheta
+
+Ejemplo: <a href="https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544*true&zoom=5">https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544*true&zoom=5</a>
+
+# **Parámetro label**
+Cadena de texto que será visualizada como texto html en un popup en el centro del mapa o en las coordenadas indicadas mediante center.
+- texto: texto a mostrar (soporta código html) 
+
+Ejemplo: <a href="https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5&label=Centro">https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5&label=Centro</a>
+
+# **Parámetro bbox**
+Encuadre de visualización del mapa.
+- minX: coordenada menor eje X
+- minY: coordenada menor eje Y
+- maxX: coordenada mayor eje X
+- maxY: coordenada mayor eje Y 
+
+Ejemplo: <a href="https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&zoom=5&bbox=-682582.6625866239,4477528.242889054,-651702.1031594126,4508408.802316265">https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&zoom=5&bbox=-682582.6625866239,4477528.242889054,-651702.1031594126,4508408.802316265</a>
+
+# **Parámetro maxextent**
+Máxima extensión permitida; a diferencia del bbox, no se dibujará el mapa fuera de los límites establecidos.
+- minX: coordenada menor eje X
+- minY: coordenada menor eje Y
+- maxX: coordenada mayor eje X
+- maxY: coordenada mayor eje Y 
+
+Ejemplo: <a href="https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5&maxextent=96388.1179,3959795.9442,621889.9370,4299792.1070">https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5&maxextent=96388.1179,3959795.9442,621889.9370,4299792.1070</a>
+
+# **Parámetro controls**
+Controles a incluir en el mapa, la petición <a href="https://componentes.cnig.es/api-core/api/actions/controls">https://componentes.cnig.es/api-core/api/actions/controls</a>, devuelve los disponibles.
+Pueden incluirse los siguientes controles, separados por coma:
+- scale: escala numérica
+- scaleLine: escala gráfica
+- panzoom: control de zoom
+- panzoombar: control de zoom con barra de nivel
+- getfeatureinfo: consulta de información sobre capas
+- rotate: rotación del mapa
+- backgroundlayers: selector de capa base
+- location: centrado en la posición del usuario
+<br>:bulb: Más información en <a href='../wiki/Controles-b%C3%A1sicos'>Controles básicos</a>
 
 
 <table>
