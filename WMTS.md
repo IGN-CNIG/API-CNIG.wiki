@@ -56,13 +56,8 @@ Donde:
   * opacity: Opacidad de capa, por defecto 1.
 * **vendorOptions**. Opciones para la biblioteca base. Ejemplo vendorOptions:
 ```javascript
-import { default as OLSourceWMTS } from 'ol/source/WMTS';
 {
- opacity: 0.1,
- source: new OLSourceWMTS({
-   attributions: 'wmts',
-   ...
- })
+ opacity: 0.1
 }
 ```
 **Ejemplo funcional**
