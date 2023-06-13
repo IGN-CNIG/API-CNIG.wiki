@@ -37,9 +37,5 @@ Parámetros options y vendorOptions:
 import OLSourceVector from 'ol/source/Vector';
 {
  opacity: 0.1,
- source: new OLSourceVector({
-   attributions: 'vector',
-   ...
- })
 }
 ```
