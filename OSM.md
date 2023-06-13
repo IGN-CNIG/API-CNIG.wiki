@@ -49,10 +49,6 @@ Parámetros options y vendorOptions:
 import SourceOSM from 'ol/source/OSM';
 {
  opacity: 0.1,
- source: new SourceOSM({
-   attributions: 'osm',
-   ...
- })
 }
 ```
 
