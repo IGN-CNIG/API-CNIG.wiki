@@ -85,7 +85,6 @@ El visualizador añade tantos botones como capas base haya, permitiendo cambiar 
   
 ```https://componentes.cnig.es/api-core/?controls=backgroundlayers```  
 
-**Parámetros disponibles:** https://github.com/IGN-CNIG/API-CNIG/wiki/Parametrizaci%C3%B3n-API-REST
 
 ## API REST base de datos
 API-CNIG proporciona una serie de funcionalidades en relación con la base de datos que se configuran en [config-databases.properties](https://github.com/IGN-CNIG/API-CNIG/blob/develop/api-ign-database/src/main/resources/properties/config-databases.properties). 
