@@ -52,7 +52,6 @@ Por tanto, a la hora de desarrollar un plugin es muy importante llevar a cabo en
 * [Fichero js](../Fichero-js).      
 * [Fichero js Control](../Fichero-js-Control)
 * [i18n](../i18n)
-
 * [impl-js-mipluginControl.js](../wiki/impl-js-mipluginControl.js). 
 
 **Referencias**  
