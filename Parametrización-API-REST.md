@@ -19,6 +19,127 @@ Por tanto, mediante parámetros en la url podremos configurar un mapa, siendo lo
 
 Ejemplo: <a href="https://componentes.cnig.es/api-core/?layers=WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*false**1.3.0*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5">https://componentes.cnig.es/api-core/?layers=WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*true**1.3.0*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5</a>
 
+**Capa WMTS**
+- tipoCapa: WMTS
+- urlServicio: url del servicio
+- nombreCapa: identificador de la capa en el servicio Capabilities
+- Identificador del MatrixSet: sistema de referencia
+- Descripción de la capa: nombre en TOC
+- Transparente: 'false' si es una capa base, 'true' en caso contrario
+- Formato de imagen a consumir: image/jpeg
+- Mostrarse en el TOC: true/false
+- Consultable: true/false
+- Visible: true/false
+
+Ejemplo: <a href="https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5">https://componentes.cnig.es/api-core/?layers=WMTS*http://www.ign.es/wmts/pnoa-ma?*OI.OrthoimageCoverage*GoogleMapsCompatible*imagen*true*image/jpeg*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5</a>
+
+**Capa KML**
+- tipoCapa: KML
+- nombreCapa: nombre del KML
+- urlServicio: url de la capa
+- extract: control de solicitud de info al kml. 'false' (info desactivada), 'true' (info habilitada)
+- Etiquetas: true/false
+- Visible: true/false
+
+Ejemplo: <a href="https://componentes.cnig.es/api-core/?layers=KML*Delegaciones%20IGN*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*true*true">https://componentes.cnig.es/api-core/?layers=KML*Delegaciones%20IGN*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*true*true</a>
+
+**Capa TMS**
+- tipoCapa: TMS
+- nombreCapa: identificador de la capa
+- urlServicio: url del servicio
+- Visible: true/false
+- Transparente: true/false
+- tileGridMaxZoom: indica el valor máximo de zoom a poder visualizar (los zooms superiores se generan aumentando el último).
+
+Ejemplo: <a href="https://componentes.cnig.es/api-core/?layers=TMS*TMSBaseIGN*https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg*true*false*17">https://componentes.cnig.es/api-core/?layers=TMS*TMSBaseIGN*https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg*true*false*17</a>
+
+**Capa XYZ**
+- tipoCapa: XYZ
+- NombreCapa: identificador de la capa
+- urlServicio: url del servicio
+- Visible: true/false
+- Transparente: true/false
+
+Ejemplo: <a href="https://componentes.cnig.es/api-core/?layers=XYZ*PNOA-MA*https://tms-pnoa-ma.idee.es/1.0.0/pnoa-ma/{z}/{x}/{-y}.jpeg*true*false">https://componentes.cnig.es/api-core/?layers=XYZ*PNOA-MA*https://tms-pnoa-ma.idee.es/1.0.0/pnoa-ma/{z}/{x}/{-y}.jpeg*true*false</a>
+
+**Capa WFS**
+- tipoCapa: WFS / WFST
+- nombreLeyenda: nombre que aparecerá en la leyenda
+- url: url del servicio
+- namespace:name: nombre de la capa con namespace
+- geometry: tipo de geometría, MPOINT, MLINE o MPOLYGON
+- ids: identificadores por los que queremos filtrar los features
+- cql: sentencia CQL para filtrar los features
+- style: base64 del estilo a aplicar (se crea el estilo en JavaScript y se llama al método serialize)
+
+Ejemplo: <a href="https://componentes.cnig.es/api-core/?layers=WFST*Campamentos*http://geostematicos-sigc.juntadeandalucia.es/geoserver/sepim/ows?*sepim:campamentos*MPOINT">https://componentes.cnig.es/api-core/?layers=WFST*Campamentos*http://geostematicos-sigc.juntadeandalucia.es/geoserver/sepim/ows?*sepim:campamentos*MPOINT</a>
+
+**Capa OSM**
+- tipoCapa: OSM
+
+Ejemplo: <a href="https://componentes.cnig.es/api-core/?layers=OSM">https://componentes.cnig.es/api-core/?layers=OSM</a>
+
+**Capa MVT**
+- tipoCapa: MVT
+- urlServicio: url de la capa
+- nombreCapa: nombre del MVT
+- Proyección: SRS usado por la capa
+
+Ejemplo: <a href="https://componentes.cnig.es/api-core/?layers=MVT*https://ahocevar.com/geoserver/gwc/service/tms/1.0.0/ne:ne_10m_admin_0_countries@EPSG%3A900913@pbf/{z}/{x}/{-y}.pbf*vectortile">https://componentes.cnig.es/api-core/?layers=MVT*https://ahocevar.com/geoserver/gwc/service/tms/1.0.0/ne:ne_10m_admin_0_countries@EPSG%3A900913@pbf/{z}/{x}/{-y}.pbf*vectortile</a>
+
+**Capa GeoJSON**
+- tipoCapa: GeoJSON
+- nombreCapa: nombre del GeoJSON
+- urlServicio: url de la capa
+- extract: control de solicitud de info al GeoJSON. 'false' (info desactivada), 'true' (info habilitada)
+- style: base64 del estilo a aplicar (se crea el estilo en JavaScript y se llama al método serialize)
+
+Ejemplo: <a href="https://componentes.cnig.es/api-core/?layers=GeoJSON*provincias*https://github.com/codeforgermany/click_that_hood/raw/main/public/data/spain-provinces.geojson*true">https://componentes.cnig.es/api-core/?layers=GeoJSON*provincias*https://github.com/codeforgermany/click_that_hood/raw/main/public/data/spain-provinces.geojson*true</a>
+<br>
+Ejemplo con el parámetro style: <a
+        href="https://componentes.cnig.es/api-core/?layers=GeoJSON*provincias*https://github.com/codeforgermany/click_that_hood/raw/main/public/data/spain-provinces.geojson*true*eyJwYXJhbWV0ZXJzIjpbeyJmaWxsIjp7ImNvbG9yIjoicmdiYSgyNTUsIDI1NSwgMjU1LCAwLjQpIiwib3BhY2l0eSI6MC40fSwic3Ryb2tlIjp7ImNvbG9yIjoiI0ZGRDczMyIsIndpZHRoIjoxLjV9LCJyYWRpdXMiOjV9XSwiZGVzZXJpYWxpemVkTWV0aG9kIjoiKChzZXJpYWxpemVkUGFyYW1ldGVycykgPT4gTS5zdHlsZS5TaW1wbGUuZGVzZXJpYWxpemUoc2VyaWFsaXplZFBhcmFtZXRlcnMsICdNLnN0eWxlLlBvbHlnb24nKSkifQ==">
+        https://componentes.cnig.es/api-core/?layers=GeoJSON*provincias*https://github.com/codeforgermany/click_that_hood/raw/main/public/data/spain-provinces.geojson*true*eyJwYXJhbWV0ZXJzIjpbeyJmaWxsIjp7ImNvbG9yIjoicmdiYSgyNTUsIDI1NSwgMjU1LCAwLjQpIiwib3BhY2l0eSI6MC40fSwic3Ryb2tlIjp7ImNvbG9yIjoiI0ZGRDczMyIsIndpZHRoIjoxLjV9LCJyYWRpdXMiOjV9XSwiZGVzZXJpYWxpemVkTWV0aG9kIjoiKChzZXJpYWxpemVkUGFyYW1ldGVycykgPT4gTS5zdHlsZS5TaW1wbGUuZGVzZXJpYWxpemUoc2VyaWFsaXplZFBhcmFtZXRlcnMsICdNLnN0eWxlLlBvbHlnb24nKSkifQ==</a>
+
+**Capa OGCAPIFeatures**
+- tipoCapa: OGCAPIFeatures
+- nombreLeyenda: nombre que aparecerá en la leyenda
+- urlServicio: url al servicio OGCAPIFeatures
+- nombreCapa: nombre de la capa OGCAPIFeatures
+- límite: límite de features a mostrar en la capa
+- bbox: filtro para mostrar los resultados de un bbox específico
+- id: filtro por ID para un feature
+- offset: determina desde que número comenzará a leer los features
+- formato: formato de respuesta de los objetos geográficos
+- estilo: estilo en Base64 para aplicar a la capa
+- filtrosCondicionales: filtro de condiciones literales
+
+Ejemplo: <a href="https://componentes.cnig.es/api-core/?layers=OSM,OGCAPIFeatures*Capa*https://api-features.idee.es/collections/*hidrografia/Falls*30***10*json*eyJwYXJhbWV0ZXJzIjpbeyJyYWRpdXMiOjUsImZpbGwiOnsiY29sb3IiOiJvcmFuZ2UiLCJvcGFjaXR5IjoiMC44In0sInN0cm9rZSI6eyJjb2xvciI6InJlZCIsIndpZHRoIjoxfX1dLCJkZXNlcmlhbGl6ZWRNZXRob2QiOiIoKHNlcmlhbGl6ZWRQYXJhbWV0ZXJzKSA9PiBNLnN0eWxlLlNpbXBsZS5kZXNlcmlhbGl6ZShzZXJpYWxpemVkUGFyYW1ldGVycywgJ00uc3R5bGUuUG9pbnQnKSkifQ==">https://componentes.cnig.es/api-core/?layers=OSM,OGCAPIFeatures*Capa*https://api-features.idee.es/collections/*hidrografia/Falls*30***10*json*eyJwYXJhbWV0ZXJzIjpbeyJyYWRpdXMiOjUsImZpbGwiOnsiY29sb3IiOiJvcmFuZ2UiLCJvcGFjaXR5IjoiMC44In0sInN0cm9rZSI6eyJjb2xvciI6InJlZCIsIndpZHRoIjoxfX1dLCJkZXNlcmlhbGl6ZWRNZXRob2QiOiIoKHNlcmlhbGl6ZWRQYXJhbWV0ZXJzKSA9PiBNLnN0eWxlLlNpbXBsZS5kZXNlcmlhbGl6ZShzZXJpYWxpemVkUGFyYW1ldGVycywgJ00uc3R5bGUuUG9pbnQnKSkifQ==</a>
+
+**Capa MBTiles**
+- tipoCapa: MBTiles
+- nombreLeyenda: nombre que aparecerá en la leyenda
+- urlServicio: url al servicio MBTiles
+- nombreCapa: nombre de la capa MBTiles
+- Transparente: 'false' si es una capa base, 'true' en caso contrario
+- Visible: true/false
+- opacidad: opacidad de la capa
+- maxZoomLevel: zoom máximo aplicable a la capa
+- maxExtent: máxima extensión de la capa
+- tileSize: tamaño de la tesela
+
+Ejemplo: <a href="https://componentes.cnig.es/api-core/?layers=MBTiles*LEGEND*URL*NAME*TRANSPARENT*VISIBILITY*OPACITY*MAXZOOMLEVEL*MAXEXTENT*TILESIZE">https://componentes.cnig.es/api-core/?layers=MBTiles*LEGEND*URL*NAME*TRANSPARENT*VISIBILITY*OPACITY*MAXZOOMLEVEL*MAXEXTENT*TILESIZE</a>
+
+**Capa MBTilesVector**
+- tipoCapa: MBTilesVector
+- nombreLeyenda: nombre que aparecerá en la leyenda
+- urlServicio: url al servicio MBTilesVector
+- nombreCapa: nombre de la capa MBTilesVector
+- Visible: true/false
+- tileSize: tamaño de la tesela
+- style: base64 del estilo a aplicar (se crea el estilo en JavaScript y se llama al método serialize)
+
+Ejemplo: <a href="https://componentes.cnig.es/api-core/?layers=MBTilesVector*LEGEND*URL*NAME*VISIBILITY*TILESIZE*STYLE">https://componentes.cnig.es/api-core/?layers=MBTilesVector*LEGEND*URL*NAME*VISIBILITY*TILESIZE*STYLE</a>
+
 
 <table>
              <tbody>
