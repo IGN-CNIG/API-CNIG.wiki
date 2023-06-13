@@ -64,6 +64,11 @@ Donde:
   * style: estilo de la capa.
   * displayInLayerSwitcher: indica si la capa se muestra en el selector de capas.
 * **vendorOptions**: opciones para la biblioteca base.
+```javascript
+{
+ opacity: 0.1,
+}
+```
 
 **Ejemplo de uso del parámetro tileLoadFunction:**
 
