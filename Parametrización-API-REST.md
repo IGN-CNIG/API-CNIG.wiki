@@ -2,6 +2,23 @@ La API provee de un servicio rest que, mediante una url, permite construir un vi
 
 Por tanto, mediante parámetros en la url podremos configurar un mapa, siendo los parámetros posibles a configurar: 
 
+# **Parámetro layers**
+
+**Capa WMS**
+- tipoCapa: WMS
+- nombreLeyenda: nombre que aparecerá en la leyenda
+- urlServicio: url del servicio
+- nombreCapa: nombre de la capa
+- transparente: 'false' si es una capa base, 'true' en caso contrario
+- tiledo: 'true' si queremos dividir la capa en tiles, 'false' en caso contrario
+- userMaxExtent: extensión máxima dada por el usuario
+- version: versión de la capa
+- Mostrarse en el TOC: true/false
+- Consultable: true/false
+- Visible: true/false
+
+Ejemplo: <a href="https://componentes.cnig.es/api-core/?layers=WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*false**1.3.0*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5">https://componentes.cnig.es/api-core/?layers=WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*true**1.3.0*true*true*true&center=-1264453.9015709583,4323899.840546544&zoom=5</a>
+
 
 <table>
              <tbody>
