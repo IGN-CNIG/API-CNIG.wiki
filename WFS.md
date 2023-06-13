@@ -56,10 +56,6 @@ Donde:
 import OLSourceVector from 'ol/source/Vector';
 {
  opacity: 0.1,
- source: new OLSourceVector({
-   attributions: 'wfs',
-   ...
- })
 }
 ```
 
