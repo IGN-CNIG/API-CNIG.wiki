@@ -50,13 +50,8 @@ Donde:
   * maxZoom: Zoom máximo aplicable a la capa.
 * **vendorOptions**: Opciones para la biblioteca base. Ejemplo vendorOptions:
 ```javascript
-import XYZSource from 'ol/source/XYZ';
 {
  opacity: 0.1,
- source: new XYZSource({
-   attributions: 'xyz',
-   ...
- })
 }
 ```
 **Ejemplo funcional**
