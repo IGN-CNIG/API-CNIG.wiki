@@ -14,11 +14,11 @@ Creará la estructura de directorios y los ficheros necesarios para la construcc
 
 En este punto, deberemos desarrollar la funcionalidad específica de nuestro plugin. 
 
-Usando el comando `npm install` y `npm start` para empezar el desarrollo.
+Usando el comando `npm install` (para instalar las dependencias) y `npm start` para lanzar el test del plugin) para empezar el desarrollo.
 
 Para generar el plugin compilado se ejecutará el comando `npm run build`.
 
-Al ejecutar el comando `npm start` automáticamente se nos abrirá el test de desarrollo y si se quiere acceder al test de producción se tendrá que cambiar la URL en el navegador apuntando al fichero `prod.html` (es necesario que el plugin este compilado antes).
+Al ejecutar el comando `npm start` automáticamente se nos abrirá el test de desarrollo en el navegador y si se quiere acceder al test de producción se tendrá que cambiar la URL en el navegador apuntando al fichero `prod.html` (es necesario que el plugin este compilado antes).
 
 Se tienen que tener en cuenta los requisitos de desarrollo sobre la fachada y la implementación.
 
@@ -50,7 +50,7 @@ Por tanto, a la hora de desarrollar un plugin es muy importante llevar a cabo en
 **Ficheros destacados para la configuración de plugins**
 * [Fichero css](../wiki/Fichero-css).     
 * [Fichero js](../wiki/Fichero-js).      
-* [Fichero js Control](../wiki/Fichero-js-Control)
+* [Fichero js Control](../Fichero-js-Control)
 * [i18n](../wiki/i18n)
 
 * [impl-js-mipluginControl.js](../wiki/impl-js-mipluginControl.js). 
