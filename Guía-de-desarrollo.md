@@ -48,10 +48,10 @@ Por tanto, a la hora de desarrollar un plugin es muy importante llevar a cabo en
 └── ...
 ```
 **Ficheros destacados para la configuración de plugins**
-* [Fichero css](../wiki/Fichero-css).     
-* [Fichero js](../wiki/Fichero-js).      
+* [Fichero css](../Fichero-css).     
+* [Fichero js](../Fichero-js).      
 * [Fichero js Control](../Fichero-js-Control)
-* [i18n](../wiki/i18n)
+* [i18n](../i18n)
 
 * [impl-js-mipluginControl.js](../wiki/impl-js-mipluginControl.js). 
 
