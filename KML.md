@@ -46,13 +46,8 @@ Los parametros indicados corresponden a:
   * opacity. Opacidad de capa, por defecto 1.
 * **vendorOptions**: Opciones para la biblioteca base. Ejemplo vendorOptions:
 ```javascript
-import OLSourceVector from 'ol/source/Vector';
 {
  opacity: 0.1,
- source: new OLSourceVector({
-   attributions: 'kml',
-   ...
- })
 }
 ```
 
