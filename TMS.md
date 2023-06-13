@@ -53,10 +53,6 @@ Donde:
 import XYZSource from 'ol/source/XYZ';
 {
  opacity: 0.1,
- source: new XYZSource({
-   attributions: 'tms',
-   ...
- })
 }
 ```
 
