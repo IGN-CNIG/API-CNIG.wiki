@@ -84,13 +84,8 @@ Los parámetros **url** y **name** especifican la url del servicio y el nombre d
   * animated: Define si la capa está animada, el valor predeterminado es falso.
 * **vendorOptions**: Opciones para la biblioteca base. Ejemplo vendorOptions:
 ```javascript
-import OLSourceTileWMS from 'ol/source/TileWMS';
 {
- opacity: 0.1,
- source: new OLSourceTileWMS({
-   attributions: 'wms',
-   ...
- })
+ opacity: 0.1, // Cambia la opacidad de la capa
 }
 ```
 
