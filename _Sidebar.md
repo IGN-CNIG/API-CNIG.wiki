@@ -99,7 +99,7 @@
 
 [**6. PARAMETRIZACIÓN VISUALIZADORES**](Parametrización-visualizadores) 
 
-[**7. SOLUCIÓN DE PROBLEMAS**](Solucion-de-problemas)  
+[**7. SOLUCIÓN DE PROBLEMAS**](Solución-de-problemas)  
 
 [**8. GUÍA DE DESARROLLO**](Guía-de-desarrollo)  
 &nbsp;  [**> Guía de desarrollo de plugins**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-de-desarrollo#gu%C3%ADa-de-desarrollo-de-plugins)  
