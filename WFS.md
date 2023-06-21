@@ -45,6 +45,7 @@ Donde:
 ```javascript
 capa.extract = true; // activa consulta
 capa.extract = false; // desactiva consulta
+console.log(capa.extract); // muestra el estado de la propiedad
 ```
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * getFeatureOutputFormat: Formato de los objetos geográficos, por defecto 'application/json'.
