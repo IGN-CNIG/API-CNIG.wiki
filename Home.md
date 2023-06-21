@@ -137,15 +137,6 @@ A continuación se muestra un ejemplo base completo de la explotación de la API
     </script>
 </body>
 
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-CTLHMMB5YT"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-CTLHMMB5YT');
-</script>
-
 </html>
 
 ```
