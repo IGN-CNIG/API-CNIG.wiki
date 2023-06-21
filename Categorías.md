@@ -1,5 +1,8 @@
 Una capa categorizada es una capa cuya simbología se establece asociando un estilo a cada elemento o feature en base al valor de un atributo del mismo. 
 
+![categoria](https://github.com/IGN-CNIG/API-CNIG/assets/50570110/11269891-b809-4205-abf8-3b5bc2fbcebd)
+
+
 Por tanto, para definir ese tipo de simbología, es necesario especificar al menos el **Atributo** del feature por el cual se va a realizar la categorización. Y de manera opcional, la relación de **Valores/Estilos** para la representación de los diferentes valores del atributo. 
 
 Así, para categorizar por ejemplo una capa poligonal de municipios de Andalucía, de modo que a cada elemento se le diera un color en función de la provincia a la que pertenece, que viene indicado en uno de sus atributos:
