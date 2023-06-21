@@ -78,6 +78,7 @@ const mbtilevector = new M.layer.MBTilesVector(
     legend: 'Capa',
     url: '<url de la capa>',
   },
+  // aplica un estilo a la capa
   {
     style: {
       point: {
@@ -94,7 +95,7 @@ const mbtilevector = new M.layer.MBTilesVector(
     }
   },
   {
-    opacity: 0.5
+    opacity: 0.5 // aplica opacidad a la capa
   }
 );
 mapa.addLayers(mbtilevector);
