@@ -53,6 +53,15 @@ Donde:
 
 ### Ejemplo completo de creación de capa OSM:
 ```javascript
+    const layer = new M.layer.OSM({
+        name: 'OSM',
+        legend: 'OSM',
+        transparent: true,
+        url: 'https://a.tile.openstreetmap.org/{z}/{x}/{y}.png',
+        matrixSet: 'EPSG:3857',
+    },{
+      displayInLayerSwitcher: false
+    },{opacity:0.5});
 ```
 
 
