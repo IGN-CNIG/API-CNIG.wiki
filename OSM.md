@@ -30,7 +30,7 @@ const layer = new M.layer.OSM({
  
 mapjs.addLayers(layer);
 ```
-Parámetros options y vendorOptions:
+Donde:
 * **name**: Nombre de la capa en la leyenda.
 * **legend**: Indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.
 * **transparent**: Falso si es una capa base, verdadero en caso contrario.
