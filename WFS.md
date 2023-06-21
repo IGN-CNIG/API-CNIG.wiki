@@ -42,6 +42,10 @@ Donde:
   * Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo extract a _true_, para que no sólo se active nuestro manejador.
 
   * Las capas WFS cuenta con métedos get y set para modificar el extract.
+```javascript
+capa.extract = true; // activa consulta
+capa.extract = false; // desactiva consulta
+```
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * getFeatureOutputFormat: Formato de los objetos geográficos, por defecto 'application/json'.
   * describeFeatureTypeOutputFormat: Describe el formato de salida de los objetos geográficos.
