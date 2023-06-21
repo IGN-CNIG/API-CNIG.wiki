@@ -89,6 +89,20 @@ Los parámetros **url** y **name** especifican la url del servicio y el nombre d
 }
 ```
 
+### Ejemplo completo de creación de capa WMS:
+```javascript
+const layer = new M.layer.WMS({
+  url: 'https://www.ign.es/wms-inspire/unidades-administrativas?',
+  name: 'AU.AdministrativeUnit',
+  legend: 'Unidades Administrativas',
+  tiled: false,
+}, {
+  maxZoom: 10
+}, {
+  opacity: 0.5
+})
+```
+
 Opcionalmente, pueden especificarse las **resoluciones mínima y máxima** de dibujado de las capas, con lo que se establecerían los niveles de zoom en los que sería visible. Esto se hace en un segundo array de opciones, mediante los parámetros 'maxResolution' y 'minResolution':  
 
 ```javascript
