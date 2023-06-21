@@ -97,9 +97,9 @@ const layer = new M.layer.WMS({
   legend: 'Unidades Administrativas',
   tiled: false,
 }, {
-  maxZoom: 10
+  maxZoom: 10 // aplica nivel máximo de zoom aplicable a la capa
 }, {
-  opacity: 0.5
+  opacity: 0.5 // aplica opacidad a la capa
 })
 ```
 
