@@ -51,4 +51,20 @@ Ejemplo vendorOptions:
       cql: 'id IN (3,5)',
   }
 ```
-  
+### Ejemplo completo de creación de capa OGCAPIFeatures:
+```javascript
+const layer = new M.layer.OGCAPIFeatures({
+  url: 'https://api-features.idee.es/collections/',
+  name: 'hidrografia/Falls',
+  legend: 'Capa OGCAPIFeatures',
+  limit: 20
+}, {
+  style: new M.style.Point({
+    fill: {
+      color: 'red',
+    }
+  })
+}, {
+  opacity: 0.5
+});
+```
