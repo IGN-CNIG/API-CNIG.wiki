@@ -66,20 +66,21 @@ console.log(capa.extract); // muestra el estado de la propiedad
 ### Ejemplo completo de creación de capa WFS:
 ```javascript
 const layer = new M.layer.WFS({
-  url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?",
+  url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?", 
   namespace: "tematicos",
   name: "Provincias",
   legend: "Provincias",
   geometry: 'MPOLYGON',
   ids: "3,4"
 }, {
+  // aplica un estilo a la capa
  style: new M.style.Polygon({
     fill: {
       color: 'red'
     }
   })
 }, {
-  opacity: 0.5
+  opacity: 0.5 // aplica opacidad a la capa
 });
 ```
 
