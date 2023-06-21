@@ -92,6 +92,9 @@ const mbtilevector = new M.layer.MBTilesVector(
         radius: 5,
       }
     }
+  },
+  {
+    opacity: 0.5
   }
 );
 mapa.addLayers(mbtilevector);
