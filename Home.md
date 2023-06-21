@@ -20,7 +20,8 @@ A continuación se muestra un ejemplo base completo de la explotación de la API
 ```html
 <!DOCTYPE html>
 <html lang="en">
-   <head>
+
+<head>
       <meta charset="UTF-8">
       <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
       <meta http-equiv="X-UA-Compatible" content="IE=edge" />
@@ -59,95 +60,92 @@ A continuación se muestra un ejemplo base completo de la explotación de la API
       <script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/viewmanagement/viewmanagement.ol.min.js"></script>
       <script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/mousesrs/mousesrs.ol.min.js"></script>
       <script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/toc/toc.ol.min.js"></script>
-      <script type="text/javascript">
-         // Configuración del mapa
-         const map = M.map({
-             container: 'mapjs', //id del contenedor del mapa
-             // Controles para añadir al mapa
-             controls: ['panzoom', 'scale*true', 'scaleline', 'rotate', 'location', 'backgroundlayers', 'getfeatureinfo'],
-             // Gestión de zoom (zoom, maxZoom y minZoom)
-             zoom: 5,
-             maxZoom: 20,
-             minZoom: 4,
-             // Realiza un centrado en el mapa
-             center: [-467062.8225, 4683459.6216],
-         });
-         // Configuración de las capas para añadir al mapa
-         const layerinicial = new M.layer.WMS({
-             url: 'https://www.ign.es/wms-inspire/unidades-administrativas?',
-             name: 'AU.AdministrativeBoundary',
-             legend: 'Limite administrativo',
-             tiled: false,
-         }, {});
-         
-         const layerUA = new M.layer.WMS({
-             url: 'https://www.ign.es/wms-inspire/unidades-administrativas?',
-             name: 'AU.AdministrativeUnit',
-             legend: 'Unidad administrativa',
-             tiled: false
-         }, {});
-         
-         const ocupacionSuelo = new M.layer.WMTS({
-             url: 'https://wmts-mapa-lidar.idee.es/lidar',
-             name: 'EL.GridCoverageDSM',
-             legend: 'Modelo Digital de Superficies LiDAR',
-             matrixSet: 'GoogleMapsCompatible',
-             visibility: false,
-         }, {});
-         
-         
-         const kml = new M.layer.KML({
-           url: 'https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml',
-           name:  'delegacionesIGN',
-           extract: false,
-           legend: 'Delegaciones IGN',
-           transparent: true,
-         });
-         
-         // Se añaden las capas al mapa
-         map.addLayers([ocupacionSuelo, layerinicial, layerUA, kml]);
-         
-         // Configuración de los plugins para añadir al mapa
-         const pluginLocator = new M.plugin.Locator({
-             position: 'TL',
-         	collapsed: true,
-             collapsible: true,
-         });
-         
-         const pluginAttributions = new M.plugin.Attributions({
-             mode: 1,
-             scale: 10000,
-         });
-         
-         const pluginShareMap = new M.plugin.ShareMap({
-             baseUrl: 'https://componentes.ign.es/api-core/',
-             position: 'BR',
-         });
-         
-         const pluginViewManagement = new M.plugin.ViewManagement();
-         
-         const pluginMouseSRS = new M.plugin.MouseSRS({
-             srs: 'EPSG:4326',
-             label: 'WGS84',
-             precision: 6,
-             geoDecimalDigits: 4,
-             utmDecimalDigits: 2,
-         });
-         
-         const pluginTOC = new M.plugin.TOC({
-             collapsible: true,
-             collapsed: true,
-         });
-         
-         // Se añaden los plugins al mapa
-         map.addPlugin(pluginLocator);
-         map.addPlugin(pluginAttributions);
-         map.addPlugin(pluginShareMap);
-         map.addPlugin(pluginViewManagement);
-         map.addPlugin(pluginMouseSRS);
-         map.addPlugin(pluginTOC);
-      </script>
-   </body>
+    
+    <script type="text/javascript">
+        const map = M.map({
+            container: 'mapjs',
+            controls: ['panzoom', 'scale*true', 'scaleline', 'rotate', 'location', 'backgroundlayers', 'getfeatureinfo'],
+            zoom: 5,
+            maxZoom: 20,
+            minZoom: 4,
+            center: [-467062.8225, 4683459.6216],
+        });
+
+        const layerinicial = new M.layer.WMS({
+            url: 'https://www.ign.es/wms-inspire/unidades-administrativas?',
+            name: 'AU.AdministrativeBoundary',
+            legend: 'Limite administrativo',
+            tiled: false,
+        }, {});
+
+        const layerUA = new M.layer.WMS({
+            url: 'https://www.ign.es/wms-inspire/unidades-administrativas?',
+            name: 'AU.AdministrativeUnit',
+            legend: 'Unidad administrativa',
+            tiled: false
+        }, {});
+
+        const ocupacionSuelo = new M.layer.WMTS({
+            url: 'https://wmts-mapa-lidar.idee.es/lidar',
+            name: 'EL.GridCoverageDSM',
+            legend: 'Modelo Digital de Superficies LiDAR',
+            matrixSet: 'GoogleMapsCompatible',
+            visibility: false,
+        }, {});
+
+
+        const kml = new M.layer.KML({
+          url: 'https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml',
+          name:  'delegacionesIGN',
+          extract: false,
+          legend: 'Delegaciones IGN',
+          transparent: true,
+        });
+
+        map.addLayers([ocupacionSuelo, layerinicial, layerUA, kml]);
+
+        const pluginAttributions = new M.plugin.Attributions({
+            mode: 1,
+            scale: 10000,
+        });
+
+        const pluginShareMap = new M.plugin.ShareMap({
+            baseUrl: 'https://componentes.ign.es/api-core/',
+            position: 'BR',
+        });
+
+        const pluginViewManagement = new M.plugin.ViewManagement();
+
+        const pluginMouseSRS = new M.plugin.MouseSRS({
+            srs: 'EPSG:4326',
+            label: 'WGS84',
+            precision: 6,
+            geoDecimalDigits: 4,
+            utmDecimalDigits: 2,
+        });
+
+        const pluginTOC = new M.plugin.TOC({
+            collapsible: true,
+            collapsed: true,
+        });
+
+        map.addPlugin(pluginAttributions);
+        map.addPlugin(pluginShareMap);
+        map.addPlugin(pluginViewManagement);
+        map.addPlugin(pluginMouseSRS);
+        map.addPlugin(pluginTOC);
+    </script>
+</body>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CTLHMMB5YT"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-CTLHMMB5YT');
+</script>
+
 </html>
 
 ```
