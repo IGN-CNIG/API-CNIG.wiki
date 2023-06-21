@@ -32,13 +32,8 @@ Parámetros disponibles:
   * style: Define el estilo de la capa.
 * **vendorOptions**: Opciones para la biblioteca base. Ejemplo vendorOptions:
 ```javascript
-import OLSourceVector from 'ol/source/Vector';
 {
  opacity: 0.1,
- source: new OLSourceVector({
-   attributions: 'geojson',
-   ...
- })
 }
 ```
 
