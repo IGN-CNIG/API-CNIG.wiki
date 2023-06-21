@@ -26,6 +26,11 @@ Donde:
   * Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo extract a _true_, para que no sólo se active nuestro manejador.
 
   * Las capas MVT cuenta con métedos _GET_ y _SET_ para modificar el extract.
+```javascript
+capa.extract = true; // activa consulta
+capa.extract = false; // desactiva consulta
+console.log(capa.extract); // muestra el estado de la propiedad
+```
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * style: Define el estilo de la capa.
   * minZoom. Zoom mínimo aplicable a la capa.
