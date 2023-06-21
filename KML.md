@@ -61,9 +61,9 @@ const delegaciones = new M.layer.KML({
   url: 'https://www.ign.es/web/resources/delegaciones/DelegacionesIGN-APICNIG.kml',
   name: "capaKML",
 }, {
-  visibility: true
+  visibility: true // muestra la capa visible
 }, {
-  opacity: 0.5
+  opacity: 0.5   // aplica un opacidad a la capa
 });
 ```
 Los métodos de mapa _getKML(layer)_ y _removeKML(layer)_ permiten gestionar las capas KML existentes.  
