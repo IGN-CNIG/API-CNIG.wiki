@@ -30,7 +30,7 @@ Parámetros disponibles:
   * displayInLayerSwitcher: Indica si la capa se muestra en el selector de capas.
   * opacity: Opacidad de capa, por defecto 1.
   * style: Define el estilo de la capa.
-* **vendorOptions**: Opciones para la biblioteca base. Ejemplo vendorOptions:
+* **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
 ```javascript
 {
  opacity: 0.1,
