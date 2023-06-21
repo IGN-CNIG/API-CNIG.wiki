@@ -51,13 +51,14 @@ const mvt = new M.layer.MVT({
   name: 'Capa MVT',
   projection: 'EPSG:3857',
 }, {
+  // aplica un estilo a la capa
   style: new M.style.Polygon({
     fill: {
       color: 'red'
     }
   })
 }, {
-  opacity: 0.5
+  opacity: 0.5 // aplica opacidad a la capa
 });
 ```
 
