@@ -38,3 +38,20 @@ Parámetros options y vendorOptions:
  opacity: 0.1,
 }
 ```
+
+### Ejemplo completo de creación de capa Vector:
+```javascript
+const capaVectorial = new M.layer.Vector({
+  name: 'capaVectorial'
+}, {
+  style: new M.style.Point({
+    radius: 5,
+    fill: {
+      color: 'red'
+    }
+  })
+}, {
+  opacity: 0.5,
+});
+```
+
