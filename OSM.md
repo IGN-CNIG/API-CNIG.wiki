@@ -44,13 +44,15 @@ Parámetros options y vendorOptions:
   * transparent: Falso si es una capa base, verdadero en caso contrario.
   * maxExtent: La medida en que restringe la visualización a una región específica.
   * legend: Indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.
-* **vendorOptions**: Opciones para la biblioteca base. Ejemplo vendorOptions:
+* **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
 ```javascript
-import SourceOSM from 'ol/source/OSM';
 {
  opacity: 0.1,
 }
 ```
 
+### Ejemplo completo de creación de capa OSM:
+```javascript
+```
 
 
