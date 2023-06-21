@@ -59,12 +59,13 @@ const layer = new M.layer.OGCAPIFeatures({
   legend: 'Capa OGCAPIFeatures',
   limit: 20
 }, {
+  // aplica un estilo a la capa
   style: new M.style.Point({
     fill: {
       color: 'red',
     }
   })
 }, {
-  opacity: 0.5
+  opacity: 0.5 // aplica opacidad a la capa
 });
 ```
