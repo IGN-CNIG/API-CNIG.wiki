@@ -33,13 +33,28 @@ Donde:
   * visibility. Define si la capa es visible o no. Verdadero por defecto.
   * displayInLayerSwitcher. Indica si la capa se muestra en el selector de capas.
   * opacity. Opacidad de capa, por defecto 1.
-* **vendorOptions**: Opciones para la biblioteca base. Ejemplo vendorOptions:
+* **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
 ```javascript
-import OLSourceVector from 'ol/source/Vector';
 {
  opacity: 0.1,
 }
 ```  
+### Ejemplo completo de creación de capa MVT:
+```javascript
+const mvt = new M.layer.MVT({
+  url: 'https://vts.larioja.org/rioja/{z}/{x}/{y}.pbf',
+  name: 'Capa MVT',
+  projection: 'EPSG:3857',
+}, {
+  style: new M.style.Polygon({
+    fill: {
+      color: 'red'
+    }
+  })
+}, {
+  opacity: 0.5
+});
+```
 
 **Ejemplo funcional**
 * [Servicio Teselado Vectorial](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/MVT01.html)
