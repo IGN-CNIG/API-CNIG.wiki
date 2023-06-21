@@ -70,9 +70,9 @@ const layer = new M.layer.WMTS({
   matrixSet: "EPSG:25830",
   legend: "PNOA"
 }, {
-  format: 'image/png'
+  format: 'image/png' // formato de la imagen
 }, {
-  opacity: 0.5
+  opacity: 0.5 // aplica opacidad a la capa
 });
 ```
 
