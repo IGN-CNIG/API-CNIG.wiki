@@ -47,13 +47,14 @@ const layer = new M.layer.GeoJSON({
   name: "Provincias",
   url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=tematicos:Provincias&maxFeatures=50&outputFormat=application/json"
 }, {
+  // aplica un estilo a la capa
   style: new M.style.Polygon({
     fill: {
       color: 'red'
     }
   })
 }, {
-  opacity: 0.5
+  opacity: 0.5 // aplica opacidad a la capa
 });
 ```
 
