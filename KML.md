@@ -51,6 +51,7 @@ Los parametros indicados corresponden a:
 }
 ```
 ### Ejemplo completo de creación de capa KML:
+``` javascript
 const delegaciones = new M.layer.KML({
   url: 'https://www.ign.es/web/resources/delegaciones/DelegacionesIGN-APICNIG.kml',
   name: "capaKML",
@@ -59,7 +60,7 @@ const delegaciones = new M.layer.KML({
 }, {
   opacity: 0.5
 });
-
+```
 Los métodos de mapa _getKML(layer)_ y _removeKML(layer)_ permiten gestionar las capas KML existentes.  
 
 **Simbologia**  
