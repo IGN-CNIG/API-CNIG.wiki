@@ -70,6 +70,33 @@ Donde:
 }
 ```
 
+### Ejemplo completo de creación de capa MBTilesVector:
+```javascript
+const mbtilevector = new M.layer.MBTilesVector(
+  {
+    name: 'mbtilesvector',
+    legend: 'Capa',
+    url: '<url de la capa>',
+  },
+  {
+    style: {
+      point: {
+        fill: {
+          color: '#fff',
+          opacity: 0.6,
+        },
+        stroke: {
+          color: '#827ec5',
+          width: 2,
+        },
+        radius: 5,
+      }
+    }
+  }
+);
+mapa.addLayers(mbtilevector);
+```
+
 **Ejemplo de uso del parámetro tileLoadFunction:**
 
 Este ejemplo hace uso de una función personalizada para la carga de los _tiles_ recibiendo las coordenadas x,y,z y devolviendo una promesa con el dato .pbf para esas coordenadas.
