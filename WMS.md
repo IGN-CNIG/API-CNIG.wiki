@@ -82,7 +82,7 @@ Los parámetros **url** y **name** especifican la url del servicio y el nombre d
   * minResolution: Resolución mínima.
   * maxResolution: Resolución máxima.
   * animated: Define si la capa está animada, el valor predeterminado es falso.
-* **vendorOptions**: Opciones para la biblioteca base. Ejemplo vendorOptions:
+* **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
 ```javascript
 {
  opacity: 0.1, // Cambia la opacidad de la capa
