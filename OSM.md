@@ -60,9 +60,9 @@ const layer = new M.layer.OSM({
    url: 'https://a.tile.openstreetmap.org/{z}/{x}/{y}.png',
    matrixSet: 'EPSG:3857',
 },{
-   displayInLayerSwitcher: false
+   displayInLayerSwitcher: false // no muestra la capa en el TOC
 },{
-   opacity:0.5
+   opacity:0.5 // aplica opacidad a la capa
 });
 ```
 
