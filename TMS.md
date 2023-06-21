@@ -54,6 +54,21 @@ Donde:
 }
 ```
 
+### Ejemplo completo de creación de capa TMS:
+```javascript
+const layer = new M.layer.TMS({
+  url: 'https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg',
+  name: 'TMSBaseIGN',
+  projection: 'EPSG:3857',
+  visibility: true,
+  transparent: true,
+}, {
+  displayInLayerSwitcher: false
+}, {
+  opacity: 0.5
+});
+```
+
 Otros servicios TMS del IGN son:
 
 ```html
