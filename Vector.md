@@ -43,7 +43,7 @@ Parámetros options y vendorOptions:
 ### Ejemplo completo de creación de capa Vector:
 ```javascript
 const capaVectorial = new M.layer.Vector({
-  name: 'capaVectorial' // nombre de la capa
+  name: 'capaVectorial'
 }, {
   // aplica un estilo a la capa
   style: new M.style.Point({
