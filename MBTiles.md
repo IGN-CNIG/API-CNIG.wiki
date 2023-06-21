@@ -48,6 +48,15 @@ Donde:
 
 ### Ejemplo completo de creación de capa MBTiles:
 ```javascript
+const mbtile = new M.layer.MBTiles({
+  name: 'mbtiles',
+  legend: 'Capa',
+  url: '',
+},{
+  displayInLayerSwitcher: false
+},{
+  opacity: 0.5
+});
 ```
 
 
