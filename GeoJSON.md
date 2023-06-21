@@ -36,6 +36,21 @@ Parámetros disponibles:
  opacity: 0.1,
 }
 ```
+### Ejemplo completo de creación de capa GeoJSON:
+```javascript
+const layer = new M.layer.GeoJSON({
+  name: "Provincias",
+  url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=tematicos:Provincias&maxFeatures=50&outputFormat=application/json"
+}, {
+  style: new M.style.Polygon({
+    fill: {
+      color: 'red'
+    }
+  })
+}, {
+  opacity: 0.5
+});
+```
 
 Dependiendo la fuente del GeoJSON, para añadirlo al API-CNIG:
 > :bulb: <a> En el caso de las capas de tipo GeoJSON, se diferencia si el mismo es servido (_url_) o si por el contrario lo tenemos en local (_source_). </a>
