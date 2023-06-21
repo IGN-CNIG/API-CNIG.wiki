@@ -63,7 +63,7 @@ Donde:
   * opacity: opacidad de la capa.
   * style: estilo de la capa.
   * displayInLayerSwitcher: indica si la capa se muestra en el selector de capas.
-* **vendorOptions**: opciones para la biblioteca base.
+* **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
 ```javascript
 {
  opacity: 0.1,
