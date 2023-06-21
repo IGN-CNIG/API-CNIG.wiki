@@ -1,5 +1,7 @@
 La simbología proporcional suele utilizarse para mostrar un atributo de los elementos de una capa con un símbolo de tamaño proporcional al valor del mismo en el contexto global del capa.
 
+![proporcional](https://github.com/IGN-CNIG/API-CNIG/assets/50570110/be9106c5-06b1-469e-b50a-fecbd67aefe6)
+
 Por tanto, para construir un mapa con simbología proporcional, necesitaremos lo siguiente:
 * Atributo que contiene el dato
 * Tamaño menor
