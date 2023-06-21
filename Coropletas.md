@@ -1,5 +1,8 @@
 Un mapa de coropletas es un mapa en el que las regiones toman un estilo (color) en base al valor, dentro de una escala de rangos, del dato contenido en uno de sus atributos. 
 
+![coropleta](https://github.com/IGN-CNIG/API-CNIG/assets/50570110/309e29ab-2cda-418a-9105-e4ac02150e72)
+
+
 Por tanto, para construir dicho mapa, es necesario especificar al menos los siguientes parámetros:
 * Atributo que contiene el dato
 * Rangos definidos
