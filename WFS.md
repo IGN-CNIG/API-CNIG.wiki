@@ -58,6 +58,26 @@ Donde:
 }
 ```
 
+### Ejemplo completo de creación de capa WFS:
+```javascript
+const layer = new M.layer.WFS({
+  url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?",
+  namespace: "tematicos",
+  name: "Provincias",
+  legend: "Provincias",
+  geometry: 'MPOLYGON',
+  ids: "3,4"
+}, {
+ style: new M.style.Polygon({
+    fill: {
+      color: 'red'
+    }
+  })
+}, {
+  opacity: 0.5
+});
+```
+
 **Formato de salida**  
 La API pide las capas WFS al servidor OGC en formato geojson usando por defecto como outputFormat '_application/json_'. Sin embargo, en función del tipo de servidor OGC que esté atendiendo las peticiones (Geoserver, Mapserver, etc.), puede que tenga asignando un nombre diferente. En ese caso, se puede establecer el valor del outputFormat para las peticiones getFeature y describeFeature, usando las opciones de usuario '**getFeatureOutputFormat**' y '**describeFeatureTypeOutputFormat**':  
 
