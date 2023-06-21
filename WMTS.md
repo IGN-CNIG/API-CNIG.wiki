@@ -60,6 +60,22 @@ Donde:
  opacity: 0.1
 }
 ```
+
+### Ejemplo completo de creación de capa WMTS:
+```javascript
+
+const layer = new M.layer.WMTS({
+	url: "http://www.ign.es/wmts/pnoa-ma",
+	name: "OI.OrthoimageCoverage",
+	matrixSet: "EPSG:25830",
+	legend: "PNOA"
+}, {
+	format: 'image/png'
+}, {
+	opacity: 0.5
+});
+```
+
 **Ejemplo funcional**
 * [Servicio WMTS Ráster](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/WMTSraster01.html)
 
