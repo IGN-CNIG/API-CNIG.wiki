@@ -47,7 +47,7 @@ Donde:
   * opacity: Opacidad de capa, por defecto 1.
   * minZoom: Zoom mínimo aplicable a la capa.
   * maxZoom: Zoom máximo aplicable a la capa.
-* **vendorOptions**: Opciones para la biblioteca base. Ejemplo vendorOptions:
+* **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
 ```javascript
 {
  opacity: 0.1,
