@@ -51,8 +51,7 @@
 <div>
 <details>
 <summary><b><a href=2.2.-Controles-básicos-y-opciones>2.2. Controles básicos y opciones</b></summary>
-
-&nbsp; &#9632; [**Control Panzoombar**](Control-Panzoombar)  
+ 
 &nbsp; &#9632; [**Control Panzoom**](Control-Panzoom)   
 &nbsp; &#9632; [**Control Scale**](Control-Scale)    
 &nbsp; &#9632; [**Control Scaleline**](Control-Scaleline)   
