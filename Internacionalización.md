@@ -70,7 +70,6 @@ console.log(M.language.getValue('dialog').info); // Información
 A efectos de aplicarlo en los componentes, ya sean controles o plugins, puede hacerse desde el método que se encarga de compilar la plantilla o _template_ asociada, en la fachada del control/plugin, ya que es ahí donde se le pueden pasar como variables los textos de la interfaz:
 ```
 // facade/plugin.js
-...
 createView(map) {
     return compileTemplate(scaleTemplate, {
       vars: {
