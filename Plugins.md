@@ -10,7 +10,7 @@ Ejemplo de ficheros a añadir para incluir el plugin [information](../blob/maste
 <!-- Estilo para el plugin information-->
 <link href="https://componentes.cnig.es/api-core/plugins/information/information.ol.min.css" rel="stylesheet" />
 
-...
+// Resto de ficheros CSS necesarios
 
 <!-- Javascript API-CORE -->
 <script type="text/javascript" src="https://componentes.cnig.es/api-core/js/apiign.ol.min.js"></script>
@@ -19,7 +19,15 @@ Ejemplo de ficheros a añadir para incluir el plugin [information](../blob/maste
 <!-- Javascript plugin information-->
 <script type="text/javascript" src="https://componentes.cnig.es/api-core/plugins/information/information.ol.min.js"></script>
 
-...
+// Restos de ficheros JS necesarios
+
+// Creamos mapa
+const mapjs = M.map({
+  container: 'mapjs', //id del contenedor del mapa
+  maxZoom: 20,
+  minZoom: 5,
+  center: [-467062.8225, 4683459.6216],
+});
 
 // Una vez importado los ficheros necesarios podemos crear el plugin y añadirlo al mapa:
 const plugin = new M.plugin.Information({});
