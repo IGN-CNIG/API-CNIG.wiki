@@ -41,7 +41,7 @@ Los lenguajes predefinidos en el core son "es" para los textos en español, acti
 
 Un lenguaje no es más que un objeto javascript donde se organizan los textos. Por ejemplo:
 
-```
+```javascript
 // Creo el lenguaje Francés, con el método .addTranslation,
 // inicialmente vacío de palabras
 M.language.addTranslation('fr',{});
@@ -57,7 +57,7 @@ console.log(M.language.getValue('dialog','fr').info); // L'information
 ```
 
 La clave está en que **podemos establecer un lenguaje por defecto**, de modo que los textos de los componentes (plugins, controles y mapa, etc.) no necesitan conocer ni explicitar qué lenguaje está activo:
-```
+```javascript
 M.language.setLang("fr");
 M.language.getLang(); //'fr'
 console.log(M.language.getValue('dialog').info); // L'information
@@ -68,7 +68,7 @@ console.log(M.language.getValue('dialog').info); // Información
 ```
 
 A efectos de aplicarlo en los componentes, ya sean controles o plugins, puede hacerse desde el método que se encarga de compilar la plantilla o _template_ asociada, en la fachada del control/plugin, ya que es ahí donde se le pueden pasar como variables los textos de la interfaz:
-```
+```javascript
 // facade/plugin.js
 createView(map) {
     return compileTemplate(scaleTemplate, {
@@ -80,7 +80,7 @@ createView(map) {
   }  
 ```
 
-```
+```javascript
 <!-- templates/plugin.html -->
 <div class="m-control m-scale-container" title="{{title}}">
     <div class="m-unit g-cartografia-escala3">{{scale}} = 1 : </div>
