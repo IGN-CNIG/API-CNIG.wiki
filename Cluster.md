@@ -26,16 +26,33 @@ No obstante, también es posible su completa personalización, definiendo tanto 
 ```javascript
 let clusterOptions = {
     ranges: [{
-            min: 2,
-            max: 3,
-            style: new M.style.Generic({point:{...}}),
-        }, {
-            min: 4,
-            max: 8,
-            style: new M.style.Generic({point:{...}}),
-
-        }
-        ...
+        min: 2,
+        max: 4,
+        style: new M.style.Generic({
+          point: {
+          stroke: {
+            color: '#5789aa'
+          },
+          fill: {
+            color: '#99ccff',
+          },
+          radius: 20
+        }})
+      }, {
+        min: 5,
+        max: 9,
+        style: new M.style.Generic({
+          point: {
+          stroke: {
+            color: '#5789aa'
+          },
+          fill: {
+            color: '#3399ff',
+          },
+          radius: 30
+        }})
+      }
+        // Se pueden definir más rangos
     ],
     animated: true,
     hoverInteraction: true,
