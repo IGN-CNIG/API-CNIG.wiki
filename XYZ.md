@@ -39,6 +39,7 @@ Donde:
 
 * **url**: URL del servicio XYZ.
 * **name**: Identificador de la capa.
+* **transparent**: 'false' si es una capa base, 'true' en caso contrario.
 * **projection**: La proyección destino de la capa.
 * **visibility**: Indica si la capa estará por defecto visible o no.
 * **options**: Parámetros opcionales para la capa.
