@@ -329,3 +329,41 @@ mapajs.getFeatureHandler().removeLayer(layer);
 ``` 
 
 Esto simplemente marca los objetos geográficos como seleccionados/deseleccionados, por lo que cualquier comportamiento adicional asociado a la selección que se desee, tales como cambio de estilo, apertura de bocadillo, etc. deben ser gestionados adicionalmente.
+
+**Ejemplo**
+``` javascript
+// Creamos capa GeoJSON
+const geojson = new M.layer.GeoJSON({
+  name: "Provincias GeoJSON",
+  url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=tematicos:Provincias&maxFeatures=50&outputFormat=application/json"
+});
+
+let selectedFeature;
+
+// Añadimos evento SELECT_FEATURE a la capa 
+geojson.on(M.evt.SELECT_FEATURES, function(features,evt) {
+  console.log('click en el feature' + features[0].getId()); // mostrará el ID del objeto espacial
+  console.log('Coordenadas: ' + evt.coord); // y las coordenadas
+})
+
+// Añadimos la capa al mapa
+mapajs.addLayers([geojson]);
+
+// creamos una función que será llamada desde un botón HTML en la que se hará uso de 
+// getFeatureHandler().selectFeatures para seleccionar un objeto espacial
+// como evento le mandará unas coordenadas
+window.seleccionar = (evt) => {
+  selectedFeature = geojson.getFeatures()[0];
+  mapajs.getFeatureHandler().selectFeatures([selectedFeature], geojson, {coord: [-253056, 4461347]});
+};
+
+
+// Botón HTML 
+<button onclick="seleccionar();" class="floatbtn">
+Seleccionar
+</button>
+
+
+
+
+```
