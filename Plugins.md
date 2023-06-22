@@ -74,3 +74,17 @@ Plugin | Descripción
 [xylocator](../blob/master/api-ign-js/src/plugins/xylocator/README.md) | Herramienta para localizar unas coordenadas sobre el mapa, dadas en un sistema de referencia determinado.
 
 En la carpeta principal de cada uno existe un fichero README.md que lo documenta: _descripción_, _ficheros de recursos_ y _ejemplos_.  
+
+
+### Plugins obsoletos
+Plugin | Descripción
+---|---
+[beautytoc](../blob/master/api-ign-js/src/plugins/beautytoc/README.md) | Habilita la visualización de atribuciones de las capas del mapa.
+[calendar](../blob/master/api-ign-js/src/plugins/calendar/README.md) | Habilita la visualización de atribuciones de las capas del mapa.
+[georefimage2](../blob/master/api-ign-js/src/plugins/georefimage2/README.md) | Habilita la visualización de atribuciones de las capas del mapa.
+[iberpixcompare](../blob/master/api-ign-js/src/plugins/iberpixcompare/README.md) | Habilita la visualización de atribuciones de las capas del mapa.
+[ignsearch](../blob/master/api-ign-js/src/plugins/ignsearch/README.md) | Habilita la visualización de atribuciones de las capas del mapa.
+[viewhistory](../blob/master/api-ign-js/src/plugins/viewhistory/README.md) | Habilita la visualización de atribuciones de las capas del mapa.
+[viewshed](../blob/master/api-ign-js/src/plugins/viewshed/README.md) | Habilita la visualización de atribuciones de las capas del mapa.
+[zoomextent](../blob/master/api-ign-js/src/plugins/zoomextent/README.md) | Habilita la visualización de atribuciones de las capas del mapa.
+[zoompanel](../blob/master/api-ign-js/src/plugins/zoompanel/README.md) | Habilita la visualización de atribuciones de las capas del mapa.
