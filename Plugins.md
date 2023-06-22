@@ -84,6 +84,7 @@ Plugin | Descripción
 [georefimage2](../blob/master/api-ign-js/src/plugins/georefimage2/README.md) | Habilita la visualización de atribuciones de las capas del mapa.
 [iberpixcompare](../blob/master/api-ign-js/src/plugins/iberpixcompare/README.md) | Habilita la visualización de atribuciones de las capas del mapa.
 [ignsearch](../blob/master/api-ign-js/src/plugins/ignsearch/README.md) | Habilita la visualización de atribuciones de las capas del mapa.
+[predefinedzoom](../blob/master/api-ign-js/src/plugins/predefinedzoom/README.md) | Habilita la visualización de atribuciones de las capas del mapa.
 [viewhistory](../blob/master/api-ign-js/src/plugins/viewhistory/README.md) | Habilita la visualización de atribuciones de las capas del mapa.
 [viewshed](../blob/master/api-ign-js/src/plugins/viewshed/README.md) | Habilita la visualización de atribuciones de las capas del mapa.
 [zoomextent](../blob/master/api-ign-js/src/plugins/zoomextent/README.md) | Habilita la visualización de atribuciones de las capas del mapa.
