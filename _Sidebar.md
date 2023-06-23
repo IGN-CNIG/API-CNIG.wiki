@@ -55,7 +55,7 @@
 &nbsp; &#9632; [**Cómo crear un control**](Crear-Control-Personalizado)
 </details>    
     
-&nbsp;&nbsp;&nbsp;   [**2.3. Plugins**](Plugins)    
+&nbsp;&nbsp;&nbsp;   [**2.3. Plugins**](2.3.-Plugins)    
 <br> 
 </div>
 
