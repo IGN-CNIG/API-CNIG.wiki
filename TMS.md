@@ -63,7 +63,8 @@ const layer = new M.layer.TMS({
   visibility: true,
   transparent: true,
 }, {
-  displayInLayerSwitcher: false // no muestra la capa en el TOC
+  displayInLayerSwitcher: false, // no muestra la capa en el TOC
+  minZoom: 5 // zoom mínimo aplicable a la capa.
 }, {
   opacity: 0.5 // aplica opacidad a la capa
 });
