@@ -59,6 +59,7 @@ const layer = new M.layer.OGCAPIFeatures({
   legend: 'Capa OGCAPIFeatures',
   limit: 20
 }, {
+  displayInLayerSwitcher: false, // no muestra capa en TOC
   // aplica un estilo a la capa
   style: new M.style.Point({
     fill: {
