@@ -6,7 +6,7 @@
 <div>
 <b><a href=Mapa>2. MAPA</b>   
 <details style="margin-bottom: 0px">
-<summary><b><a href=2.1. Capas>2.1. Capas</b></summary>   
+<summary><b><a href=2.1.-Capas>2.1. Capas</b></summary>   
 
 &nbsp;&#9632; <b><a href=Fuentes> 2.1.1. Fuentes</b>      
   <b><a href=Capas-vectoriales>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.1. Capas vectoriales</b>             
