@@ -122,7 +122,7 @@ El ejemplo anterior crearía peticiones getFeatures que incluirían los parámet
 ``` javascript
 http://...?request=getFeature&....&parametro1=valor1&parametro2=valor2
 ```  
-*Ejemplo completo de vendor:*
+**Ejemplo completo de vendor:**
 ```javascript
         const provincia = new M.layer.WFS({
             url: "https://sig.asturias.es/servicios/services/UnidadesAdministrativas/MapServer/WFSServer",
@@ -134,7 +134,7 @@ http://...?request=getFeature&....&parametro1=valor1&parametro2=valor2
         }, {
             vendor: {
                 getFeature: {
-                    'outputFormat': 'GEOJSON'
+                    'outputFormat': 'GEOJSON' // añadirá a la petición getFeature el parámetro outputFormat con valor GEOJSON
                 }
             }
         });
