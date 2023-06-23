@@ -78,7 +78,8 @@ const layer = new M.layer.WFS({
     fill: {
       color: 'red'
     }
-  })
+  }),
+  visibility: false // capa no visible en el mapa
 }, {
   opacity: 0.5 // aplica opacidad a la capa
 });
