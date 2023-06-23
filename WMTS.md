@@ -43,6 +43,7 @@ Donde:
 * **matrixSet**: La matriz seleccionada de las definidas en el Capabilities del servicio.
 * **legend**: Nombre que mostrará la capa en el árbol de contenido, si existe.
 * **format**: Opcionalmente, el formato en el que solicitar la imagen.
+* **transparent**: 'false' si es una capa base, 'true' en caso contrario.
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * maxZoom: Zoom máximo aplicable a la capa.
   * minZoom: Zoom mínimo aplicable a la capa.
