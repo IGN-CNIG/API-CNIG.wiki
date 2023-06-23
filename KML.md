@@ -61,7 +61,8 @@ const delegaciones = new M.layer.KML({
   url: 'https://www.ign.es/web/resources/delegaciones/DelegacionesIGN-APICNIG.kml',
   name: "capaKML",
 }, {
-  visibility: true // muestra la capa visible
+  visibility: true // muestra la capa visible,
+  maxZoom: 10, // zoom máximo aplicable a la capa
 }, {
   opacity: 0.5   // aplica un opacidad a la capa
 });
