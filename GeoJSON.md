@@ -49,6 +49,7 @@ const layer = new M.layer.GeoJSON({
   name: "Provincias",
   url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=tematicos:Provincias&maxFeatures=50&outputFormat=application/json"
 }, {
+  maxZoom: 10, // Zoom mínimo aplicable a la capa
   // aplica un estilo a la capa
   style: new M.style.Polygon({
     fill: {
