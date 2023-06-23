@@ -63,7 +63,8 @@ const layer = new M.layer.XYZ({
   projection: 'EPSG:3857',
   visibility: true,
 }, {
-  displayInLayerSwitcher: false // No muestra la capa en el TOC
+  displayInLayerSwitcher: false, // No muestra la capa en el TOC
+  minZoom: 5 // zoom mínimo aplicable a la capa.
 }, {
   opacity: 0.5 // aplica opacidad a la capa
 });
