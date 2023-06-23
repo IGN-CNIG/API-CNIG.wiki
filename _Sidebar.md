@@ -30,11 +30,11 @@
           &nbsp;&nbsp; &nbsp;   [**+ Puntos**](M.style.Generic#point)   
           &nbsp;&nbsp; &nbsp;   [**+ Líneas**](M.style.Generic#line)    
           &nbsp;&nbsp; &nbsp;   [**+ Polígonos**](M.style.Generic#polygon)   
-  <b><a href="">&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.2. Básica</b>    
+  <b><a href="Básica">&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.2. Básica</b>    
           &nbsp;&nbsp; &nbsp;   [**+ Puntos**](Puntos)      
           &nbsp;&nbsp; &nbsp;   [**+ Líneas**](Líneas)      
           &nbsp;&nbsp; &nbsp;   [**+ Polígonos**](Polígonos)  
-  <b><a href="">&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.3. Avanzada</b>    
+  <b><a href="Avanzada">&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.3. Avanzada</b>    
           &nbsp;&nbsp; &nbsp;   [**+ Coropletas**](Coropletas)       
           &nbsp;&nbsp; &nbsp;   [**+ Proporcional**](Proporcional)         
           &nbsp;&nbsp; &nbsp;   [**+ Categorías**](Categorías)         
