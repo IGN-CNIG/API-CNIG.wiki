@@ -52,13 +52,6 @@
 <details>
 <summary><b><a href=2.2.-Controles-básicos-y-opciones>2.2. Controles básicos y opciones</b></summary>
  
-&nbsp; &#9632; [**Control Panzoom**](Control-Panzoom)   
-&nbsp; &#9632; [**Control Scale**](Control-Scale)    
-&nbsp; &#9632; [**Control Scaleline**](Control-Scaleline)   
-&nbsp; &#9632; [**Control Location**](Control-Location)   
-&nbsp; &#9632; [**Control Rotate**](Control-Rotate)   
-&nbsp; &#9632; [**Control BackgroundLayers**](Control-BackgroundLayers)   
-&nbsp; &#9632; [**Control GetFeatureInfo**](Control-GetFeatureInfo)    
 &nbsp; &#9632; [**Cómo crear un control**](Crear-Control-Personalizado)
 </details>    
     
