@@ -51,6 +51,7 @@ const mvt = new M.layer.MVT({
   name: 'Capa MVT',
   projection: 'EPSG:3857',
 }, {
+  minZoom: 5, // zoom mínimo aplicable a la capa.
   // aplica un estilo a la capa
   style: new M.style.Polygon({
     fill: {
