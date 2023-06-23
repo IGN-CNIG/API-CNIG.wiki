@@ -78,6 +78,7 @@ const mbtilevector = new M.layer.MBTilesVector(
     legend: 'Capa',
     url: '<url de la capa>',
   },
+  displayInLayerSwitcher: false, // no muestra la capa en el TOC
   // aplica un estilo a la capa
   {
     style: {
