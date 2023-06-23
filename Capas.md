@@ -1,4 +1,5 @@
-Las capas en API-CNIG están formadas por:
-* [Fuentes](https://github.com/IGN-CNIG/API-CNIG/wiki/Fuentes): proveedores de información espacial que mostrarán en el mapa.
-* [Simbología](https://github.com/IGN-CNIG/API-CNIG/wiki/Simbología): estilo de representación de la información.
-* [Filtros](https://github.com/IGN-CNIG/API-CNIG/wiki/Filtros): permiten comprobar si los objetos geográficos cumplen o no con determinadas condiciones.
+Una capa (layer) es una unidad básica de información geográfica que puede ser solicitada como mapa a un servidor. Los mapas generados pueden visualizarse a través de visualizadores, como la API-CNIG, que se ejecutan dentro de un navegador web. La API-CNIG posee operaciones de visualización como: activar y desactivar capas, cambiar el orden y transparencia de las mismas, acercar y alejar (zoom), desplazarse sobre el mapa, vuelo panorámico, etc. Además, se pueden solicitar capas individuales de diversos servidores, produciendo el solapamiento de capas procedentes de diferentes fuentes. 
+Por tanto, una capa estará constituida por:
+* [Fuentes](https://github.com/IGN-CNIG/API-CNIG/wiki/Fuentes): proveedores de información espacial que mostrarán en el mapa. Los dos posibles formatos son [capas vectoriales](https://github.com/IGN-CNIG/API-CNIG/wiki/Capas-vectoriales) o [capas ráster](https://github.com/IGN-CNIG/API-CNIG/wiki/Capas-raster).
+* [Simbología](https://github.com/IGN-CNIG/API-CNIG/wiki/Simbología): el estilo con que se representa la información geográfica de una capa. Dichos estilos pueden ser: [básico](), [genérico](https://github.com/IGN-CNIG/API-CNIG/wiki/M.style.Generic) o [avanzado]().
+* [Filtros](https://github.com/IGN-CNIG/API-CNIG/wiki/Filtros): permiten comprobar si los objetos geográficos cumplen o no con determinadas condiciones. La API-CNIG permite el filtrado de objetos espaciales mediante filtros alfanuméricos, espaciales y personalizados.
