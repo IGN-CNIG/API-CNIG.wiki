@@ -37,16 +37,16 @@ mapa.addTMS(tms);
 
 Donde:
 
-* **url**: Url del servicio TMS.
-* **name**: Identificador de la capa.
-* **minZoom**: Zoom mínimo aplicable a la capa.
-* **maxZoom**: Zoom máximo aplicable a la capa.
-* **transparent**: Falso si es una capa base, verdadero en caso contrario.
-* **maxExtent**: La medida en que restringe la visualización a una región específica, [x.min, y.min, x.max, y.max].
-* **legend**: Indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.
-* **visibility**: Indica si la capa estará por defecto visible o no.
-* **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.
-* **tileGridMaxZoom**: Zoom máximo de cuadrícula de mosaico.
+* **url**: Url del servicio TMS.   
+* **name**: Identificador de la capa.   
+* **minZoom**: Zoom mínimo aplicable a la capa.  
+* **maxZoom**: Zoom máximo aplicable a la capa.  
+* **transparent**: Falso si es una capa base, verdadero en caso contrario.  
+* **maxExtent**: La medida en que restringe la visualización a una región específica, [x.min, y.min, x.max, y.max].  
+* **legend**: Indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.  
+* **visibility**: Indica si la capa estará por defecto visible o no.  
+* **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.  
+* **tileGridMaxZoom**: Zoom máximo de cuadrícula de mosaico.  
 
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * opacity: Opacidad de capa, por defecto 1.
