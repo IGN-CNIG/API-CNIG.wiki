@@ -39,14 +39,21 @@ Donde:
 
 * **url**: Url del servicio TMS.
 * **name**: Identificador de la capa.
-* **projection**: La proyección destino de la capa.
+* **minZoom**: Zoom mínimo aplicable a la capa.
+* **maxZoom**: Zoom máximo aplicable a la capa.
+* **transparent**: Falso si es una capa base, verdadero en caso contrario.
+* **maxExtent**: La medida en que restringe la visualización a una región específica, [x.min, y.min, x.max, y.max].
+* **legend**: Indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.
 * **visibility**: Indica si la capa estará por defecto visible o no.
+* **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.
+* **tileGridMaxZoom**: Zoom máximo de cuadrícula de mosaico.
+
 * **options**: Estas opciones se mandarán a la implementación de la capa.
-  * visibility: Define si la capa es visible o no. Verdadero por defecto.
-  * displayInLayerSwitcher: Indica si la capa se muestra en el selector de capas.
   * opacity: Opacidad de capa, por defecto 1.
+  * displayInLayerSwitcher: Indica si la capa se muestra en el selector de capas.
   * minZoom: Zoom mínimo aplicable a la capa.
   * maxZoom: Zoom máximo aplicable a la capa.
+
 * **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
 ```javascript
 {
