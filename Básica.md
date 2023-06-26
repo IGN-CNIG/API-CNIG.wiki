@@ -6,6 +6,7 @@ Permite definir las características de la simbología que quiera establecer, se
 
 ```javascript
 const estiloPunto = new M.style.Point({
+   radius: 8, 
    fill: {  
      color: 'blue',
    }
