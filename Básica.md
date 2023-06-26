@@ -5,7 +5,27 @@ Permite definir las características de la simbología que quiera establecer, se
 * [Polygon](Básica#polygon)
 
 ```javascript
+const estiloPunto = new M.style.Point({
+   fill: {  
+     color: 'blue',
+   }
+});
+capaPuntos.setStyle(estiloPuntos);
 
+const estiloLinea = new M.style.Line({
+    fill: {
+       color: 'green',
+       width: 3
+    }
+});
+capaLineas.setStyle(estiloLinea);
+
+const estiloPoligono = new M.style.Polygon({
+   fill: {
+     color: 'green'
+   }
+});
+capaPoligonos.setStyle(estiloPoligono);
 ```
 
 ## Point<a id='point'></a>
