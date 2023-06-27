@@ -17,7 +17,7 @@
           &nbsp;&nbsp; &nbsp;   [**+ MVT**](MVT)    
           &nbsp;&nbsp; &nbsp;   [**+ OGCAPIFeatures**](OGCAPIFeatures)  
           &nbsp;&nbsp; &nbsp;   [**+ MBTilesVector**](MBTilesVector)      
-   <b><b><a href=Capas-raster>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.2. Capas raster</b>      
+   <b><b><a href=2.1.1.2.-Capas-raster>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.2. Capas raster</b>      
           &nbsp;&nbsp; &nbsp;   [**+ WMS**](WMS)    
           &nbsp;&nbsp; &nbsp;   [**+ WMTS**](WMTS)     
           &nbsp;&nbsp; &nbsp;   [**+ TMS**](TMS)       
