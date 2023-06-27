@@ -41,7 +41,7 @@
           &nbsp;&nbsp; &nbsp;   [**+ Estadísticos**](Estadísticos)     
           &nbsp;&nbsp; &nbsp;   [**+ Mapas de Calor**](Mapas-de-Calor)      
           &nbsp;&nbsp; &nbsp;   [**+ Cluster**](Cluster)   
-          &nbsp;&nbsp; &nbsp;   [**+ Línea de flujo**](FlowLine)        
+          &nbsp;&nbsp; &nbsp;   [**+ Línea de flujo**](Línea-de-Flujo)        
           &nbsp;&nbsp; &nbsp;   [**+ Composición**](Composite)  
  
 &nbsp;&#9632; <b><a href=filtros> 2.1.3. Filtros</b> 
