@@ -64,9 +64,11 @@
 <details>
 <summary><b><a href=2.4.-Paneles>2.4. Paneles</b></summary> 
 
-&nbsp; &#9632; [**Crear Panel desde 0**](tutorial-Panel)  
-&nbsp; &#9632; [**Crear Panel desde un control**](tutorial-Panel-Control)  
+&nbsp; &#9632; [**Crear Panel desde 0**](tutorial-Panel) 
 </details> 
+ 
+[comment]: <> (**Crear Panel desde un control**tutorial-Panel-Control)  
+
 
 <details>
 <summary><b><a href=2.5.-Eventos>2.5. Eventos</b></summary> 
