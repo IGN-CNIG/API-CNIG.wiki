@@ -39,7 +39,7 @@
           &nbsp;&nbsp; &nbsp;   [**+ Proporcional**](Proporcional)         
           &nbsp;&nbsp; &nbsp;   [**+ Categorías**](Categorías)         
           &nbsp;&nbsp; &nbsp;   [**+ Estadísticos**](Estadísticos)     
-          &nbsp;&nbsp; &nbsp;   [**+ Mapas de Calor**](Heatmap)      
+          &nbsp;&nbsp; &nbsp;   [**+ Mapas de Calor**](Mapas-de-Calor)      
           &nbsp;&nbsp; &nbsp;   [**+ Cluster**](Cluster)   
           &nbsp;&nbsp; &nbsp;   [**+ Línea de flujo**](FlowLine)        
           &nbsp;&nbsp; &nbsp;   [**+ Composición**](Composite)  
