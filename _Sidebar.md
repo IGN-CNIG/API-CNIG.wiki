@@ -89,7 +89,7 @@
 [**4. PROXY**](4.-Proxy)  
 
 [**5. API REST**](5.-API-REST)  
-&nbsp;[**5.1. Parametrización**](Parametrizaci%C3%B3n-API-REST)  
+&nbsp;[**5.1. Parametrización API-REST**](5.1.-Parametrización-API-REST)  
 &nbsp;[**5.2. Base de Datos**](API-REST-base-de-datos)   
 
 [**6. PARAMETRIZACIÓN VISUALIZADORES**](Parametrización-visualizadores) 
