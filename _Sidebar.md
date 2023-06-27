@@ -30,10 +30,10 @@
           &nbsp;&nbsp; &nbsp;   [**+ Puntos**](2.1.2.1.-Genérica#point)   
           &nbsp;&nbsp; &nbsp;   [**+ Líneas**](2.1.2.1.-Genérica#line)    
           &nbsp;&nbsp; &nbsp;   [**+ Polígonos**](2.1.2.1.-Genérica#polygon)   
-  <b><a href="Básica">&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.2. Básica</b>    
-          &nbsp;&nbsp; &nbsp;   [**+ Puntos**](Puntos)      
-          &nbsp;&nbsp; &nbsp;   [**+ Líneas**](Líneas)      
-          &nbsp;&nbsp; &nbsp;   [**+ Polígonos**](Polígonos)  
+  <b><a href="2.1.2.2.-Básica">&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.2. Básica</b>    
+          &nbsp;&nbsp; &nbsp;   [**+ Puntos**](2.1.2.2.-Básica#point)      
+          &nbsp;&nbsp; &nbsp;   [**+ Líneas**](2.1.2.2.-Básica#line)      
+          &nbsp;&nbsp; &nbsp;   [**+ Polígonos**](2.1.2.2.-Básica#polygon)  
   <b><a href="Avanzada">&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.3. Avanzada</b>    
           &nbsp;&nbsp; &nbsp;   [**+ Coropletas**](Coropletas)       
           &nbsp;&nbsp; &nbsp;   [**+ Proporcional**](Proporcional)         
