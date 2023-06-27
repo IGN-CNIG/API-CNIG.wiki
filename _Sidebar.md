@@ -25,7 +25,7 @@
           &nbsp;&nbsp; &nbsp;   [**+ OSM**](OSM)     
           &nbsp;&nbsp; &nbsp;   [**+ MBTiles**](MBTiles) 
 
-&nbsp;&#9632; <b><a href=Simbología> 2.1.2. Simbolización</b>     
+&nbsp;&#9632; <b><a href=2.1.2.-Simbolización> 2.1.2. Simbolización</b>     
   <b><a href=M.style.Generic>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.1. Genérica</b>      
           &nbsp;&nbsp; &nbsp;   [**+ Puntos**](M.style.Generic#point)   
           &nbsp;&nbsp; &nbsp;   [**+ Líneas**](M.style.Generic#line)    
