@@ -76,7 +76,7 @@
 &nbsp; &#9632; [**Gestión de eventos**](Gestión-de-eventos)  
 </details>     
 
-&nbsp;&nbsp;&nbsp;   [**2.6. Internacionalización**](Internacionalización)    
+&nbsp;&nbsp;&nbsp;   [**2.6. Internacionalización**](2.6.-Internacionalización)    
 
 &nbsp;&nbsp;&nbsp;   [**2.7. Configuración**](2.7-Configuración)   
 
