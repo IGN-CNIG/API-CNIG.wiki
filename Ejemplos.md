@@ -1,10 +1,3 @@
-La API se encuentra disponible en la URL:
-[https://componentes.cnig.es/api-core/](https://componentes.cnig.es/api-core/).
-
-El núcleo o CORE de la API cuenta con una serie de [controles básicos](https://github.com/IGN-CNIG/API-CNIG/wiki/2.2.-Controles-básicos-y-opciones). Este núcleo se extiende mediante diferentes [plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/2.3.-Plugins).
-
-Disponemos de una galería de ejemplos en: https://plataforma.idee.es/resources/GaleriaEjemplos_APICNIG/.
-
 ###  **API REST**
 
 A continuación se muestran algunos ejemplos construidos con la API REST: 
@@ -99,3 +92,10 @@ A continuación se muestran algunos ejemplos construidos con la API JavaScript:
     > * [Control](https://github.com/IGN-CNIG/API-CNIG/wiki/Controles-b%C3%A1sicos): [scale](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scale)
     > * [Capas](https://github.com/IGN-CNIG/API-CNIG/wiki/Capas):
     >      - [WMTS](https://github.com/IGN-CNIG/API-CNIG/wiki/WMTS): <pre>WMTS*https://www.ign.es/wmts/ign-base?*IGNBaseTodo*EPSG:4326*Callejero*false</pre>
+
+
+### **Más ejemplos**
+
+A través de la [Galería de Ejemplos](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/) se puede acceder a una gran variedad de visualizadores desarrollados con la API-CNIG. La Galería de Ejemplos permite modificar el código html y ejecutarlo, visualizando los resultados. 
+
+La API se encuentra disponible en la siguiente [URL](https://componentes.cnig.es/api-core/).
