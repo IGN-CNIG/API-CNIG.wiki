@@ -73,8 +73,8 @@ A continuación se muestran algunos ejemplos construidos con la API JavaScript:
     >      - [ViewManagement](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/viewmanagement/README.md): new M.plugin.ViewManagement({...});
     >      - [MouseSRS](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/mousesrs/README.md): M.plugin.MouseSRS({...});
     >      - [TOC](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/toc/README.md): M.plugin.TOC({...});
-    > * [Controles](https://github.com/IGN-CNIG/API-CNIG/wiki/Controles-b%C3%A1sicos): panzoom, scale, scaleline, rotate, location, backgroundlayers y getfeatureinfo.
-    > * [Capas](https://github.com/IGN-CNIG/API-CNIG/wiki/Capas):
+    > * [Controles](https://github.com/IGN-CNIG/API-CNIG/wiki/2.2.-Controles-básicos-y-opciones): panzoom, scale, scaleline, rotate, location, backgroundlayers y getfeatureinfo.
+    > * [Capas](https://github.com/IGN-CNIG/API-CNIG/wiki/2.1.-Capas):
     >      - [WMS](https://github.com/IGN-CNIG/API-CNIG/wiki/WMS): new M.layer.WMS({...});
     >      - [WMTS](https://github.com/IGN-CNIG/API-CNIG/wiki/WMTS): new M.layer.WMTS({...});
     >      - [KML](https://github.com/IGN-CNIG/API-CNIG/wiki/KML): new M.layer.KML({...});
