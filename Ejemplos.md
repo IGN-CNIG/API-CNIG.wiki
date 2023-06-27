@@ -25,29 +25,19 @@ A continuación se muestran algunos ejemplos construidos con la API REST:
     >     + zoom=6
     >     + projection=EPSG:3857*m    
     > - [Plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/2.3.-Plugins): [vectors](https://github.com/IGN-CNIG/API-CNIG/wiki/Plugins), [measurebar](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/measurebar/README.md), [overviewmap](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/overviewmap/README.md) y [sharemap](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/sharemap/README.md) (sharemap=https://componentes.cnig.es/api-core/*BR).
-    > - Capas: 
-    >     + <pre>WMTS*http://wmts-mapa-lidar.idee.es/lidar*EL.GridCoverageDSM*GoogleMapsCompatible*Modelo%20Digital%20de%20Superficies%20LiDAR*true*image/png*true*true*true</pre>
-    >     + <pre>WMTS*https://www.ign.es/wmts/ign-base?*IGNBaseTodo*GoogleMapsCompatible*IGNBaseTodo*false*image/png*true*true*true</pre>
-    >     + <pre>WMS*Limite%20administrativo*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeBoundary*true*false**1.1.1*true*true*true</pre>
-    >     + <pre>WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*true**1.3.0*true*true*true</pre>
-    >     + <pre>KML*Delegaciones*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true</pre>
+    > - [Capas](https://github.com/IGN-CNIG/API-CNIG/wiki/2.1.-Capas): 
+    >     + WMTS Mapa LiDAR: https://wmts-mapa-lidar.idee.es/lidar.
+    >     + WMTS Mapa base: https://www.ign.es/wmts/ign-base.
+    >     + WMS Unidades administrativas: https://www.ign.es/wms-inspire/unidades-administrativas. Capas _AU.AdministrativeBoundary_ y _AU.AdministrativeUnit_.
+    >     + Fichero KML Delegaciones IGN-CNIG: https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml.
 
 
-* Ejemplo 3: [Parametrización Visualizadores](https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68&layers=WMS*Limite*https://www.ign.es/wms-inspire/unidades-administrativas*AU.AdministrativeBoundary*true*false**1.3.0*true*true*true) (Visores externos que usan la API-CNIG para la construcción de sus mapas). 
+* [Ejemplo 3](https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68&layers=WMS*Limite*https://www.ign.es/wms-inspire/unidades-administrativas*AU.AdministrativeBoundary*true*false**1.3.0*true*true*true): Visualizador IBERPIX, que usa la API-CNIG para la construcción de sus mapas.
+   
+    ```https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68&layers=WMS*Limite*https://www.ign.es/wms-inspire/unidades-administrativas*AU.AdministrativeBoundary*true*false**1.3.0*true*true*true```
 
-Podemos acceder, por ejemplo, al visor Iberpix sin especificar parámetros:
-[https://www.ign.es/iberpix/visor](https://www.ign.es/iberpix/visor)
-
-Aunque si el usuario necesita especificar unos valores específicos sobre el nivel de zoom, SRS, centro o capas a mostrar en el mapa lo podrá hacer mediante la parametrización en visualizadores.
-Ejemplo:
-
-```
-https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68&layers=WMS*Limite*https://www.ign.es/wms-inspire/unidades-administrativas*AU.AdministrativeBoundary*true*false**1.3.0*true*true*true
-```
-
-En caso de no indicar parámetros se tomará los valores por defecto definidos dentro del mismo visor.
-
-[Más información](https://github.com/IGN-CNIG/API-CNIG/wiki/Parametrizaci%C3%B3n-Visualizadores). 
+    En este ejemplo, el usuario especifica unos valores concretos sobre el nivel de zoom, SRS, centro o capas a mostrar en el mapa mediante la [parametrización de visualizadores](https://github.com/IGN-CNIG/API-CNIG/wiki/Parametrizaci%C3%B3n-visualizadores).
+    También podemos acceder al visor Iberpix sin especificar parámetros: [IBERPIX](https://www.ign.es/iberpix/visor). En caso de no indicar parámetros se tomará los valores por defecto definidos dentro del mismo visor.
 
 
 
