@@ -2,12 +2,11 @@
 
 A continuación se muestran algunos ejemplos construidos con la API REST: 
 
-* Ejemplo 1: [Visualizador básico con controles y opciones](https://componentes.cnig.es/api-core/?controls=scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers&center=-118114.81174504594,4397718.761898104&zoom=6&projection=EPSG:3857*m) 
+* [Ejemplo 1](https://componentes.cnig.es/api-core/?controls=scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers&center=-118114.81174504594,4397718.761898104&zoom=6&projection=EPSG:3857*m): 
 
     ```https://componentes.cnig.es/api-core/?controls=scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers&center=-118114.81174504594,4397718.761898104&zoom=6&projection=EPSG:3857*m```
 
-    Parámetros:
-    > - [Controles](https://github.com/IGN-CNIG/API-CNIG/wiki/2.2.-Controles-básicos-y-opciones): [panzoom](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Panzoom), [scale](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scale), [scaleline](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scaleline), [panzoombar](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Panzoombar), [location](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Location), [getfeatureinfo](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Getfeatureinfo), [rotate](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Rotate), [backgroundlayers](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Backgroundlayers)
+    > - [Controles](https://github.com/IGN-CNIG/API-CNIG/wiki/2.2.-Controles-básicos-y-opciones): panzoom, scale, scaleline, panzoombar, location, getfeatureinfo, rotate y backgroundlayers.
     > - [Opciones](https://github.com/IGN-CNIG/API-CNIG/wiki/Opciones): 
     >     + center=-118114.81174504594,4397718.761898104
     >     + zoom=6
@@ -15,14 +14,13 @@ A continuación se muestran algunos ejemplos construidos con la API REST:
 
 
 
-* Ejemplo 2: [Visualizador con controles, opciones, plugins y capas](https://componentes.cnig.es/api-core/?controls=scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers&center=-118114.81174504594,4397718.761898104&zoom=6&projection=EPSG:3857*m&plugins=vectors,measurebar,overviewmap&layers=WMTS*http://wmts-mapa-lidar.idee.es/lidar*EL.GridCoverageDSM*GoogleMapsCompatible*Modelo%20Digital%20de%20Superficies%20LiDAR*true*image/png*true*true*true,WMTS*https://www.ign.es/wmts/ign-base?*IGNBaseTodo*GoogleMapsCompatible*IGNBaseTodo*false*image/png*true*true*true,WMS*Limite%20administrativo*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeBoundary*true*false**1.1.1*true*true*true,WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*true**1.3.0*true*true*true,KML*Delegaciones*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true&sharemap=https://componentes.cnig.es/api-core/*BR)
+* [Ejemplo 2](https://componentes.cnig.es/api-core/?controls=scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers&center=-118114.81174504594,4397718.761898104&zoom=6&projection=EPSG:3857*m&plugins=vectors,measurebar,overviewmap&layers=WMTS*http://wmts-mapa-lidar.idee.es/lidar*EL.GridCoverageDSM*GoogleMapsCompatible*Modelo%20Digital%20de%20Superficies%20LiDAR*true*image/png*true*true*true,WMTS*https://www.ign.es/wmts/ign-base?*IGNBaseTodo*GoogleMapsCompatible*IGNBaseTodo*false*image/png*true*true*true,WMS*Limite%20administrativo*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeBoundary*true*false**1.1.1*true*true*true,WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*true**1.3.0*true*true*true,KML*Delegaciones*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true&sharemap=https://componentes.cnig.es/api-core/*BR):
 
 
     ```https://componentes.cnig.es/api-core/?controls=scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers&center=-118114.81174504594,4397718.761898104&zoom=6&projection=EPSG:3857*m&plugins=vectors,measurebar,overviewmap&layers=WMTS*http://wmts-mapa-lidar.idee.es/lidar*EL.GridCoverageDSM*GoogleMapsCompatible*Modelo%20Digital%20de%20Superficies%20LiDAR*true*image/png*true*true*true,WMTS*https://www.ign.es/wmts/ign-base?*IGNBaseTodo*GoogleMapsCompatible*IGNBaseTodo*false*image/png*true*true*true,WMS*Limite%20administrativo*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeBoundary*true*false**1.1.1*true*true*true,WMS*Unidad%20administrativa*http://www.ign.es/wms-inspire/unidades-administrativas?*AU.AdministrativeUnit*true*true**1.3.0*true*true*true,KML*Delegaciones*https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml*false*false*true&sharemap=https://componentes.cnig.es/api-core/*BR```
 
-    Parámetros:
-    > - [Controles](https://github.com/IGN-CNIG/API-CNIG/wiki/Controles-b%C3%A1sicos): [panzoom](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Panzoom), [scale](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scale), [scaleline](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scaleline), [panzoombar](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Panzoombar), [location](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Location), [getfeatureinfo](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Getfeatureinfo), [rotate](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Rotate), [backgroundlayers](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Backgroundlayers)
-    > - [Opciones](https://github.com/IGN-CNIG/API-CNIG/wiki/Opciones): 
+    > - [Controles](https://github.com/IGN-CNIG/API-CNIG/wiki/2.2.-Controles-básicos-y-opciones#Controles básicos): panzoom, scale, scaleline, panzoombar, location, getfeatureinfo, rotate y backgroundlayers.
+    > - [Opciones](https://github.com/IGN-CNIG/API-CNIG/wiki/2.2.-Controles-básicos-y-opciones#Opciones): 
     >     + center=-118114.81174504594,4397718.761898104
     >     + zoom=6
     >     + projection=EPSG:3857*m    
