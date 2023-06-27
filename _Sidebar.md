@@ -78,7 +78,7 @@
 
 &nbsp;&nbsp;&nbsp;   [**2.6. Internacionalización**](Internacionalización)    
 
-&nbsp;&nbsp;&nbsp;   [**2.7. Configuración**](Configuración)   
+&nbsp;&nbsp;&nbsp;   [**2.7. Configuración**](2.7-Configuración)   
 
 &nbsp;&nbsp;&nbsp;   [**2.8. Acceso librerías base**](Acceso-librería-base)  
      
