@@ -31,13 +31,21 @@ A continuación se muestran algunos ejemplos construidos con la API REST:
     >     + WMS Unidades administrativas: https://www.ign.es/wms-inspire/unidades-administrativas. Capas _AU.AdministrativeBoundary_ y _AU.AdministrativeUnit_.
     >     + Fichero KML Delegaciones IGN-CNIG: https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml.
 
+### **Parametrización Visualizadores**
 
-* [Ejemplo 3](https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68&layers=WMS*Limite*https://www.ign.es/wms-inspire/unidades-administrativas*AU.AdministrativeBoundary*true*false**1.3.0*true*true*true): Visualizador IBERPIX, que usa la API-CNIG para la construcción de sus mapas.
+* [Ejemplo 3](https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68&layers=WMS*Limite*https://www.ign.es/wms-inspire/unidades-administrativas*AU.AdministrativeBoundary*true*false**1.3.0*true*true*true): Visualizador [IBERPIX](https://www.ign.es/iberpix/visor), que usa la API-CNIG para la construcción de sus mapas.
    
     ```https://www.ign.es/iberpix/visor/?zoom=14&srs=EPSG:4326&center=-7.1,38.68&layers=WMS*Limite*https://www.ign.es/wms-inspire/unidades-administrativas*AU.AdministrativeBoundary*true*false**1.3.0*true*true*true```
 
-    En este ejemplo, el usuario especifica unos valores concretos sobre el nivel de zoom, SRS, centro o capas a mostrar en el mapa mediante la [parametrización de visualizadores](https://github.com/IGN-CNIG/API-CNIG/wiki/Parametrizaci%C3%B3n-visualizadores).
-    También podemos acceder al visor Iberpix sin especificar parámetros: [IBERPIX](https://www.ign.es/iberpix/visor). En caso de no indicar parámetros se tomará los valores por defecto definidos dentro del mismo visor.
+    > - [Opciones](https://github.com/IGN-CNIG/API-CNIG/wiki/2.2.-Controles-básicos-y-opciones#Opciones): 
+    >     + center=-7.1,38.68
+    >     + zoom=14
+    >     + projection=EPSG:4326 
+    > - [Capas](https://github.com/IGN-CNIG/API-CNIG/wiki/2.1.-Capas): 
+    >     + WMS Unidades administrativas: https://www.ign.es/wms-inspire/unidades-administrativas. Capa _AU.AdministrativeBoundary_.
+    
+    En este ejemplo, el usuario especifica unos valores concretos sobre el nivel de zoom, SRS, centro y capas a mostrar en el mapa mediante la [parametrización de visualizadores](https://github.com/IGN-CNIG/API-CNIG/wiki/Parametrizaci%C3%B3n-visualizadores).
+    También podemos acceder al visualizador Iberpix sin especificar parámetros. En caso de no indicar parámetros, se tomará los valores por defecto definidos dentro del mismo visualizador.
 
 
 
@@ -45,41 +53,39 @@ A continuación se muestran algunos ejemplos construidos con la API REST:
 
 A continuación se muestran algunos ejemplos construidos con la API JavaScript:
 
-* Ejemplo 1: [Visualizador básico con opciones y plugins](https://componentes.cnig.es/api-core/backimglayer.jsp)
+* [Ejemplo 4](https://componentes.cnig.es/api-core/backimglayer.jsp)
 
 
-    > * [Plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/Plugins):
+    > * [Plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/2.3.-Plugins):
     >      - [BackImgLayer](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/backimglayer/README.md): new M.plugin.BackImgLayer({...});
     >      - [ShareMap](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/sharemap/README.md): M.plugin.ShareMap({...});
-    > * [Opciones](https://github.com/IGN-CNIG/API-CNIG/wiki/Opciones): 
+    > * [Opciones](https://github.com/IGN-CNIG/API-CNIG/wiki/2.2.-Controles-básicos-y-opciones#Opciones): 
     >      - zoom:5
     >      - maxZoom:20
     >      - minZoom:4
     >      - center:[-467062.8225, 4683459.6216]
 
-* Ejemplo 2: [Visualizador con controles, opciones, plugins y capas KML, WMTS y WMS](https://componentes.cnig.es/api-core/visor.jsp)
+* [Ejemplo 5](https://componentes.cnig.es/api-core/visor.jsp)
 
-    > * [Plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/Plugins):
-    >      - [IGNsearchLocator](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/ignsearchlocator/README.md): new M.plugin.IGNSearchLocator({...});
+    > * [Plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/2.3.-Plugins):
     >      - [Attributions](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/attributions/README.md): new M.plugin.attributions({...});
     >      - [ShareMap](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/sharemap/README.md): M.plugin.ShareMap({...});
-    >      - [XYLocator](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/xylocator/README.md): M.plugin.XYLocator({...})
-    >      - [ZoomExtent](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/zoomextent/README.md): M.plugin.ZoomExtent()
-    >      - [MouseSRS](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/mousesrs/README.md): M.plugin.MouseSRS({...})
-    >      - [TOC](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/toc/README.md): M.plugin.TOC({...})
-    > * [Controles](https://github.com/IGN-CNIG/API-CNIG/wiki/Controles-b%C3%A1sicos): [panzoom](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Panzoom),[scale](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scale), [scaleline](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scaleline), [rotate](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Rotate), [location](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Location), [backgroundlayers](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Backgroundlayers) y [getfeatureinfo](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Getfeatureinfo)
+    >      - [ViewManagement](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/viewmanagement/README.md): new M.plugin.ViewManagement({...});
+    >      - [MouseSRS](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/mousesrs/README.md): M.plugin.MouseSRS({...});
+    >      - [TOC](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/toc/README.md): M.plugin.TOC({...});
+    > * [Controles](https://github.com/IGN-CNIG/API-CNIG/wiki/Controles-b%C3%A1sicos): panzoom, scale, scaleline, rotate, location, backgroundlayers y getfeatureinfo.
     > * [Capas](https://github.com/IGN-CNIG/API-CNIG/wiki/Capas):
     >      - [WMS](https://github.com/IGN-CNIG/API-CNIG/wiki/WMS): new M.layer.WMS({...});
     >      - [WMTS](https://github.com/IGN-CNIG/API-CNIG/wiki/WMTS): new M.layer.WMTS({...});
     >      - [KML](https://github.com/IGN-CNIG/API-CNIG/wiki/KML): new M.layer.KML({...});
 
-* Ejemplo 3: [Visualizador en Geográficas - contiene un control, plugins y capas](https://componentes.cnig.es/api-core/WebSemantica.jsp)
-    > * [Plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/Plugins):
+* [Ejemplo 6](https://componentes.cnig.es/api-core/WebSemantica.jsp)
+    > * [Plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/2.3.-Plugins):
     >      - [Attributions](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/attributions/README.md): new M.plugin.Attributions({...});
     >      - [MouseSRS](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/mousesrs/README.md): new M.plugin.attributions({...});
-    > * [Control](https://github.com/IGN-CNIG/API-CNIG/wiki/Controles-b%C3%A1sicos): [scale](https://github.com/IGN-CNIG/API-CNIG/wiki/M.control.Scale)
-    > * [Capas](https://github.com/IGN-CNIG/API-CNIG/wiki/Capas):
-    >      - [WMTS](https://github.com/IGN-CNIG/API-CNIG/wiki/WMTS): <pre>WMTS*https://www.ign.es/wmts/ign-base?*IGNBaseTodo*EPSG:4326*Callejero*false</pre>
+    > * [Control](https://github.com/IGN-CNIG/API-CNIG/wiki/2.2.-Controles-básicos-y-opciones): scale.
+    > * [Capas](https://github.com/IGN-CNIG/API-CNIG/wiki/2.1.-Capas):
+    >      - [WMTS](https://github.com/IGN-CNIG/API-CNIG/wiki/WMTS): new M.layer.WMTS({...});
 
 
 ### **Más ejemplos**
