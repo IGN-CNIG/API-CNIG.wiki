@@ -26,10 +26,10 @@
           &nbsp;&nbsp; &nbsp;   [**+ MBTiles**](MBTiles) 
 
 &nbsp;&#9632; <b><a href=2.1.2.-Simbolización> 2.1.2. Simbolización</b>     
-  <b><a href=M.style.Generic>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.1. Genérica</b>      
-          &nbsp;&nbsp; &nbsp;   [**+ Puntos**](M.style.Generic#point)   
-          &nbsp;&nbsp; &nbsp;   [**+ Líneas**](M.style.Generic#line)    
-          &nbsp;&nbsp; &nbsp;   [**+ Polígonos**](M.style.Generic#polygon)   
+  <b><a href=2.1.2.1.-Genérica>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.1. Genérica</b>      
+          &nbsp;&nbsp; &nbsp;   [**+ Puntos**](2.1.2.1.-Genérica#point)   
+          &nbsp;&nbsp; &nbsp;   [**+ Líneas**](2.1.2.1.-Genérica#line)    
+          &nbsp;&nbsp; &nbsp;   [**+ Polígonos**](2.1.2.1.-Genérica#polygon)   
   <b><a href="Básica">&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.2. Básica</b>    
           &nbsp;&nbsp; &nbsp;   [**+ Puntos**](Puntos)      
           &nbsp;&nbsp; &nbsp;   [**+ Líneas**](Líneas)      
