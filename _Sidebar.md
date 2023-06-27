@@ -49,11 +49,12 @@
 </details> 
 </div>
 <div>
-<details>
-<summary><b><a href=2.2.-Controles-básicos-y-opciones>2.2. Controles básicos y opciones</b></summary>
+
+[comment]: <> (Una vez esté documentado Cómo crear un control-Crear-Control-Personalizado, se añade la flecha.summary)
+&nbsp;&nbsp;&nbsp;   <b><a href=2.2.-Controles-básicos-y-opciones>2.2. Controles básicos y opciones</b>
  
-&nbsp; &#9632; [**Cómo crear un control**](Crear-Control-Personalizado)
-</details>    
+[comment]: <> (**Cómo crear un control**Crear-Control-Personalizado)
+    
     
 &nbsp;&nbsp;&nbsp;   [**2.3. Plugins**](2.3.-Plugins)    
 <br> 
