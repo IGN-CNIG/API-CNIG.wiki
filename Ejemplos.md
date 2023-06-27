@@ -1,7 +1,7 @@
 La API se encuentra disponible en la URL:
 [https://componentes.cnig.es/api-core/](https://componentes.cnig.es/api-core/).
 
-El núcleo o CORE de la API cuenta con una serie de [controles básicos](https://github.com/IGN-CNIG/API-CNIG/wiki/2.2.-Controles-básicos-y-opciones). Este núcleo se extiende mediante diferentes [plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/Plugins).
+El núcleo o CORE de la API cuenta con una serie de [controles básicos](https://github.com/IGN-CNIG/API-CNIG/wiki/2.2.-Controles-básicos-y-opciones). Este núcleo se extiende mediante diferentes [plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/2.3.-Plugins).
 
 Disponemos de una galería de ejemplos en: https://plataforma.idee.es/resources/GaleriaEjemplos_APICNIG/.
 
