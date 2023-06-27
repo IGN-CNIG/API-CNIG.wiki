@@ -6,7 +6,7 @@ A continuación se muestran algunos ejemplos construidos con la API REST:
 
     ```https://componentes.cnig.es/api-core/?controls=scale,scaleline,panzoombar,panzoom,location,getfeatureinfo,rotate,backgroundlayers&center=-118114.81174504594,4397718.761898104&zoom=6&projection=EPSG:3857*m```
 
-    > - [Controles](https://github.com/IGN-CNIG/API-CNIG/wiki/2.2.-Controles-básicos-y-opciones#Controles básicos): panzoom, scale, scaleline, panzoombar, location, getfeatureinfo, rotate y backgroundlayers.
+    > - [Controles](https://github.com/IGN-CNIG/API-CNIG/wiki/2.2.-Controles-básicos-y-opciones): panzoom, scale, scaleline, panzoombar, location, getfeatureinfo, rotate y backgroundlayers.
     > - [Opciones](https://github.com/IGN-CNIG/API-CNIG/wiki/2.2.-Controles-básicos-y-opciones#Opciones): 
     >     + center=-118114.81174504594,4397718.761898104
     >     + zoom=6
