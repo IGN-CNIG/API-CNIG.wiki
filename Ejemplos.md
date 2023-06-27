@@ -24,7 +24,7 @@ A continuación se muestran algunos ejemplos construidos con la [API REST](https
     >     + center=-118114.81174504594,4397718.761898104
     >     + zoom=6
     >     + projection=EPSG:3857*m    
-    > - [Plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/2.3.-Plugins): [vectors](https://github.com/IGN-CNIG/API-CNIG/wiki/Plugins), [measurebar](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/measurebar/README.md), [overviewmap](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/overviewmap/README.md) y [sharemap](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/sharemap/README.md) (sharemap=https://componentes.cnig.es/api-core/*BR).
+    > - [Plugins](https://github.com/IGN-CNIG/API-CNIG/wiki/2.3.-Plugins): [vectors](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/vectors/README.md), [measurebar](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/measurebar/README.md), [overviewmap](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/overviewmap/README.md) y [sharemap](https://github.com/IGN-CNIG/API-CNIG/blob/master/api-ign-js/src/plugins/sharemap/README.md) (sharemap=https://componentes.cnig.es/api-core/*BR).
     > - [Capas](https://github.com/IGN-CNIG/API-CNIG/wiki/2.1.-Capas): 
     >     + WMTS Mapa LiDAR: https://wmts-mapa-lidar.idee.es/lidar.
     >     + WMTS Mapa base: https://www.ign.es/wmts/ign-base.
