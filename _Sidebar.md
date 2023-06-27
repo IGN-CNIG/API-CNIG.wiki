@@ -92,7 +92,7 @@
 &nbsp;[**5.1. Parametrización API-REST**](5.1.-Parametrización-API-REST)  
 &nbsp;[**5.2. Base de Datos API-REST**](5.2.-Base-de-datos-API-REST)   
 
-[**6. PARAMETRIZACIÓN VISUALIZADORES**](Parametrización-visualizadores) 
+[**6. PARAMETRIZACIÓN VISUALIZADORES**](6.-Parametrización-Visualizadores) 
 
 [**7. SOLUCIÓN DE PROBLEMAS**](Solución-de-problemas)  
 
