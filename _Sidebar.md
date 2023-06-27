@@ -86,7 +86,7 @@
 
 [**3. UTILIDADES**](3.-Utilidades)  
 
-[**4. PROXY**](Proxys)  
+[**4. PROXY**](4.-Proxy)  
 
 [**5. API REST**](5.-API-REST)  
 &nbsp;[**5.1. Parametrización**](Parametrizaci%C3%B3n-API-REST)  
