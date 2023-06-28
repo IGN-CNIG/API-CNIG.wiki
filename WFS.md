@@ -48,6 +48,7 @@ capa.extract = false; // desactiva consulta
 console.log(capa.extract); // muestra el estado de la propiedad
 ```
 * **options**: Estas opciones se mandarán a la implementación de la capa.
+  * style: Define el estilo de la capa.
   * getFeatureOutputFormat: Formato de los objetos geográficos, por defecto 'application/json'.
   * describeFeatureTypeOutputFormat: Describe el formato de salida de los objetos geográficos.
   * vendor: Proveedor.
