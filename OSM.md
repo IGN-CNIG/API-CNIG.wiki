@@ -57,8 +57,7 @@ const layer = new M.layer.OSM({
    name: 'OSM',
    legend: 'OSM',
    transparent: true,
-   url: 'https://a.tile.openstreetmap.org/{z}/{x}/{y}.png',
-   matrixSet: 'EPSG:3857',
+   url: 'https://a.tile.openstreetmap.org/{z}/{x}/{y}.png'
 },{
    displayInLayerSwitcher: false, // no muestra la capa en el TOC
    animated: true // activa animación
