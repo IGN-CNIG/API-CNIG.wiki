@@ -34,7 +34,7 @@
           &nbsp;&nbsp; &nbsp;   [**+ Puntos**](2.1.2.2.-Básica#point)      
           &nbsp;&nbsp; &nbsp;   [**+ Líneas**](2.1.2.2.-Básica#line)      
           &nbsp;&nbsp; &nbsp;   [**+ Polígonos**](2.1.2.2.-Básica#polygon)  
-  <b><a href="Avanzada">&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.3. Avanzada</b>    
+  <b><a href="2.1.2.3. Avanzada">&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.3. Avanzada</b>    
           &nbsp;&nbsp; &nbsp;   [**+ Coropletas**](Coropletas)       
           &nbsp;&nbsp; &nbsp;   [**+ Proporcional**](Proporcional)         
           &nbsp;&nbsp; &nbsp;   [**+ Categorías**](Categorías)         
