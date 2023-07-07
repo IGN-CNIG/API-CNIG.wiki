@@ -6,18 +6,34 @@ const capaVectorial = new M.layer.Vector({
 ```
 Para añadir los objetos geográficos (features) a la capa, se tienen que crear con [M.Feature](https://github.com/IGN-CNIG/API-CNIG/wiki/features) e incluirlo a la capa utilizando el método ```addFeatures()```. 
 ```JavaScript
-// creamos feature
-const feature = new M.Feature("feature1", {
-  "type": "Feature",
-  "properties": {},
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -5.5810546875,
-      36.19995805932895
-    ]
-  }
-});
+// Creamos feature
+const feature= new M.Feature("featurePrueba002", {
+                  "type": "Feature",
+                  "id": "prueba_pol_wfst.1985",
+                  "geometry": {
+                    "type": "Polygon",
+                    "coordinates": [
+                        [
+                          [263770.72265536943,4085361.4590256726],
+                          [230910.00600234355,4031901.3328427672],
+                          [288293.77947248437,4017678.0840030923],
+                          [263770.72265536943,4085361.4590256726]
+                        ]
+                      ]
+                  },
+                  "geometry_name": "geometry",
+                  "properties": {
+                    "cod_ine_municipio": "41091", 
+                    "cod_ine_provincia": "-", 
+                    "area": 1234,
+                    "perimetro": 345, 
+                    "cod_ine_comunidad": "-",
+                    "nombre": "feature2",
+                    "nom_provincia": "Cádiz",
+                    "alias": "f2",
+                    "nom_ccaa": "Andalucía"
+                  }
+              });
 // lo añadimos a la capa
 capaVectorial.addFeatures([feature])
 ```
