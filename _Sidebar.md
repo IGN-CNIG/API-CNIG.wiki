@@ -71,6 +71,8 @@
 
 &nbsp; &#9632; [**Tutorial Panel de un único control**](tutorial-Panel-de-un-único-control) 
 
+&nbsp; &#9632; [**Tutorial Panel con más de un control**](tutorial-Panel-con-más-de-un-control) 
+
 </details> 
  
 
