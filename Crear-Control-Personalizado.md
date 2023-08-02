@@ -1,4 +1,6 @@
-Existe la posibilidad de crear controles personalizados en un mapa. Para ello se pueden seguir los siguientes pasos que servirán como ejemplo de cómo crear un control:
+Existe la posibilidad de crear controles personalizados en un mapa. Para guiar al desarrollador, se va a explicar un ejemplo de uso donde haciendo click sobre el mapa, aparecerá una alerta de html.
+
+Para llegar a ello, se siguen los siguientes pasos:
 
 1./ Creamos un objeto "control", a partir de la implementación de la clase control y dándole un nombre al nuevo control. Este objeto control nos servirá de plantilla para darle una funcionalidad :
 
