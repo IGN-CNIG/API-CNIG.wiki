@@ -67,7 +67,7 @@
 <details>
 <summary><b><a href=2.4.-Paneles>2.4. Paneles</b></summary> 
 
-&nbsp; &#9632; [**Creación de panel desde cero**](Creación-de-panel-desde-cero) 
+&nbsp; &#9632; [**Creación de panel desde cero sin controles**](Creación-de-panel-desde-cero-sin-controles) 
 </details> 
  
 [comment]: <> (**Crear Panel desde un control**tutorial-Panel-Control)  
