@@ -69,7 +69,7 @@
 
 &nbsp; &#9632; [**Creación de panel desde cero sin controles**](Creación-de-panel-desde-cero-sin-controles) 
 
-&nbsp; &#9632; [**Crear Panel desde un control**](tutorial-Panel-Control) 
+&nbsp; &#9632; [**tutorial Panel de un único control**](tutorial-Panel-de-un-único-control) 
 </details> 
  
 
