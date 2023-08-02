@@ -68,7 +68,6 @@
 <summary><b><a href=2.4.-Paneles>2.4. Paneles</b></summary> 
 
 &nbsp; &#9632; [**Creación de panel desde cero sin controles**](Creación-de-panel-desde-cero-sin-controles) 
-
 &nbsp; &#9632; [**tutorial Panel de un único control**](tutorial-Panel-de-un-único-control) 
 </details> 
  
