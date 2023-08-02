@@ -48,21 +48,21 @@
 
 </details> 
 </div>
-<div>
 
+<div>
 <details style="margin-bottom: 0px">
-<summary><b><a href=2.2.-Controles-básicos-y-opciones>2.2. Controles básicos y opciones</b></summary>   
-&nbsp;&nbsp; &nbsp;   [**+ Vector**](Vector)    
-&nbsp;&nbsp; &nbsp;   [**Cómo crear un control**](Crear-Control-Personalizado)
+<summary><b><a href=2.2.-Controles-básicos-y-opciones>2.2. Controles básicos y opciones</b></summary> 
+  
+&nbsp;&#9632;    [**Cómo crear un control**](Crear-Control-Personalizado)
+
 </details> 
 </div>
+
 <div>
-    
-    
+
 &nbsp;&nbsp;&nbsp;   [**2.3. Plugins**](2.3.-Plugins)    
 <br> 
 </div>
-
 
 <details>
 <summary><b><a href=2.4.-Paneles>2.4. Paneles</b></summary> 
