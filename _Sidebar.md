@@ -52,6 +52,7 @@
 
 <details style="margin-bottom: 0px">
 <summary><b><a href=2.2.-Controles-básicos-y-opciones>2.2. Controles básicos y opciones</b></summary>   
+&nbsp;&nbsp; &nbsp;   [**+ Vector**](Vector)    
 &nbsp;&nbsp; &nbsp;   [**Cómo crear un control**](Crear-Control-Personalizado)
 </details> 
 </div>
