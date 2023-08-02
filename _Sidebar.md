@@ -50,9 +50,7 @@
 </div>
 <div>
 
-[comment]: <> (Una vez esté documentado Cómo crear un control-Crear-Control-Personalizado, se añade la flecha.summary)
-&nbsp;&nbsp;&nbsp;   <b><a href=2.2.-Controles-básicos-y-opciones>2.2. Controles básicos y opciones</b>
- 
+<summary><b><a href=2.2.-Controles-básicos-y-opciones>2.2. Controles básicos y opciones</b></summary>   
 &nbsp;&nbsp; &nbsp;   [**Cómo crear un control**Crear-Control-Personalizado)
     
     
