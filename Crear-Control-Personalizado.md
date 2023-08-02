@@ -33,3 +33,5 @@ Para llegar a ello, se siguen los siguientes pasos:
     mapajs.addControls(control);
 ```
 
+Para crear un control que se pueda activar/desactivar desde un botón en el mapa, habrá que crear un panel primero y añadir este panel al mapa.
+
