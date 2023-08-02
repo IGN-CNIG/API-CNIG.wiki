@@ -80,3 +80,31 @@ Para entender esta sección, primero hay que saber [Cómo crear un control](http
       // Con esta línea, se comparte con el objeto window la variable control1
       window.control1 = control1;
 ```
+
+5./ Se añade la funcionalidad al control creado
+
+```JS
+    control1.createView = (map) => {
+      const contenedor = document.createElement('div');
+      console.log(control1)
+      return contenedor;
+    }
+
+    control1.getActivationButton = (html) => {
+      return html.querySelector('#m-herramienta-button');
+    }
+
+    control1.activate = () => {
+      M.toast.success('Activado'); 
+      console.log('Activado');
+      document.querySelector('.buttonHerramienta').classList.add("activated");
+    }
+
+    control1.deactivate = () => {
+      M.toast.info('Desactivado'); 
+      console.log('Desactivado');
+      document.querySelector('.buttonHerramienta').classList.remove("activated");
+    }
+
+    control1.manageActivation(document.querySelector('.m-herramienta-container'));
+```
