@@ -50,8 +50,12 @@
 </div>
 <div>
 
+<details style="margin-bottom: 0px">
 <summary><b><a href=2.2.-Controles-básicos-y-opciones>2.2. Controles básicos y opciones</b></summary>   
 &nbsp;&nbsp; &nbsp;   [**Cómo crear un control**Crear-Control-Personalizado)
+</details> 
+</div>
+<div>
     
     
 &nbsp;&nbsp;&nbsp;   [**2.3. Plugins**](2.3.-Plugins)    
