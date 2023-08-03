@@ -181,7 +181,8 @@ En el caso que se quiera un panel con varios controles, se puede seguir el sigui
           document.querySelector('#m-herramienta-previews').querySelector('.activated').classList.remove("activated")
         }
         
-        panelExtra.getControls(e.target.id)[0].activate()
+        // panelExtra.getControls(e.target.id)[0].activate()
+        mapajs.getControls({name:e.target.id})[0].activate()
       })
     })
 ```
