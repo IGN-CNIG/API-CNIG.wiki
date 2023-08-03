@@ -68,16 +68,18 @@ En el caso que se quiera un panel con varios controles, se puede seguir el sigui
     }
 
     /* Botones controles */
-    button {
-      font-family: comparators !important;
+    .m-panel-controls button {
+      font-family: 'Times New Roman', Times, serif !important;
       font-size: 1.4rem;
       -webkit-font-smoothing: antialiased;
       border: 0;
       background: none;
       cursor: pointer;
+
+
     }
 
-    button::before {
+    .m-panel-controls button::before {
       font-size: 22px;
       font-family: none;
     }
