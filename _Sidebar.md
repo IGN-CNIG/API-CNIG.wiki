@@ -99,7 +99,7 @@
 [**5. API REST**](5.-API-REST)  
 &nbsp;[**5.1. Parametrización API-REST**](5.1.-Parametrización-API-REST)  
 &nbsp;[**5.2. Base de Datos API-REST**](5.2.-Base-de-datos-API-REST)   
-&nbsp;[**5.3. Información sobre la API-REST**](5.3.Información-sobre-la-API-REST)   
+&nbsp;[**5.3. API REST Actions**](5.3.-API-REST-Actions)   
 
 [**6. PARAMETRIZACIÓN VISUALIZADORES**](6.-Parametrización-Visualizadores) 
 
