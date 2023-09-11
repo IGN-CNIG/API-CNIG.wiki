@@ -103,6 +103,7 @@
 &nbsp;[**5.2. Base de Datos API-REST**](5.2.-Base-de-datos-API-REST)   
 &nbsp;[**5.3. API REST Actions**](5.3.-API-REST-Actions)   
 &nbsp;[**5.4. Servicio de correos electrónicos**](5.4.-Servicio-de-correos-electrónicos)   
+&nbsp;[**5.5. Capas rápidas**](5.5.-Capas-rápidas)   
 
 [**6. PARAMETRIZACIÓN VISUALIZADORES**](6.-Parametrización-Visualizadores) 
 
