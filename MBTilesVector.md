@@ -59,6 +59,7 @@ Donde:
 * **source**: fuente de la capa.
 * **tileSize**: tamaño de la tesela.
 * **visibility**: indica si la capa es visible o no.
+* **extract: opcional, activa la consulta por click en el objeto geográfico, por defecto falso.
 * **options**: estas opciones se mandarán a la implementación de la capa.
   * opacity: opacidad de la capa.
   * style: estilo de la capa.
