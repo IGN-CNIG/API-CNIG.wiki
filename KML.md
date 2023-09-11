@@ -43,6 +43,7 @@ console.log(capa.extract); // muestra el estado de la propiedad
 ```
 * **options**: Parámetros que se pasarán a la implementación.
   * label: Etiquetado.
+  * scaleLabel: Tamaño del etiquetado.
   * visibility: Define si la capa es visible o no.
   * style: Define el estilo de la capa.
   * minZoom. Zoom mínimo aplicable a la capa.
