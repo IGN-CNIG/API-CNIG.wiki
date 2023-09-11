@@ -25,6 +25,8 @@
           &nbsp;&nbsp; &nbsp;   [**+ OSM**](OSM)     
           &nbsp;&nbsp; &nbsp;   [**+ MBTiles**](MBTiles) 
 
+   <b><b><a href=2.1.1.3.-Capas-rápidas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.2. Capas rápidas</b>      
+
 &nbsp;&#9632; <b><a href=2.1.2.-Simbolización> 2.1.2. Simbolización</b>     
   <b><a href=2.1.2.1.-Genérica>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.2.1. Genérica</b>      
           &nbsp;&nbsp; &nbsp;   [**+ Puntos**](2.1.2.1.-Genérica#point)   
