@@ -31,6 +31,7 @@ mapajs.addKML('KML*Delegaciones IGN*https://www.ign.es/web/resources/delegacione
 ```
 Los parametros indicados corresponden a:
 * **url**: url del fichero o servicio -> https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml
+* **layers**: permite filtrar el fichero KML por nombre de carpetas -> No definido
 * **name**: nombre de la capa que aparecerá en la leyenda -> Delegaciones IGN
 * **extract**: _opcional_ Activa la consulta por click en el feature, por defecto false.
   * Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo extract a _true_, para que no sólo se active nuestro manejador.
