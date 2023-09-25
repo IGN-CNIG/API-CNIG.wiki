@@ -12,3 +12,5 @@ Por ejemplo, si queremos compilar el proyecto con el perfil cnig-desarrollo ser�
 ```
 mvn clean package -P cnig-desarrollo
 ```
+
+Una vez terminada la compilación, el war se encontrará en el módulo api-ign-rest dentro de la carpeta target.
