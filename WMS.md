@@ -69,7 +69,6 @@ Los parámetros **url** y **name** especifican la url del servicio y el nombre d
 * **visibility**: '_true_' si la capa es visible, '_false_' si queremos que no lo sea. En este caso la capa sería detectado por los plugins de tablas de contenidos y aparecería como no visible.  
 * **useCapabilities**: Define si se utilizará el capabilities para generar la capa.  
 * **options**: Estas opciones se mandarán a la implementación de la capa.
-  * visibility: Indica la visibilidad de la capa.
   * singleTile: Indica si la tesela es única o no.
   * numZoomLevels: Número de niveles de zoom.
   * animated: Define si la capa está animada, el valor predeterminado es falso.
