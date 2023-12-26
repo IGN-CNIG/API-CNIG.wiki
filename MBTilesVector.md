@@ -78,6 +78,7 @@ const mbtilevector = new M.layer.MBTilesVector(
     name: 'mbtilesvector',
     legend: 'Capa',
     url: '<url de la capa>',
+    maxExtent:[-541472.2966587595,4905925.103840003,-248565.6042699641,5072252.0773885455]
   },
   { 
     displayInLayerSwitcher: false, // no muestra la capa en el TOC
