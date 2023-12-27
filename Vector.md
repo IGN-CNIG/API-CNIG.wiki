@@ -42,7 +42,9 @@ capaVectorial.addFeatures([feature])
 
  ⚠️  Las capas Vector deben de estar previamente cargadas en el mapa antes de añadir los objetos geográficos.
 
-Parámetros options y vendorOptions:
+Parámetros:
+* **name**: nombre de la capa.
+* **legend**: leyenda de la capa.
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * style. Define el estilo de la capa.
   * minZoom. Zoom mínimo aplicable a la capa.
