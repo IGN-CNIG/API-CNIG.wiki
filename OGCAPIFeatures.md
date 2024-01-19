@@ -42,7 +42,8 @@ Donde:
   * minZoom: Zoom mínimo aplicable a la capa.
   * maxZoom: Zoom máximo aplicable a la capa. 
   * displayInLayerSwitcher: Indica si la capa se muestra en el selector de capas.
-  * visibility: Define si la capa es visible o no. Verdadero por defecto. 
+  * visibility: Define si la capa es visible o no. Verdadero por defecto.
+  * opacity: Opacidad de capa, por defecto 1.
 * **vendorOpts**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
   * cql: filtro CQL (disponible para servicios PostgreSQL).
 
