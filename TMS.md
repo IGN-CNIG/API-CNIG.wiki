@@ -48,7 +48,6 @@ Donde:
 
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * opacity: Opacidad de capa, por defecto 1.
-  * displayInLayerSwitcher: Indica si la capa se muestra en el selector de capas.
   * minZoom: Zoom mínimo aplicable a la capa.
   * maxZoom: Zoom máximo aplicable a la capa.
 
