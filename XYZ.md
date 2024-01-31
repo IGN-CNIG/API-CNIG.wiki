@@ -42,9 +42,9 @@ Donde:
 * **transparent**: 'false' si es una capa base, 'true' en caso contrario.
 * **projection**: La proyección destino de la capa.
 * **visibility**: Indica si la capa estará por defecto visible o no.
+* **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.
 * **options**: Parámetros opcionales para la capa.
   * visibility: Define si la capa es visible o no. Verdadero por defecto.
-  * displayInLayerSwitcher: Indica si la capa se muestra en el selector de capas.
   * opacity: Opacidad de capa, por defecto 1.
   * minZoom: Zoom mínimo aplicable a la capa.
   * maxZoom: Zoom máximo aplicable a la capa.
