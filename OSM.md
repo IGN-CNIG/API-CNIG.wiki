@@ -25,7 +25,6 @@ const layer = new M.layer.OSM({
     legend: 'OSM',
     transparent: true,
     url: 'https://a.tile.openstreetmap.org/{z}/{x}/{y}.png',
-    matrixSet: 'EPSG:3857',
 });
  
 mapjs.addLayers(layer);
