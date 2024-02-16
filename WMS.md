@@ -63,7 +63,7 @@ map.addLayers(layer);
 
 Los parámetros **url** y **name** especifican la url del servicio y el nombre de la capa en el mismo. Los otros parámetros indican:  
 * **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.  
-* **version**: Versión de la capa.
+* **version**: Versión de la capa. Puede haber servicios WMS que no soporten la versión 1.3.0 del estándar OGC. En estos casos, hay que forzar la petición al servicio a la versión que soporta con el parámetro version.
 * **transparent**: '_false_' si es una capa base, '_true_' en caso contrario.  
 * **tiled**: '_true_' si queremos dividir la capa en tiles, '_false_' en caso contrario.  
 * **visibility**: '_true_' si la capa es visible, '_false_' si queremos que no lo sea. En este caso la capa sería detectado por los plugins de tablas de contenidos y aparecería como no visible.  
