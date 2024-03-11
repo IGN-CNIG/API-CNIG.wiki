@@ -18,6 +18,7 @@ mapajs.addLayers('MVT*https://ahocevar.com/geoserver/gwc/service/tms/1.0.0/ne:ne
 Donde:
 * **url**: url del servicio que devuelve los tiles vectoriales.
 * **name**: nombre de la capa, debe ser único en el mapa.
+* **legend**: indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.
 * **projection**: SRC usado por la capa.
 * **opacity**: opacidad de la capa (0-1), por defecto 1.
 * **visibility**: 'true' si la capa es visible, 'false' si queremos que no lo sea. En este caso la capa sería detectado por los plugins de tablas de contenidos y aparecería como no visible.
