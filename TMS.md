@@ -40,7 +40,8 @@ Donde:
 * **url**: Url del servicio TMS.   
 * **maxZoom**: Zoom máximo aplicable a la capa.  
 * **transparent**: Falso si es una capa base, verdadero en caso contrario.  
-* **maxExtent**: La medida en que restringe la visualización a una región específica, [x.min, y.min, x.max, y.max].  
+* **maxExtent**: La medida en que restringe la visualización a una región específica, [x.min, y.min, x.max, y.max].
+* **name**: Nombre de la capa. 
 * **legend**: Indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.  
 * **visibility**: Indica si la capa estará por defecto visible o no.  
 * **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.  
