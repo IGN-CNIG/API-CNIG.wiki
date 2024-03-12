@@ -45,7 +45,8 @@ Donde:
 * **legend**: Indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.  
 * **visibility**: Indica si la capa estará por defecto visible o no.  
 * **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.  
-* **tileGridMaxZoom**: Zoom máximo de cuadrícula de mosaico.  
+* **tileGridMaxZoom**: Zoom máximo de cuadrícula de mosaico.
+* **tileSize**: Tamaño de la tesela. Por defecto 256.
 
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * opacity: Opacidad de capa, por defecto 1.
