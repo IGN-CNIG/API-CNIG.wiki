@@ -80,6 +80,7 @@ Los parámetros **url** y **name** especifican la url del servicio y el nombre d
   * minZoom: Zoom mínimo aplicable a la capa.
   * maxZoom: Zoom máximo aplicable a la capa.
   * queryable: Indica si la capa es consultable.
+  * crossOrigin: Atributo crossOrigin para las imágenes cargadas.
   * minScale: Escala mínima.
   * maxScale: Escala máxima.
   * minResolution: Resolución mínima.
