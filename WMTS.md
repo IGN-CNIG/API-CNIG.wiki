@@ -46,6 +46,7 @@ Donde:
 * **transparent**: 'false' si es una capa base, 'true' en caso contrario.  
 * **isBase**: '_true_' si es una capa base, '_false_' en caso contrario.  
 * **useCapabilities**: Define si se utilizará el capabilities para generar la capa.  
+* **maxExtent**: Restringe la visibilidad de la capa a una extensión.  
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * maxZoom: Zoom máximo aplicable a la capa.
   * minZoom: Zoom mínimo aplicable a la capa.
