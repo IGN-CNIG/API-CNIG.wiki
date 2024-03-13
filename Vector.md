@@ -45,6 +45,7 @@ capaVectorial.addFeatures([feature])
 Parámetros:
 * **name**: nombre de la capa.
 * **legend**: leyenda de la capa.
+* **maxExtent**: Restringe la visibilidad de la capa a una extensión.
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * style. Define el estilo de la capa.
   * minZoom. Zoom mínimo aplicable a la capa.
