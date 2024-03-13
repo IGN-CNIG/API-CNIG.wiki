@@ -16,7 +16,8 @@ Un ejemplo del formato GeoJSON es:
 Parámetros disponibles: 
 * **name**: nombre de la capa.
 * **legend**: Indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.
-* **source**: fuente de la capa. Si se indica source no se debe de indicar URL.
+* **source**: fuente de la capa. Si se indica source no se debe de indicar URL.  
+* **maxExtent**: Restringe la visibilidad de la capa a una extensión.  
 * **url**: url del fichero o servicio que genera el GeoJSON. Si se indica URL no se debe de indicar source. 
 * **extract**: _opcional_, activa la consulta por click en el objeto geográfico, por defecto _falso_.
   * Si se desea personalizar un manejador propio para mostrar un "popup" o "label" al hacer click en alguno de los objetos geográficos, hay que establecer el atributo extract a _true_, para que no sólo se active nuestro manejador.
