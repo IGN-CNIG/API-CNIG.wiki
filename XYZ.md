@@ -42,6 +42,7 @@ Donde:
 * **legend**: Indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.
 * **transparent**: 'false' si es una capa base, 'true' en caso contrario.  
 * **isBase**: '_true_' si es una capa base, '_false_' en caso contrario. 
+* **maxExtent**: Restringe la visibilidad de la capa a una extensión.
 * **projection**: La proyección destino de la capa.
 * **visibility**: Indica si la capa estará por defecto visible o no.
 * **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.
