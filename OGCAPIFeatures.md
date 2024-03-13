@@ -33,7 +33,8 @@ Donde:
 * **bbox**: filtro para mostrar los resultados de un bbox específico .
 * **format**:  formato de respuesta de los objetos geográficos. 
 * **offset**: determina desde que número comenzará a leer los features.
-* **id**: filtro por ID para un feature.
+* **id**: filtro por ID para un feature.  
+* **maxExtent**: Restringe la visibilidad de la capa a una extensión.  
 * **conditional**: filtro de condiciones literales.
 * **extract**: opcional, activa la consulta por click en el objeto geográfico, por defecto falso.
 * **options**: Estas opciones se mandarán a la implementación de la capa.
