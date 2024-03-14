@@ -58,6 +58,7 @@ console.log(capa.extract); // muestra el estado de la propiedad
   * scaleLabel: Tamaño del etiquetado.
   * visibility: Define si la capa es visible o no.
   * style: Define el estilo de la capa.
+  * predefinedStyles: Estilos predefinidos para la capa.
   * minZoom. Zoom mínimo aplicable a la capa.
   * maxZoom. Zoom máximo aplicable a la capa.
   * displayInLayerSwitcher. Indica si la capa se muestra en el selector de capas.
