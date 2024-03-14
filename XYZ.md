@@ -46,6 +46,13 @@ Donde:
 * **projection**: La proyección destino de la capa.
 * **visibility**: Indica si la capa estará por defecto visible o no.
 * **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.
+* **attribution**: Atribución de la capa.
+  * name. Nombre de la atribución
+  * description. Descripción de la atribución.
+  * url. URL de la atribución.
+  * contentAttributions. Atribuciones por objetos geográficos, por defecto vacío. 
+  * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).
+
 * **options**: Parámetros opcionales para la capa.
   * visibility: Define si la capa es visible o no. Verdadero por defecto.
   * opacity: Opacidad de capa, por defecto 1.
