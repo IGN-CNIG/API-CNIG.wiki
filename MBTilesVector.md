@@ -60,6 +60,13 @@ Donde:
 * **tileSize**: tamaño de la tesela.
 * **visibility**: indica si la capa es visible o no.
 * **extract**: opcional, activa la consulta por click en el objeto geográfico, por defecto falso.
+* **attribution**: Atribución de la capa.
+  * name. Nombre de la atribución
+  * description. Descripción de la atribución.
+  * url. URL de la atribución.
+  * contentAttributions. Atribuciones por objetos geográficos, por defecto vacío. 
+  * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).
+
 * **options**: estas opciones se mandarán a la implementación de la capa.
   * opacity: opacidad de la capa.
   * style: estilo de la capa.
