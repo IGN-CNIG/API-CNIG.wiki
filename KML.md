@@ -35,6 +35,7 @@ Los parametros indicados corresponden a:
 * **name**: nombre de la capa que aparecerá en la leyenda -> Delegaciones IGN  
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.  
 * **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.
+* **removeFolderChildren**: _opcional_ Oculta las carpetas descendientes de las carpetas filtradas, por defecto false.
 * **extract**: _opcional_ Activa la consulta por click en el feature, por defecto false.
   * Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo extract a _true_, para que no sólo se active nuestro manejador.
 
