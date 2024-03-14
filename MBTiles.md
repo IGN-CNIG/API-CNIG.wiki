@@ -38,6 +38,13 @@ Donde:
 * **tileSize**: tamaño de la tesela.
 * **visibility**: indica si la capa es visible o no.
 * **opacity**: opacidad de la capa.
+* **attribution**: Atribución de la capa.
+  * name. Nombre de la atribución
+  * description. Descripción de la atribución.
+  * url. URL de la atribución.
+  * contentAttributions. Atribuciones por objetos geográficos, por defecto vacío. 
+  * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).
+
 * **options**: estas opciones se mandarán a la implementación de la capa.
   * displayInLayerSwitcher: indica si la capa se muestra en el selector de capas.
   * minZoom: Zoom mínimo aplicable a la capa.
