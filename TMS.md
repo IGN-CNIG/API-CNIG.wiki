@@ -48,6 +48,12 @@ Donde:
 * **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.  
 * **tileGridMaxZoom**: Zoom máximo de cuadrícula de mosaico.
 * **tileSize**: Tamaño de la tesela. Por defecto 256.
+* **attribution**: Atribución de la capa.
+  * name. Nombre de la atribución
+  * description. Descripción de la atribución.
+  * url. URL de la atribución.
+  * contentAttributions. Atribuciones por objetos geográficos, por defecto vacío. 
+  * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).
 
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * opacity: Opacidad de capa, por defecto 1.
