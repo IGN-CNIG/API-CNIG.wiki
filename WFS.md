@@ -39,6 +39,7 @@ Donde:
 * **cql**: _Opcional_ - Sentencia CQL para filtrar los features. El método _setCQL(cadena_cql)_ refresca la capa aplicando el nuevo predicado CQL que reciba.  
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.
 * **version**: _Opcional_ - Versión del estandar a usar. Por defecto es 1.0.0.  
+* **infoEventType**: _Opcional_ Parametriza el método de activación del popup para obtener la información de una feature ('click' / 'hover'), por defecto 'click'.
 * **extract**: _Opcional_ Activa la consulta por click en el feature, por defecto false.
   * Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo extract a _true_, para que no sólo se active nuestro manejador.
 
