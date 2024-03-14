@@ -70,6 +70,13 @@ Los parámetros **url** y **name** especifican la url del servicio y el nombre d
 * **visibility**: '_true_' si la capa es visible, '_false_' si queremos que no lo sea. En este caso la capa sería detectado por los plugins de tablas de contenidos y aparecería como no visible.  
 * **useCapabilities**: Define si se utilizará el capabilities para generar la capa. 
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión. 
+* **attribution**: Atribución de la capa.
+  * name. Nombre de la atribución
+  * description. Descripción de la atribución.
+  * url. URL de la atribución.
+  * contentAttributions. Atribuciones por objetos geográficos, por defecto vacío. 
+  * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).
+
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * singleTile: Indica si la tesela es única o no.
   * numZoomLevels: Número de niveles de zoom.
