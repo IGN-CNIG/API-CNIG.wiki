@@ -1,0 +1,1 @@
+**GenericVector** permite añadir cualquier tipo de capa vector pasando el objeto capa de la librería base como tercer parámetro.   
