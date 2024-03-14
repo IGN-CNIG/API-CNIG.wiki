@@ -59,6 +59,7 @@ Donde:
 * **source**: fuente de la capa.
 * **tileSize**: tamaño de la tesela.
 * **visibility**: indica si la capa es visible o no.
+* **infoEventType**: _Opcional_ Parametriza el método de activación del popup para obtener la información de una feature ('click' / 'hover'), por defecto 'click'.
 * **extract**: opcional, activa la consulta por click en el objeto geográfico, por defecto falso.
 * **attribution**: Atribución de la capa.
   * name. Nombre de la atribución
