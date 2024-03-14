@@ -37,6 +37,13 @@ Donde:
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.  
 * **conditional**: filtro de condiciones literales.
 * **extract**: opcional, activa la consulta por click en el objeto geográfico, por defecto falso.
+* **attribution**: Atribución de la capa.
+  * name. Nombre de la atribución
+  * description. Descripción de la atribución.
+  * url. URL de la atribución.
+  * contentAttributions. Atribuciones por objetos geográficos, por defecto vacío. 
+  * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).
+
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * predefinedStyles: estilos predefinidos para la capa, aparecen en el plugin FullTOC para cambiar el estilo de la capa.
   * style: estilo actual de la capa.
