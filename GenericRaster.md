@@ -61,7 +61,7 @@ Parámetros:
   * maxResolution: Resolución máxima.
   * opacity: Opacidad de capa, por defecto 1.
 
-### Ejemplo completo de creación de capa GenericRaster:
+### Ejemplo:
 ```javascript
 
 const olLayer = new ol.layer.Image({
