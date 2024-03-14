@@ -46,6 +46,7 @@ Parámetros:
 * **name**: nombre de la capa.
 * **legend**: leyenda de la capa.
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.
+* **infoEventType**: _Opcional_ Parametriza el método de activación del popup para obtener la información de una feature ('click' / 'hover'), por defecto 'click'.
 * **attribution**: Atribución de la capa.
   * name. Nombre de la atribución
   * description. Descripción de la atribución.
