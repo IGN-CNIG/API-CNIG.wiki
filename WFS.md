@@ -57,7 +57,7 @@ console.log(capa.extract); // muestra el estado de la propiedad
   * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * style: Define el estilo de la capa.
-  * predefinedStyles: Estilos predefinidos para la capa.
+  * predefinedStyles: Estilos predefinidos para la capa, aparecen en el plugin FullTOC para cambiar el estilo de la capa.
   * getFeatureOutputFormat: Formato de los objetos geográficos, por defecto 'application/json'.
   * describeFeatureTypeOutputFormat: Describe el formato de salida de los objetos geográficos.
   * vendor: Proveedor.
