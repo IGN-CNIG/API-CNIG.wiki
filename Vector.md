@@ -55,6 +55,7 @@ Parámetros:
   * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * style. Define el estilo de la capa.
+  * predefinedStyles: Estilos predefinidos para la capa.
   * minZoom. Zoom mínimo aplicable a la capa.
   * maxZoom. Zoom máximo aplicable a la capa.
   * visibility. Define si la capa es visible o no. Verdadero por defecto.
