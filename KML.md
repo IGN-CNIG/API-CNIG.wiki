@@ -36,6 +36,7 @@ Los parametros indicados corresponden a:
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.  
 * **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.
 * **removeFolderChildren**: _opcional_ Oculta las carpetas descendientes de las carpetas filtradas, por defecto false.
+* **infoEventType**: _Opcional_ Parametriza el método de activación del popup para obtener la información de una feature ('click' / 'hover'), por defecto 'click'.
 * **extract**: _opcional_ Activa la consulta por click en el feature, por defecto false.
   * Si se desea personalizar un manejador propio para mostrar un popup o label al hacer click en alguno de los features, hay que establecer el atributo extract a _true_, para que no sólo se active nuestro manejador.
 
