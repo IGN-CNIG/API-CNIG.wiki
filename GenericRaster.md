@@ -37,7 +37,6 @@ Parámetros:
 * **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.  
 * **transparent**: '_false_' si es una capa base, '_true_' en caso contrario.  
 * **isBase**: '_true_' si es una capa base, '_false_' en caso contrario. 
-* **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.  
 * **version**: Versión de la capa si la tiene.   
 * **format**: Formato de la capa, por defecto image/png.
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión. 
@@ -72,7 +71,7 @@ const olLayer = new ol.layer.Image({
     legend: 'Capa WMS'
   });
 
-const generic_001 = new M.layer.GenericRaster({
+const generic = new M.layer.GenericRaster({
 // name: 'Nombre de prueba',
 // isBase: false,
 // transparent: true,
