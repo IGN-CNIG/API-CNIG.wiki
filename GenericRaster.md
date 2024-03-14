@@ -1,0 +1,96 @@
+**GenericRaster** permite añadir cualquier tipo de capa raster pasando el objeto capa de la librería base como tercer parámetro.   
+1.- En el constructor del mapa:
+```javascript
+const olLayer = new ol.layer.Image({
+    source: new ol.source.ImageWMS({
+      url: 'http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/wms?',
+      params: { 'LAYERS': 'tematicos:Municipios' },
+    }),
+    legend: 'Capa WMS'
+  });
+
+const GenericRaster = new GenericRaster({}, {}, olLayer);
+
+// Instanciando la capa
+const map = M.map({
+            container: 'map',
+            layers: [GenericRaster],
+        });
+```
+2.- Mediante los métodos addLayers:
+```javascript
+const olLayer = new ol.layer.Image({
+    source: new ol.source.ImageWMS({
+      url: 'http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/wms?',
+      params: { 'LAYERS': 'tematicos:Municipios' },
+    }),
+    legend: 'Capa WMS'
+  });
+
+const GenericRaster = new GenericRaster({}, {}, olLayer);
+
+map.addLayers(GenericRaster)
+```
+
+Parámetros:
+* **Name**: nombre de la capa. 
+* **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.  
+* **transparent**: '_false_' si es una capa base, '_true_' en caso contrario.  
+* **isBase**: '_true_' si es una capa base, '_false_' en caso contrario. 
+* **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.  
+* **version**: Versión de la capa si la tiene. 
+* ** format**: Formato de la capa, por defecto image/png.
+* **maxExtent**: Restringe la visibilidad de la capa a una extensión. 
+* **attribution**: Atribución de la capa.
+  * name. Nombre de la atribución
+  * description. Descripción de la atribución.
+  * url. URL de la atribución.
+  * contentAttributions. Atribuciones por objetos geográficos, por defecto vacío. 
+  * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).  
+
+* **options**: Estas opciones se mandarán a la implementación de la capa.
+  * styles: Estilos de la capa.
+  * sldBody: Parámetros "ol.source.ImageWMS".
+  * minZoom: Zoom mínimo aplicable a la capa.
+  * maxZoom: Zoom máximo aplicable a la capa.
+  * queryable: Indica si la capa es consultable.
+  * crossOrigin: Atributo crossOrigin para las imágenes cargadas.
+  * minScale: Escala mínima.
+  * maxScale: Escala máxima.
+  * minResolution: Resolución mínima.
+  * maxResolution: Resolución máxima.
+  * opacity: Opacidad de capa, por defecto 1.
+
+### Ejemplo completo de creación de capa GenericRaster:
+```javascript
+
+const olLayer = new ol.layer.Image({
+    source: new ol.source.ImageWMS({
+      url: 'http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/wms?',
+      params: { 'LAYERS': 'tematicos:Municipios' },
+    }),
+    legend: 'Capa WMS'
+  });
+
+const generic_001 = new M.layer.GenericRaster({
+// name: 'Nombre de prueba',
+// isBase: false,
+// transparent: true,
+// legend: 'capaGenericRaster',
+// version: '1.2.0',
+// maxExtent: [-952551.7366869409, 4498177.065457279, -669276.1098620776, 4562995.6654431075],
+}, {
+// visibility: false,
+// opacity: 0.5,
+// minZoom: 5,
+// maxZoom: 7,
+// format: 'image/jpeg',
+// sldBody,
+// styles: 'municipios_transparente',
+// queryable: false,
+// minScale: 2000000,
+// maxScale: 7000000,
+// minResolution: 705.5551745557614,
+// maxResolution: 2469.443110945165,
+}, olLayer);
+```
