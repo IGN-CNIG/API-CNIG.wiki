@@ -48,6 +48,12 @@ capa.extract = true; // activa consulta
 capa.extract = false; // desactiva consulta
 console.log(capa.extract); // muestra el estado de la propiedad
 ```
+* **attribution**: Atribución de la capa.
+  * name. Nombre de la atribución
+  * description. Descripción de la atribución.
+  * url. URL de la atribución.
+  * contentAttributions. Atribuciones por objetos geográficos, por defecto vacío. 
+  * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * style: Define el estilo de la capa.
   * getFeatureOutputFormat: Formato de los objetos geográficos, por defecto 'application/json'.
