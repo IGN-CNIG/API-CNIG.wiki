@@ -31,8 +31,8 @@ mapajs.addKML('KML*Delegaciones IGN*https://www.ign.es/web/resources/delegacione
 ```
 Los parametros indicados corresponden a:
 * **url**: url del fichero o servicio -> https://www.ign.es/web/resources/delegaciones/delegacionesIGN.kml
-* **layers**: permite filtrar el fichero KML por nombre de carpetas -> No definido
-* **name**: nombre de la capa que aparecerá en la leyenda -> Delegaciones IGN  
+* **layers**: permite filtrar el fichero KML por nombre de carpetas (las distintas capas que tiene configurado el archivo)
+* **name**: nombre de la capa que aparecerá en el selector de capa
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.  
 * **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.
 * **removeFolderChildren**: _opcional_ Oculta las carpetas descendientes de las carpetas filtradas, por defecto false.
