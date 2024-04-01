@@ -45,7 +45,7 @@ console.log(capa.extract); // muestra el estado de la propiedad
   * displayInLayerSwitcher: Indica si la capa se muestra en el selector de capas.
   * opacity: Opacidad de capa, por defecto 1.
   * style: Define el estilo de la capa.
-  * predefinedStyles: Estilos predefinidos para la capa, aparecen en el plugin FullTOC para cambiar el estilo de la capa.
+  * predefinedStyles: Estilos predefinidos para la capa, aparecen en el selectir de capas "LayerSwitcher" para cambiar el estilo de la capa.
 * **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
 ```javascript
 {
