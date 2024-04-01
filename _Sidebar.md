@@ -110,7 +110,7 @@
 
 [**7. SOLUCIÓN DE PROBLEMAS**](7.-Solución-de-problemas)  
 
-[**9. PROCESO DE VERSIONADO**](8.-Versionado)  
+[**8. PROCESO DE VERSIONADO**](8.-Versionado)  
 
 [**9. GUÍA DE DESARROLLO**](9.-Guía-de-desarrollo)  
 &nbsp;  [**> Guía de desarrollo de plugins**](https://github.com/IGN-CNIG/API-CNIG/wiki/8.-Gu%C3%ADa-de-desarrollo#gu%C3%ADa-de-desarrollo-de-plugins)  
