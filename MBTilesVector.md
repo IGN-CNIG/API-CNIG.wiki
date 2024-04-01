@@ -71,7 +71,7 @@ Donde:
 * **options**: estas opciones se mandarán a la implementación de la capa.
   * opacity: opacidad de la capa.
   * style: estilo de la capa.
-  * predefinedStyles: Estilos predefinidos para la capa, aparecen en el plugin FullTOC para cambiar el estilo de la capa.
+  * predefinedStyles: Estilos predefinidos para la capa, aparecen en el selector de capas "LayerSwitcher" para cambiar el estilo de la capa.
   * displayInLayerSwitcher: indica si la capa se muestra en el selector de capas.
   * minZoom: Zoom mínimo aplicable a la capa.
   * maxZoom: Zoom máximo aplicable a la capa.
