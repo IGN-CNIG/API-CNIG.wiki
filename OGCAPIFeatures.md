@@ -46,7 +46,7 @@ Donde:
   * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).
 
 * **options**: Estas opciones se mandarán a la implementación de la capa.
-  * predefinedStyles: estilos predefinidos para la capa, aparecen en el plugin FullTOC para cambiar el estilo de la capa.
+  * predefinedStyles: estilos predefinidos para la capa, aparecen en el selector de capas "LayerSwitcher" para cambiar el estilo de la capa.
   * style: estilo actual de la capa.
   * minZoom: Zoom mínimo aplicable a la capa.
   * maxZoom: Zoom máximo aplicable a la capa. 
