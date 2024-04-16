@@ -65,7 +65,7 @@ campamentos.setStyle(composite);
 ```
 
 
-Otro ejemplo, en el caso de querer usar un estilo categórico con otro base que se aplique a los valores no indicados en la definición d elas categorías a representar:
+Otro ejemplo, en el caso de querer usar un estilo categórico con otro base que se aplique a los valores no indicados en la definición de las categorías a representar:
 
 ```javascript
 let map = M.map({
@@ -87,11 +87,12 @@ map.addLayers(campamentos);
 let estilo_base = new M.style.Generic({
   polygon: {
   fill: {
-    color: 'yellow',
-    opacity: 0.5
+    color: '#000000',
+    opacity: 0.0
   },
   stroke: {
-    color: '#FF0000'
+    color: '#000000',
+    opacity: 0.0
   }
 }});
 
@@ -104,7 +105,7 @@ let marron = new M.style.Generic({polygon: {fill: {color: 'brown'}}});
 let magenta = new M.style.Generic({polygon: {fill: {color: '#e814d9'}}});
 let morado = new M.style.Generic({polygon: {fill: {color: '#b213dd'}}});
 
-// Creamos la simbologia. El atributo "provincia" contiene el nombre
+// Creamos la simbología. El atributo "provincia" contiene el nombre
 // de la provincia a la que pertenece cada feature
 let categoryStyle = new M.style.Category("provincia", {
   "Almería": marron,
@@ -112,12 +113,73 @@ let categoryStyle = new M.style.Category("provincia", {
   "Córdoba": magenta,
   "Granada": verde,
   "Jaén": naranja,
-  "Málaga": azul,
-  "Sevilla": rojo,
+  // "Málaga": azul,  -> No queremos representar Málaga en el categórico
+  // "Sevilla": rojo, -> No queremos representar Sevilla en el categórico
 });
 
+// Se asocia primero el estilo transparente al categórico, lo que hará de estilo por defecto para los no seleccionados
 categoryStyle.add(estilo_base);
 
+campamentos.setStyle(categoryStyle);
+```
+
+Otra manera de aplicar varios estilos que permita la composición es añadir en el orden que se quieran, los estilos a la capa directamente, por ejemplo:
+
+```javascript
+let map = M.map({
+  container: "map"
+});
+
+// Capa puntual de Campamentos
+var campamentos = new M.layer.WFS({
+  url: "http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?",
+  namespace: "tematicos",
+  name: "ind_mun_simp",
+  legend: "Municipios SIM",
+  geometry: 'MPOLYGON'
+});
+
+map.addLayers(campamentos);
+
+// Estilo basico: puntos amarillos con borde rojo
+let estilo_base = new M.style.Generic({
+  polygon: {
+  fill: {
+    color: '#000000',
+    opacity: 0.0
+  },
+  stroke: {
+    color: '#000000',
+    opacity: 0.0
+  }
+}});
+
+let verde = new M.style.Generic({polygon: {fill: {color: 'green'}}});
+let amarillo = new M.style.Generic({polygon: {fill: {color: 'pink'}}});
+let rojo = new M.style.Generic({polygon: {fill: {color: 'red'}}});
+let azul = new M.style.Generic({polygon: {fill: {color: 'grey'}}});
+let naranja = new M.style.Generic({polygon: {fill: {color: 'orange'}}});
+let marron = new M.style.Generic({polygon: {fill: {color: 'brown'}}});
+let magenta = new M.style.Generic({polygon: {fill: {color: '#e814d9'}}});
+let morado = new M.style.Generic({polygon: {fill: {color: '#b213dd'}}});
+
+// Creamos la simbología. El atributo "provincia" contiene el nombre
+// de la provincia a la que pertenece cada feature
+let categoryStyle = new M.style.Category("provincia", {
+  "Almería": marron,
+  "Cádiz": amarillo,
+  "Córdoba": magenta,
+  "Granada": verde,
+  "Jaén": naranja,
+  // "Málaga": azul,  -> No queremos representar Málaga en el categórico
+  // "Sevilla": rojo, -> No queremos representar Sevilla en el categórico
+});
+
+// Se asocia primero el estilo transparente a la capa
+campamentos.setStyle(estilo_base);
+
+
+// Se asocia posteriormente el categórico
 campamentos.setStyle(categoryStyle);
 ```
 
