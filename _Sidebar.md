@@ -85,6 +85,7 @@
 <summary><b><a href=2.5.-Eventos>2.5. Eventos</b></summary> 
 
 &nbsp; &#9632; [**Gestión de eventos**](Gestión-de-eventos)  
+&nbsp; &#9632; [**Gestión de eventos en controles personalizados**](Gestión-de-eventos-personalizados)  
 </details>     
 
 &nbsp;&nbsp;&nbsp;   [**2.6. Internacionalización**](2.6.-Internacionalización)    
