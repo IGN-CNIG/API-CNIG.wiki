@@ -26,7 +26,7 @@ Para llegar a ello, se siguen los siguientes pasos:
 3./ Por último se añade el control al mapa
 
 ```JS
-    // 4. Se añade el control al panel
+    // 3. Se añade el control al panel
     const mapajs = M.map({
       container: 'mapjs',
     });
