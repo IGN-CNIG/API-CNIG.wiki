@@ -46,28 +46,21 @@ Estructura del HTML:
 const myhelp = `
 <div>
    <!--Título-->
-   <h2 style="text-align: center; color: #fff; background-color: #364b5f; padding: 8px 10px;">Título del Control <img style="vertical-align: bottom; filter: invert(100%);" src="../facade/assets/images/icon.svg" width="30" height="30"></h2>
+   <h2 style="text-align: center; color: #fff; background-color: #364b5f; padding: 8px 10px;">Título del Control <img style="vertical-align: bottom; filter: invert(100%);" src="urlIcono/icon.svg" width="30" height="30"></h2>
     <!--Contenido-->
    <div>
-      <p>{{translations.help1}}</p>
+      <p>Contenido</p>
    </div>
 </div>
 `
 ```
-2./ Crear una función getHelp donde devolverá un objeto con el título y el contenido del control. Se tiene que tener en cuenta las traducciones (archivos es.json y en.json).
+2./ Crear una función getHelp donde devolverá un objeto con el título y el contenido del control.
 ```javascript
   control.getHelp = () => {
     return {
-      title: this.name, // Nombre del control
+      title: Nombre del control,
       content: new Promise((success) => {
-        const html = M.template.compileSync(myhelp, {
-          vars: {
-            urlImages: `${M.config.MAPEA_URL}plugins/nombrePlugin/images/`, // Img del control
-            translations: {
-              help1: getValue('textHelp.help1'),
-            },
-          },
-        });
+        const html = M.template.compileSync(myhelp);
         success(html);
       }),
     };
