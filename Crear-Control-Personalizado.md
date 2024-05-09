@@ -40,8 +40,19 @@ Es recomendable crear una ayuda para poder explicar como se comporta el control,
 
 Pasos para crear la ayuda:
 
-1. Crear en la carpeta templates un archivo "myhelp.html", tendrá el contenido de la ayuda.
-2. Crear un método getHelp donde devolverá un objeto con el título y el contenido del control. Se tiene que tener en cuenta las traducciones (archivos es.json y en.json).
+1./ Crear en la carpeta templates un archivo "myhelp.html", tendrá el contenido de la ayuda.  
+Estructura del HTML:
+```html
+<div>
+   <!--Título-->
+   <h2 style="text-align: center; color: #fff; background-color: #364b5f; padding: 8px 10px;">Título del Control <img style="vertical-align: bottom; filter: invert(100%);" src="../facade/assets/images/icon.svg" width="30" height="30"></h2>
+    <!--Contenido-->
+   <div>
+      <p>{{translations.help1}}</p>
+   </div>
+</div>
+```
+2./ Crear un método getHelp donde devolverá un objeto con el título y el contenido del control. Se tiene que tener en cuenta las traducciones (archivos es.json y en.json).
 ```javascript
   getHelp() {
     return {
