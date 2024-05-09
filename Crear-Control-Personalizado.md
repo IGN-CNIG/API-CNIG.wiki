@@ -35,3 +35,29 @@ Para llegar a ello, se siguen los siguientes pasos:
 
 Para crear un control que se pueda activar/desactivar desde un botón en el mapa, habrá que crear un panel primero y añadir este panel al mapa.
 
+## Ayuda del plugin
+Es recomendable crear una ayuda para poder explicar como se comporta el control, se podrá utilizar el plugin de ayuda ([Help](https://github.com/IGN-CNIG/API-CNIG/blob/develop/api-ign-js/src/plugins/help/README.md)) para poder mostrar la ayuda en el visualizador.
+
+Pasos para crear la ayuda:
+
+1. Crear en la carpeta templates un archivo "myhelp.html", tendrá el contenido de la ayuda.
+2. Crear un método getHelp donde devolverá un objeto con el título y el contenido del control. Se tiene que tener en cuenta las traducciones (archivos es.json y en.json).
+```javascript
+  getHelp() {
+    return {
+      title: this.name, // Nombre del control
+      content: new Promise((success) => {
+        const html = M.template.compileSync(myhelp, {
+          vars: {
+            urlImages: `${M.config.MAPEA_URL}plugins/nombrePlugin/images/`, // Img del control
+            translations: {
+              help1: getValue('textHelp.help1'),
+            },
+          },
+        });
+        success(html);
+      }),
+    };
+  }
+
+```
