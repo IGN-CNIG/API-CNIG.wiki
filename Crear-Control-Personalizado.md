@@ -38,11 +38,12 @@ Para crear un control que se pueda activar/desactivar desde un botón en el mapa
 ## Ayuda del plugin
 Es recomendable crear una ayuda para poder explicar como se comporta el control, se podrá utilizar el plugin de ayuda ([Help](https://github.com/IGN-CNIG/API-CNIG/blob/develop/api-ign-js/src/plugins/help/README.md)) para poder mostrar la ayuda en el visualizador.
 
-Pasos para crear la ayuda:
+Pasos para crear la ayuda desde cliente:
 
-1./ Crear en la carpeta templates un archivo "myhelp.html", tendrá el contenido de la ayuda.  
+1./ Crear un "String" que tendrá el contenido de la ayuda.  
 Estructura del HTML:
-```html
+```javascript
+const myhelp = `
 <div>
    <!--Título-->
    <h2 style="text-align: center; color: #fff; background-color: #364b5f; padding: 8px 10px;">Título del Control <img style="vertical-align: bottom; filter: invert(100%);" src="../facade/assets/images/icon.svg" width="30" height="30"></h2>
@@ -51,10 +52,11 @@ Estructura del HTML:
       <p>{{translations.help1}}</p>
    </div>
 </div>
+`
 ```
-2./ Crear un método getHelp donde devolverá un objeto con el título y el contenido del control. Se tiene que tener en cuenta las traducciones (archivos es.json y en.json).
+2./ Crear una función getHelp donde devolverá un objeto con el título y el contenido del control. Se tiene que tener en cuenta las traducciones (archivos es.json y en.json).
 ```javascript
-  getHelp() {
+  control.getHelp = () => {
     return {
       title: this.name, // Nombre del control
       content: new Promise((success) => {
