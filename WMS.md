@@ -92,7 +92,6 @@ Los parámetros **url** y **name** especifican la url del servicio y el nombre d
   * maxScale: Escala máxima.
   * minResolution: Resolución mínima.
   * maxResolution: Resolución máxima.
-  * animated: Define si la capa está animada, el valor predeterminado es falso.
   * opacity: Opacidad de capa, por defecto 1.
   * ratio: Determina el tamaño de la solicitud de la imagen. 1 significa que las solicitudes de imágenes son del tamaño de la ventana gráfica del mapa, 2 significa el doble del ancho y alto de la ventana gráfica del mapa, y así sucesivamente. Debe ser 1 o superior. Por defecto: 1.
 * **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
