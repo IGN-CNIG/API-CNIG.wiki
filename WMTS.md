@@ -42,7 +42,6 @@ Donde:
 * **name**: Identifier de la Layer en el Capabilities del servicio.
 * **matrixSet**: La matriz seleccionada de las definidas en el Capabilities del servicio.
 * **legend**: Nombre que mostrará la capa en el árbol de contenido, si existe.
-* **format**: Opcionalmente, el formato en el que solicitar la imagen.
 * **transparent**: 'false' si es una capa base, 'true' en caso contrario.  
 * **isBase**: '_true_' si es una capa base, '_false_' en caso contrario.  
 * **useCapabilities**: Define si se utilizará el capabilities para generar la capa.  
