@@ -10,7 +10,7 @@ const mapajs = M.map({
   center: { x: -965497.2717184591, y: 4166095.580546307 },
   zoom: 5,
   controls: ['backgroundlayers'],
-  layers: ["OGCAPIFeatures*Capa*https://api-features.idee.es/collections/*hidrografia/Falls*30"]
+  layers: ["OGCAPIFeatures*Capa*https://api-features.idee.es/collections/*falls*30"]
 });
 ```
 2.- O añadiéndolas con el método correspondiente (addOGCAPIFeatures o addLayers):
