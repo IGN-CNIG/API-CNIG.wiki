@@ -38,7 +38,6 @@ mapa.addTMS(tms);
 Donde:
 
 * **url**: Url del servicio TMS.   
-* **maxZoom**: Zoom máximo aplicable a la capa.  
 * **transparent**: Falso si es una capa base, verdadero en caso contrario.  
 * **isBase**: '_true_' si es una capa base, '_false_' en caso contrario.  
 * **maxExtent**: La medida en que restringe la visualización a una región específica, [x.min, y.min, x.max, y.max].
