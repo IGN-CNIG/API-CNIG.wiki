@@ -29,7 +29,6 @@ const mapa = M.map({
 const xyz = new M.layer.XYZ({
   url: 'https://www.ign.es/web/catalogo-cartoteca/resources/webmaps/data/cresques/{z}/{x}/{y}.jpg',
   name: 'AtlasDeCresques',
-  projection: 'EPSG:3857',
   visibility: true,
 });
 mapa.addXYZ(xyz);
@@ -43,7 +42,6 @@ Donde:
 * **transparent**: 'false' si es una capa base, 'true' en caso contrario.  
 * **isBase**: '_true_' si es una capa base, '_false_' en caso contrario. 
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.
-* **projection**: La proyección destino de la capa.
 * **visibility**: Indica si la capa estará por defecto visible o no.
 * **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.
 * **attribution**: Atribución de la capa.
@@ -70,7 +68,6 @@ Donde:
 const layer = new M.layer.XYZ({
   url: 'https://www.ign.es/web/catalogo-cartoteca/resources/webmaps/data/cresques/{z}/{x}/{y}.jpg',
   name: 'AtlasDeCresques',
-  projection: 'EPSG:3857',
   visibility: true,
 }, {
   displayInLayerSwitcher: false, // No muestra la capa en el TOC
