@@ -67,7 +67,7 @@ Donde:
 const mbtile = new M.layer.MBTiles({
   name: 'mbtiles',
   legend: 'Capa',
-  url: '',
+  url: './sierra_nieves.mbtiles',
   maxExtent:[-490127.1339197371,4854792.602063361,-483825.8564004779,4859230.727018169]
 },{
   displayInLayerSwitcher: false // no muestra la capa en el TOC
