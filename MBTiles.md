@@ -2,6 +2,8 @@
 
 Algunos ejemplos de ficheros mbtiles se pueden encontrar [aqui](http://centrodedescargas.cnig.es/CentroDescargas/loadMapMovExt). 
 
+
+
 Para visualizar capas MBTiles, se pueden:
 
 1.- Añadir en el constructor del mapa, tanto en modo cadena como objeto:
