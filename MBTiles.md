@@ -1,4 +1,5 @@
 **MBTiles** es una especificación para almacenar de forma muy optimizada conjuntos de imágenes (_tilesets_) usando una estructura de base de datos [SQLite](https://es.wikipedia.org/wiki/SQLite). Es decir, agrupa conjuntos de píxeles clasificados por sus coordenadas X Y Z utilizando para un zoom determinado únicamente aquellas imágenes correspondientes a las coordenadas dadas.
+Algunos ejemplos de ficheros mbtiles se pueden encontrar [aqui](http://centrodedescargas.cnig.es/CentroDescargas/loadMapMovExt). 
 
 Para visualizar capas MBTiles, se pueden:
 
