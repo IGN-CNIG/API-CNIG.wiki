@@ -20,7 +20,7 @@ Dónde:
 
 | Parámetro | Descripción |
 | --------- | ----------- |
-| **valueField** | {string} - atributo que contiene el dato |
+| **valueField** | {string} - atributo que contiene el dato (tiene que ser un valor numérico) |
 | **firstColor** | {string} - color del rango inferior (opcional) |
 | **lastColor** | {string} - color del rango superior (opcional) |
 | **quantification** | {M.style.quantification \| function()} - algoritmo de cuantificación y número de rangos. Puede ser una función personalizada o utilizar las ya definidas `M.style.quantification.JENKS(rangos)`, `M.style.quantification.QUANTILE(rangos)`, `M.style.quantification.EQUAL_INTERVAL(rangos)`, `M.style.quantification.MEDIA_SIGMA(rangos)`,`M.style.quantification.ARITHMETIC_PROGRESSION(rangos)`, `M.style.quantification.GEOMETRIC_PROGRESSION(rangos)` (opcional) |
