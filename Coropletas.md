@@ -65,7 +65,9 @@ layer.setStyle(choropleth);
 ```
 
 
-
+Ejemplos:
+- [Aplicar estilo corpletas](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloCoropletas01.html)
+- [Aplicar estilo mediante función a capa WFS](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloCoropletas02.html)
 
 
 
