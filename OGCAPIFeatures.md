@@ -81,3 +81,9 @@ const layer = new M.layer.OGCAPIFeatures({
   opacity: 0.5 // aplica opacidad a la capa
 });
 ```
+
+Ejemplos:
+- [Carga de una capa vectorial de un servicio OGCAPI-Features](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_ogcapiFeatures01.html)
+- [Aplicación de filtros and/or](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/filtroAND_OR01.html)
+- [Aplicación de filtros espaciales](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/filtroEspacial01.html)
+- [Aplicación de filtros personalizador por función](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/filtroPersonalizado01.html)
