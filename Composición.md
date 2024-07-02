@@ -184,4 +184,4 @@ campamentos.setStyle(categoryStyle);
 ```
 
 Ejemplos:
- -[Aplicación de una composición de varios estilos](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloComposicion01.html)
+- [Aplicación de una composición de varios estilos](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloComposicion01.html)
