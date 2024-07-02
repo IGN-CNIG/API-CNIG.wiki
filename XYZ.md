@@ -79,5 +79,5 @@ const layer = new M.layer.XYZ({
 ```
 **Ejemplo funcional**
 - [Utilización de servicio XYZ](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_XYZ.html)
-- [Carga de servicio XYZ de OSM](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_XYZ_OSM01.html])
+
 
