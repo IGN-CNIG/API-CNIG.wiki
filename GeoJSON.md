@@ -132,5 +132,4 @@ mapajs.addLayers(layer);
 
 
 **Ejemplos funcionales**
-* [Fichero Vectorial GeoJSON](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/GeoJSON01.html)
-* [Personalizar Popup al consultar objeto geográfico](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/popupPersonalizado01.html)
+- [Carga de una capa vectorial GeoJSON](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_GeoJSON.html)
