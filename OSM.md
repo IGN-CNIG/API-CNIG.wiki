@@ -72,5 +72,6 @@ const layer = new M.layer.OSM({
    opacity:0.5 // aplica opacidad a la capa
 });
 ```
-
+Ejemplos:
+- [Carga de servicio XYZ de OSM](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_XYZ_OSM01.html])
 
