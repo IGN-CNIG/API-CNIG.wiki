@@ -138,3 +138,7 @@ A continuación se muestra un ejemplo base completo de la explotación de la API
 </html>
 
 ```
+
+Otros ejemplos:
+- [Visualizador base](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/visualizadorBase01.html)
+- [Visualizador ejemplo](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/ejemploVisualizador01.html)
