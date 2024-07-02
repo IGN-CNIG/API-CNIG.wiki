@@ -115,3 +115,8 @@ campamentos.on(M.evt.SELECT_FEATURES, function(features, evt) {
       }
 });
 ```
+
+Ejemplos:
+
+- [Aplicación de estilo cluster a capa vectorial](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloAvanzado01.html)
+- [Aplicación de estilos cluster a capa vectorial II](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloCluster01.html)
