@@ -93,3 +93,7 @@ const generic = new M.layer.GenericVector({
 // maxResolution: 2469.443110945165,
 }, olLayer);
 ```
+
+
+Ejemplos:
+- [Capas vector genéricas](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_GenericVector.html)
