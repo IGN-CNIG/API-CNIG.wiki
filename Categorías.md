@@ -65,4 +65,11 @@ let atributo = estiloCategory.getAttributeName();
 
 // Cambiamos únicamente el estilo asociado a la categoría de "Sevilla"
 estiloCategory.setStyleForCategory("Sevilla",amarillo);
+
+
 ```
+
+
+Ejemplos:
+
+- [Aplicar estilo categorías a un servicio de descarga WFS](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloCategorias01.html)
