@@ -89,8 +89,7 @@ Servicio del PNOA: https://tms-pnoa-ma.ign.es/1.0.0/pnoa-ma/{z}/{x}/{-y}.jpeg
 ```
 
 **Ejemplos funcionales**
-* [Servicio de teselas ráster](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/TMSraster01.html)
-* [Servicios ráster TMS y XYZ](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/TMSraster02.html)
+* [Utilización de servicio de teselas ráster (TMS)](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_TMS.html)
 
  
 
