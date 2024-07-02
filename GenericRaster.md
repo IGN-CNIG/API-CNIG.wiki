@@ -93,3 +93,6 @@ const generic = new M.layer.GenericRaster({
 // maxResolution: 2469.443110945165,
 }, olLayer);
 ```
+
+Ejemplos:
+- [Capas ráster genéricas](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_GenericRaster.html)
