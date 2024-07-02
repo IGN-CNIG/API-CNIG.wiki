@@ -88,5 +88,5 @@ const layer = new M.layer.WMTS({
 ```
 
 **Ejemplo funcional**
-* [Servicio WMTS Ráster](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/WMTSraster01.html)
+* [Utilización de servicio de visualización WMTS](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_WMTS.html)
 
