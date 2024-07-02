@@ -75,4 +75,4 @@ const mvt = new M.layer.MVT({
 ```
 
 **Ejemplo funcional**
-* [Servicio Teselado Vectorial](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/MVT01.html)
+* [Utilización de servicio vectorial teselado (MVT)](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_MVT01.html)
