@@ -153,6 +153,5 @@ http://...?request=getFeature&....&parametro1=valor1&parametro2=valor2
 
 **Ejemplos funcionales**
 
-* [Servicio Vectorial WFS](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/WFS01.html) 
-* [Estilo aleatorio a capa vectorial WFS](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloAleatorio01.html)  
+* [Servicio Vectorial WFS](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_WFS01.html)  
 
