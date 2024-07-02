@@ -107,4 +107,4 @@ Ejemplo de estilo que reduce a la mitad el tamaño del icono, y elimina el etiqu
 ```
 
 **Ejemplo funcional**
-* [Fichero Vectorial KML](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/KML01.html)
+* [Carga de una capa vectorial de formato KML](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_KML.html)
