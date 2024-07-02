@@ -133,5 +133,5 @@ const mbtileVector = new M.layer.MBTilesVector({
 mapa.addLayers(mbtileVector);
 ```
 
-Ejemplos:
--[Utilización de mbtiles vector](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_mbtilesvector.html)
+Ejemplos: 
+- [Utilización de mbtiles vector](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_mbtilesvector.html)
