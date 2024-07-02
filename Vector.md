@@ -85,4 +85,5 @@ const capaVectorial = new M.layer.Vector({
   opacity: 0.5, // aplica opacidad a la capa
 });
 ```
-
+Ejemplo:
+- [Carga de una capa vectorial](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_vector.html)
