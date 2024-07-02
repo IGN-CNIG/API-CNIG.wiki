@@ -130,3 +130,6 @@ let proportionalStyle = new M.style.Proportional('tot_ibi',
 
 let proportionalStyle = new M.style.Proportional('tot_ibi', sizeMin, sizeMax);
 ```
+
+Ejemplos:
+- [Aplicar estilo mediante función a GeoJSON](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloProporcional01.html)
