@@ -44,6 +44,7 @@ Donde:
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.
 * **visibility**: Indica si la capa estará por defecto visible o no.
 * **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.
+* **tileGridMaxZoom**: Zoom máximo de cuadrícula de mosaico. (Sobrescribe minZoom y maxZoom)
 * **attribution**: Atribución de la capa.
   * name. Nombre de la atribución
   * description. Descripción de la atribución.
