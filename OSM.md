@@ -45,12 +45,11 @@ Donde:
   * url. URL de la atribución.
   * contentAttributions. Atribuciones por objetos geográficos, por defecto vacío. 
   * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).
-
-* **options**: Estas opciones se mandarán a la implementación de la capa.
   * visibility: Define si la capa es visible o no.
-  * animated: Activa la animación para capas base o parámetros animados.
   * displayInLayerSwitcher: Define si la capa se mostrará en el selector de capas.
   * opacity: Opacidad de capa, por defecto 1.
+* **options**: Estas opciones se mandarán a la implementación de la capa.
+  * animated: Activa la animación para capas base o parámetros animados.
 * **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
 ```javascript
 {
@@ -65,8 +64,8 @@ const layer = new M.layer.OSM({
    legend: 'OSM',
    transparent: true,
    url: 'https://a.tile.openstreetmap.org/{z}/{x}/{y}.png'
-},{
    displayInLayerSwitcher: false, // no muestra la capa en el TOC
+},{
    animated: true // activa animación
 },{
    opacity:0.5 // aplica opacidad a la capa
