@@ -45,6 +45,7 @@ Donde:
 * **visibility**: Indica si la capa estará por defecto visible o no.
 * **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.
 * **tileGridMaxZoom**: Zoom máximo de cuadrícula de mosaico. (Sobrescribe minZoom y maxZoom)
+* **tileSize**: Tamaño de la tesela.
 * **attribution**: Atribución de la capa.
   * name. Nombre de la atribución
   * description. Descripción de la atribución.
@@ -53,7 +54,6 @@ Donde:
   * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).
 
 * **options**: Parámetros opcionales para la capa.
-  * visibility: Define si la capa es visible o no. Verdadero por defecto.
   * opacity: Opacidad de capa, por defecto 1.
   * minZoom: Zoom mínimo aplicable a la capa.
   * maxZoom: Zoom máximo aplicable a la capa.
