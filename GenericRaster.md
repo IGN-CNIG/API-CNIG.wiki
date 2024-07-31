@@ -59,6 +59,7 @@ Parámetros:
   * minResolution: Resolución mínima.
   * maxResolution: Resolución máxima.
   * opacity: Opacidad de capa, por defecto 1.
+  * visibility: '_true_' si la capa es visible, '_false_' si queremos que no lo sea. En este caso la capa sería detectado por los plugins de tablas de contenidos y aparecería como no visible.
 
 ### Ejemplo:
 ```javascript
