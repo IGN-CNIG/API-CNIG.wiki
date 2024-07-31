@@ -79,7 +79,6 @@ Los parámetros **url** y **name** especifican la url del servicio y el nombre d
 
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * singleTile: Indica si la tesela es única o no.
-  * numZoomLevels: Número de niveles de zoom.
   * animated: Define si la capa está animada, el valor predeterminado es falso.
   * format: Formato de la capa, por defecto image/png.
   * styles: Estilos de la capa.
