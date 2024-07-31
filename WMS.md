@@ -76,6 +76,7 @@ Los parámetros **url** y **name** especifican la url del servicio y el nombre d
   * url. URL de la atribución.
   * contentAttributions. Atribuciones por objetos geográficos, por defecto vacío. 
   * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).
+* **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.  
 
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * singleTile: Indica si la tesela es única o no.
