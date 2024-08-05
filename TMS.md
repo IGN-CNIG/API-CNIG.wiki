@@ -1,7 +1,7 @@
 Las capas **TMS** (Tile Map Service) son servicios de información geográfica en forma de *tiles* muy similares a las capas **XYZ**. El [protocolo TMS de OSGeo](https://wiki.osgeo.org/wiki/Tile_Map_Service_Specification) permite que los **tiles** usen índices numéricos y aporten metadatos para la configuración e investigación. Las capas TMS presentan la siguiente estructura:
 
 ```html
-https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg
+https://tms-ign-base.idee.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg
 ```
 * {z} especifica el nivel de zoom.
 * {x} el número de columna.
@@ -16,7 +16,7 @@ const mapa = M.map({
   container: 'map',
   getfeatureinfo: 'plain',
   projection: 'EPSG:3857*m',
-  layers: ["TMS*TMSBaseIGN*https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg*true*false"],
+  layers: ["TMS*TMSBaseIGN*https://tms-ign-base.idee.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg*true*false"],
   zoom: 7,
   center: [-491123.5838198825, 4868765.072772329],
 });
@@ -27,7 +27,7 @@ const mapa = M.map({
 
 ```javascript
 const tms = new M.layer.TMS({
-  url: 'https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg',
+  url: 'https://tms-ign-base.idee.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg',
   name: 'TMSBaseIGN',
   visibility: true,
 });
@@ -69,7 +69,7 @@ Donde:
 ### Ejemplo completo de creación de capa TMS:
 ```javascript
 const layer = new M.layer.TMS({
-  url: 'https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg',
+  url: 'https://tms-ign-base.idee.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg',
   name: 'TMSBaseIGN',
   visibility: true,
   transparent: true,
