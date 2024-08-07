@@ -118,6 +118,7 @@
 &nbsp;  [**> Guía de desarrollo de visualizadores con React**](https://github.com/IGN-CNIG/API-CNIG/wiki/8.-Gu%C3%ADa-de-desarrollo#gu%C3%ADa-de-desarrollo-de-visualizadores-con-react)   
 &nbsp;  [**> Guía de desarrollo de componentes**](https://github.com/IGN-CNIG/API-CNIG/wiki/8.-Gu%C3%ADa-de-desarrollo#gu%C3%ADa-de-desarrollo-de-componentes)     
 &nbsp;  [**> Guía para el desarrollo de API-CNIG**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-para-el-desarrollo-de-API-CNIG)    
-&nbsp; &#9632; [**Tutorial Panel con más de un control**](tutorial-Panel-con-más-de-un-control)  
+&nbsp; &#9632; [**Tutorial desarrollo del núcleo de API-CNIG - Cliente**](Tutorial desarrollo del núcleo de API-CNIG - Cliente)  
+&nbsp; &#9632; [**Tutorial desarrollo del núcleo de API-CNIG - Servidor**](Tutorial desarrollo del núcleo de API-CNIG - Servidor)  
 &nbsp;  [**> Compilación proyecto API-CNIG**](https://github.com/IGN-CNIG/API-CNIG/wiki/Compilacion-API-CNIG)     
 
