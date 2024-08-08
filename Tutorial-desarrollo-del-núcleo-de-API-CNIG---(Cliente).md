@@ -32,3 +32,11 @@ En esta página vamos a guiar paso por paso cómo comenzar con el desarrollo de 
     cd ./api-ign-js
     npm i
 ```
+
+6./ arrancamos la página de test en la que queramos visualizar los desarrollos a realizar. Por ejemplo, si queremos visualizar el código de un objeto mapa:
+
+```bash
+    npm start -- --name=CP-0001-map/CP-001
+```
+
+Este comando levantará en localhost:8080/test/development/CP-0001-map/CP-001.html. En esta página, se llama a la parte de javascript (CP-0001-map/CP-001.js) donde se hacen las importaciones de los métodos y clases de la librería API-CNIG. El código de la librería se encuentra en API-CNIG/api-ign-js/src/facade/js/ y es importada desde aquí a partir de la clase M ( import { map as Mmap } from 'M/mapea' )
