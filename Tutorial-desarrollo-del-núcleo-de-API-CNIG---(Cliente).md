@@ -54,4 +54,6 @@ Este comando levantará en localhost:8080/test/development/CP-0001-map/CP-001.ht
 
 8./ Ya subido el código a nuestro repositorio, realizamos un _Pull Request_  para integrar estos desarrollos al repositorio de API-CNIG. Para ello, en la parte de la izquierda seleccionaremos nuestro repositorio y la rama "prueba" y a la izquierda el repositorio de API-CNIG y la rama "develop"
 
+9./ En este punto, el equipo de desarrollo de API-CNIG hará el control de calidad y las pruebas necesarias para validar la incorporación del nuevo código al repositorio y poder ser utilizado por al comunidad en próximas versiones de API-CNIG
+
 
