@@ -41,9 +41,17 @@ En esta página vamos a guiar paso por paso cómo comenzar con el desarrollo de 
 
 Este comando levantará en localhost:8080/test/development/CP-0001-map/CP-001.html. En esta página, se llama a la parte de javascript (CP-0001-map/CP-001.js) donde se hacen las importaciones de los métodos y clases de la librería API-CNIG. El código de la librería se encuentra en API-CNIG/api-ign-js/src/facade/js/ y es importada desde aquí a partir de la clase M ( import { map as Mmap } from 'M/mapea' )
 
-
-7./ Una vez realizado el desarrollo, realizamos un _Pull Request_  para integrar estos desarrollos al repositorio de API-CNIG
+7./ Una vez realizado el desarrollo, subimos el código a nuestro repositorio. Desde este enlace: https://git-scm.com/docs  se puede obtener documentación sobre Git y sus comandos.
 
 ```bash
-    npm start -- --name=CP-0001-map/CP-001
+    cd ../ # volvemos a la carpeta API-CNIG
+    git add ./{ruta del archivo que se ha modificado}
+    git commit -m "{comentario descriptivo del desarrollo realizado}"
+    git push
 ```
+
+
+
+8./ Ya subido el código a nuestro repositorio, realizamos un _Pull Request_  para integrar estos desarrollos al repositorio de API-CNIG. Para ello, en la parte de la izquierda seleccionaremos nuestro repositorio y la rama "prueba" y a la izquierda el repositorio de API-CNIG y la rama "develop"
+
+
