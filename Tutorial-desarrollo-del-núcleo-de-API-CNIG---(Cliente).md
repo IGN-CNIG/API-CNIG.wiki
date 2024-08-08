@@ -14,7 +14,7 @@ En esta página vamos a guiar paso por paso cómo comenzar con el desarrollo de 
 3./ Vamos a la carpeta del proyecto y nos cambiamos a la rama "develop":
 
 ```bash
-    cd API-CNIG
+    cd ./API-CNIG
     git checkout develop
     git pull
 ```
@@ -23,4 +23,12 @@ En esta página vamos a guiar paso por paso cómo comenzar con el desarrollo de 
 
 ```bash
     git checkout -b prueba
+```
+
+
+5./ instalamos las dependencias del proyecto
+
+```bash
+    cd ./api-ign-js
+    npm i
 ```
