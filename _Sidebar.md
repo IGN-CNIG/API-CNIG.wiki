@@ -114,7 +114,7 @@
 [**8. PROCESO DE VERSIONADO**](8.-Versionado)  
 
 [**9. GUÍA DE DESARROLLO**](9.-Guía-de-desarrollo)  
-&nbsp;  [**> Guía de desarrollo de plugins**](https://github.com/IGN-CNIG/API-CNIG/wiki/8.-Gu%C3%ADa-de-desarrollo#gu%C3%ADa-de-desarrollo-de-plugins)  
+&nbsp;  [**> Guía de desarrollo de plugins**](https://github.com/IGN-CNIG/API-CNIG/wiki/Guía de desarrollo de plugins)  
 &nbsp;  [**> Guía de desarrollo de visualizadores con React**](https://github.com/IGN-CNIG/API-CNIG/wiki/8.-Gu%C3%ADa-de-desarrollo#gu%C3%ADa-de-desarrollo-de-visualizadores-con-react)   
 &nbsp;  [**> Guía de desarrollo de componentes**](https://github.com/IGN-CNIG/API-CNIG/wiki/8.-Gu%C3%ADa-de-desarrollo#gu%C3%ADa-de-desarrollo-de-componentes)     
 &nbsp;  [**> Guía para el desarrollo de API-CNIG**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-para-el-desarrollo-de-API-CNIG)    
