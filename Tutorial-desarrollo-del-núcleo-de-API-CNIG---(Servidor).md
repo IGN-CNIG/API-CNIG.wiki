@@ -32,5 +32,21 @@ En esta página vamos a guiar paso por paso cómo comenzar con el desarrollo de 
 
 8./ Al abrir un navegador en la dirección : http://localhost:8080/api-core/api/actions/version , por ejemplo, debemos ver la versión en la que estamos desarrollando
 
+9./ Una vez realizado el desarrollo, subimos el código a nuestro repositorio. Desde este enlace: https://git-scm.com/docs  se puede obtener documentación sobre Git y sus comandos.
+
+```bash
+    cd ../ # volvemos a la carpeta API-CNIG
+    git add ./{ruta del archivo que se ha modificado}
+    git commit -m "{comentario descriptivo del desarrollo realizado}"
+    git push
+```
+
+
+
+10./ Ya subido el código a nuestro repositorio, realizamos un _Pull Request_  para integrar estos desarrollos al repositorio de API-CNIG. Para ello, en la parte de la izquierda seleccionaremos nuestro repositorio y la rama "prueba" y a la izquierda el repositorio de API-CNIG y la rama "develop"
+
+11./ En este punto, el equipo de desarrollo de API-CNIG hará el control de calidad y las pruebas necesarias para validar la incorporación del nuevo código al repositorio y poder ser utilizado por al comunidad en próximas versiones de API-CNIG
+
+
 
 
