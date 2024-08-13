@@ -1,5 +1,3 @@
-### ** ! Página en desarrollo**
-
 En esta página vamos a guiar paso por paso cómo comenzar con el desarrollo de la parte cliente de API-CNIG
 
 1./ Creamos un "fork" o bifurcación del repositorio de API-CNIG a nuestro GitHub personal desde: https://github.com/IGN-CNIG/API-CNIG/fork . Si se van a hacer desarrollos de forma activa, es recomendable no marcar la opción de copiar sólo la rama máster. Con este paso, tendremos una copia del repositorio de API-CNIG donde podremos desarrollar.
