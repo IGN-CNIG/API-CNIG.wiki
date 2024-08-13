@@ -24,4 +24,13 @@ En esta página vamos a guiar paso por paso cómo comenzar con el desarrollo de 
 ```bash
     git checkout -b prueba
 ```
+5./ Abrimos eclipse en un nuevo proyecto. Desde  file -> Import -> Maven -> Existing Maven Projects -> Next -> y seleccionamos la carpeta api-ign-parent -> seleccionamos todas las carpetas del proyecto -> finish. Esperamos a que se carguen todas las dependencias.
+
+6./ Una vez importadas todas las dependencias: en la pestaña de servers -> create new server -> Apache -> tomcat -> next -> añadimos api-ign-rest -> finish. Al desplegar el servidor, debe aparecer api-ign-rest, y al desplegarlo, api-ign-proxy y api-ign-database
+
+7./ Botón derecho sobre el servidor tomcat -> start
+
+8./ Al abrir un navegador en la dirección : http://localhost:8080/api-core/api/actions/version , por ejemplo, debemos ver la versión en la que estamos desarrollando
+
+
 
