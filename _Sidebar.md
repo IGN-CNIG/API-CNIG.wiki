@@ -114,12 +114,13 @@
 [**8. PROCESO DE VERSIONADO**](8.-Versionado)  
 
 [**9. GUÍA DE DESARROLLO**](9.-Guía-de-desarrollo)  
-&nbsp;  [**> Guía de desarrollo de plugins**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-de-desarrollo-plugins)  
-&nbsp;  [**> Guía de desarrollo de visualizadores con React**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-de-desarrollo-de-visualizadores-con-React)   
-&nbsp;  [**> Guía de desarrollo de componentes**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-de-desarrollo-componentes)  
-&nbsp; &#9632; [**Tutorial desarrollo del núcleo de API-CNIG - (Servidor)**](Tutorial-desarrollo-del-núcleo-de-API-CNIG---(Servidor))     
 &nbsp;  [**> Guía para el desarrollo de API-CNIG**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-para-el-desarrollo-de-API-CNIG)    
 &nbsp; &#9632; [**Tutorial desarrollo del núcleo de API-CNIG - (Cliente)**](Tutorial-desarrollo-del-núcleo-de-API-CNIG---(Cliente))  
-
+&nbsp;  [**> Guía de desarrollo de componentes**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-de-desarrollo-componentes)  
+&nbsp; &#9632; [**Tutorial desarrollo del núcleo de API-CNIG - (Servidor)**](Tutorial-desarrollo-del-núcleo-de-API-CNIG---(Servidor))  
+&nbsp;  [**> Guía de desarrollo de plugins**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-de-desarrollo-plugins)  
+&nbsp; &#9632; [**Tutorial desarrollo de plugins ya creados**](Tutorial-desarrollo-de-plugins-ya-creados)  
+&nbsp;  [**> Guía de desarrollo de visualizadores con React**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-de-desarrollo-de-visualizadores-con-React)   
+   
 &nbsp;  [**> Compilación proyecto API-CNIG**](https://github.com/IGN-CNIG/API-CNIG/wiki/Compilacion-API-CNIG)     
 
