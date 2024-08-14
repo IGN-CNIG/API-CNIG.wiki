@@ -55,4 +55,4 @@ Por tanto, a la hora de desarrollar un plugin es muy importante llevar a cabo en
 * [impl-js-mipluginControl.js](../wiki/impl-js-mipluginControl.js). 
 
 **Referencias**  
-Por último destacar que, como complemento a esta guía, el desarrollador siempre tendrá de referencia el código fuente de los [plugins](../wiki/Plugins) ya desarrollados. 
+Por último destacar que, como complemento a esta guía, el desarrollador siempre tendrá de referencia el código fuente de los [plugins](../wiki/2.3.-Plugins) ya desarrollados. 
