@@ -1,1 +1,5 @@
-En esta página vamos a ver paso a paso cómo crear un nuevo plugin
+### ! Página en desarrollo
+
+En esta página vamos a ver paso a paso cómo crear un nuevo plugin, partiendo de tener en nuestro repositorio personal un _fork_ de API-CNIG.
+
+1./ Nos dirigimos a la carpeta plugins:
