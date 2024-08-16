@@ -43,10 +43,35 @@ En el caso de dar algún error de Eslint o webpack, vamos a realizar los siguien
 > >     npm run fix
 > > ```
 
-> > 5.4 En el caso de dar el error: Unexpected use of file extension "json" for "../../api.json". En el archivo api-ign-js/src/plugins/modal/src/facade/js/modal.js hay que modificar la línea "import api from '../../api.json';" por "import api from '../../api';"
+> > 5.4 En el caso de dar el error: Unexpected use of file extension "json" for "../../api.json". En el archivo api-ign-js/src/plugins/prueba/src/facade/js/modal.js hay que modificar la línea "import api from '../../api.json';" por "import api from '../../api';"
 
 > > 5.5 Volvemos al punto 5.
 
+6./ En este punto, podemos comenzar a desarrollar nuestro nuevo plugin a partir de los archivos que hay en ./src 
+
+7./ Una vez terminado el desarrollo, podemos comprobar que el plugin no tiene errores:
+```bash
+    npm run check
+```
+
+8./ Para arreglar la mayoría de errores que se comenten durante el desarrollo, se puede ejecutar el siguiente comando:
+```bash
+    npm run fix
+```
+
+Este comando está relacionado con eslint. Si se tiene instalada la extensión en vscode (https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint), se pueden ir comprobando los errores según se va programando.
+
+9./ El siguiente paso es compilar el plugin:
+```bash
+    npm run build
+```
+
+10./ Y por último, para comprobar que la compilación ha ido bien, se puede volver a levantar el servidor y esta vez acceder a http://IP:Puerto/test/prod.html
+```bash
+    npm start 
+```
+
+11./ Una vez comprobado que nuestro plugin se ha compilado bien, se puede proceder a realizar el _Pull Request_ al repositorio de API-CNIG
 
 
 
