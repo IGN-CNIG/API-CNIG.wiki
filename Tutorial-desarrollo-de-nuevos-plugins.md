@@ -38,10 +38,15 @@ En el caso de dar algún error de Eslint o webpack, vamos a realizar los siguien
 
 > > 5.2 Copiamos desde, por ejemplo, el plugin modal, la carpeta webpack-config y lo pegamos en nuestra carpeta del plugin «prueba/webpack-config».
 
-> > 5.3 ejecutamos:
+> > 5.3 Ejecutamos:
 > > ```bash
 > >     npm run fix
 > > ```
+
+> > 5.4 En el caso de dar el error: Unexpected use of file extension "json" for "../../api.json". En el archivo api-ign-js/src/plugins/modal/src/facade/js/modal.js hay que modificar la línea "import api from '../../api.json';" por "import api from '../../api';"
+
+> > 5.5 Volvemos al punto 5.
+
 
 
 
