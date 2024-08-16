@@ -40,8 +40,7 @@ En el caso de dar algún error de Eslint o webpack, vamos a realizar los siguien
 
 > > 5.3 ejecutamos:
 > > ```bash
-> >     npm i
-> >     npm start
+> >     npm run fix
 > > ```
 
 
