@@ -20,9 +20,32 @@ En esta página vamos a ver paso a paso cómo crear un nuevo plugin, partiendo d
 Este comando nos pedirá el nombre del plugin y si queremos instalar las dependencias npm útiles para el desarrollo de plugins. Para el ejemplo, usaremos el nombre «prueba» para el plugin.
 
 4./ Nos vamos a la carpeta del plugin:
-
-1./ Nos dirigimos a la carpeta plugins:
 ```bash
     cd ./prueba
 ```
+
+5./ Ejecutamos el comando de instalación y levantado del servidor 
+```bash
+    npm i
+    npm start
+```
+
+En el caso de dar el error: SyntaxError: Unexpected token '??='. Hay que subir la versión de nodeJS a la v16.20.2
+
+En el caso de dar algún error de Eslint o webpack, vamos a realizar los siguientes pasos:
+
+> > 5.1 Copiamos desde, por ejemplo, el plugin modal, el archivo package.json y lo pegamos en nuestra carpeta del plugin «prueba», modificando el nombre, versión y descripción
+
+> > 5.2 Copiamos desde, por ejemplo, el plugin modal, la carpeta webpack-config y lo pegamos en nuestra carpeta del plugin «prueba/webpack-config».
+
+> > 5.3 ejecutamos:
+> > ```bash
+> >     npm i
+> >     npm start
+> > ```
+
+
+
+
+
 
