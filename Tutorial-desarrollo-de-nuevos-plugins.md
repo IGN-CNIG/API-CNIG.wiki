@@ -17,7 +17,12 @@ En esta página vamos a ver paso a paso cómo crear un nuevo plugin, partiendo d
     npx api-cnig-create-plugin
 ```
 
-Este comando nos pedirá el nombre del plugin y si queremos instalar las dependencias npm útiles para el desarrollo de plugins
+Este comando nos pedirá el nombre del plugin y si queremos instalar las dependencias npm útiles para el desarrollo de plugins. Para el ejemplo, usaremos el nombre «prueba» para el plugin.
 
-4./ 
+4./ Nos vamos a la carpeta del plugin:
+
+1./ Nos dirigimos a la carpeta plugins:
+```bash
+    cd ./prueba
+```
 
