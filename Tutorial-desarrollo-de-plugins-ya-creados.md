@@ -24,6 +24,8 @@ Si hemos seguido los pasos de https://github.com/IGN-CNIG/API-CNIG/wiki/Tutorial
     npm run fix
 ```
 
+Este comando está relacionado con eslint. Si se tiene instalada la extensión en vscode (https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint), se pueden ir comprobando los errores según se va programando.
+
 6./ El siguiente paso es compilar el plugin:
 ```bash
     npm run build
