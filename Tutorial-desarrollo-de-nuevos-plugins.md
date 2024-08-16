@@ -34,18 +34,18 @@ En el caso de dar el error: SyntaxError: Unexpected token '??='. Hay que subir l
 
 En el caso de dar algún error de Eslint o webpack, vamos a realizar los siguientes pasos:
 
-> > 5.1 Copiamos desde, por ejemplo, el plugin modal, el archivo package.json y lo pegamos en nuestra carpeta del plugin «prueba», modificando el nombre, versión y descripción
+>  5.1 Copiamos desde, por ejemplo, el plugin modal, el archivo package.json y lo pegamos en nuestra carpeta del plugin «prueba», modificando el nombre, versión y descripción
 
-> > 5.2 Copiamos desde, por ejemplo, el plugin modal, la carpeta webpack-config y lo pegamos en nuestra carpeta del plugin «prueba/webpack-config».
+>  5.2 Copiamos desde, por ejemplo, el plugin modal, la carpeta webpack-config y lo pegamos en nuestra carpeta del plugin «prueba/webpack-config».
 
-> > 5.3 Ejecutamos:
-> > ```bash
-> >     npm run fix
-> > ```
+>  5.3 Ejecutamos:
+>  ```bash
+>      npm run fix
+>  ```
 
-> > 5.4 En el caso de dar el error: Unexpected use of file extension "json" for "../../api.json". En el archivo api-ign-js/src/plugins/prueba/src/facade/js/modal.js hay que modificar la línea "import api from '../../api.json';" por "import api from '../../api';"
+>  5.4 En el caso de dar el error: Unexpected use of file extension "json" for "../../api.json". En el archivo api-ign-js/src/plugins/prueba/src/facade/js/modal.js hay que modificar la línea "import api from '../../api.json';" por "import api from '../../api';"
 
-> > 5.5 Volvemos al punto 5.
+>  5.5 Volvemos al punto 5.
 
 6./ En este punto, podemos comenzar a desarrollar nuestro nuevo plugin a partir de los archivos que hay en ./src 
 
