@@ -70,13 +70,13 @@
 <details>
 <summary><b><a href=2.4.-Paneles>2.4. Paneles</b></summary> 
 
-&nbsp; &#9632; [**Creación de panel desde cero sin controles**](Creación-de-panel-desde-cero-sin-controles) 
+&nbsp; [**&#187; Creación de panel desde cero sin controles**](Creación-de-panel-desde-cero-sin-controles) 
 
-&nbsp; &#9632; [**Tutorial Panel de un único control**](tutorial-Panel-de-un-único-control) 
+&nbsp; [**&#187; Tutorial Panel de un único control**](tutorial-Panel-de-un-único-control) 
 
-&nbsp; &#9632; [**Tutorial Panel de un único control con más de un botón**](tutorial-Panel-de-un-único-control-con-mas-de-un-boton) 
+&nbsp; [**&#187; Tutorial Panel de un único control con más de un botón**](tutorial-Panel-de-un-único-control-con-mas-de-un-boton) 
 
-&nbsp; &#9632; [**Tutorial Panel con más de un control**](tutorial-Panel-con-más-de-un-control) 
+&nbsp; [**&#187; Tutorial Panel con más de un control**](tutorial-Panel-con-más-de-un-control) 
 
 </details> 
  
@@ -84,8 +84,8 @@
 <details>
 <summary><b><a href=2.5.-Eventos>2.5. Eventos</b></summary> 
 
-&nbsp; &#9632; [**Gestión de eventos**](Gestión-de-eventos)  
-&nbsp; &#9632; [**Gestión de eventos en controles personalizados**](Gestión-de-eventos-personalizados)  
+&nbsp; [**&#187; Gestión de eventos**](Gestión-de-eventos)  
+&nbsp; [**&#187; Gestión de eventos en controles personalizados**](Gestión-de-eventos-personalizados)  
 </details>     
 
 &nbsp;&nbsp;&nbsp;   [**2.6. Internacionalización**](2.6.-Internacionalización)    
