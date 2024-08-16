@@ -7,3 +7,15 @@ En esta página vamos a ver paso a paso cómo crear un nuevo plugin, partiendo d
     cd API-CNIG/api-ign-js/src/plugins/
 ```
 
+2./ Hacemos la instalación del paquete npm que nos ayudará a crear el plugin
+```bash
+    npm i api-cnig-create-plugin
+```
+
+3./ Lanzamos el comando para crear la estructura del plugin
+```bash
+    npx api-cnig-create-plugin
+```
+
+4./ 
+
