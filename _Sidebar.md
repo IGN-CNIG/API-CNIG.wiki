@@ -25,7 +25,8 @@
           &nbsp;&nbsp; &nbsp;   [**+ XYZ**](XYZ)         
           &nbsp;&nbsp; &nbsp;   [**+ OSM**](OSM)     
           &nbsp;&nbsp; &nbsp;   [**+ MBTiles**](MBTiles)    
-          &nbsp;&nbsp; &nbsp;   [**+ GenericRaster**](GenericRaster)      
+          &nbsp;&nbsp; &nbsp;   [**+ GenericRaster**](GenericRaster)   
+          &nbsp;&nbsp; &nbsp;   [**+ GeoTIFF**](GeoTIFF)      
    <b><b><a href=2.1.1.3.-Capas-rápidas>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.3. Capas rápidas</b>      
 
 &nbsp;&#9632; <b><a href=2.1.2.-Simbolización> 2.1.2. Simbolización</b>     
