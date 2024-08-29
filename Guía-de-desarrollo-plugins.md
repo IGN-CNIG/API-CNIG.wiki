@@ -33,6 +33,18 @@ Por tanto, a la hora de desarrollar un plugin es muy importante llevar a cabo en
 └── ...
 ```
 **Ficheros destacados para la configuración de plugins**
+Dentro de fachada podemos destacar:
+1. Estilo
+* [Fichero css](../Fichero-css).  
+* [Fichero css fuente](../Fichero-css-fuente).  
+2. Fuente
+
+3. Imágenes
+
+4. Idiomas
+
+5. Código plugin/control
+
 * [Fichero css](../Fichero-css).     
 * [Fichero js](../Fichero-js).      
 * [Fichero js Control](../Fichero-js-Control)
