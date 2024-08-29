@@ -2,7 +2,7 @@ Es importante definir al documentación del plugin para que cualquier usuario pu
 Para ello se usa el fichero README.md en la raíz del plugin.
 
 El formato a seguir es:
-```
+<pre>
 <p align="center">
   <img src="https://www.ign.es/resources/viewer/images/logoApiCnig0.5.png" height="152" />
 </p>
@@ -161,4 +161,4 @@ $npm i -g npm-check-updates
 $ncu
 ```
 
-```
+</pre>
