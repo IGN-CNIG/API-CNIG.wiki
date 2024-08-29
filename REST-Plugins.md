@@ -45,7 +45,7 @@ Ejemplo de definición:
     "name": "Miplugin",
     "description": "descripción",
     "version": "versión",
-    "date": "version",
+    "date": "fecha",
     "author": "autor",
     "org": "organización",
     "tags": "tags"
