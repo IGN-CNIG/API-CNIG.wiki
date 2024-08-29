@@ -38,11 +38,11 @@ Dentro de fachada podemos destacar:
 * [Fichero css](../wiki/Fichero-css).  
 * [Fichero css fuente](../wiki/Fichero-css-fuente).  
 2. Fuente
-
+Los ficheros miplugin.eot, miplugin.svg, miplugin.ttf, miplugin.woff y miplugin.woff2 que generan la fuente del plugin deben estar alojados en /facade/assets/fonts/.
 3. Imágenes
-
+En caso de que el plugin necesite alojar imágenes se deben alojar en  /facade/assets/images (por ejemplo para implementar la ayuda del plugin).
 4. Idiomas
-
+* [i18n](../wiki/idiomas-plugins). 
 5. Código plugin/control
 
 * [Fichero css](../Fichero-css).     
