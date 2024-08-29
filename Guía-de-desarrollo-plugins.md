@@ -36,7 +36,7 @@ Por tanto, a la hora de desarrollar un plugin es muy importante llevar a cabo en
 Dentro de fachada podemos destacar:
 1. Estilo
 * [Fichero css](../wiki/Fichero-css).  
-* [Fichero css fuente](../Fichero-css-fuente).  
+* [Fichero css fuente](../wiki/Fichero-css-fuente).  
 2. Fuente
 
 3. Imágenes
