@@ -35,7 +35,7 @@ Por tanto, a la hora de desarrollar un plugin es muy importante llevar a cabo en
 **Ficheros destacados para la configuración de plugins**
 Dentro de fachada podemos destacar:
 1. Estilo
-* [Fichero css](../Fichero-css).  
+* [Fichero css](../wiki/Fichero-css).  
 * [Fichero css fuente](../Fichero-css-fuente).  
 2. Fuente
 
