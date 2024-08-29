@@ -67,7 +67,7 @@ Parámetros:
 * **visibility**: 'true' si la capa es visible, 'false' si queremos que no lo sea. En este caso la capa sería detectado por los plugins de tablas de contenidos y aparecería como no visible.
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión. 
 * **projection**: Proyección de fuente.
-* **displayInLayerSwitcher*: Indica si la capa se muestra en el selector de capas.  
+* **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.  
 
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * minZoom: Zoom mínimo aplicable a la capa.
