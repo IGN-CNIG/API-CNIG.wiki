@@ -17,7 +17,8 @@
           &nbsp;&nbsp; &nbsp;   [**+ MVT**](MVT)    
           &nbsp;&nbsp; &nbsp;   [**+ OGCAPIFeatures**](OGCAPIFeatures)  
           &nbsp;&nbsp; &nbsp;   [**+ MBTilesVector**](MBTilesVector)  
-          &nbsp;&nbsp; &nbsp;   [**+ GenericVector**](GenericVector)      
+          &nbsp;&nbsp; &nbsp;   [**+ GenericVector**](GenericVector)    
+          &nbsp;&nbsp; &nbsp;   [**+ MapLibre**](MapLibre)  
    <b><b><a href=2.1.1.2.-Capas-ráster>&nbsp;&nbsp;&nbsp;&#x2022; 2.1.1.2. Capas ráster</b>      
           &nbsp;&nbsp; &nbsp;   [**+ WMS**](WMS)    
           &nbsp;&nbsp; &nbsp;   [**+ WMTS**](WMTS)     
