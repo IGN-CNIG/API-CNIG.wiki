@@ -44,7 +44,7 @@ En caso de que el plugin necesite alojar imágenes se deben alojar en  /facade/a
 4. Idiomas
 * [i18n](../wiki/idiomas-plugins). 
 5. Código plugin/control
-* [Fichero js](../wiki/Fichero-js).      
+* [Fichero js Plugin](../wiki/Fichero-js).      
 * [Fichero js Control](../wiki/Fichero-js-Control)
 * [impl-js-mipluginControl.js](../wiki/impl-js-mipluginControl.js). 
 
