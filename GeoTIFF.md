@@ -82,3 +82,9 @@ Parámetros:
   * opacity: Opacidad de capa, por defecto 1.
   * styles: Estilos de la capa.
 
+* **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
+```javascript
+{
+ opacity: 0.1, // Cambia la opacidad de la capa
+}
+```
