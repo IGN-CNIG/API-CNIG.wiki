@@ -51,7 +51,8 @@ En caso de que el plugin necesite alojar imágenes se deben alojar en  /facade/a
 * [Definición de plantillas](../wiki/Plantillas).
 7. Rest y metadatos
 * [Definición del REST y metadatos](../wiki/REST-Metadata-Plugins).
-
+8. Documentación
+* [Definición del README](../wiki/Readme).
 
 **Referencias**  
 Por último destacar que, como complemento a esta guía, el desarrollador siempre tendrá de referencia el código fuente de los [plugins](../wiki/2.3.-Plugins) ya desarrollados. 
