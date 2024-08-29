@@ -51,3 +51,34 @@ map.addLayers(layer);
 // En caso de que tuvieramos layer1, layer2 podríamos hacer
 // map.addLayers([layer1, layer2]) o map.addGeoTIFF([layer1, layer2])
 ```    
+
+Parámetros:
+* **name**: nombre de la capa. 
+* **url**: url del servicio. 
+* **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.  
+* **transparent**: '_false_' si es una capa base, '_true_' en caso contrario.  
+* **isBase**: '_true_' si es una capa base, '_false_' en caso contrario. 
+* **attribution**: Atribución de la capa.
+  * name. Nombre de la atribución
+  * description. Descripción de la atribución.
+  * url. URL de la atribución.
+  * contentAttributions. Atribuciones por objetos geográficos, por defecto vacío. 
+  * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).  
+* **visibility**: 'true' si la capa es visible, 'false' si queremos que no lo sea. En este caso la capa sería detectado por los plugins de tablas de contenidos y aparecería como no visible.
+* **maxExtent**: Restringe la visibilidad de la capa a una extensión. 
+* **projection**: Proyección de fuente.
+* **displayInLayerSwitcher*: Indica si la capa se muestra en el selector de capas.  
+
+* **options**: Estas opciones se mandarán a la implementación de la capa.
+  * minZoom: Zoom mínimo aplicable a la capa.
+  * maxZoom: Zoom máximo aplicable a la capa.
+  * minScale: Escala mínima.
+  * maxScale: Escala máxima.
+  * minResolution: Resolución mínima.
+  * maxResolution: Resolución máxima.
+  * convertToRGB: Al leer archivos GeoTIFF con el fin de mostrarlos como imágenes RGB, si se configura esta opción como "true", se convertirán otros espacios de color (YCbCr, CMYK) a RGB. Si se configura la opción como "auto", las imágenes CMYK, YCbCr, CIELab e ICCLab se convertirán automáticamente a RGB.
+  * nodata: Sobreescribe el parametro nodata del dato original.
+  * bands: Bandas a mostrar en forma de array y como numero, si el array esta vacio muestra todas.
+  * opacity: Opacidad de capa, por defecto 1.
+  * styles: Estilos de la capa.
+
