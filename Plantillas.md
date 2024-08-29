@@ -16,7 +16,7 @@ Ejemplo de plantilla:
 
 Para compilar la plantilla para mostrar el contenido en el visualizador se hace uso del método M.template.compileSync:
 ```js
-const html = M.template.compileSync(myhelp, {
+const html = M.template.compileSync(plantilla, {
   vars: {
     urlImages: `${M.config.MAPEA_URL}plugins/help/images/`,
     translations: {
