@@ -88,3 +88,25 @@ Parámetros:
  opacity: 0.1, // Cambia la opacidad de la capa
 }
 ```
+
+### Ejemplo:
+```javascript
+const layer = new M.layer.GeoTIFF({
+  url: 'https://ftpcdd.cnig.es/Vuelos_2021/Vuelos_2021/catalunya_2021/Costa/01.VF/01.08_PNOA_2021_CAT_COSTA_22cm_VF_img8c_rgb_hu31/h50_0219_fot_002-0001_cog.tif',
+  name: 'Nombre geotiff',
+  legend: 'Leyenda geotiff',
+  isBase: false,
+  visibility: true,
+  maxExtent: [299487.4297775584, 5224273.407288137, 317192.1564541124, 5228878.738242318],
+}, {
+  minZoom: 11,
+  maxZoom: 13,
+  convertToRGB: false,
+  nodata: 0,
+  styles: {
+    gamma: 0.5,
+  },
+}, {
+  opacity: 0.3
+});
+```
