@@ -8,7 +8,7 @@ Ejemplo:
   src:  url('../fonts/miplugin.eot?dmhqn9#iefix') format('embedded-opentype'),
     url('../fonts/miplugin.ttf?dmhqn9') format('truetype'),
     url('../fonts/miplugin.woff?dmhqn9') format('woff'),
-    url('../fonts/miplugin.svg?dmhqn9#help') format('svg');
+    url('../fonts/miplugin.svg?dmhqn9#miplugin') format('svg');
   font-weight: normal;
   font-style: normal;
   font-display: block;
