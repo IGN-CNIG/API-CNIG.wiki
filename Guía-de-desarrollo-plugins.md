@@ -47,6 +47,9 @@ En caso de que el plugin necesite alojar imágenes se deben alojar en  /facade/a
 * [Fichero js Plugin](../wiki/Fichero-js).      
 * [Fichero js Control](../wiki/Fichero-js-Control).
 * [Fichero js Control Implementación](../wiki/impl-js-mipluginControl.js). 
+6. Plantillas
+* [Definición de plantillas](../wiki/Plantillas).
+
 
 **Referencias**  
 Por último destacar que, como complemento a esta guía, el desarrollador siempre tendrá de referencia el código fuente de los [plugins](../wiki/2.3.-Plugins) ya desarrollados. 
