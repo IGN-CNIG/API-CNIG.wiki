@@ -49,6 +49,8 @@ En caso de que el plugin necesite alojar imágenes se deben alojar en  /facade/a
 * [Fichero js Control Implementación](../wiki/impl-js-mipluginControl.js). 
 6. Plantillas
 * [Definición de plantillas](../wiki/Plantillas).
+7. Rest
+* [Definición del REST](../wiki/REST-Plugins).
 
 
 **Referencias**  
