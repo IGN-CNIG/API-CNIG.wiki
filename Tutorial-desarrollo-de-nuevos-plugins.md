@@ -19,6 +19,12 @@ En esta página vamos a ver paso a paso cómo crear un nuevo plugin, partiendo d
 
 Este comando nos pedirá el nombre del plugin y si queremos instalar las dependencias npm útiles para el desarrollo de plugins. Para el ejemplo, usaremos el nombre «prueba» para el plugin.
 
+> 3.1 Como alternativa a la herramienta de creación de plugin, existe una plantilla en la carpeta plugins (basic)
+
+> Si queremos usar la plantilla copiamos la carpeta basic y la pegamos en la misma carpeta de plugins.
+> Tendremos que modificar el nombre a la carpeta y a todos los ficheros cambiando "basic" por el nombre de plugin que queramos.
+> También, en los ficheros tendremos que cambiar las referencias a "basic" por el nuevo nombre del plugin.
+
 4./ Nos vamos a la carpeta del plugin:
 ```bash
     cd ./prueba
