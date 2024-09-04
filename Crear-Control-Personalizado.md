@@ -1,4 +1,4 @@
-Existe la posibilidad de crear controles personalizados en un mapa. Para guiar al desarrollador, se va a explicar un ejemplo de uso donde haciendo click sobre el mapa, aparezca una alerta de html.
+Existe la posibilidad de crear controles personalizados en un mapa. A continuación, se muestra un ejemplo de uso donde, haciendo click sobre el control, aparece una alerta de html.
 
 Para llegar a ello, se siguen los siguientes pasos:
 
@@ -9,18 +9,22 @@ Para llegar a ello, se siguen los siguientes pasos:
     const control = new M.Control(new M.impl.Control(), 'ControlPrueba');
 ```
 
-2./ Se sobrescribe el método createview, que es el que tiene la lógica del control. Tiene la peculiaridad que tiene que devolver un objeto html, en este ejemplo devolveremos un div vacío, pero cuando un control se integra en un panel, el contenido del panel se añade a partir de este html del control.
+2./ Se sobrescribe el método createview, que es el que tiene la lógica del control. Tiene la peculiaridad de que tiene que devolver un objeto html. Cuando un control se integra en un panel, el contenido del panel se añade a partir de este html del control.
 
 ```JS
     // 2. Se sobrescribe el método, tiene que devolver un elemento HTML
     control.createView = (map) => {
-      const contenedor = document.createElement('div');
-      map.on('click', (evt) => {
-        console.log(map.getControls())
-        alert('Nombre del control: '+map.getControls()[0].name)
-      });
-      return contenedor;
-    }
+            const contenedor = document.createElement('div');
+            contenedor.id = 'ControlPrueba'
+            contenedor.style['backgroundColor'] = 'black';
+            contenedor.style['height'] = '50px';
+            contenedor.style['width'] = '50px';
+            contenedor.onclick = () => {
+                console.log(map.getControls())
+                alert('Nombre del control: ' + map.getControls()[0].name)
+            };
+            return contenedor;
+        }
 ```
 
 3./ Por último se añade el control al mapa
