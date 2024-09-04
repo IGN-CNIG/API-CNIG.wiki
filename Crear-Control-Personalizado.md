@@ -40,6 +40,7 @@ Para llegar a ello, se siguen los siguientes pasos:
 Para crear un control que se pueda activar/desactivar desde un botón en el mapa, habrá que crear un panel primero y añadir este panel al mapa.
 
 Si se desea añadir la ayuda de este control para mostrarla en el plugin Help se debe realizar los siguientes pasos:
+
 1./ Crear método con el contenido de la ayuda. 
 ```JS
 control.getHelp = () => {
