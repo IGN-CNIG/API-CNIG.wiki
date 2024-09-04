@@ -1,4 +1,4 @@
-Existe la posibilidad de crear controles personalizados en un mapa. Para guiar al desarrollador, se va a explicar un ejemplo de uso donde haciendo click sobre el mapa, aparecerá una alerta de html.
+Existe la posibilidad de crear controles personalizados en un mapa. Para guiar al desarrollador, se va a explicar un ejemplo de uso donde haciendo click sobre el mapa, aparezca una alerta de html.
 
 Para llegar a ello, se siguen los siguientes pasos:
 
