@@ -37,11 +37,9 @@ Para llegar a ello, se siguen los siguientes pasos:
     mapajs.addControls(control);
 ```
 
-Para crear un control que se pueda activar/desactivar desde un botón en el mapa, habrá que crear un panel primero y añadir este panel al mapa.
+Si se desea añadir la ayuda de este control para mostrarla en el plugin Help, se debe realizar los siguientes pasos:
 
-Si se desea añadir la ayuda de este control para mostrarla en el plugin Help se debe realizar los siguientes pasos:
-
-1./ Crear método con el contenido de la ayuda. 
+1./ Crear método getHelp con el contenido de la ayuda. 
 ```JS
 control.getHelp = () => {
   return {
@@ -55,13 +53,13 @@ control.getHelp = () => {
 }
 ```
 
-2./ Crear método con el contenido de la ayuda. 
+2./ Añadir el plugin de ayuda (Help) al mapa. 
 ```JS
-// Añadimos el plugin de ayuda al mapa
+
 const help = new M.plugin.Help({});
 mapajs.addPlugin(help);
 
-// Una vez el plugin esté añadido al mapa añadimos a la lista de controles el control personalizado      
+// Una vez el plugin esté añadido al mapa, añadimos a la lista de controles el control personalizado      
 setTimeout(() => {
   help.ctrl.controls.push('ControlPrueba')
 }, 500)
