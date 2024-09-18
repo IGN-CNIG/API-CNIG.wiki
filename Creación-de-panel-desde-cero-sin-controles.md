@@ -116,7 +116,7 @@ En esta página vamos a guiar paso por paso cómo crear un panel y añadir una f
     contenido.className = 'divContenido'
 ```
 
-6./ Creamos un objeto < button > ,su función asociada y añadiremos el botón al div contenedor. Esta función asociada será la encargada de la lógica que se quiera implementar en el botón:
+6./ Creamos un objeto < button > ,su función asociada y añadiremos el botón al div contenido. Esta función asociada será la encargada de la lógica que se quiera implementar en el botón:
 
 ```JS
     var botonDemo = document.createElement('button');
