@@ -159,14 +159,14 @@ Existe una forma de añadir el contenido al panel en un solo paso, directamente 
 ```JS
 
     // caso 2: añadirlo como innerHTML directamente
-     mapajs.addPanels([panelExtra]);
-     panelExtra.getControlsContainer().innerHTML+= `
-     <div id="div-contenedor" class="m-control m-container m-panel-controls">
-       <div class="divTitulo">
-         <p id="titleInfo" class="title" role="heading">Esto es un título</p>
-       </div>
-        <div id="contenidoDIV">
-        <button>botón</button>
+    mapajs.addPanels([panelExtra]);
+        panelExtra.getControlsContainer().innerHTML += `
+        <div id="div-contenedor">
+        <div>
+         <div id="titleInfo" class ="title" >Esto es un título</div>
+        </div>
+        <div id="contenidoDIV" class='m-container'>
+        <button class='buttonContenido'>🕬</button>
        </div>`
 ```
 
