@@ -4,6 +4,14 @@ En esta página vamos a guiar paso por paso cómo crear un panel y añadir una f
 
 ```CSS
 
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+    }
+
     .g-herramienta .m-tools:before {
       content: "🖭";  /*  icono a usar */
       font-size: 22px;
