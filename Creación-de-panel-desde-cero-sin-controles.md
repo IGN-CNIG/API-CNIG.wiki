@@ -125,7 +125,7 @@ En esta página vamos a guiar paso por paso cómo crear un panel y añadir una f
     botonDemo.title="Hola, esto es un botón que hace un aviso"
 
     var botonDemoFunc = () => {
-      M.dialog.success('Le has dado al botón');
+      M.dialog.success('Le has dado al botón', 'ÉXITO');
     }
 
     botonDemo.onclick = botonDemoFunc
