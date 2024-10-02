@@ -67,7 +67,7 @@
 <details>
 <summary><b><a href=2.3.-Plugins>2.3.-Plugins</b></summary> 
 
-&nbsp; [**&#187; Creación de plugin en cliente**](Creación-de-plugin-cliente) 
+&nbsp; [**> Creación de plugin en cliente**](Creación-de-plugin-cliente) 
 
 </details> 
 
