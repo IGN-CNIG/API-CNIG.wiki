@@ -65,7 +65,9 @@
 
 <div>
 
-&nbsp;&nbsp;&nbsp;   [**2.3. Plugins**](2.3.-Plugins)    
+&nbsp;&nbsp;&nbsp;   [**2.3. Plugins**](2.3.-Plugins)   
+&nbsp; [**&#187; Creación de plugin en cliente**](Creación-de-panel-desde-cero-sin-controles) 
+
 <br> 
 </div>
 
