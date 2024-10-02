@@ -72,6 +72,13 @@
 </div>
 
 <details>
+<summary><b><a href=2.3.-Plugins>2.3.-Plugins</b></summary> 
+
+&nbsp; [**&#187; Creación de panel desde cero sin controles**](Creación-de-panel-desde-cero-sin-controles) 
+
+</details> 
+
+<details>
 <summary><b><a href=2.4.-Paneles>2.4. Paneles</b></summary> 
 
 &nbsp; [**&#187; Creación de panel desde cero sin controles**](Creación-de-panel-desde-cero-sin-controles) 
