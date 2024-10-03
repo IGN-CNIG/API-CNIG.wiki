@@ -235,7 +235,7 @@ mapajs.addPlugin(miPlugin)
 
 En este punto, podemos añadir el plugin "help", que nos mostrará la ayuda de la extensión que acabamos de crear, con el contenido que hayamos incluído en el método "getHelp"
 
-x./ aaaaaaaa
+x./ Se añade el plugin help al mapa
 
 ```HTML
 <link href="https://componentes.cnig.es/api-core/plugins/help/help.ol.min.css" rel="stylesheet" />
