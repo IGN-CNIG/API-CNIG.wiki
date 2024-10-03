@@ -69,6 +69,8 @@
 
 &nbsp; [**> Creación de plugin en cliente**](Creación-de-plugin-cliente) 
 
+&nbsp; [**&#187; Tutorial de creación de un plugin**](tutorial-Creacion-Plugin) 
+
 </details> 
 
 <details>
