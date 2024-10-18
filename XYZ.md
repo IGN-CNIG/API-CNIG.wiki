@@ -1,4 +1,4 @@
-Las **capas XYZ** son servicios de información geográfica en forma de *tiles*. Cada *tile* representa una combinación de tres parámetros. Las capas XYZ presentan la siguiente estructura 
+Las **capas XYZ** son servicios de información geográfica en forma de *tesela*. Cada *tesela* representa una combinación de tres parámetros. Las capas XYZ presentan la siguiente estructura 
 ```html
 https://www.ign.es/web/catalogo-cartoteca/resources/webmaps/data/cresques/{z}/{x}/{y}.jpg
 ```
