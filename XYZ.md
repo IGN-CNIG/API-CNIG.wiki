@@ -1,6 +1,6 @@
 Las **capas XYZ** son servicios de información geográfica en forma de *tesela*. Cada *tesela* representa una combinación de tres parámetros. Las capas XYZ presentan la siguiente estructura:
 ```html
-https://tile.opentopomap.org/{z}/{x}/{y}.png
+https://rts.larioja.org/mapa-base/rioja/{z}/{x}/{y}.png
 ```
 
 En donde:
