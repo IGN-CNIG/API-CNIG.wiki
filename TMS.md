@@ -1,11 +1,11 @@
-Las capas **TMS** (Tile Map Service) son servicios de información geográfica en forma de *tiles* muy similares a las capas **XYZ**. El [protocolo TMS de OSGeo](https://wiki.osgeo.org/wiki/Tile_Map_Service_Specification) permite que los **tiles** usen índices numéricos y aporten metadatos para la configuración e investigación. Las capas TMS presentan la siguiente estructura:
+Las capas **TMS** (Tile Map Service) son servicios de información geográfica en forma de *teselas* muy similares a las capas **XYZ**. El [protocolo TMS de OSGeo](https://wiki.osgeo.org/wiki/Tile_Map_Service_Specification) permite que las **teselas** usen índices numéricos y aporten metadatos para la configuración e investigación. Las capas TMS presentan la siguiente estructura:
 
 ```html
 https://tms-ign-base.idee.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg
 ```
 * {z} especifica el nivel de zoom.
 * {x} el número de columna.
-* {y} el número de fila.
+* {-y} el número de fila.
 
 Se pueden construir de varias maneras.
 
@@ -40,8 +40,8 @@ Donde:
 * **transparent**: Falso si es una capa base, verdadero en caso contrario.  
 * **isBase**: '_true_' si es una capa base, '_false_' en caso contrario.  
 * **maxExtent**: La medida en que restringe la visualización a una región específica, [x.min, y.min, x.max, y.max].
-* **name**: Nombre de la capa. 
-* **legend**: Indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.  
+* **name**: Nombre de la capa. En este caso, a diferencia de los servicios WMS o WMTS, no es el nombre de la capa del servicio.
+* **legend**: Indica el nombre que queremos que aparezca en el selector de capas, si lo hay.  
 * **visibility**: Indica si la capa estará por defecto visible o no.  
 * **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.  
 * **tileGridMaxZoom**: Zoom máximo de cuadrícula de mosaico. (Sobrescribe minZoom y maxZoom)
