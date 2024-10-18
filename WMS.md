@@ -1,5 +1,5 @@
 **WMS** (**W**eb **M**ap **S**ervice)  
-WMS devuelve un mapa en formato imagen de un conjunto capas ráster o vectoriales. Permitiendo las personalización de las capas mediante estilos. Se trata de un mapa dínamico. Definido por una url, el servicio puede ofrecer una o muchas capas, individuales o agrupadas, cada una con un nombre propio. Hay varias formas de añadir capas WMS:  
+WMS devuelve un mapa en formato imagen de un conjunto de capas ráster o vectoriales. Permitiendo la personalización de las capas mediante estilos. Se trata de un mapa dínamico. Definido por una URL, el servicio puede ofrecer una o muchas capas, individuales o agrupadas, cada una con un nombre propio. Hay varias formas de añadir capas WMS:  
 
 1.- En el constructor del mapa:
 ``` javascript 
@@ -61,7 +61,7 @@ map.addLayers(layer);
 // En este caso al tener el parámetro visibility como 'false' no se visualiza.
 ```    
 
-Los parámetros **url** y **name** especifican la url del servicio y el nombre de la capa en el mismo. Los otros parámetros indican:  
+Los parámetros **url** y **name** especifican la URL del servicio y el nombre de la capa en el mismo. Los otros parámetros indican:  
 * **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.  
 * **version**: Versión de la capa. Puede haber servicios WMS que no soporten la versión 1.3.0 del estándar OGC. En estos casos, hay que forzar la petición al servicio a la versión que soporta con el parámetro version.
 * **transparent**: '_false_' si es una capa base, '_true_' en caso contrario.  
