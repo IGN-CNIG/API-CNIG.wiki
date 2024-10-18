@@ -30,7 +30,7 @@ const mapa = M.map({
 
 ```javascript
 const xyz = new M.layer.XYZ({
-  url: 'https://www.ign.es/web/catalogo-cartoteca/resources/webmaps/data/cresques/{z}/{x}/{y}.jpg',
+  url: 'https://tile.opentopomap.org/{z}/{x}/{y}.png',
   name: 'AtlasDeCresques',
   visibility: true,
 });
@@ -70,7 +70,7 @@ Donde:
 ### Ejemplo completo de creación de capa XYZ:
 ```javascript
 const layer = new M.layer.XYZ({
-  url: 'https://www.ign.es/web/catalogo-cartoteca/resources/webmaps/data/cresques/{z}/{x}/{y}.jpg',
+  url: 'https://tile.opentopomap.org/{z}/{x}/{y}.png',
   name: 'AtlasDeCresques',
   visibility: true,
 }, {
