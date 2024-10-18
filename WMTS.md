@@ -28,12 +28,13 @@ const layer = new M.layer.WMTS({
 ```
 ``` javascript
 const ocupacionSuelo = new M.layer.WMTS({
-    url: 'https://wmts-mapa-lidar.idee.es/lidar',
-    name: 'EL.GridCoverageDSM',
-    legend: 'Modelo Digital de Superficies LiDAR',
-    matrixSet: 'GoogleMapsCompatible',
-    visibility: true,
-}, {});
+        url: 'https://wmts-mapa-lidar.idee.es/lidar',
+        name: 'EL.GridCoverageDSM',
+        legend: 'Modelo Digital de Superficies LiDAR',
+        matrixSet: 'GoogleMapsCompatible',
+    }, {
+        visibility: true,
+});
   mapajs.addLayers(ocupacionSuelo);
 ```
 
@@ -60,7 +61,7 @@ Donde:
   * maxScale: Escala máxima.
   * minResolution: Resolucción mínima.
   * maxResolution: Resolucción máxima.
-  * format: Formato.
+  * format: Formato. El formato por defecto es png.
   * crossOrigin: Atributo crossOrigin para las imágenes cargadas.
   * visibility: Define si la capa es visible o no. Verdadero por defecto.
   * displayInLayerSwitcher: Indica si la capa se muestra en el selector de capas.
