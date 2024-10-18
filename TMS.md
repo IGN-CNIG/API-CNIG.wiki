@@ -37,8 +37,8 @@ mapa.addTMS(tms);
 Donde:
 
 * **url**: Url del servicio TMS.   
-* **transparent**: Falso si es una capa base, verdadero en caso contrario.  
-* **isBase**: '_true_' si es una capa base, '_false_' en caso contrario.  
+* **transparent**: '_false_' si es una capa base, '_true_' en caso contrario. Parámetro obsoleto, se recomienda usar el parámetro **isBase**
+* **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario.
 * **maxExtent**: La medida en que restringe la visualización a una región específica, [x.min, y.min, x.max, y.max].
 * **name**: Nombre de la capa. En este caso, a diferencia de los servicios WMS o WMTS, no es el nombre de la capa del servicio.
 * **legend**: Indica el nombre que queremos que aparezca en el selector de capas, si lo hay.  
