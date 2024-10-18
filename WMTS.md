@@ -1,4 +1,4 @@
-**WMTS** (**W**eb **M**ap **T**ile **S**ervice) es un [estándar OGC](http://www.opengeospatial.org/standards/wmts) para servir información geográfica en forma de tiles pregenerados a unas resoluciones específicas. El API permite visualizar este tipo de capas. 
+**WMTS** (**W**eb **M**ap **T**ile **S**ervice) es un [estándar OGC](http://www.opengeospatial.org/standards/wmts) para servir información geográfica en forma de teselas pregeneradas a unas resoluciones específicas. La API-CNIG permite visualizar este tipo de servicios. 
 
 1.- Añadiéndolas en el constructor del mapa. Ejemplo en modo cadena:
 ``` javascript
