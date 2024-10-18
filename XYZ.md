@@ -1,12 +1,15 @@
-Las **capas XYZ** son servicios de información geográfica en forma de *tesela*. Cada *tesela* representa una combinación de tres parámetros. Las capas XYZ presentan la siguiente estructura 
+Las **capas XYZ** son servicios de información geográfica en forma de *tesela*. Cada *tesela* representa una combinación de tres parámetros. Las capas XYZ presentan la siguiente estructura:
 ```html
-https://www.ign.es/web/catalogo-cartoteca/resources/webmaps/data/cresques/{z}/{x}/{y}.jpg
+https://tile.opentopomap.org/{z}/{x}/{y}.png
 ```
 
 En donde:
 * {z} especifica el nivel de zoom.
 * {x} el número de columna. 
 * {y} el número de fila. 
+
+
+En https://leaflet-extras.github.io/leaflet-providers/preview/ se pueden obtener distintos servicio XYZ.
 
 Se pueden construir de varias maneras:
 
