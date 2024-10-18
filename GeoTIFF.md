@@ -56,8 +56,8 @@ Parámetros:
 * **name**: nombre de la capa. 
 * **url**: url del servicio. 
 * **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.  
-* **transparent**: '_false_' si es una capa base, '_true_' en caso contrario.  
-* **isBase**: '_true_' si es una capa base, '_false_' en caso contrario. 
+* **transparent**: '_false_' si es una capa base, '_true_' en caso contrario. Parámetro obsoleto, se recomienda usar el parámetro **isBase**
+* **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario.
 * **attribution**: Atribución de la capa.
   * name. Nombre de la atribución
   * description. Descripción de la atribución.
