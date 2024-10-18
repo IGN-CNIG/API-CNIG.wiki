@@ -139,4 +139,4 @@ De manera más general, análogamente puede hacerse _getLayers()_ y _removeLayer
 - _removeLayers([layer1, layer2])_ 
 
 **Ejemplos funcionales**
-* [Utilización de servicio de visualización WMS](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_WMS.html)
+* <a href="https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/Capas_WMS.html" target="_blank">Utilización de servicio de visualización WMS</a>
