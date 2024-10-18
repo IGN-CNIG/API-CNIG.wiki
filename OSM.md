@@ -32,8 +32,8 @@ mapjs.addLayers(layer);
 Donde:
 * **name**: Nombre de la capa en la leyenda.
 * **legend**: Indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.
-* **transparent**: Falso si es una capa base, verdadero en caso contrario.  
-* **isBase**: '_true_' si es una capa base, '_false_' en caso contrario. 
+* **transparent**: '_false_' si es una capa base, '_true_' en caso contrario. Parámetro obsoleto, se recomienda usar el parámetro **isBase**
+* **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario. 
 * **type**: Tipo de la capa.
 * **url**: Url genera la OSM.
 * **minZoom**: Zoom mínimo aplicable a la capa.
