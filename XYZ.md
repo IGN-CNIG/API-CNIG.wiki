@@ -1,4 +1,4 @@
-Las **capas XYZ** son servicios de información geográfica en forma de *tesela*. Cada *tesela* representa una combinación de tres parámetros. Las capas XYZ presentan la siguiente estructura:
+Las **capas XYZ** son servicios de información geográfica en forma de tesela. Cada tesela representa una combinación de tres parámetros. Las capas XYZ presentan la siguiente estructura:
 ```html
 https://rts.larioja.org/mapa-base/rioja/{z}/{x}/{y}.png
 ```
@@ -42,8 +42,8 @@ Donde:
 * **url**: URL del servicio XYZ.
 * **name**: Identificador de la capa.
 * **legend**: Indica el nombre que queremos que aparezca en el árbol de contenidos, si lo hay.
-* **transparent**: 'false' si es una capa base, 'true' en caso contrario.  
-* **isBase**: '_true_' si es una capa base, '_false_' en caso contrario. 
+* **transparent**: '_false_' si es una capa base, '_true_' en caso contrario. Parámetro obsoleto, se recomienda usar el parámetro **isBase**
+* **isBase**: '_true_' si se quiere definir la capa como capa base, '_false_' en caso contrario.
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.
 * **visibility**: Indica si la capa estará por defecto visible o no.
 * **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.
