@@ -63,7 +63,7 @@ map.addLayers(layer);
 
 Los parámetros **url** y **name** especifican la URL del servicio y el nombre de la capa en el mismo. Los otros parámetros indican:  
 * **url**: URL del servicio WMS. Este parámetro es obligatorio.
-* **name**: Nombre o nombres de las capas del servicio WMS. En el caso de ser más de una, es un string separadas por comas cada una de las capas.  
+* **name**: Nombre o nombres de las capas del servicio WMS coincidente con el parámetro "Layer" del archivo de capacidades del servicio. En el caso de ser más de una, es un string separado por comas cada una de las capas del servicio.  
 * **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.  
 * **version**: Versión de la capa. Puede haber servicios WMS que no soporten la versión 1.3.0 del estándar OGC. En estos casos, hay que forzar la petición al servicio a la versión que soporta con el parámetro version.
 * **transparent**: '_false_' si es una capa base, '_true_' en caso contrario. Parámetro obsoleto, se recomienda usar el parámetro **isBase**
