@@ -61,7 +61,7 @@ map.addLayers(layer);
 // En este caso al tener el parámetro visibility como 'false' no se visualiza.
 ```    
 
-Los parámetros **url** y **name** especifican la URL del servicio y el nombre de la capa en el mismo. Los otros parámetros indican:  
+Los parámetros del constructor de la capa son los siguientes:  
 * **url**: URL del servicio WMS. Este parámetro es obligatorio.
 * **name**: Nombre o nombres de las capas del servicio WMS coincidente con el parámetro "Layer" del archivo de capacidades del servicio. En el caso de ser más de una, es un string separado por comas cada una de las capas del servicio.  
 * **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.  
