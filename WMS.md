@@ -66,10 +66,10 @@ Los parámetros **url** y **name** especifican la URL del servicio y el nombre d
 * **name**: Nombre o nombres de las capas del servicio WMS. En el caso de ser más de una, es un string separadas por comas cada una de las capas.  
 * **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.  
 * **version**: Versión de la capa. Puede haber servicios WMS que no soporten la versión 1.3.0 del estándar OGC. En estos casos, hay que forzar la petición al servicio a la versión que soporta con el parámetro version.
-* **transparent**: '_false_' si es una capa base, '_true_' en caso contrario.  
+* **transparent**: '_false_' si es una capa base, '_true_' en caso contrario. Parámetro obsoleto, se recomienda usar el parámetro **isBase**
 * **isBase**: '_true_' si es una capa base, '_false_' en caso contrario. 
-* **tiled**: '_true_' si queremos dividir la capa en tiles, '_false_' en caso contrario.  
-* **visibility**: '_true_' si la capa es visible, '_false_' si queremos que no lo sea. En este caso la capa sería detectado por los plugins de tablas de contenidos y aparecería como no visible.  
+* **tiled**: '_true_' si queremos dividir la capa en teselas, '_false_' en caso contrario.  
+* **visibility**: '_true_' si la capa es visible, '_false_' si queremos que no lo sea. En este caso la capa sería detectada por las extensiones que hagan un listado de capas y aparecería como no visible.  
 * **useCapabilities**: Define si se utilizará el capabilities para generar la capa. 
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión. 
 * **attribution**: Atribución de la capa.
@@ -81,7 +81,7 @@ Los parámetros **url** y **name** especifican la URL del servicio y el nombre d
 * **displayInLayerSwitcher**: Indica si la capa se muestra en el selector de capas.  
 
 * **options**: Estas opciones se mandarán a la implementación de la capa.
-  * singleTile: Indica si la tesela es única o no.
+  * singleTile: Indica si la tesela es única o no. Sobrescribe el parámetro **tiled**
   * animated: Define si la capa está animada, el valor predeterminado es falso.
   * format: Formato de la capa, por defecto image/png.
   * styles: Estilos de la capa.
