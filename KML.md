@@ -35,6 +35,8 @@ Los parametros indicados corresponden a:
 * **name**: nombre de la capa que aparecerá en el selector de capa
 * **maxExtent**: Restringe la visibilidad de la capa a una extensión.  
 * **legend**: Nombre asociado en el árbol de contenidos, si usamos uno.
+* **visibility**: Define si la capa es visible o no.
+* **label**: Etiquetado.
 * **removeFolderChildren**: _opcional_ Oculta las carpetas descendientes de las carpetas filtradas, por defecto false.
 * **infoEventType**: _Opcional_ Parametriza el método de activación del popup para obtener la información de una feature ('click' / 'hover'), por defecto 'click'.
 * **extract**: _opcional_ Activa la consulta por click en el feature, por defecto false.
@@ -54,9 +56,7 @@ console.log(capa.extract); // muestra el estado de la propiedad
   * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).
 
 * **options**: Parámetros que se pasarán a la implementación.
-  * label: Etiquetado.
   * scaleLabel: Tamaño del etiquetado.
-  * visibility: Define si la capa es visible o no.
   * style: Define el estilo de la capa.
   * predefinedStyles: Estilos predefinidos para la capa, aparecen en el selector de capas "LayerSwitcher" para cambiar el estilo de la capa.
   * minZoom. Zoom mínimo aplicable a la capa.
