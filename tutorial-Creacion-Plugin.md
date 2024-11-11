@@ -3,13 +3,13 @@ Para poder crear una extensión o "plugin" en cliente con API-CNIG, se recomiend
 1./ Se añade el CSS necesario para aplicar el estilo al panel, controles y botones
 
 ```CSS
-    html,
-    body {
+html,
+body {
       margin: 0;
       padding: 0;
       height: 100%;
       overflow: hidden;
-    }
+}
 
 .g-herramienta .m-tools:before {
   content: "\1F3F3";
