@@ -11,92 +11,85 @@ Para poder crear una extensión o "plugin" en cliente con API-CNIG, se recomiend
       overflow: hidden;
     }
 
-    .g-herramienta .m-tools:before {
-      content: "\1F3F3";
-      font-size: 22px;
-      font-family: none
-    }
+.g-herramienta .m-tools:before {
+  content: "\1F3F3";
+  font-size: 22px;
+  font-family: none
+}
 
 
-    /* Abrir y cerrar panel */
-    .m-panel.m-plugin-herramienta.collapsed {
-      height: 40px;
-    }
+/* Abrir y cerrar panel */
+.m-panel.m-plugin-herramienta.collapsed {
+  height: 40px;
+}
 
 
-    .opened .g-cartografia-flecha-izquierda {
-      position: absolute !important;
-      right: -40px !important;
+.opened .g-cartografia-flecha-izquierda {
+  position: absolute !important;
+  right: -40px !important;
 
-      color: #71a7d3 !important;
-      background-color: #fff !important;
-    }
-
-
-    /* Contenedor del plugin */
-    .m-control.m-container.m-herramienta {
-      width: 250px;
-      display: flex !important;
-      flex-direction: column;
-    }
+  color: #71a7d3 !important;
+  background-color: #fff !important;
+}
 
 
-    /* Título */
-    .m-herramienta-header {
-      background-color: #71a7d3;
-      color: white;
-      display: block;
-      font-size: 15px;
-      height: 40px;
-      line-height: 40px;
-      padding: 0 5px;
-      text-align: center;
-      width: 100%;
-    }
-
-    /* Contenedor botones controles */
-    .m-herramienta-previews {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      gap: 10px;
-      background-color: white;
-      width: 100%;
-      padding: 15px 0;
-
-      border-bottom: 1px solid #adadad;
-    }
-
-    /* Botones controles */
-    .m-panel-controls button {
-      font-family: 'Times New Roman', Times, serif !important;
-      font-size: 1.4rem;
-      -webkit-font-smoothing: antialiased;
-      border: 0;
-      background: none;
-      cursor: pointer;
+/* Contenedor del plugin */
+.m-control.m-container.m-herramienta {
+  width: 250px;
+  display: flex !important;
+  flex-direction: column;
+}
 
 
-    }
+/* Título */
+.m-herramienta-header {
+  background-color: #71a7d3;
+  color: white;
+  display: block;
+  font-size: 15px;
+  height: 40px;
+  line-height: 40px;
+  padding: 0 5px;
+  text-align: center;
+  width: 100%;
+}
 
-    .m-panel-controls button::before {
-      font-size: 22px;
-      font-family: none;
-    }
+/* Contenedor botones controles */
+.m-herramienta-previews {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background-color: white;
+  width: 100%;
+  padding: 15px 0;
+
+  border-bottom: 1px solid #adadad;
+}
+
+/* Botones controles */
+.g-herramienta .m-panel-controls button {
+  font-family: 'Times New Roman', Times, serif !important;
+  font-size: 1.4rem;
+  -webkit-font-smoothing: antialiased;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
 
 
-    #controlToast::before{
-      content: "▱";
-      font-weight: bold;
-      color:rgb(118, 118, 118)
-    }
-    #controlToast.activated::before{
-      content: "▱";
-      color:rgb(122, 239, 255)
-    }
-    .m-controlToast{
-      color:rgb(118, 118, 118)
-    }
+#controlToast::before{
+  content: "▱";
+  font-weight: bold;
+  color:rgb(118, 118, 118)
+}
+#controlToast.activated::before{
+  content: "▱";
+  color:rgb(122, 239, 255)
+}
+.m-controlToast{
+  color:rgb(118, 118, 118)
+}
 ```
 
 
