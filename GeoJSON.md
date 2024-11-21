@@ -50,11 +50,7 @@ console.log(capa.extract); // muestra el estado de la propiedad
  
 Ejemplo vendorOptions:
 ```javascript
-new M.layer.GeoJSON({
-  name: 'Municipios',
-  url: 'http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=tematicos:Municipios&maxFeatures=50&outputFormat=application/json',
-  extract: true,
-}, {
+new M.layer.GeoJSON({}, {
 }, {
   source: new ol.source.Vector({
     format: new ol.format.GeoJSON(),
