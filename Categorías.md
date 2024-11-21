@@ -69,6 +69,40 @@ estiloCategory.setStyleForCategory("Sevilla",amarillo);
 
 ```
 
+## vendorOptions
+Permite cargar estilos de la librería base.  
+
+```javascript
+new M.style.Generic(
+    undefined,
+    new ol.style.Style({
+        fill: new ol.style.Fill({
+            color: '#F5470088'
+        }),
+        stroke: new ol.style.Stroke({
+            color: '#0000ff',
+            width: 5,
+            lineDash: [5, 5, 20],
+            lineDashOffset: 5,
+            lineCap: 'butt'
+        }),
+        image: new ol.style.Circle({
+            radius: 15,
+            fill: new ol.style.Fill({
+                color: '#F5470088',
+                width: 20
+            }),
+            stroke: new ol.style.Stroke({
+                color: '#0000ff88',
+                width: 5,
+                lineDash: [5, 5, 20],
+                lineDashOffset: 5,
+                lineCap: 'butt'
+            })
+        })
+    })
+);
+```
 
 Ejemplos:
 
