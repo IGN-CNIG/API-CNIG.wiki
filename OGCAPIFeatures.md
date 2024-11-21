@@ -58,9 +58,12 @@ Donde:
 
 Ejemplo vendorOptions:
 ```javascript
-  {
-      cql: 'id IN (3,5)',
-  }
+new M.layer.OGCAPIFeatures({}, {}, {
+  source: new ol.source.Vector({
+    format: new ol.format.GeoJSON(),
+    url: 'https://api-features.idee.es/collections/portarea/items?f=json',
+  }),
+});
 ```
 ### Ejemplo completo de creación de capa OGCAPIFeatures:
 ```javascript
