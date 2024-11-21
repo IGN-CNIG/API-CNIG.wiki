@@ -116,6 +116,29 @@ campamentos.on(M.evt.SELECT_FEATURES, function(features, evt) {
 });
 ```
 
+## vendorOptions
+Permite cargar estilos de la librería base.  
+
+```javascript
+// Ejemplo de estilo sencillo con vendorOptios para el estilo cluster.
+new Generic(
+    undefined,
+    [
+        new ol.style.Style({
+            image: new ol.style.Circle({
+                radius: 15,
+                fill: new ol.style.Fill({
+                    color: '#99ccff'
+                }),
+                stroke: new ol.style.Stroke({
+                    color: '#5789aa'
+                })
+            })
+        })
+    ]
+);
+```
+
 Ejemplos:
 
 - [Aplicación de estilo cluster a capa vectorial](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloAvanzado01.html)
