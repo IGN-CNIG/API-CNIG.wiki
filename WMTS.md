@@ -66,11 +66,27 @@ Donde:
   * visibility: Define si la capa es visible o no. Verdadero por defecto.
   * displayInLayerSwitcher: Indica si la capa se muestra en el selector de capas.
   * opacity: Opacidad de capa, por defecto 1.
-* **vendorOptions**. Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
+* **vendorOptions**. Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad).  
+ 
+Ejemplo vendorOptions:
 ```javascript
-{
- opacity: 0.1
-}
+new M.layer.WMTS({}, {
+  minZoom: 5
+}, {
+  source: new ol.source.WMTS({
+    urls: ['https://servicios.idee.es/wmts/ocupacion-suelo'],
+    layer: 'LC.LandCoverSurfaces',
+    matrixSet: 'GoogleMapsCompatible',
+    format: 'image/png',
+    projection: ol.proj.get('EPSG:3857'),
+    crossOrigin: 'anonymus',
+    tileGrid: new ol.tilegrid.WMTS({
+      origin: [-20037508.34, 20037508],
+      resolutions: [156543.03390625, 78271.516953125, 39135.7584765625, 19567.8792382812, 9783.93961914062, 4891.96980957031, 2445.98490478515, 1222.99245239257, 611.496226196289, 305.748113098144, 152.874056549072, 76.4370282745361, 38.218514137268, 19.109257068634, 9.55462853431701, 4.7773142671585, 2.38865713357925, 1.19432856678962, 0.59716428339481, 0.298582141697405, 0.1492910708487025],
+      matrixIds: ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20'],
+    }),
+  }),
+});
 ```
 
 ### Ejemplo completo de creación de capa WMTS:
