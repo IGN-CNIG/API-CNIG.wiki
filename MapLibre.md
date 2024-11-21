@@ -196,7 +196,7 @@ maplibre.getMapLibreStyleFromId('coastline')
 
 ## Ejemplo:
 ```javascript
-const maplibre = new MapLibre({
+const maplibre = new M.layers.MapLibre({
   name: 'Mapa Libre',
   extract: true,
   // visibility: true,
