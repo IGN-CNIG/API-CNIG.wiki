@@ -167,11 +167,11 @@ maplibre.setPaintProperty('countries-label', 'text-color', 'red');
 maplibre.setLayoutProperty('fondo', 'visibility', 'visible');
 ```
 
-**.setStyle** se puede modificar tanto el json como los estilos de una capa.
+No estará disponible el método **.setStyle**, en su lugar **setMapLibreStyleFromId**.
 ```javascript
 
 // Cambiar el json
-maplibre.setStyle('https://demotiles.maplibre.org/style.json');
+ maplibre_001.maplibrestyle = 'https://demotiles.maplibre.org/style.json';
 
 // Modificar estilos del json
 const styles = [{
@@ -187,7 +187,10 @@ const styles = [{
     property: 'text-color', value: 'red',
   }],
 }];
-maplibre.setStyle(styles);
+maplibre.setMapLibreStyleFromId(styles);
+
+// Métodod get, parámetros: id || [id, id].
+maplibre.getMapLibreStyleFromId('coastline')
 
 ```
 
