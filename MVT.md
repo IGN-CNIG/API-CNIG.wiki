@@ -51,9 +51,16 @@ console.log(capa.extract); // muestra el estado de la propiedad
   * displayInLayerSwitcher. Indica si la capa se muestra en el selector de capas.
 * **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
 ```javascript
-{
- opacity: 0.1,
-}
+new M.layer.MVT({}, {
+  minZoom: 5,
+}, {
+  source: new ol.source.VectorTile({
+    format: new ol.format.MVT(),
+    url: 'https://vt-fedme.idee.es/vt.senderosl/{z}/{x}/{y}.pbf',
+    projection: 'EPSG:3857',
+  }),
+});
+
 ```  
 ### Ejemplo completo de creación de capa MVT:
 ```javascript
