@@ -181,7 +181,13 @@ campamentos.setStyle(estilo_base);
 
 // Se asocia posteriormente el categórico
 campamentos.setStyle(categoryStyle);
-```
+``` 
+
+## vendorOptions
+No permite vendorOptions. 
 
 Ejemplos:
 - [Aplicación de una composición de varios estilos](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloComposicion01.html)
+
+
+
