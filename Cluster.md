@@ -121,7 +121,7 @@ Permite cargar estilos de la librería base.
 
 ```javascript
 // Ejemplo de estilo sencillo con vendorOptios para el estilo cluster.
-new Generic(
+new M.style.Generic(
     undefined,
     [
         new ol.style.Style({
