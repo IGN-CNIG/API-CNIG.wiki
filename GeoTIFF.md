@@ -61,6 +61,7 @@ Parámetros:
 * **attribution**: Atribución de la capa.
   * name. Nombre de la atribución
   * description. Descripción de la atribución.
+  * blob: url al servicio que devuelva el geotiff como blob.
   * url. URL de la atribución.
   * contentAttributions. Atribuciones por objetos geográficos, por defecto vacío. 
   * contentType. Tipo de url de “contentAttributions” (KML o GeoJSON).  
