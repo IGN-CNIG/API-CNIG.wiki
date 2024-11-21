@@ -189,7 +189,7 @@ const styles = [{
 }];
 maplibre.setMapLibreStyleFromId(styles);
 
-// Métodod get, parámetros: id || [id, id].
+// Método get, parámetros: id || [id, id].
 maplibre.getMapLibreStyleFromId('coastline')
 
 ```
