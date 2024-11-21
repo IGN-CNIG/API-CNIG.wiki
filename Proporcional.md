@@ -131,5 +131,31 @@ let proportionalStyle = new M.style.Proportional('tot_ibi',
 let proportionalStyle = new M.style.Proportional('tot_ibi', sizeMin, sizeMax);
 ```
 
+## vendorOptions
+Permite cargar estilos de la librería base.  
+
+```javascript
+new M.style.Proportional('total_to', 10, 50, 
+  new M.style.Point(undefined, new ol.style.Style(
+  {
+    image: new ol.style.Circle(
+      {
+        radius: 15,
+        fill: new ol.style.Fill({ color: '#F5470088' }),
+        stroke: new ol.style.Stroke({
+          color: '#0000ff88', width: 5, lineDash: [5, 5, 20],
+          lineDashOffset: 5, lineCap: 'butt',
+        }),
+      },
+    ),
+    geometry: (feature) => { //Solo es necesario si la capa no es de puntos para obtener el centro
+      const extent = feature.getGeometry().getExtent();
+      const coords = [(extent[0] + extent[2]) / 2, (extent[1] + extent[3]) / 2];
+      return new OLPoint(coords);
+    },
+  },
+)));
+```
+
 Ejemplos:
 - [Aplicar estilo mediante función a GeoJSON](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloProporcional01.html)
