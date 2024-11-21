@@ -64,6 +64,9 @@ let choropleth = new M.style.Choropleth("u_cod_prov", ["red", "blue"], () => ran
 layer.setStyle(choropleth);
 ```
 
+## vendorOptions
+No permite vendorOptions
+
 
 Ejemplos:
 - [Aplicar estilo corpletas](https://componentes.cnig.es/GaleriaEjemplos_APICNIG/ejemplos/estiloCoropletas01.html)
