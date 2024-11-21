@@ -66,9 +66,14 @@ console.log(capa.extract); // muestra el estado de la propiedad
   * extractStyles. Extrae estilos del KML.
 * **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
 ```javascript
-{
- opacity: 0.1,
-}
+new M.layer.KML({}, {
+  minZoom: 5,
+}, {
+  source: new olsource.Vector({
+    format: new ol.format.KML(),
+    url: 'https://www.ign.es/resources/CaminoDeSantiago_PRE/rutas/04/04-Via%20de%20la%20Plata%20-%20Camino%20Moz%C3%A1rabe%20a%20Santiago.kml',
+  }),
+});
 ```
 ### Ejemplo completo de creación de capa KML:
 ``` javascript
