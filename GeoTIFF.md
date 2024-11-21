@@ -83,11 +83,30 @@ Parámetros:
   * opacity: Opacidad de capa, por defecto 1.
   * styles: Estilos de la capa.
 
-* **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
+* **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad).  
+ 
+Ejemplo vendorOptions:
 ```javascript
-{
- opacity: 0.1, // Cambia la opacidad de la capa
-}
+new M.layer.GeoTIFF(
+  {},
+  {
+    convertToRGB: false,
+    nodata: 99,
+  },
+  {
+    source: new ol.source.GeoTIFF({
+      sources: [
+        {
+          url: 'https://ftpcdd.cnig.es/Vuelos_2021/Vuelos_2021/catalunya_2021/Costa/01.VF/01.08_PNOA_2021_CAT_COSTA_22cm_VF_img8c_rgb_hu31/h50_0219_fot_002-0001_cog.tif',
+          nodata: 0,
+        },
+      ],
+      convertToRGB: true,
+      projection: 'EPSG:25831',
+      normalize: true,
+    }),
+  },
+);
 ```
 
 ### Ejemplo:
