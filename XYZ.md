@@ -61,11 +61,20 @@ Donde:
   * minZoom: Zoom mínimo aplicable a la capa.
   * maxZoom: Zoom máximo aplicable a la capa.
   * crossOrigin: Atributo crossOrigin para las imágenes cargadas.
-* **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
+* **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad).  
+ Ejemplo vendorOptions:
 ```javascript
-{
- opacity: 0.1,
-}
+new M.layer.XYZ({}, {
+  minZoom: 5,
+  maxZoom: 10,
+}, {
+  source: new ol.source.XYZ({
+    projection: 'EPSG:3857',
+    url: 'https://tms-pnoa-ma.idee.es/1.0.0/pnoa-ma/{z}/{x}/{-y}.jpeg',
+    tileSize: 256,
+    crossOrigin: 'anonymus',
+  }),
+});
 ```
 ### Ejemplo completo de creación de capa XYZ:
 ```javascript
