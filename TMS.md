@@ -59,10 +59,22 @@ Donde:
   * maxZoom: Zoom máximo aplicable a la capa.
   * crossOrigin: Atributo crossOrigin para las imágenes cargadas.
 
-* **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
+* **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad).  
+
+Ejemplo vendorOptions:
 ```javascript
 {
- opacity: 0.1,
+new M.layer.TMS({}, {
+  minZoom: 5,
+}, {
+  source: new ol.source.XYZ({
+    projection: 'EPSG:3857',
+    url: 'https://tms-ign-base.ign.es/1.0.0/IGNBaseTodo/{z}/{x}/{-y}.jpeg',
+    tileSize: 256,
+    crossOrigin: 'anonymus',
+  }),
+});
+
 }
 ```
 
