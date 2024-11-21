@@ -63,7 +63,6 @@ Donde:
 
 Ejemplo vendorOptions:
 ```javascript
-{
 new M.layer.TMS({}, {
   minZoom: 5,
 }, {
@@ -74,8 +73,6 @@ new M.layer.TMS({}, {
     crossOrigin: 'anonymus',
   }),
 });
-
-}
 ```
 
 ### Ejemplo completo de creación de capa TMS:
