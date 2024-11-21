@@ -68,9 +68,18 @@ console.log(capa.extract); // muestra el estado de la propiedad
   * opacity: Opacidad de capa, por defecto 1.
 * **vendorOpts**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
 ```javascript
-{
- opacity: 0.1,
-}
+new M.layer.WFS(
+  {},
+  {
+    minZoom:. 5,
+  },
+  {
+    source: new ol.source.Vector({
+      url: 'https://geostematicos-sigc.juntadeandalucia.es/geoserver/wfs?service=WFS&version=1.0.0&request=GetFeature&typename=tematicos:comarcas&outputFormat=application%2Fjson&srsname=EPSG%3A3857',
+      format: new ol.format.GeoJSON(),
+    }),
+  },
+);
 ```
 
 ### Ejemplo completo de creación de capa WFS:
