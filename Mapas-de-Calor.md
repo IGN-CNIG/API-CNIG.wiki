@@ -27,3 +27,19 @@ Los valores por defecto para los parámetros opcionales están establecidos en l
 * M.style.Heatmap.DEFAULT_OPTIONS.radius = 10
 * M.style.Heatmap.DEFAULT_OPTIONS.blur = 15
 * M.style.Heatmap.DEFAULT_OPTIONS.gradient = ["#00f", "#0ff", "#0f0", "#ff0", "#f00"]
+
+## vendorOptions
+Permite cargar estilos de la librería base.  
+
+```javascript
+  const heatmapLayer = new ol.layer.Heatmap({
+    blur: 20,
+    radius: 15,
+    gradient: ['red', 'black', 'blue', 'pink', 'green', 'white'],
+    weight: feature => {
+      return feature.get('weight') || 1;
+    }
+  });
+
+new M.style.Heatmap('u_cod_prov', undefined, heatmapLayer);
+```
