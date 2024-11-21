@@ -40,3 +40,6 @@ Ejemplo de uso con función:
       lineCap: 'butt',
 });
 ```
+
+## vendorOptions
+No permite vendorOptions. 
