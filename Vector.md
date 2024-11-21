@@ -75,8 +75,6 @@ const capaVectorial = new M.layer.Vector({
     }
   }),
   minZoom: 10 // zoom mínimo aplicable a la capa
-}, {
-  opacity: 0.5, // aplica opacidad a la capa
 });
 ```
 Ejemplo:
