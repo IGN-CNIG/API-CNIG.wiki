@@ -50,10 +50,10 @@ Donde:
   * opacity: Opacidad de capa, por defecto 1.
 * **options**: Estas opciones se mandarán a la implementación de la capa.
   * animated: Activa la animación para capas base o parámetros animados.
-* **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
+* **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad).  
+ Ejemplo vendorOptions:
 ```javascript
-new M.layer.OSM({}, {
-}, {
+new M.layer.OSM({}, {}, {
   source: new ol.source.OSM({
     url: 'https://a.tile.openstreetmap.org/{z}/{x}/{y}.png',
   }),
