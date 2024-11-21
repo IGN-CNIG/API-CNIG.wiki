@@ -96,11 +96,26 @@ Los parámetros del constructor de la capa son los siguientes:
   * maxResolution: Resolución máxima.
   * opacity: Opacidad de capa, por defecto 1.
   * ratio: Determina el tamaño de la solicitud de la imagen. 1 significa que las solicitudes de imágenes son del tamaño de la ventana gráfica del mapa, 2 significa el doble del ancho y alto de la ventana gráfica del mapa, y así sucesivamente. Debe ser 1 o superior. Por defecto: 1.
-* **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
+* **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad).  
+
+Ejemplo vendorOptions:
 ```javascript
-{
- opacity: 0.1, // Cambia la opacidad de la capa
-}
+new M.layer.WMS({}, {
+  minZoom: 5,
+  styles: ‘default’
+}, {
+  source: new ol.source.ImageWMS({
+    url: 'http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/wms?',
+      params: {
+        'LAYERS': 'tematicos:Provincias',
+        'TILED': false,
+        ‘TRANSPARENT’: false,
+        ‘STYLES’: ‘polygon’,
+      },
+      ratio: 1,
+      serverType: 'geoserver'
+  }),
+})
 ```
 
 ### Ejemplo completo de creación de capa WMS:
