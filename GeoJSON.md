@@ -46,11 +46,22 @@ console.log(capa.extract); // muestra el estado de la propiedad
   * opacity: Opacidad de capa, por defecto 1.
   * style: Define el estilo de la capa.
   * predefinedStyles: Estilos predefinidos para la capa, aparecen en el selectir de capas "LayerSwitcher" para cambiar el estilo de la capa.
-* **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). Ejemplo vendorOptions:
+* **vendorOptions**: Opciones para la biblioteca base (el código se envía directamente a la librería base para ejecutar la funcionalidad). 
+ 
+Ejemplo vendorOptions:
 ```javascript
-{
- opacity: 0.1,
-}
+new M.layer.GeoJSON({
+  name: 'Municipios',
+  url: 'http://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=tematicos:Municipios&maxFeatures=50&outputFormat=application/json',
+  extract: true,
+}, {
+}, {
+  source: new ol.source.Vector({
+    format: new ol.format.GeoJSON(),
+    url: 'https://geostematicos-sigc.juntadeandalucia.es/geoserver/tematicos/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=tematicos:Provincias&maxFeatures=50&outputFormat=application%2Fjson',
+    strategy: ol.loadingstrategy.bbox,
+  }),
+});
 ```
 ### Ejemplo completo de creación de capa GeoJSON:
 ```javascript
