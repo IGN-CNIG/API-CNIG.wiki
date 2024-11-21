@@ -105,7 +105,8 @@ layer.setStyle(stylechart);
 ```
 ![estadisticos1](https://user-images.githubusercontent.com/50570110/212693741-918aa1ca-4c56-4fc7-b6e0-a6b8fe94e02f.png)
 
-
+## vendorOptions
+No permite vendorOptions.
 
 
 
