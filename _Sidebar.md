@@ -121,6 +121,7 @@
 [**8. PROCESO DE VERSIONADO**](8.-Versionado)  
 
 [**9. GUÍA DE DESARROLLO**](9.-Guía-de-desarrollo)  
+&nbsp;  [**> Guía para colaborar en el repositorio**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-para-colaborar-en-repositorio)  
 &nbsp;  [**> Guía para el desarrollo de API-CNIG**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-para-el-desarrollo-de-API-CNIG)    
 &nbsp;  [**&#187; Tutorial desarrollo del núcleo de API-CNIG - (Cliente)**](Tutorial-desarrollo-del-núcleo-de-API-CNIG---(Cliente))  
 &nbsp;  [**> Guía de desarrollo de componentes**](https://github.com/IGN-CNIG/API-CNIG/wiki/Gu%C3%ADa-de-desarrollo-componentes)  
